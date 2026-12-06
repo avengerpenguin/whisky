@@ -1,5 +1,5 @@
 Title: Aberlour 12 Year Old
-Summary: A rounded Speyside single malt combining red apple, toffee, dried fruit and gentle sherry spice.
+Summary: A rounded Speyside single malt combining apple, toffee, dried fruit and gentle sherry spice.
 Tags: [[Scotch whisky]], [[Single malt]], [[Speyside]], [[Aberlour]]
 Discovery_tags: sherried; fruity; sweet
 Rating:
@@ -10,7 +10,9 @@ Style: Single malt Scotch whisky
 Age_years: 12
 ABV: 40
 Maturation: American oak; sherry casks
-
+Flavour_nose: apple; orange; honey; toffee; dried fruit; cinnamon
+Flavour_taste: dried fruit; sherry; oak; toffee
+Flavour_finish: toffee; orange; cinnamon
 
 Aberlour 12 Year Old balances soft orchard fruit with a modest sherry-cask richness. It is approachable and rounded, placing it between light fruit-led Speyside malts and more intensely dark-fruited sherried whisky.
 
@@ -27,26 +29,20 @@ Aberlour 12 Year Old balances soft orchard fruit with a modest sherry-cask richn
 
 ## Nose
 
-Red apple and orange are joined by honey, toffee, raisin and a little cinnamon.
+[Apple]({tag}apple) and [orange]({tag}orange) are joined by [honey]({tag}honey), [toffee]({tag}toffee), [dried fruit]({tag}dried fruit) and a little [cinnamon]({tag}cinnamon).
 
 ## Taste
 
-Soft fruit and sweet malt meet dried fruit, sherry and gentle oak. The style is smooth and rounded.
+Soft fruit and sweet malt meet [dried fruit]({tag}dried fruit), [sherry]({tag}sherry) and gentle [oak]({tag}oak). The style is smooth and rounded.
 
 ## Finish
 
-Medium, with toffee, orange peel and mild spice.
+Medium, with [toffee]({tag}toffee), [orange]({tag}orange) peel and mild [cinnamon]({tag}cinnamon).
 
 ## Flavour profile
 
-**Apple · orange · toffee · raisin · sherry · cinnamon**
-
-This should sit close to whiskies tagged with [[apple]], [[orange]], [[toffee]], [[dried fruit]], [[sherry]] and [[cinnamon]].
+**[apple]({tag}apple) · [toffee]({tag}toffee) · [dried fruit]({tag}dried fruit) · [sherry]({tag}sherry) · [cinnamon]({tag}cinnamon)**
 
 ## Who it may suit
 
 For someone who enjoys the honeyed ease of [[The Balvenie DoubleWood 12 Year Old]] but wants a little more fruit and sherry character.
-
-## Where to buy
-
-Retail availability and price vary. Add a verified current affiliate link when a matching product-feed record is available.

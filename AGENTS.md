@@ -39,7 +39,7 @@ Use the colon-delimited metadata block at the top of each page. Keep values inte
 
 - `Discovery_tags` are broad, controlled discovery facets such as `smoky`, `coastal`, `sherried`, `fruity`, or `sweet`; separate them with semicolons. They are not granular tasting notes.
 - Put granular, canonical notes in `Flavour_nose`, `Flavour_taste`, and `Flavour_finish`, separated by semicolons.
-- Use exact canonical flavour terms from [`FLAVOUR_VOCABULARY.md`](FLAVOUR_VOCABULARY.md) in both metadata and `{tag}` targets.
+- Use exact canonical flavour terms from [`FLAVOUR_VOCABULARY.md`](FLAVOUR_VOCABULARY.md) in both metadata and `{tag}` targets. The vocabulary is controlled, but it is not immutable: if a recurring, independently useful flavour note does not fit an existing term, update `FLAVOUR_VOCABULARY.md` rather than coercing the note into a misleading canonical term. When adding, renaming, or removing a vocabulary term, update every affected whisky page's flavour metadata, prose links, and flavour profiles in the same change, and preserve aliases where they remain useful.
 - On the first useful occurrence of a relevant term in each Nose, Taste, or Finish section, use `[canonical term]({tag}canonical term)`. The Flavour profile should link its principal canonical notes, but do not turn every repetition into a link.
 - Maintain a clear distinction between verified factual description and subjective tasting language. Do not make unsupported superlative, scarcity, health, or availability claims.
 

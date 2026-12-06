@@ -1,5 +1,5 @@
 Title: Laphroaig 10 Year Old
-Summary: A medicinal Islay single malt driven by peat smoke, iodine, seaweed and a sweet vanilla edge.
+Summary: A medicinal Islay single malt driven by peat smoke, iodine, sea salt and a sweet vanilla edge.
 Tags: [[Scotch whisky]], [[Single malt]], [[Islay]], [[Laphroaig]]
 Discovery_tags: smoky; coastal
 Rating:
@@ -10,7 +10,9 @@ Style: Single malt Scotch whisky
 Age_years: 10
 ABV: 40
 Maturation: ex-bourbon casks
-
+Flavour_nose: peat smoke; iodine; vanilla; lemon
+Flavour_taste: peat smoke; sea salt; black pepper; vanilla; malt
+Flavour_finish: peat smoke; sea salt; iodine; vanilla
 
 Laphroaig 10 Year Old is an unmistakably medicinal style of Islay single malt. Its smoke is joined by iodine, seaweed and brine, with bourbon-cask vanilla providing the sweetness beneath the phenolic notes.
 
@@ -27,26 +29,20 @@ Laphroaig 10 Year Old is an unmistakably medicinal style of Islay single malt. I
 
 ## Nose
 
-Peat smoke, iodine and seaweed lead. A sweet vanilla note and a little lemon sit underneath the medicinal character.
+[Peat smoke]({tag}peat smoke) and [iodine]({tag}iodine) lead. A sweet [vanilla]({tag}vanilla) note and a little [lemon]({tag}lemon) sit beneath the medicinal character.
 
 ## Taste
 
-Oily peat, brine and pepper are followed by vanilla sweetness and malt. The coastal and medicinal notes are direct rather than subtle.
+[Peat smoke]({tag}peat smoke), [sea salt]({tag}sea salt) and [black pepper]({tag}black pepper) are followed by [vanilla]({tag}vanilla) sweetness and [malt]({tag}malt).
 
 ## Finish
 
-Long, smoky and saline, with iodine, ash and vanilla lingering.
+Long and saline, with [peat smoke]({tag}peat smoke), [iodine]({tag}iodine), ash and [vanilla]({tag}vanilla) lingering.
 
 ## Flavour profile
 
-**Peat smoke · iodine · seaweed · sea salt · vanilla · lemon**
-
-This should sit close to whiskies tagged with [[peat smoke]], [[iodine]], [[sea salt]], [[vanilla]] and [[lemon]].
+**[peat smoke]({tag}peat smoke) · [iodine]({tag}iodine) · [sea salt]({tag}sea salt) · [vanilla]({tag}vanilla) · [lemon]({tag}lemon)**
 
 ## Who it may suit
 
 For an experienced smoky-whisky drinker who enjoys medicinal, coastal character. It is more iodine-led than [[Ardbeg 10 Year Old]].
-
-## Where to buy
-
-Retail availability and price vary. Add a verified current affiliate link when a matching product-feed record is available.

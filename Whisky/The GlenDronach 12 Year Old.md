@@ -1,5 +1,5 @@
 Title: The GlenDronach 12 Year Old
-Summary: A rich Highland single malt with sherry-soaked dried fruit, orange, chocolate and warm spice.
+Summary: A rich Highland single malt with sherry-led dried fruit, orange, dark chocolate and warm spice.
 Tags: [[Scotch whisky]], [[Single malt]], [[Highlands]], [[The GlenDronach]]
 Discovery_tags: sherried; sweet; fruity
 Rating:
@@ -10,9 +10,11 @@ Style: Single malt Scotch whisky
 Age_years: 12
 ABV: 43
 Maturation: Pedro Ximénez; Oloroso sherry casks
+Flavour_nose: dried fruit; orange; dark chocolate; walnut; cinnamon; oak
+Flavour_taste: dried fruit; sherry; cocoa; walnut
+Flavour_finish: dried fruit; orange; cocoa; oak
 
-
-The GlenDronach 12 Year Old is a rich sherry-cask-driven Highland malt. Dried fruit and orange are joined by chocolate, nuts and spice, making it a fuller step from the softer sherry influence in [[The Balvenie DoubleWood 12 Year Old]].
+The GlenDronach 12 Year Old is a rich sherry-cask-driven Highland malt. Dried fruit and orange are joined by chocolate, walnut and spice, making it a fuller step from the softer sherry influence in [[The Balvenie DoubleWood 12 Year Old]].
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -27,26 +29,20 @@ The GlenDronach 12 Year Old is a rich sherry-cask-driven Highland malt. Dried fr
 
 ## Nose
 
-Raisin, orange peel and dark chocolate sit with walnut, cinnamon and polished oak.
+[Dried fruit]({tag}dried fruit), [orange]({tag}orange) peel and [dark chocolate]({tag}dark chocolate) sit with [walnut]({tag}walnut), [cinnamon]({tag}cinnamon) and polished [oak]({tag}oak).
 
 ## Taste
 
-Sweet dried fruit and sherry lead, followed by cocoa, roasted nuts and baking spice. It is rich without needing peat.
+Sweet [dried fruit]({tag}dried fruit) and [sherry]({tag}sherry) lead, followed by [cocoa]({tag}cocoa) and [walnut]({tag}walnut).
 
 ## Finish
 
-Medium-long, with raisin, orange, cocoa and dry oak.
+Medium-long, with [dried fruit]({tag}dried fruit), [orange]({tag}orange), [cocoa]({tag}cocoa) and dry [oak]({tag}oak).
 
 ## Flavour profile
 
-**Raisin · sherry · orange · dark chocolate · walnut · cinnamon**
-
-This should sit close to whiskies tagged with [[dried fruit]], [[sherry]], [[orange]], [[cinnamon]] and [[oak]].
+**[dried fruit]({tag}dried fruit) · [sherry]({tag}sherry) · [orange]({tag}orange) · [dark chocolate]({tag}dark chocolate) · [walnut]({tag}walnut) · [cinnamon]({tag}cinnamon)**
 
 ## Who it may suit
 
 For a drinker looking for a clearly sherried whisky with dessert-like depth and spice.
-
-## Where to buy
-
-Retail availability and price vary. Add a verified current affiliate link when a matching product-feed record is available.

@@ -48,7 +48,7 @@ Long and savoury, with [peat smoke]({tag}peat smoke), [black tea]({tag}black tea
 
 ## Who it may suit
 
-For someone who likes smoky whisky but wants more depth, age and [dried-fruit]({tag}dried fruit) richness than [[Ardbeg 10 Year Old]].
+For someone who likes smoky whisky but wants more depth, age and [dried fruit]({tag}dried fruit) richness than [[Ardbeg 10 Year Old]].
 
 ## Where to buy
 

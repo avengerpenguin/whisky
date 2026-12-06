@@ -13,13 +13,30 @@ Use this controlled vocabulary when writing whisky-review tasting notes. It keep
 
 | Canonical term | Use in metadata and tag link | Acceptable prose variants | Do not use as a separate flavour term |
 | --- | --- | --- | --- |
-| peat smoke | `peat smoke` | peat, smoky, smoke-led | smoke, smoky |
-| sea salt | `sea salt` | saline, maritime salinity | salt, coastal brine, brine |
-| black tea | `black tea` | dark tea | dark tea |
-| dried fruit | `dried fruit` | dried-fruit richness | — |
+| apple | `apple` | orchard fruit | — |
 | black pepper | `black pepper` | peppery | pepper |
-| oak | `oak` | dry oak, polished oak | — |
-| vanilla | `vanilla` | vanilla sweetness | — |
+| black tea | `black tea` | dark tea | dark tea |
+| caramel | `caramel` | caramelised | — |
+| cinnamon | `cinnamon` | cinnamon warmth | — |
+| citrus | `citrus` | citrus lift | — |
+| cocoa | `cocoa` | chocolatey cocoa | — |
+| dark chocolate | `dark chocolate` | dark chocolate | — |
+| dried fruit | `dried fruit` | raisin, fig, dried-fruit richness | raisin, fig |
+| honey | `honey` | honeyed | — |
+| iodine | `iodine` | medicinal iodine | — |
 | leather | `leather` | leathery | — |
+| lemon | `lemon` | lemon zest, lemon peel | — |
+| liquorice | `liquorice` | licorice | licorice |
+| malt | `malt` | malted cereal, sweet malt | cereal |
+| nutmeg | `nutmeg` | nutmeg spice | — |
+| oak | `oak` | dry oak, polished oak | — |
+| orange | `orange` | orange peel, orange oil | — |
+| pear | `pear` | fresh pear | — |
+| peat smoke | `peat smoke` | peat, smoky, smoke-led | smoke, smoky |
+| sea salt | `sea salt` | saline, maritime salinity, sea spray | salt, coastal brine, brine |
+| sherry | `sherry` | sherried, sherry sweetness | — |
+| toffee | `toffee` | caramel-like toffee | — |
+| vanilla | `vanilla` | vanilla sweetness | — |
+| walnut | `walnut` | walnuts, nutty walnut | nuts |
 
 Add a new canonical term only when it describes a recurring, independently useful discovery note. Record its aliases here at the same time. Where a broader or more precise term already exists, prefer that existing canonical term.

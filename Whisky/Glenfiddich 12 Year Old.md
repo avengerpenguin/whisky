@@ -10,7 +10,9 @@ Style: Single malt Scotch whisky
 Age_years: 12
 ABV: 40
 Maturation: American oak; European oak; Oloroso sherry casks
-
+Flavour_nose: pear; apple; malt; honey; vanilla
+Flavour_taste: pear; apple; malt; vanilla; oak
+Flavour_finish: pear; citrus; oak
 
 Glenfiddich 12 Year Old is a classic light Speyside single malt. Fresh orchard fruit and soft malt make it a useful starting point for drinkers who prefer brightness and balance over peat, heavy sherry or high strength.
 
@@ -27,26 +29,20 @@ Glenfiddich 12 Year Old is a classic light Speyside single malt. Fresh orchard f
 
 ## Nose
 
-Fresh pear is the defining note, supported by apple, light malt, honey and a little vanilla. It is clean and fragrant rather than dense.
+Fresh [pear]({tag}pear) is supported by [apple]({tag}apple), light [malt]({tag}malt), [honey]({tag}honey) and [vanilla]({tag}vanilla).
 
 ## Taste
 
-Orchard fruit arrives first, followed by sweet malt, vanilla and gentle oak. The texture is light and easy-going.
+[Pear]({tag}pear) arrives first, followed by sweet [malt]({tag}malt), [vanilla]({tag}vanilla) and gentle [oak]({tag}oak).
 
 ## Finish
 
-Medium-short, with pear, a little citrus and dry oak fading softly.
+Medium-short, with [pear]({tag}pear), a little [citrus]({tag}citrus) and dry [oak]({tag}oak) fading softly.
 
 ## Flavour profile
 
-**Pear · apple · honey · vanilla · malt · gentle oak**
-
-This should sit close to whiskies tagged with [[pear]], [[apple]], [[honey]], [[vanilla]], [[malt]] and [[oak]].
+**[pear]({tag}pear) · [apple]({tag}apple) · [honey]({tag}honey) · [vanilla]({tag}vanilla) · [malt]({tag}malt) · [oak]({tag}oak)**
 
 ## Who it may suit
 
 For someone moving beyond blended Scotch or looking for an uncomplicated, fruit-led single malt. It is a gentler alternative to the peat smoke of [[Ardbeg 10 Year Old]].
-
-## Where to buy
-
-Retail availability and price vary. Add a verified current affiliate link when a matching product-feed record is available.

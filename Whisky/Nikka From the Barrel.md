@@ -1,5 +1,5 @@
 Title: Nikka From the Barrel
-Summary: A concentrated Japanese blended whisky with citrus, orchard fruit, caramel, spice and oak.
+Summary: A concentrated Japanese blended whisky with citrus, apple, caramel, spice and oak.
 Tags: [[Japanese whisky]], [[Blended whisky]], [[Japan]], [[Nikka]]
 Discovery_tags: fruity; sweet
 Rating:
@@ -10,7 +10,9 @@ Style: Blended Japanese whisky
 Age_years:
 ABV: 51.4
 Maturation: oak casks
-
+Flavour_nose: orange; apple; caramel; vanilla
+Flavour_taste: apple; toffee; cinnamon; oak
+Flavour_finish: citrus; black pepper; vanilla; oak
 
 Nikka From the Barrel is a high-strength Japanese blended whisky known for its compact, layered style. Fruit, caramel and vanilla are framed by firm oak and spice, making it a useful contrast to lower-strength, gentler single malts.
 
@@ -26,26 +28,20 @@ Nikka From the Barrel is a high-strength Japanese blended whisky known for its c
 
 ## Nose
 
-Orange peel, apple and floral notes are joined by caramel, vanilla and a prickle of spice.
+[Orange]({tag}orange) peel and [apple]({tag}apple) are joined by [caramel]({tag}caramel), [vanilla]({tag}vanilla) and a prickle of spice.
 
 ## Taste
 
-Concentrated fruit and toffee meet cinnamon, clove and oak. A little water can soften the alcohol and open the sweeter notes.
+Concentrated [apple]({tag}apple) and [toffee]({tag}toffee) meet [cinnamon]({tag}cinnamon) and [oak]({tag}oak). A little water can soften the alcohol and open the sweeter notes.
 
 ## Finish
 
-Warming and medium-long, with citrus, pepper, vanilla and dry oak.
+Warming and medium-long, with [citrus]({tag}citrus), [black pepper]({tag}black pepper), [vanilla]({tag}vanilla) and dry [oak]({tag}oak).
 
 ## Flavour profile
 
-**Orange · apple · caramel · vanilla · cinnamon · oak**
-
-This should sit close to whiskies tagged with [[orange]], [[apple]], [[toffee]], [[vanilla]], [[cinnamon]] and [[oak]].
+**[orange]({tag}orange) · [apple]({tag}apple) · [caramel]({tag}caramel) · [vanilla]({tag}vanilla) · [cinnamon]({tag}cinnamon) · [oak]({tag}oak)**
 
 ## Who it may suit
 
 For a drinker who wants a richer, higher-strength Japanese whisky and is comfortable adding water to taste.
-
-## Where to buy
-
-Retail availability and price vary. Add a verified current affiliate link when a matching product-feed record is available.

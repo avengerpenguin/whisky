@@ -1,5 +1,5 @@
 Title: Redbreast 12 Year Old
-Summary: A rich Irish pot still whiskey with orchard fruit, creamy cereal, sherry, spice and toasted oak.
+Summary: A rich Irish pot still whiskey with apple, creamy malt, sherry, spice and toasted oak.
 Tags: [[Irish whiskey]], [[Single pot still]], [[Ireland]], [[Redbreast]]
 Discovery_tags: fruity; sherried; sweet
 Rating:
@@ -10,7 +10,9 @@ Style: Single pot still Irish whiskey
 Age_years: 12
 ABV: 40
 Maturation: bourbon casks; sherry casks
-
+Flavour_nose: apple; citrus; malt; vanilla; dried fruit; nutmeg
+Flavour_taste: apple; honey; sherry; oak
+Flavour_finish: dried fruit; malt; oak
 
 Redbreast 12 Year Old is a classic single pot still Irish whiskey: creamy and spicy, with orchard fruit and sherry richness supported by a characterful cereal note. It broadens the site beyond Scotch while retaining a familiar fruit-and-oak profile.
 
@@ -27,26 +29,20 @@ Redbreast 12 Year Old is a classic single pot still Irish whiskey: creamy and sp
 
 ## Nose
 
-Apple, berry and citrus notes sit over creamy cereal, vanilla, raisin and nutmeg.
+[Apple]({tag}apple) and [citrus]({tag}citrus) sit over creamy [malt]({tag}malt), [vanilla]({tag}vanilla), [dried fruit]({tag}dried fruit) and [nutmeg]({tag}nutmeg).
 
 ## Taste
 
-A silky pot-still texture carries orchard fruit, honey, sherry, toasted oak and warming spice.
+A silky pot-still texture carries [apple]({tag}apple), [honey]({tag}honey), [sherry]({tag}sherry) and toasted [oak]({tag}oak).
 
 ## Finish
 
-Medium-long, with spice, dried fruit, cereal sweetness and oak.
+Medium-long, with [dried fruit]({tag}dried fruit), [malt]({tag}malt) sweetness and [oak]({tag}oak).
 
 ## Flavour profile
 
-**Apple · raisin · honey · creamy cereal · nutmeg · oak**
-
-This should sit close to whiskies tagged with [[apple]], [[dried fruit]], [[honey]], [[nutmeg]] and [[oak]].
+**[apple]({tag}apple) · [dried fruit]({tag}dried fruit) · [honey]({tag}honey) · [sherry]({tag}sherry) · [nutmeg]({tag}nutmeg) · [oak]({tag}oak)**
 
 ## Who it may suit
 
 For someone who likes fruit and sherry richness but wants a creamier, more spice-led alternative to Speyside single malt.
-
-## Where to buy
-
-Retail availability and price vary. Add a verified current affiliate link when a matching product-feed record is available.
