@@ -3,7 +3,10 @@ from voltaire.pelican import *
 SITENAME = "Whisky Ninja"
 AUTHOR = "Ross Fenning"
 
-PLUGINS += ["voltaire.search"]
+PICO_THEME = "blue"
+
+PLUGINS += ["voltaire.search", "flavour_discovery"]
+THEME_TEMPLATES_OVERRIDES = ["templates"]
 TEMPLATE_PAGES = {
     "search.html": "search/index.html",
 }
@@ -11,3 +14,6 @@ TEMPLATE_PAGES = {
 PATH = "Whisky"
 PAGE_PATHS = ["."]
 ARTICLE_PATHS = []
+
+TAG_URL = '{slug}/'
+TAG_SAVE_AS = '{slug}/index.html'

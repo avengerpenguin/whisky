@@ -8,3 +8,5 @@ import sys
 sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
 
 from pelicanconf import *  # noqa: E402,F403,F401
+
+SITEURL = "https://whisky.ninja"

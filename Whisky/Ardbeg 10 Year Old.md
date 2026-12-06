@@ -1,6 +1,7 @@
 Title: Ardbeg 10 Year Old
 Summary: A bold Islay single malt balancing coastal peat smoke with lemon, brine, pepper and vanilla.
 Tags: [[Scotch whisky]], [[Single malt]], [[Islay]], [[Ardbeg]]
+Discovery_tags: smoky; coastal
 Rating:
 Distillery: Ardbeg
 Region: Islay

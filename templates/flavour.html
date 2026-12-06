@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}{{ flavour.name }} whiskies | {{ SITENAME }}{% endblock %}
+
+{% block content %}
+<h1>{{ flavour.name }} whiskies</h1>
+<p>Browse reviews tagged <strong>{{ flavour.name | lower }}</strong> in Whisky Ninja's flavour-led guide.</p>
+
+{% if reviews %}
+<section aria-label="{{ flavour.name }} whisky reviews">
+  <ul>
+  {% for review in reviews %}
+    <li>
+      <h2><a href="{{ SITEURL }}/{{ review.url }}">{{ review.title }}</a></h2>
+      {% if review.summary %}<p>{{ review.summary }}</p>{% endif %}
+      <p>
+        {% if review.region %}{{ review.region }}{% endif %}
+        {% if review.style %} · {{ review.style }}{% endif %}
+        {% if review.age_years %} · {{ review.age_years }} years{% endif %}
+        {% if review.abv %} · {{ review.abv }}% ABV{% endif %}
+      </p>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% else %}
+<p>No reviews are tagged {{ flavour.name | lower }} yet.</p>
+{% endif %}
+
+<p><a href="{{ SITEURL }}/">Back to Whisky Ninja</a></p>
+{% endblock %}

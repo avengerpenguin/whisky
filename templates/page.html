@@ -1,0 +1,34 @@
+{% extends "!theme/page.html" %}
+
+{% block head %}
+  {{ super() }}
+  {% if page.image_url %}
+  <meta property="og:image" content="{{ page.image_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {% if page.image_url %}
+  <style>
+    .wn-bottle { float: right; margin: 0 0 1rem 1.5rem; padding: .75rem; border-radius: 1rem;
+                 background: #fff; max-width: min(40%, 14rem); }
+    .wn-bottle img { display: block; width: 100%; height: auto; max-height: 22rem; object-fit: contain; }
+    @media (max-width: 576px) { .wn-bottle { float: none; margin: 0 auto 1rem; max-width: 10rem; } }
+  </style>
+  <figure class="wn-bottle">
+    <img src="{{ page.image_url }}" alt="Bottle of {{ page.title | striptags }}"
+         width="300" height="400" fetchpriority="high"
+         onerror="this.closest('figure').remove()">
+  </figure>
+  {% endif %}
+  {{ super() }}
+  {% if page.buy_url %}
+  <p>
+    <a href="{{ page.buy_url }}" role="button" rel="sponsored nofollow noopener" target="_blank">
+      Buy from {{ page.buy_retailer or "retailer" }}
+    </a>
+    <small>Affiliate link: we may earn a commission at no extra cost to you.</small>
+  </p>
+  {% endif %}
+{% endblock %}

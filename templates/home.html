@@ -1,0 +1,265 @@
+{% extends "base.html" %}
+
+{% block title %}{{ SITENAME }} — find whisky by flavour{% endblock %}
+
+{% block content %}
+<style>
+  .wn-hero { text-align: center; padding: 2.5rem 0 1rem; }
+  .wn-hero h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin-bottom: .5rem; }
+  .wn-lede { color: var(--pico-muted-color); max-width: 34rem; margin: 0 auto 1.5rem; }
+  .wn-search { max-width: 32rem; margin: 0 auto 1rem; }
+  .wn-search input { border-radius: 999px; padding-inline: 1.25rem; }
+  .wn-label { text-align: center; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase;
+              color: var(--pico-muted-color); margin: 1.5rem 0 .75rem; }
+  .wn-chips { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+  .wn-chip { width: auto; margin: 0; padding: .4rem .95rem; border-radius: 999px; font-size: .95rem;
+             border: 1px solid var(--pico-muted-border-color); background: transparent;
+             color: var(--pico-color); cursor: pointer;
+             transition: transform .12s ease, background-color .12s ease, border-color .12s ease; }
+  .wn-chip:hover { border-color: var(--pico-primary); transform: translateY(-1px); }
+  .wn-chip[aria-pressed="true"] { background: var(--pico-primary-background);
+                                  color: var(--pico-primary-inverse); border-color: transparent; }
+  a.wn-chip { display: inline-block; text-decoration: none; }
+  .wn-chip[aria-disabled="true"] { opacity: .35; cursor: not-allowed; transform: none; }
+  .wn-chip small { opacity: .6; margin-left: .35rem; }
+  .wn-chips--big .wn-chip { font-size: 1.1rem; padding: .65rem 1.3rem; font-weight: 600; }
+  .wn-stage .wn-chip { font-size: .85rem; padding: .3rem .8rem; }
+  .wn-status { text-align: center; color: var(--pico-muted-color); margin: 2rem 0 1rem; min-height: 1.5em; }
+  .wn-status button { width: auto; margin: 0 0 0 .5rem; padding: .2rem .7rem; font-size: .85rem; border-radius: 999px; }
+  .wn-status a { margin-left: .75rem; }
+  .wn-results article { margin: 0; display: flex; flex-direction: column; gap: .4rem; }
+  .wn-thumb { display: block; height: 11rem; margin: calc(var(--pico-block-spacing-vertical) * -1)
+              calc(var(--pico-block-spacing-horizontal) * -1) .5rem; padding: .75rem;
+              background: #fff; border-radius: var(--pico-border-radius) var(--pico-border-radius) 0 0; }
+  .wn-thumb img { width: 100%; height: 100%; object-fit: contain; transition: transform .2s ease; }
+  .wn-results article:hover .wn-thumb img { transform: scale(1.04); }
+  .wn-results h3 { margin: 0; font-size: 1.15rem; }  .wn-meta, .wn-similar { font-size: .85rem; color: var(--pico-muted-color); margin: 0; }
+  .wn-notes { font-size: .9rem; margin: 0; }
+  .wn-notes mark { border-radius: .3rem; padding: 0 .25rem; }
+  .wn-badge { align-self: flex-start; font-size: .75rem; padding: .1rem .6rem; border-radius: 999px;
+              background: var(--pico-primary-background); color: var(--pico-primary-inverse); }
+  .wn-about { margin-top: 3rem; }
+</style>
+
+<section class="wn-hero">
+  <h1>What are you in the mood for?</h1>
+  <p class="wn-lede">{{ page.summary | striptags }}</p>
+  <div class="wn-search">
+    <input id="wn-q" type="search" placeholder="Try “vanilla”, “peat smoke”, “citrus”…"
+           aria-label="Filter flavour notes" autocomplete="off">
+  </div>
+  <div id="wn-stage" class="wn-chips wn-stage" role="group" aria-label="Where should the flavour show up?"></div>
+</section>
+
+<section aria-label="Choose flavours">
+  <h2 class="wn-label">Styles</h2>
+  <nav id="wn-tags" class="wn-chips wn-chips--big" aria-label="Browse whisky by style">
+    {% for tag in flavour_tags %}
+    <a class="wn-chip" href="{{ SITEURL }}/{{ tag.url }}" data-tag="{{ tag.slug }}">{{ tag.name }}<small>{{ tag.count }}</small></a>
+    {% endfor %}
+  </nav>
+  <h2 class="wn-label">Notes</h2>
+  <div id="wn-notes" class="wn-chips"></div>
+</section>
+
+<section aria-live="polite">
+  <p id="wn-status" class="wn-status"></p>
+  <div id="wn-results" class="wn-results"></div>
+</section>
+
+<details class="wn-about">
+  <summary>About Whisky Ninja</summary>
+  {{ page.content }}
+</details>
+
+<script type="module">
+  const SITEURL = "{{ SITEURL }}";
+  const STAGES = { nose: "flavour_nose", taste: "flavour_taste", finish: "flavour_finish" };
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, props = {}, ...kids) => {
+    const node = Object.assign(document.createElement(tag), props);
+    node.append(...kids.filter((k) => k !== null && k !== undefined && k !== ""));
+    return node;
+  };
+  const split = (s) => (s || "").split(";").map((x) => x.trim().toLowerCase()).filter(Boolean);
+
+  const data = await fetch(`${SITEURL}/flavours.json`).then((r) => r.json());
+  const reviews = data.reviews.map((r) => ({
+    ...r,
+    notes: Object.fromEntries(Object.entries(STAGES).map(([k, f]) => [k, split(r[f])])),
+  }));
+  const byUrl = new Map(reviews.map((r) => [r.url, r]));
+
+  const noteCounts = new Map();
+  for (const r of reviews) {
+    for (const n of new Set(Object.values(r.notes).flat())) noteCounts.set(n, (noteCounts.get(n) || 0) + 1);
+  }
+  const allNotes = [...noteCounts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+
+  const params = new URLSearchParams(location.search);
+  const state = {
+    tags: new Set(params.getAll("tag")),
+    notes: new Set(params.getAll("note")),
+    stage: params.get("in") || "any",
+    q: "",
+  };
+
+  const notesFor = (r) => (state.stage === "any" ? Object.values(r.notes).flat() : r.notes[state.stage]);
+  const hitsFor = (r) => {
+    const have = new Set(notesFor(r));
+    return [
+      ...[...state.tags].filter((t) => r.discovery_tags.includes(t)),
+      ...[...state.notes].filter((n) => have.has(n)),
+    ];
+  };
+  const selectedCount = () => state.tags.size + state.notes.size;
+  // Intersection: a whisky must have every selected style AND every selected note.
+  const matchesAll = (r) => hitsFor(r).length === selectedCount();
+
+  // How many of the current results carry each style / note. These become the
+  // "if you click this, you'll get N" counts on the chips.
+  function facetCounts(current) {
+    const tags = new Map();
+    const notes = new Map();
+    for (const r of current) {
+      r.discovery_tags.forEach((t) => tags.set(t, (tags.get(t) || 0) + 1));
+      new Set(notesFor(r)).forEach((n) => notes.set(n, (notes.get(n) || 0) + 1));
+    }
+    return { tags, notes };
+  }
+
+  function syncUrl() {
+    const p = new URLSearchParams();
+    state.tags.forEach((t) => p.append("tag", t));
+    state.notes.forEach((n) => p.append("note", n));
+    if (state.stage !== "any") p.set("in", state.stage);
+    history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
+  }
+
+  function chip(label, pressed, onClick, count) {
+    const b = el("button", { type: "button", className: "wn-chip", onclick: onClick },
+      label, count !== undefined ? el("small", { textContent: count }) : null);
+    b.setAttribute("aria-pressed", String(pressed));
+    return b;
+  }
+
+  const toggle = (set, value) => () => {
+    set.has(value) ? set.delete(value) : set.add(value);
+    update();
+  };
+
+  // Server-rendered style links: crawlable and usable without JavaScript, but a
+  // plain click filters in place. Modified clicks still open the tag page.
+  const tagLinks = [...document.querySelectorAll("#wn-tags [data-tag]")];
+  tagLinks.forEach((a) => {
+    a.setAttribute("role", "button");
+    a.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+      e.preventDefault();
+      if (a.getAttribute("aria-disabled") === "true") return; // would give zero results
+      toggle(state.tags, a.dataset.tag)();
+    });
+  });
+
+  function renderChips(current) {
+    const facets = facetCounts(current);
+    // A selected chip shows the current result count; an unselected one shows
+    // what the count would become if it were added.
+    const countFor = (selected, map, key) => (selected ? current.length : map.get(key) || 0);
+
+    $("wn-stage").replaceChildren(...["any", "nose", "taste", "finish"].map((s) =>
+      chip(s === "any" ? "Anywhere" : `On the ${s}`, state.stage === s, () => { state.stage = s; update(); })));
+
+    tagLinks.forEach((a) => {
+      const slug = a.dataset.tag;
+      const on = state.tags.has(slug);
+      const n = countFor(on, facets.tags, slug);
+      a.setAttribute("aria-pressed", String(on));
+      a.setAttribute("aria-disabled", String(!on && n === 0));
+      a.querySelector("small").textContent = n;
+    });
+
+    const q = state.q.trim().toLowerCase();
+    // Only notes that still occur in the current results (plus anything already
+    // selected, so it can always be removed). Selected first, then most common.
+    const visible = [...new Set([...state.notes, ...facets.notes.keys()])]
+      .filter((n) => state.notes.has(n) || !q || n.includes(q))
+      .map((n) => [n, countFor(state.notes.has(n), facets.notes, n)])
+      .sort((a, b) =>
+        (state.notes.has(b[0]) - state.notes.has(a[0])) || b[1] - a[1] || a[0].localeCompare(b[0]))
+      .slice(0, q ? 60 : 24);
+    $("wn-notes").replaceChildren(...visible.map(([n, c]) =>
+      chip(n, state.notes.has(n), toggle(state.notes, n), c)));
+  }
+
+  function card(r, hits, total, partial) {
+    const meta = [r.region, r.age_years && `${r.age_years} yrs`, r.abv && `${r.abv}% ABV`].filter(Boolean).join(" · ");
+    const notes = el("p", { className: "wn-notes" });
+    [...new Set(notesFor(r))].forEach((n, i) => {
+      if (i) notes.append(" · ");
+      notes.append(state.notes.has(n) ? el("mark", { textContent: n }) : n);
+    });
+    const similar = (r.similar || []).map((s) => byUrl.get(s.url)).filter(Boolean);
+    let thumb = null;
+    if (r.image_url) {
+      const img = el("img", { src: r.image_url, alt: r.image_alt || r.title, loading: "lazy",
+                              decoding: "async", width: 300, height: 400 });
+      img.addEventListener("error", () => thumb.remove());
+      // Hidden from screen readers and skipped by Tab: the title link goes to the same page.
+      thumb = el("a", { href: `${SITEURL}/${r.url}`, className: "wn-thumb", tabIndex: -1 }, img);
+      thumb.setAttribute("aria-hidden", "true");
+    }
+    return el("article", {},
+      thumb,
+      partial ? el("span", { className: "wn-badge", textContent: `${hits.length} of ${total} flavours` }) : null,
+      el("h3", {}, el("a", { href: `${SITEURL}/${r.url}`, textContent: r.title })),
+      meta ? el("p", { className: "wn-meta", textContent: meta }) : null,
+      r.summary ? el("p", { textContent: r.summary }) : null,
+      notes,
+      similar.length ? el("p", { className: "wn-similar" }, "Similar: ",
+        ...similar.flatMap((s, i) => [i ? ", " : "", el("a", { href: `${SITEURL}/${s.url}`, textContent: s.title })])) : null,
+    );
+  }
+
+  function renderResults(current) {
+    const total = selectedCount();
+    const status = $("wn-status");
+    let list = current.map((r) => ({ r, hits: total ? hitsFor(r) : [] }));
+    let partial = false;
+
+    if (!total) {
+      status.replaceChildren(`${reviews.length} whiskies reviewed. Pick a flavour to start.`);
+    } else {
+      const picked = [...state.tags, ...state.notes].join(" + ");
+      if (current.length) {
+        status.append(`${current.length} ${current.length === 1 ? "whisky" : "whiskies"} with ${picked}`);
+      } else {
+        // Nothing has everything: fall back to the nearest partial matches.
+        partial = true;
+        list = reviews.map((r) => ({ r, hits: hitsFor(r) })).filter((x) => x.hits.length)
+          .sort((a, b) => b.hits.length - a.hits.length || a.r.title.localeCompare(b.r.title));
+        status.append(`Nothing has all of ${picked}.${list.length ? " Closest matches:" : ""}`);
+      }
+      status.append(
+        el("button", { type: "button", className: "secondary outline", textContent: "Clear",
+          onclick: () => { state.tags.clear(); state.notes.clear(); update(); } }));
+      if (state.tags.size === 1 && state.notes.size === 0) {
+        const tag = data.tags.find((t) => state.tags.has(t.slug));
+        if (tag) status.append(el("a", { href: `${SITEURL}/${tag.url}`, textContent: `All ${tag.name.toLowerCase()} whiskies →` }));
+      }
+    }
+    $("wn-results").replaceChildren(...list.map(({ r, hits }) => card(r, hits, total, partial)));
+  }
+
+  function update() {
+    $("wn-status").replaceChildren();
+    const current = reviews.filter(matchesAll);
+    syncUrl();
+    renderChips(current);
+    renderResults(current);
+  }
+
+  $("wn-q").addEventListener("input", (e) => { state.q = e.target.value; renderChips(); });
+  update();
+</script>
+{% endblock %}

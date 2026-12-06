@@ -1,6 +1,7 @@
 Title: The Balvenie DoubleWood 12 Year Old
 Summary: A gentle Speyside single malt with honeyed orchard fruit, vanilla and a soft sherried finish.
 Tags: [[Scotch whisky]], [[Single malt]], [[Speyside]], [[The Balvenie]]
+Discovery_tags: sweet; sherried; fruity
 Rating:
 Distillery: The Balvenie
 Region: Speyside
