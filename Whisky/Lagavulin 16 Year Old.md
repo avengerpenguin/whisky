@@ -15,8 +15,9 @@ Flavour_taste: peat smoke; sea salt; leather; dried fruit
 Flavour_finish: peat smoke; black tea; black pepper; oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lagavulin/lagavulin-16-year-old-whisky.jpg
 Buy_retailer: Master of Malt
+Buy_url: https://track.adtraction.com/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2444&fid=3231&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2444
 
-Lagavulin 16 Year Old is a fuller, more contemplative Islay style: [peat smoke]({tag}peat smoke) is wrapped in [dried fruit]({tag}dried fruit), polished [oak]({tag}oak) and a maritime [sea salt]({tag}sea salt) note. It is less sharp than a young smoke-led malt and rewards slow sipping.
+Lagavulin 16 Year Old is an Islay single malt where [peat smoke]({tag}peat smoke) meets [dried fruit]({tag}dried fruit), dry [oak]({tag}oak) and [sea salt]({tag}sea salt).
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -43,9 +44,7 @@ Long and savoury, with [peat smoke]({tag}peat smoke), [black tea]({tag}black tea
 
 ## Flavour profile
 
-**[peat smoke]({tag}peat smoke) · [dried fruit]({tag}dried fruit) · [sea salt]({tag}sea salt) · [black tea]({tag}black tea) · [leather]({tag}leather) · [oak]({tag}oak)**
-
-The first impression is richly smoky and maritime: smouldering peat and [sea salt]({tag}sea salt) lead into [dried fruit]({tag}dried fruit), [black tea]({tag}black tea) and [leather]({tag}leather). [Oak]({tag}oak) keeps the finish dry and structured. Choose a flavour above to browse other whiskies with that note.
+**[peat smoke]({tag}peat smoke) · [dried fruit]({tag}dried fruit) · [sea salt]({tag}sea salt) · [black tea]({tag}black tea) · [leather]({tag}leather) · [black pepper]({tag}black pepper) · [oak]({tag}oak)**
 
 ## Who it may suit
 
@@ -53,4 +52,4 @@ For someone who likes smoky whisky but wants more depth, age and [dried-fruit]({
 
 ## Where to buy
 
-Retail availability and price vary. Add a verified current affiliate link when a matching product-feed record is available.
+- [Master of Malt](https://track.adtraction.com/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2444&fid=3231&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2444)

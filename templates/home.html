@@ -27,16 +27,26 @@
   .wn-status { text-align: center; color: var(--pico-muted-color); margin: 2rem 0 1rem; min-height: 1.5em; }
   .wn-status button { width: auto; margin: 0 0 0 .5rem; padding: .2rem .7rem; font-size: .85rem; border-radius: 999px; }
   .wn-status a { margin-left: .75rem; }
-  .wn-results article { margin: 0; display: flex; flex-direction: column; gap: .4rem; }
-  .wn-thumb { display: block; height: 11rem; margin: calc(var(--pico-block-spacing-vertical) * -1)
-              calc(var(--pico-block-spacing-horizontal) * -1) .5rem; padding: .75rem;
-              background: #fff; border-radius: var(--pico-border-radius) var(--pico-border-radius) 0 0; }
-  .wn-thumb img { width: 100%; height: 100%; object-fit: contain; transition: transform .2s ease; }
+  .wn-results { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+  .wn-results article { margin: 0; }
+  .wn-results article > * + * { margin-top: .4rem; }
+  .wn-thumb { float: right; width: 6.5rem; margin: 0 0 .5rem 1rem; padding: .5rem;
+              background: #fff; border-radius: var(--pico-border-radius); line-height: 0; }
+  .wn-thumb img { display: block; width: 100%; height: auto; max-height: 9.5rem; object-fit: contain;
+                  transition: transform .2s ease; }
   .wn-results article:hover .wn-thumb img { transform: scale(1.04); }
-  .wn-results h3 { margin: 0; font-size: 1.15rem; }  .wn-meta, .wn-similar { font-size: .85rem; color: var(--pico-muted-color); margin: 0; }
+  .wn-results h3 { margin: 0; font-size: 1.15rem; }
+  .wn-card-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; padding: 0; list-style: none; }
+  .wn-card-tags li { list-style: none; margin: 0; }
+  .wn-card-tags a { display: inline-block; font-size: .75rem; padding: .1rem .6rem; border-radius: 999px;
+                    text-decoration: none; border: 1px solid var(--pico-muted-border-color); color: var(--pico-muted-color); }
+  .wn-card-tags a:hover { border-color: var(--pico-primary); color: var(--pico-primary); }
+  .wn-card-tags a.is-selected { background: var(--pico-primary-background); color: var(--pico-primary-inverse);
+                                border-color: transparent; }
+  .wn-meta, .wn-similar { font-size: .85rem; color: var(--pico-muted-color); margin: 0; }
   .wn-notes { font-size: .9rem; margin: 0; }
   .wn-notes mark { border-radius: .3rem; padding: 0 .25rem; }
-  .wn-badge { align-self: flex-start; font-size: .75rem; padding: .1rem .6rem; border-radius: 999px;
+  .wn-badge { display: inline-block; font-size: .75rem; padding: .1rem .6rem; border-radius: 999px;
               background: var(--pico-primary-background); color: var(--pico-primary-inverse); }
   .wn-about { margin-top: 3rem; }
 </style>
@@ -89,12 +99,7 @@
     notes: Object.fromEntries(Object.entries(STAGES).map(([k, f]) => [k, split(r[f])])),
   }));
   const byUrl = new Map(reviews.map((r) => [r.url, r]));
-
-  const noteCounts = new Map();
-  for (const r of reviews) {
-    for (const n of new Set(Object.values(r.notes).flat())) noteCounts.set(n, (noteCounts.get(n) || 0) + 1);
-  }
-  const allNotes = [...noteCounts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const tagsBySlug = new Map(data.tags.map((t) => [t.slug, t]));
 
   const params = new URLSearchParams(location.search);
   const state = {
@@ -194,6 +199,22 @@
 
   function card(r, hits, total, partial) {
     const meta = [r.region, r.age_years && `${r.age_years} yrs`, r.abv && `${r.abv}% ABV`].filter(Boolean).join(" · ");
+    const tagList = r.discovery_tags.length
+      ? el("ul", { className: "wn-card-tags", ariaLabel: "Styles" },
+          ...r.discovery_tags.map((slug) => {
+            const tag = tagsBySlug.get(slug) || { name: slug, url: `${slug}/` };
+            const link = el("a", { href: `${SITEURL}/${tag.url}`, textContent: tag.name,
+                                   className: state.tags.has(slug) ? "is-selected" : "" });
+            link.addEventListener("click", (e) => {
+              if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+              e.preventDefault();
+              state.tags.add(slug);
+              update();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+            return el("li", {}, link);
+          }))
+      : null;
     const notes = el("p", { className: "wn-notes" });
     [...new Set(notesFor(r))].forEach((n, i) => {
       if (i) notes.append(" · ");
@@ -214,6 +235,7 @@
       partial ? el("span", { className: "wn-badge", textContent: `${hits.length} of ${total} flavours` }) : null,
       el("h3", {}, el("a", { href: `${SITEURL}/${r.url}`, textContent: r.title })),
       meta ? el("p", { className: "wn-meta", textContent: meta }) : null,
+      tagList,
       r.summary ? el("p", { textContent: r.summary }) : null,
       notes,
       similar.length ? el("p", { className: "wn-similar" }, "Similar: ",
@@ -251,15 +273,17 @@
     $("wn-results").replaceChildren(...list.map(({ r, hits }) => card(r, hits, total, partial)));
   }
 
+  let current = [];
+
   function update() {
     $("wn-status").replaceChildren();
-    const current = reviews.filter(matchesAll);
+    current = reviews.filter(matchesAll);
     syncUrl();
     renderChips(current);
     renderResults(current);
   }
 
-  $("wn-q").addEventListener("input", (e) => { state.q = e.target.value; renderChips(); });
+  $("wn-q").addEventListener("input", (e) => { state.q = e.target.value; renderChips(current); });
   update();
 </script>
 {% endblock %}
