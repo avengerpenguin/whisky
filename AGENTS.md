@@ -61,8 +61,10 @@ After every edit:
    This must pass before considering the edit complete. If the check and the editorial policy disagree, update the check and its tests in the same change; do not add unverified images, affiliate URLs, or placeholder purchase sections merely to satisfy it.
 3. Build directly when available:
    ```sh
-   .build-venv/bin/pelican -s pelicanconf.py -o output
+   .build-venv/bin/pelican -s pelicanconf.py -o output --delete-output-directory
+   .build-venv/bin/inv links
    ```
+   `inv links` must report no broken internal links.
 4. Inspect the generated page (or local site) for metadata rendering, flavour/tag links, image behaviour, and buy-button/disclosure behaviour.
 
 `inv build` can fail for unrelated Sass/npm network reasons, and the repository `venv` may be a broken direnv symlink environment; use the `.build-venv` commands above as the preferred direct validation path.

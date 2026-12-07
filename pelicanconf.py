@@ -18,6 +18,10 @@ ARTICLE_PATHS = []
 
 TAG_URL = '{slug}/'
 TAG_SAVE_AS = '{slug}/index.html'
+TAGS_SAVE_AS = ""
+CATEGORIES_SAVE_AS = ""
+AUTHORS_SAVE_AS = ""
+ARCHIVES_SAVE_AS = ""
 
 MENUITEMS_START = (
     ("Search", "/search/"),
