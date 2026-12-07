@@ -19,19 +19,23 @@ Use the Adtraction programme catalogue for a retailer only after resolving the a
 - then exact product title, bottle size, ABV, age statement, and variant/pack format;
 - a title match alone is insufficient where variants could exist.
 
-Check availability and identity in the market/currency being linked. A normal retailer `productUrl` is **not** evidence that it is an affiliate link.
+Check availability and identity in the market/currency being linked. A normal retailer `productUrl` is **not** necessarily an affiliate tracking link.
 
-`Buy_url` may be written only when an approved Adtraction tracking/deep URL is available for the exact product, account, programme, and channel. For product feeds, use only real approved programme/channel/feed identifiers and retain a returned tracking URL exactly. An Adtraction website-generated tracking URL may also be used when its destination and product identifiers have been independently matched to the approved feed; retain it verbatim rather than deriving or rewriting it. Never construct a `track.adtraction.com` URL, guess IDs, substitute an ordinary `productUrl`, or put tokens, credentials, or secrets in the repository.
+For an exact matched product, `Buy_url` may use either a `productUrl` returned by an approved Adtraction product API or an approved Adtraction tracking/deep URL. Retain any returned URL verbatim. Never construct, transform, combine, or append parameters to URLs; never construct a `track.adtraction.com` URL, guess IDs, or put tokens, credentials, or secrets in the repository. Describe a link as tracking only when it is actually a returned or independently verified tracking/deep URL.
 
 For the verified Master of Malt Lagavulin 16 example, the exact identifiers are retailer SKU `2444` and EAN `5000281005409`; the feed lookup uses programme ID `2039534576`, channel ID `2061609749`, and feed ID `3231`. The website-generated URL's `a=2039534582` is a tracking-link identifier and is not interchangeable with the programme ID. If checking this product again, query the approved feed with those programme/channel/feed IDs, match SKU and EAN plus title, age, ABV, and format, and use any returned `trackingURL` unchanged. If the feed does not return one, do not manufacture one; an independently verified Adtraction website-generated URL may be retained unchanged as in the Lagavulin page.
 
-If an approved tracked URL cannot be obtained, omit `Buy_url` rather than adding a placeholder. `Buy_retailer` may remain only when the exact retailer/product relationship was verified, and page prose must not imply that an active purchase destination exists. The page template renders affiliate disclosure and a buy button only when `Buy_url` is present.
+The site owner has confirmed that values returned by approved Adtraction product APIs may be used on this site. This approval covers returned product URLs as affiliate purchase destinations for the exact matched product, as well as returned product image URLs under the image policy below. Retain returned URLs exactly; do not construct, transform, or combine URL components.
+
+If neither an approved API-returned `productUrl` nor a verified tracking/deep URL is available, omit `Buy_url` rather than adding a placeholder. `Buy_retailer` may remain only when the exact retailer/product relationship was verified, and page prose must not imply that an active purchase destination exists. The page template renders affiliate disclosure and a buy button only when `Buy_url` is present.
 
 ## Images and rights
 
-An advertiser-feed image URL verifies that the asset is available from that feed; it does **not** grant permission to hotlink, cache, copy, or re-host it. Before adding `Image_url` or downloading an image, confirm the advertiser/contractual rights and permitted delivery method, including the advertiser's asset requirements. Keep accurate source/provenance in working research. Do not claim image approval merely because a URL was returned by a catalogue.
+The site owner has confirmed that assets returned by the approved Adtraction product APIs may be used on this site. A returned product `imageUrl` may therefore be used as `Image_url` via the template's direct embed, with its product-feed provenance retained in working research. Do not download, cache, re-host, alter, or use image assets from a source other than an approved Adtraction API without separate confirmation.
 
-`templates/page.html` currently embeds `Image_url` directly in the page and social metadata, so this check is required before publication.
+An image URL alone does not establish that a retailer `productUrl` is an affiliate tracking URL. A returned `productUrl` is nevertheless an approved purchase destination under the owner authorisation above; do not describe it as tracking unless it is one.
+
+`templates/page.html` embeds `Image_url` directly in the page and social metadata.
 
 ## Metadata and editorial conventions
 
@@ -43,17 +47,22 @@ Use the colon-delimited metadata block at the top of each page. Keep values inte
 - On the first useful occurrence of a relevant term in each Nose, Taste, or Finish section, use `[canonical term]({tag}canonical term)`. The Flavour profile should link its principal canonical notes, but do not turn every repetition into a link.
 - Maintain a clear distinction between verified factual description and subjective tasting language. Do not make unsupported superlative, scarcity, health, or availability claims.
 
-`Whisky/Lagavulin 16 Year Old.md` is a useful current example of the structured flavour fields and canonical tag linking. Its Master of Malt product image originates from a verified feed record, but image display rights still require confirmation; it is not a blanket approved-image precedent. Likewise, it must have a `Buy_url` only if an Adtraction response explicitly supplies its tracking URL.
+`Whisky/Lagavulin 16 Year Old.md` is a useful current example of the structured flavour fields and canonical tag linking. Its `Buy_url` is an approved, independently verified Adtraction website-generated tracking URL; retain it unchanged and do not derive a replacement. Current API-returned Master of Malt image and product URLs are separately authorised under the policy above.
 
 ## Validation
 
-After edits:
+After every edit:
 
 1. Review `git diff` and run `git diff --check`.
-2. Build directly when available:
+2. Run the editorial check with the project environment:
+   ```sh
+   .build-venv/bin/inv check
+   ```
+   This must pass before considering the edit complete. If the check and the editorial policy disagree, update the check and its tests in the same change; do not add unverified images, affiliate URLs, or placeholder purchase sections merely to satisfy it.
+3. Build directly when available:
    ```sh
    .build-venv/bin/pelican -s pelicanconf.py -o output
    ```
-3. Inspect the generated page (or local site) for metadata rendering, flavour/tag links, image behaviour, and buy-button/disclosure behaviour.
+4. Inspect the generated page (or local site) for metadata rendering, flavour/tag links, image behaviour, and buy-button/disclosure behaviour.
 
-`inv build` can fail for unrelated Sass/npm network reasons, and the repository `venv` may be a broken direnv symlink environment; use the `.build-venv` command above as the preferred direct validation path.
+`inv build` can fail for unrelated Sass/npm network reasons, and the repository `venv` may be a broken direnv symlink environment; use the `.build-venv` commands above as the preferred direct validation path.

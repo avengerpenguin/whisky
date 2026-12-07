@@ -13,7 +13,6 @@ Maturation: oak casks
 Flavour_nose: peat smoke; sea salt; dried fruit; black tea; vanilla
 Flavour_taste: peat smoke; sea salt; leather; dried fruit
 Flavour_finish: peat smoke; black tea; black pepper; oak
-Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lagavulin/lagavulin-16-year-old-whisky.jpg
 Buy_retailer: Master of Malt
 Buy_url: https://track.adtraction.com/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2444&fid=3231&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2444
 
