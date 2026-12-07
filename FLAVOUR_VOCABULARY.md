@@ -32,6 +32,7 @@ Use this controlled vocabulary when writing whisky-review tasting notes. It keep
 | oak | `oak` | dry oak, polished oak | — |
 | orange | `orange` | orange peel, orange oil | — |
 | pear | `pear` | fresh pear | — |
+| rye spice | `rye spice` | rye-spice-led, spicy rye | — |
 | peat smoke | `peat smoke` | peat, smoky, smoke-led | smoke, smoky |
 | sea salt | `sea salt` | saline, maritime salinity, sea spray | salt, coastal brine, brine |
 | sherry | `sherry` | sherried, sherry sweetness | — |
