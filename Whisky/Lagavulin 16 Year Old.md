@@ -48,7 +48,3 @@ Long and savoury, with [peat smoke]({tag}peat smoke), [black tea]({tag}black tea
 ## Who it may suit
 
 For someone who likes smoky whisky but wants more depth, age and [dried fruit]({tag}dried fruit) richness than [[Ardbeg 10 Year Old]].
-
-## Where to buy
-
-- [Master of Malt](https://track.adtraction.com/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2444&fid=3231&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2444)

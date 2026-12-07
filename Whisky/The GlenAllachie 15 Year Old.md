@@ -48,7 +48,3 @@ The finish is chocolatey and gently drying, with [cocoa]({tag}cocoa), [sherry]({
 ## Who it may suit
 
 For drinkers seeking a deeply sherried Speyside whisky with a dark-chocolate rather than smoke-led focus.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=134062)

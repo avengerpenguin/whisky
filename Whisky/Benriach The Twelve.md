@@ -48,7 +48,3 @@ The finish lingers on sultana-like [dried fruit]({tag}dried fruit) and spiced [c
 ## Who it may suit
 
 For a drinker looking for a smooth, sherry-rich Speyside malt with fruit and chocolatey depth rather than smoke.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/benriach/benriach-the-twelve-whisky/?&amp;amp;amp;countryCodeShort=GB&amp;amp;amp;currencyCode=GBP&amp;amp;amp;sku=103340)

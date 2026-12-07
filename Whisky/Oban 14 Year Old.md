@@ -44,7 +44,3 @@ Warming [black pepper]({tag}black pepper), dry [oak]({tag}oak), [dark chocolate]
 ## Who it may suit
 
 For drinkers seeking a full-bodied coastal Highland style that sits between fresh fruit and gentle savoury complexity.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/oban-14-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=2571)

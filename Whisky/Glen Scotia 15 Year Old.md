@@ -48,7 +48,3 @@ Warm and dry, with coastal [sea salt]({tag}sea salt), [oak]({tag}oak), [cinnamon
 ## Who it may suit
 
 For drinkers who want a coastal Campbeltown profile without peat smoke, but with a small sherried flourish.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=45256)

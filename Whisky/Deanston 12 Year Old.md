@@ -48,7 +48,3 @@ Soft [vanilla]({tag}vanilla) persists with clove-like [cinnamon]({tag}cinnamon),
 ## Who it may suit
 
 For drinkers who enjoy an unpeated, textured Highland malt with a clear bourbon-cask influence.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/deanston/deanston-12-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1955)

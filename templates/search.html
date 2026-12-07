@@ -5,9 +5,39 @@
 <style>
   .wn-search-page { max-width: 46rem; margin-inline: auto; padding-top: 1rem; }
   .wn-search-page > p { color: var(--pico-muted-color); }
-  .wn-search-page form { display: flex; gap: .5rem; margin-bottom: 1.5rem; }
-  .wn-search-page input[type="search"] { flex: 1; margin: 0; border-radius: 999px; padding-inline: 1.25rem; }
-  .wn-search-page button { width: auto; margin: 0; border-radius: 999px; padding-inline: 1.25rem; }
+  .wn-search-page form { display: flex; align-items: center; gap: .5rem; margin-bottom: 1.5rem; }
+
+  /* Undo Voltaire's legacy Tipue input styles (an ID selector) and return to Pico's look. */
+  .wn-search-page #tipue_search_input {
+    box-sizing: border-box;
+    flex: 1;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: .55rem 1.1rem .55rem 2.75rem;
+    font: inherit;
+    color: var(--pico-color);
+    border: var(--pico-border-width) solid var(--pico-form-element-border-color);
+    border-radius: 999px;
+    background-color: var(--pico-form-element-background-color);
+    background-image: var(--pico-icon-search);
+    background-position: left 1.1rem center;
+    background-size: 1rem auto;
+    background-repeat: no-repeat;
+  }
+  .wn-search-page #tipue_search_input:focus {
+    border-color: var(--pico-primary-border);
+    box-shadow: 0 0 0 var(--pico-outline-width) var(--pico-primary-focus);
+  }
+  .wn-search-page button {
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: .55rem 1.25rem;
+    font-size: 1rem;
+    line-height: inherit;
+    border-radius: 999px;
+  }
 
   /* Tipue Search output */
   #tipue_search_warning,

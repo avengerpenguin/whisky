@@ -44,7 +44,3 @@ The finish is very long, returning to [peat smoke]({tag}peat smoke), dark [sherr
 ## Who it may suit
 
 For a smoky-whisky drinker looking for a richer, more sherried counterpoint to [[Ardbeg 10 Year Old]].
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-uigeadail-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=2839)

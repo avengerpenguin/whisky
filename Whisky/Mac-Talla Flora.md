@@ -45,7 +45,3 @@ A gentle, lingering [peat smoke]({tag}peat smoke) note carries the floral and wo
 ## Who it may suit
 
 For someone who wants a lighter, more botanical take on peated Islay single malt, rather than an intensely smoke-led dram.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/mac-talla/mac-talla-flora-whisky/?&amp;amp;amp;countryCodeShort=GB&amp;amp;amp;currencyCode=GBP&amp;amp;amp;sku=134985)

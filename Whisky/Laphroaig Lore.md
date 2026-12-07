@@ -46,7 +46,3 @@ Long and smoky, with [peat smoke]({tag}peat smoke), a lingering [honey]({tag}hon
 ## Who it may suit
 
 For fans of [[Laphroaig 10 Year Old]] who want a more cask-layered, higher-strength expression.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=51609)

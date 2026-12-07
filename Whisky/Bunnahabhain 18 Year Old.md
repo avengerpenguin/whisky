@@ -48,7 +48,3 @@ Dry, fruity and spicy, with [sea salt]({tag}sea salt), [black pepper]({tag}black
 ## Who it may suit
 
 For someone who likes the unpeated character of [[Bunnahabhain 12 Year Old]] and wants greater sherry-cask concentration.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-18-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=7370)

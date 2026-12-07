@@ -46,7 +46,3 @@ Dry and lightly bitter in the distillery's style, with fresh [citrus]({tag}citru
 ## Who it may suit
 
 For drinkers who enjoy a textured, coastal Highland malt without peat-led smoke.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/clynelish-14-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1927)

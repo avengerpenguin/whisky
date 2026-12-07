@@ -93,8 +93,14 @@ def _build_categories(pages):
 
 def _add_buyer_taxonomy_context(generator):
     categories, reviews_by_slug = _build_categories(generator.context.get("pages", []))
+    categories_by_url = {}
+    for slug, reviews in reviews_by_slug.items():
+        for review in reviews:
+            categories_by_url.setdefault(review["url"], []).append(slug)
     generator.context["buyer_taxonomy"] = categories
     generator.context["buyer_reviews_by_slug"] = reviews_by_slug
+    # Lets the home page combine buyer categories with flavour filters.
+    generator.context["buyer_categories_by_url"] = categories_by_url
 
 
 def _structured_data(category, reviews, siteurl):

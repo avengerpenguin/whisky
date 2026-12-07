@@ -46,7 +46,3 @@ A long, cask-led finish with [sherry]({tag}sherry), drying [oak]({tag}oak), [dri
 ## Who it may suit
 
 For fans of sherry-matured Highland whisky who want a dark-fruit profile distinct from [[The GlenDronach 12 Year Old]].
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=136299)

@@ -45,7 +45,3 @@ Medium to long and dry, with [dark chocolate]({tag}dark chocolate) and soft smok
 ## Who it may suit
 
 For a drinker who enjoys a charred-oak finish, rounded confectionery notes and a restrained smoky close.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-steam-and-fire-whisky/?&amp;amp;amp;countryCodeShort=GB&amp;amp;amp;currencyCode=GBP&amp;amp;amp;sku=127620)

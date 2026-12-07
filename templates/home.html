@@ -34,9 +34,20 @@
   <h2 class="wn-label">Styles</h2>
   <nav id="wn-tags" class="wn-chips wn-chips--center wn-chips--big" aria-label="Browse whisky by style">
     {% for tag in flavour_tags %}
-    <a class="wn-chip" href="{{ SITEURL }}/{{ tag.url }}" data-tag="{{ tag.slug }}">{{ tag.name }}<small>{{ tag.count }}</small></a>
+    <a class="wn-chip" href="{{ SITEURL }}/{{ tag.url }}" data-facet="tags" data-value="{{ tag.slug }}"
+       data-label="{{ tag.name }}" data-all="All {{ tag.name | lower }} whiskies">{{ tag.name }}<small>{{ tag.count }}</small></a>
     {% endfor %}
   </nav>
+  {% if buyer_taxonomy %}
+  <h2 class="wn-label">Type</h2>
+  <nav id="wn-types" class="wn-chips wn-chips--center" aria-label="Browse whisky by type">
+    {% for category in buyer_taxonomy if category.count %}
+    {% set label = category.name | replace(" whiskey", "") | replace(" whisky", "") %}
+    <a class="wn-chip" href="{{ SITEURL }}/{{ category.url }}" data-facet="types" data-value="{{ category.slug }}"
+       data-label="{{ label }}" data-all="All {{ category.name }} reviews">{{ label }}<small>{{ category.count }}</small></a>
+    {% endfor %}
+  </nav>
+  {% endif %}
   <h2 class="wn-label">Notes</h2>
   <div id="wn-notes" class="wn-chips wn-chips--center"></div>
 </section>
@@ -51,6 +62,8 @@
   {{ page.content }}
 </details>
 
+<script type="application/json" id="wn-categories">{{ buyer_categories_by_url | default({}) | tojson }}</script>
+
 <script type="module">
   const SITEURL = "{{ SITEURL }}";
   const STAGES = { nose: "flavour_nose", taste: "flavour_taste", finish: "flavour_finish" };
@@ -63,8 +76,10 @@
   const split = (s) => (s || "").split(";").map((x) => x.trim().toLowerCase()).filter(Boolean);
 
   const data = await fetch(`${SITEURL}/flavours.json`).then((r) => r.json());
+  const categoriesByUrl = JSON.parse($("wn-categories").textContent);
   const reviews = data.reviews.map((r) => ({
     ...r,
+    categories: categoriesByUrl[r.url] || [],
     notes: Object.fromEntries(Object.entries(STAGES).map(([k, f]) => [k, split(r[f])])),
   }));
   const byUrl = new Map(reviews.map((r) => [r.url, r]));
@@ -72,6 +87,7 @@
 
   const params = new URLSearchParams(location.search);
   const state = {
+    types: new Set(params.getAll("type")),
     tags: new Set(params.getAll("tag")),
     notes: new Set(params.getAll("note")),
     stage: params.get("in") || "any",
@@ -82,28 +98,32 @@
   const hitsFor = (r) => {
     const have = new Set(notesFor(r));
     return [
+      ...[...state.types].filter((t) => r.categories.includes(t)),
       ...[...state.tags].filter((t) => r.discovery_tags.includes(t)),
       ...[...state.notes].filter((n) => have.has(n)),
     ];
   };
-  const selectedCount = () => state.tags.size + state.notes.size;
-  // Intersection: a whisky must have every selected style AND every selected note.
+  const selectedCount = () => state.types.size + state.tags.size + state.notes.size;
+  // Intersection: a whisky must have every selected type, style AND note.
   const matchesAll = (r) => hitsFor(r).length === selectedCount();
 
-  // How many of the current results carry each style / note. These become the
+  // How many of the current results carry each type / style / note. These become the
   // "if you click this, you'll get N" counts on the chips.
   function facetCounts(current) {
+    const types = new Map();
     const tags = new Map();
     const notes = new Map();
     for (const r of current) {
+      r.categories.forEach((t) => types.set(t, (types.get(t) || 0) + 1));
       r.discovery_tags.forEach((t) => tags.set(t, (tags.get(t) || 0) + 1));
       new Set(notesFor(r)).forEach((n) => notes.set(n, (notes.get(n) || 0) + 1));
     }
-    return { tags, notes };
+    return { types, tags, notes };
   }
 
   function syncUrl() {
     const p = new URLSearchParams();
+    state.types.forEach((t) => p.append("type", t));
     state.tags.forEach((t) => p.append("tag", t));
     state.notes.forEach((n) => p.append("note", n));
     if (state.stage !== "any") p.set("in", state.stage);
@@ -122,16 +142,18 @@
     update();
   };
 
-  // Server-rendered style links: crawlable and usable without JavaScript, but a
-  // plain click filters in place. Modified clicks still open the tag page.
-  const tagLinks = [...document.querySelectorAll("#wn-tags [data-tag]")];
-  tagLinks.forEach((a) => {
+  // Server-rendered type and style links: crawlable and usable without JavaScript, but a
+  // plain click filters in place. Modified clicks still open the category or tag page.
+  const FACETS = { types: state.types, tags: state.tags };
+  const facetLinks = [...document.querySelectorAll("[data-facet]")];
+  const labels = new Map(facetLinks.map((a) => [a.dataset.value, a.dataset.label]));
+  facetLinks.forEach((a) => {
     a.setAttribute("role", "button");
     a.addEventListener("click", (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
       e.preventDefault();
       if (a.getAttribute("aria-disabled") === "true") return; // would give zero results
-      toggle(state.tags, a.dataset.tag)();
+      toggle(FACETS[a.dataset.facet], a.dataset.value)();
     });
   });
 
@@ -144,10 +166,10 @@
     $("wn-stage").replaceChildren(...["any", "nose", "taste", "finish"].map((s) =>
       chip(s === "any" ? "Anywhere" : `On the ${s}`, state.stage === s, () => { state.stage = s; update(); })));
 
-    tagLinks.forEach((a) => {
-      const slug = a.dataset.tag;
-      const on = state.tags.has(slug);
-      const n = countFor(on, facets.tags, slug);
+    facetLinks.forEach((a) => {
+      const { facet, value } = a.dataset;
+      const on = FACETS[facet].has(value);
+      const n = countFor(on, facets[facet], value);
       a.setAttribute("aria-pressed", String(on));
       a.setAttribute("aria-disabled", String(!on && n === 0));
       a.querySelector("small").textContent = n;
@@ -201,7 +223,7 @@
     }
     return el("article", {},
       thumb,
-      partial ? el("span", { className: "wn-badge", textContent: `${hits.length} of ${total} flavours` }) : null,
+      partial ? el("span", { className: "wn-badge", textContent: `${hits.length} of ${total} filters` }) : null,
       el("h3", {}, el("a", { href: `${SITEURL}/${r.url}`, textContent: r.title })),
       meta ? el("p", { className: "wn-meta", textContent: meta }) : null,
       tagList,
@@ -221,7 +243,8 @@
     if (!total) {
       status.replaceChildren(`${reviews.length} whiskies reviewed. Pick a flavour to start.`);
     } else {
-      const picked = [...state.tags, ...state.notes].join(" + ");
+      const picked = [...state.types, ...state.tags].map((v) => labels.get(v) || v)
+        .concat([...state.notes]).join(" + ");
       if (current.length) {
         status.append(`${current.length} ${current.length === 1 ? "whisky" : "whiskies"} with ${picked}`);
       } else {
@@ -233,10 +256,10 @@
       }
       status.append(
         el("button", { type: "button", className: "secondary outline", textContent: "Clear",
-          onclick: () => { state.tags.clear(); state.notes.clear(); update(); } }));
-      if (state.tags.size === 1 && state.notes.size === 0) {
-        const tag = data.tags.find((t) => state.tags.has(t.slug));
-        if (tag) status.append(el("a", { href: `${SITEURL}/${tag.url}`, textContent: `All ${tag.name.toLowerCase()} whiskies →` }));
+          onclick: () => { state.types.clear(); state.tags.clear(); state.notes.clear(); update(); } }));
+      const pickedLinks = facetLinks.filter((a) => FACETS[a.dataset.facet].has(a.dataset.value));
+      if (pickedLinks.length === 1 && state.notes.size === 0) {
+        status.append(el("a", { href: pickedLinks[0].href, textContent: `${pickedLinks[0].dataset.all} →` }));
       }
     }
     $("wn-results").replaceChildren(...list.map(({ r, hits }) => card(r, hits, total, partial)));

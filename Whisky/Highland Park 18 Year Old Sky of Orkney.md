@@ -48,7 +48,3 @@ Lingering and gently spicy, with [peat smoke]({tag}peat smoke), [black pepper]({
 ## Who it may suit
 
 For a drinker after a mature, sherried island malt with smoke that is fragrant rather than forceful.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/highland-park/highland-park-sky-of-orkney-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=144367)

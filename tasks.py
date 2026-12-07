@@ -63,12 +63,10 @@ def _review_problems(path):
         if section.casefold() not in headings:
             problems.append(f"missing section: ## {section}")
 
-    has_buy_url = bool(metadata.get("buy_url"))
-    has_where_to_buy = "where to buy" in headings
-    if has_buy_url and not has_where_to_buy:
-        problems.append("Buy_url requires section: ## Where to buy")
-    if has_where_to_buy and not has_buy_url:
-        problems.append("section ## Where to buy requires Buy_url")
+    # The page template renders the purchase button and affiliate disclosure from
+    # Buy_url/Buy_retailer, so review bodies must not duplicate it.
+    if "where to buy" in headings:
+        problems.append("do not author ## Where to buy; it is rendered from Buy_url")
 
     return problems
 

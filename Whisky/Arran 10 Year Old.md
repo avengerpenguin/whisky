@@ -48,7 +48,3 @@ The finish brings a nutty [cinnamon]({tag}cinnamon) warmth, [sherry]({tag}sherry
 ## Who it may suit
 
 For drinkers looking for an approachable fruit-forward island malt with modest sherry-cask depth.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/arran/arran-10-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1743)

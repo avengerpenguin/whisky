@@ -46,7 +46,3 @@ Medium and creamy, fading through soft [peat smoke]({tag}peat smoke), [dried fru
 ## Who it may suit
 
 For someone who enjoys sherried Speyside whisky but would welcome a measured smoky thread.
-
-## Where to buy
-
-- [Master of Malt](https://www.masterofmalt.com/whiskies/benromach/benromach-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=42272)
