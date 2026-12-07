@@ -87,6 +87,14 @@ h1, h2, h3, h4, h5, h6 {
 
 // --- Site header: one slim bar on every page ---------------------------------------------------
 
+// A thin copper-to-amber strip across the very top, like the band on a bottle neck.
+body::before {
+  content: "";
+  display: block;
+  height: 3px;
+  background: linear-gradient(90deg, #9a5b13, #e0a458 50%, #9a5b13);
+}
+
 body > header {
   display: flex;
   flex-wrap: wrap;
@@ -103,6 +111,9 @@ body > header {
 }
 
 .site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
   font-family: var(--wn-serif);
   font-size: 1.25rem;
   font-weight: 700;
@@ -110,7 +121,17 @@ body > header {
   color: var(--pico-color);
   text-decoration: none;
 
-  &:hover { color: var(--pico-primary); }
+  img {
+    width: 2rem;
+    height: 2rem;
+    flex: none;
+    transition: transform .2s ease;
+  }
+
+  &:hover { color: var(--pico-color); }
+  &:hover img { transform: rotate(-8deg); }
+
+  &__accent { color: var(--pico-primary); }
 }
 
 // --- Site footer -------------------------------------------------------------------------------
