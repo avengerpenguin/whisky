@@ -196,9 +196,14 @@ $primary: var(--pico-primary);
   flex-wrap: wrap;
   gap: .5rem;
 
-  &--center { justify-content: center; }
+  &--center {
+    justify-content: center;
+    // Voltaire's common.scss caps every <nav> at 40rem without centring it, so the
+    // Styles and Type rows (which are <nav> elements) hug the left edge.
+    max-width: none;
+    margin-inline: auto;
+  }
 }
-
 .wn-chip {
   // Pico gives <button> and [role="button"] local "filled button" variables. Reset them so a
   // chip reads as page text on a transparent background, in both themes.
