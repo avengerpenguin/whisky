@@ -1,5 +1,5 @@
 Title: Bowmore 15 Year Old Sherry Oak
-Summary: A sherried Islay single malt with dates, dried fruit, dark chocolate, warming spice and subtle smoke.
+Summary: A 15-year-old sherried Islay single malt where tropical fruit, coastal salt, toffee and liquorice meet measured smoke.
 Tags: [[Scotch whisky]], [[Single malt]], [[Islay]], [[Bowmore]]
 Discovery_tags: smoky; sherried; sweet
 Rating:
@@ -10,14 +10,14 @@ Style: Single malt Scotch whisky
 Age_years: 15
 ABV: 43
 Maturation: European oak Oloroso sherry casks; American oak ex-bourbon casks; European oak Oloroso-sherry-seasoned-cask finish
-Flavour_nose: dried fruit; cinnamon; dark chocolate; peat smoke
-Flavour_taste: dried fruit; toffee; liquorice; peat smoke
-Flavour_finish: peat smoke; oak; cinnamon
+Flavour_nose: sea salt; honey; liquorice
+Flavour_taste: toffee; honey; liquorice; peat smoke
+Flavour_finish: cinnamon; peat smoke
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-15-year-old-sherry-oak-whisky.jpg
 Buy_retailer: Master of Malt
 Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-15-year-old-sherry-oak-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=138786
 
-Bowmore 15 Year Old Sherry Oak is an Islay single malt matured in Oloroso sherry and ex-bourbon casks before an Oloroso-sherry-seasoned-cask finish. It balances [dried fruit]({tag}dried fruit) and [dark chocolate]({tag}dark chocolate) with sweet spice and Bowmore’s restrained [peat smoke]({tag}peat smoke).
+Bowmore 15 Year Old Sherry Oak is an Islay single malt matured in Oloroso sherry and ex-bourbon casks before an Oloroso-sherry-seasoned-cask finish. It brings tropical fruit and [sea salt]({tag}sea salt) together with [toffee]({tag}toffee), [liquorice]({tag}liquorice) and restrained [peat smoke]({tag}peat smoke).
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -32,19 +32,19 @@ Bowmore 15 Year Old Sherry Oak is an Islay single malt matured in Oloroso sherry
 
 ## Nose
 
-Moist dates and raisin-like [dried fruit]({tag}dried fruit) meet [cinnamon]({tag}cinnamon), [dark chocolate]({tag}dark chocolate) and subtle [peat smoke]({tag}peat smoke).
+Warm pineapple and darker berry fruit are freshened by [sea salt]({tag}sea salt). A little meadow [honey]({tag}honey) and black [liquorice]({tag}liquorice) add depth without obscuring Bowmore’s coastal character.
 
 ## Taste
 
-The palate is rich and sweetly spiced, with [dried fruit]({tag}dried fruit), treacle [toffee]({tag}toffee), clove and [liquorice]({tag}liquorice), wrapped in gentle [peat smoke]({tag}peat smoke).
+Soft [toffee]({tag}toffee) and [honey]({tag}honey) sweeten the fruit, while [liquorice]({tag}liquorice) and a quiet thread of [peat smoke]({tag}peat smoke) make the palate more savoury than overtly sugary.
 
 ## Finish
 
-Intriguingly rich and wooded, with lingering [peat smoke]({tag}peat smoke), sweet [oak]({tag}oak) and warming [cinnamon]({tag}cinnamon).
+The finish is long and spicy, leaving [cinnamon]({tag}cinnamon) warmth and a fading veil of [peat smoke]({tag}peat smoke).
 
 ## Flavour profile
 
-**[dried fruit]({tag}dried fruit) · [dark chocolate]({tag}dark chocolate) · [cinnamon]({tag}cinnamon) · [toffee]({tag}toffee) · [peat smoke]({tag}peat smoke) · [oak]({tag}oak)**
+**[sea salt]({tag}sea salt) · [toffee]({tag}toffee) · [honey]({tag}honey) · [liquorice]({tag}liquorice) · [peat smoke]({tag}peat smoke) · [cinnamon]({tag}cinnamon)**
 
 ## Who it may suit
 

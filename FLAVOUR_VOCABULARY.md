@@ -13,9 +13,11 @@ Use this controlled vocabulary when writing whisky-review tasting notes. It keep
 
 | Canonical term | Use in metadata and tag link | Acceptable prose variants | Do not use as a separate flavour term |
 | --- | --- | --- | --- |
+| almond | `almond` | almonds, smoked almonds, roasted almonds | nuts |
 | apple | `apple` | orchard fruit | — |
 | black pepper | `black pepper` | peppery | pepper |
 | black tea | `black tea` | dark tea | dark tea |
+| butterscotch | `butterscotch` | buttery butterscotch | — |
 | caramel | `caramel` | caramelised | — |
 | cinnamon | `cinnamon` | cinnamon warmth | — |
 | citrus | `citrus` | citrus lift | — |
@@ -36,6 +38,7 @@ Use this controlled vocabulary when writing whisky-review tasting notes. It keep
 | peat smoke | `peat smoke` | peat, smoky, smoke-led | smoke, smoky |
 | sea salt | `sea salt` | saline, maritime salinity, sea spray | salt, coastal brine, brine |
 | sherry | `sherry` | sherried, sherry sweetness | — |
+| stone fruit | `stone fruit` | peach, apricot, plum | peach, apricot, plum |
 | toffee | `toffee` | caramel-like toffee | — |
 | vanilla | `vanilla` | vanilla sweetness | — |
 | walnut | `walnut` | walnuts, nutty walnut | nuts |

@@ -11,7 +11,7 @@ Age_years: 12
 ABV: 40
 Maturation: American oak; sherry casks
 Flavour_nose: apple; orange; honey; toffee; dried fruit; cinnamon
-Flavour_taste: dried fruit; sherry; oak; toffee
+Flavour_taste: dried fruit; sherry; oak; toffee; malt
 Flavour_finish: toffee; orange; cinnamon
 
 Aberlour 12 Year Old balances soft orchard fruit with a modest sherry-cask richness. It is approachable and rounded, placing it between light fruit-led Speyside malts and more intensely dark-fruited sherried whisky.
@@ -33,7 +33,7 @@ Aberlour 12 Year Old balances soft orchard fruit with a modest sherry-cask richn
 
 ## Taste
 
-Soft fruit and sweet malt meet [dried fruit]({tag}dried fruit), [sherry]({tag}sherry) and gentle [oak]({tag}oak). The style is smooth and rounded.
+Soft fruit and sweet [malt]({tag}malt) meet [dried fruit]({tag}dried fruit), [sherry]({tag}sherry) and gentle [oak]({tag}oak). The style is smooth and rounded.
 
 ## Finish
 
@@ -41,7 +41,7 @@ Medium, with [toffee]({tag}toffee), [orange]({tag}orange) peel and mild [cinnamo
 
 ## Flavour profile
 
-**[apple]({tag}apple) · [toffee]({tag}toffee) · [dried fruit]({tag}dried fruit) · [sherry]({tag}sherry) · [cinnamon]({tag}cinnamon)**
+**[apple]({tag}apple) · [toffee]({tag}toffee) · [malt]({tag}malt) · [dried fruit]({tag}dried fruit) · [sherry]({tag}sherry) · [cinnamon]({tag}cinnamon)**
 
 ## Who it may suit
 

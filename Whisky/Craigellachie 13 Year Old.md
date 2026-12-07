@@ -1,5 +1,5 @@
 Title: Craigellachie 13 Year Old
-Summary: A muscular Speyside single malt balancing baked apple, exotic fruit, toasted marshmallow and an unusual mineral edge.
+Summary: A muscular Speyside single malt with tropical and baked fruit, toasted sweetness, oak and an unusual mineral edge.
 Tags: [[Scotch whisky]], [[Single malt]], [[Speyside]], [[Craigellachie]]
 Discovery_tags: fruity; sherried; sweet
 Rating:
@@ -11,13 +11,13 @@ Age_years: 13
 ABV: 46
 Maturation: Initially matured in a mixture of ex-bourbon and ex-sherry casks; half finished in first-fill sherry casks and half in first-fill bourbon casks
 Flavour_nose: apple
-Flavour_taste: apple
+Flavour_taste: apple; sherry
 Flavour_finish: oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/craigellachie/craigellachie-13-year-old-whisky.jpg
 Buy_retailer: Master of Malt
 Buy_url: https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-13-year-old-whisky/?&amp;amp;countryCodeShort=GB&amp;amp;currencyCode=GBP&amp;amp;sku=36995
 
-Craigellachie 13 Year Old is a robust Speyside single malt that pairs baked [apple]({tag}apple) and exotic fruit with toasted sweetness and a distinctive, cordite-like undercurrent.
+Craigellachie 13 Year Old is a robust Speyside single malt with baked [apple]({tag}apple), tropical fruit, toasted sweetness and a distinctive mineral, cordite-like edge often associated with the distillery.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -33,19 +33,19 @@ Craigellachie 13 Year Old is a robust Speyside single malt that pairs baked [app
 
 ## Nose
 
-Toasted marshmallow opens the nose, followed by fire-roasted pineapple and baked [apple]({tag}apple) with clove-like spice. A faint cordite note keeps the fruit from feeling too polished.
+The nose is hearty rather than delicate, bringing oven-baked [apple]({tag}apple), grilled pineapple and the browned sweetness of toasted marshmallow. Clove and an earthy mineral note keep it grounded.
 
 ## Taste
 
-The palate carries ripe fruit and toasted sweetness, with baked [apple]({tag}apple) joining the sherry-and-bourbon-cask richness. It is fuller and more muscular than a delicate, floral Speyside style.
+Ripe tropical fruit and baked [apple]({tag}apple) are joined by caramelised toast and a rounded [sherry]({tag}sherry) richness. Its oily, muscular texture is a central part of the experience.
 
 ## Finish
 
-The finish is warming and firm, leaving dry [oak]({tag}oak), lingering toasted sweetness and that unusual mineral, cordite-like character.
+Dry [oak]({tag}oak) and roast-fruit sweetness last well, with the faint cordite-like character returning at the end.
 
 ## Flavour profile
 
-**[apple]({tag}apple) · [oak]({tag}oak)**
+**[apple]({tag}apple) · [sherry]({tag}sherry) · [oak]({tag}oak)**
 
 ## Who it may suit
 

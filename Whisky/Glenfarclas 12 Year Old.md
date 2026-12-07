@@ -11,7 +11,7 @@ Age_years: 12
 ABV: 43
 Maturation: Oloroso sherry casks
 Flavour_nose: dried fruit; sherry; oak
-Flavour_taste: honey; malt; vanilla
+Flavour_taste: dried fruit; honey; malt; vanilla
 Flavour_finish: oak; sherry
 Image_url: https://cdn.shopify.com/s/files/1/0853/3272/1929/files/Glenfarclas_12_Year_Old_no_tube.jpg?v=1767782795
 Buy_retailer: The Whisky Barrel
@@ -36,7 +36,7 @@ The nose is fresh and lightly sweet, led by [dried fruit]({tag}dried fruit), she
 
 ## Taste
 
-A rich, approachable palate brings sultana depth, [honey]({tag}honey)-sweet [malt]({tag}malt), [vanilla]({tag}vanilla) and a subtle Christmas-cake character.
+A rich, approachable palate brings [dried fruit]({tag}dried fruit) sultana depth, [honey]({tag}honey)-sweet [malt]({tag}malt), [vanilla]({tag}vanilla) and a subtle Christmas-cake character.
 
 ## Finish
 

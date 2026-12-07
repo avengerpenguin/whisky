@@ -12,7 +12,7 @@ ABV: 40
 Maturation: aged for 12 years in bourbon casks
 Flavour_nose: citrus; vanilla
 Flavour_taste: vanilla; citrus; honey
-Flavour_finish: vanilla
+Flavour_finish: vanilla; citrus; honey
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-12-year-old-the-original-whisky.jpg
 Buy_retailer: Master of Malt
 Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-12-year-old-the-original-whisky/?&amp;amp;amp;countryCodeShort=GB&amp;amp;amp;currencyCode=GBP&amp;amp;amp;sku=136042
@@ -36,11 +36,11 @@ Glenmorangie 12 Year Old The Original is the distillery's signature [[Highland]]
 
 ## Taste
 
-[Vanilla]({tag}vanilla) comes first, followed by flowery fruitiness and a bright [citrus]({tag}citrus) lift. A honeyed note adds to the whisky's rounded sweetness.
+[Vanilla]({tag}vanilla) comes first, followed by flowery fruitiness and a bright [citrus]({tag}citrus) lift. A [honey]({tag}honey)-like note adds to the whisky's rounded sweetness.
 
 ## Finish
 
-The finish is surprisingly lingering, with a soft [vanilla]({tag}vanilla) sweetness alongside almond, coconut and a touch of maple syrup.
+The finish stays soft and fresh, carrying [vanilla]({tag}vanilla) sweetness into a delicate [citrus]({tag}citrus) and [honey]({tag}honey) close.
 
 ## Flavour profile
 

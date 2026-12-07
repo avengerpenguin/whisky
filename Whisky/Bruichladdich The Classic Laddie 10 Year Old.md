@@ -10,9 +10,9 @@ Style: Single malt Scotch whisky
 Age_years: 10
 ABV: 50
 Maturation: batch-specific cask assemblage, matured entirely on Islay
-Flavour_nose: citrus; orange; vanilla; toffee
+Flavour_nose: apple; citrus; orange; vanilla; toffee; oak
 Flavour_taste: orange; citrus; malt; sea salt
-Flavour_finish: citrus; sea salt
+Flavour_finish: stone fruit; citrus; sea salt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/bruichladdich-the-classic-laddie-10-year-old-whisky.jpg
 Buy_retailer: Master of Malt
 Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-the-classic-laddie-10-year-old-whisky/?&amp;amp;amp;countryCodeShort=GB&amp;amp;amp;currencyCode=GBP&amp;amp;amp;sku=144422
@@ -32,7 +32,7 @@ Bruichladdich The Classic Laddie 10 Year Old is an unpeated [[Islay]] single mal
 
 ## Nose
 
-The current 10-year release opens with ripe orchard fruit, toasted oak and florals. [Citrus]({tag}citrus), [orange]({tag}orange) and a marine note sit alongside [vanilla]({tag}vanilla) and [toffee]({tag}toffee).
+The current 10-year release opens with ripe [apple]({tag}apple), toasted [oak]({tag}oak) and florals. [Citrus]({tag}citrus), [orange]({tag}orange) and a marine note sit alongside [vanilla]({tag}vanilla) and [toffee]({tag}toffee).
 
 ## Taste
 
@@ -40,11 +40,11 @@ Sweet [orange]({tag}orange) and candied peel lead, balanced by [citrus]({tag}cit
 
 ## Finish
 
-The finish is mineral and floral, with lingering stone fruit, [citrus]({tag}citrus) and a delicate [sea salt]({tag}sea salt) accent.
+The finish is mineral and floral, with lingering [stone fruit]({tag}stone fruit), [citrus]({tag}citrus) and a delicate [sea salt]({tag}sea salt) accent.
 
 ## Flavour profile
 
-**[citrus]({tag}citrus) · [orange]({tag}orange) · [malt]({tag}malt) · [sea salt]({tag}sea salt) · [vanilla]({tag}vanilla) · [toffee]({tag}toffee)**
+**[apple]({tag}apple) · [stone fruit]({tag}stone fruit) · [citrus]({tag}citrus) · [orange]({tag}orange) · [malt]({tag}malt) · [sea salt]({tag}sea salt) · [vanilla]({tag}vanilla) · [toffee]({tag}toffee) · [oak]({tag}oak)**
 
 ## Who it may suit
 
