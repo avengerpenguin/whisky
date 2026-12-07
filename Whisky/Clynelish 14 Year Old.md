@@ -13,7 +13,7 @@ Flavour_taste: honey; pear; sea salt; oak; malt
 Flavour_finish: citrus; oak; sea salt; black tea
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/clynelish-14-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/clynelish-14-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=1927
+Buy_url: https://www.masterofmalt.com/whiskies/clynelish-14-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1927
 
 Clynelish 14 Year Old is a Northern Highland single malt known for fragrant fruit, creamy texture and a coastal, waxy character.
 
@@ -49,4 +49,4 @@ For drinkers who enjoy a textured, coastal Highland malt without peat-led smoke.
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/clynelish-14-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=1927)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/clynelish-14-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1927)

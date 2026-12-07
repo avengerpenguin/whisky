@@ -13,7 +13,7 @@ Flavour_taste: peat smoke; sea salt; dark chocolate; sherry; black pepper
 Flavour_finish: peat smoke; honey; oak; sea salt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-lore-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=51609
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=51609
 
 Laphroaig Lore combines older and younger Islay single malts for a layered take on the distillery's smoky, maritime style.
 
@@ -49,4 +49,4 @@ For fans of [[Laphroaig 10 Year Old]] who want a more cask-layered, higher-stren
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=51609)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=51609)

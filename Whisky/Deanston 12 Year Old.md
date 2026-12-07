@@ -14,7 +14,7 @@ Flavour_taste: honey; malt; pear; vanilla; oak
 Flavour_finish: vanilla; cinnamon; nutmeg; malt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/deanston/deanston-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/deanston/deanston-12-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=1955
+Buy_url: https://www.masterofmalt.com/whiskies/deanston/deanston-12-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1955
 
 Deanston 12 Year Old is an unpeated Highland single malt matured in ex-bourbon casks, with a distinctive waxy, creamy character.
 
@@ -51,4 +51,4 @@ For drinkers who enjoy an unpeated, textured Highland malt with a clear bourbon-
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/deanston/deanston-12-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=1955)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/deanston/deanston-12-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1955)

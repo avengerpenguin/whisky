@@ -14,7 +14,7 @@ Flavour_taste: peat smoke; cocoa; honey; sherry; walnut
 Flavour_finish: peat smoke; black pepper; oak; cocoa
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/highland-park/highland-park-sky-of-orkney-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/highland-park/highland-park-sky-of-orkney-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=144367
+Buy_url: https://www.masterofmalt.com/whiskies/highland-park/highland-park-sky-of-orkney-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=144367
 
 Highland Park 18 Year Old Sky of Orkney is a travel-retail expression that combines heather peat with sherry-seasoned oak.
 
@@ -51,4 +51,4 @@ For a drinker after a mature, sherried island malt with smoke that is fragrant r
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/highland-park/highland-park-sky-of-orkney-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=144367)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/highland-park/highland-park-sky-of-orkney-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=144367)

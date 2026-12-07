@@ -1,31 +1,88 @@
 {% extends "base.html" %}
 
-{% block title %}{{ flavour.name }} whiskies | {{ SITENAME }}{% endblock %}
+{% block title %}{{ flavour.name }} whiskies: tasting notes and reviews | {{ SITENAME }}{% endblock %}
 
 {% block content %}
-<h1>{{ flavour.name }} whiskies</h1>
-<p>Browse reviews tagged <strong>{{ flavour.name | lower }}</strong> in Whisky Ninja's flavour-led guide.</p>
+<style>
+  .wn-crumbs { display: block; font-size: .85rem; color: var(--pico-muted-color); margin-bottom: 1rem; }
+  .wn-crumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem;
+                  justify-content: flex-start; margin: 0; padding: 0; list-style: none; }
+  .wn-crumbs li { display: inline; margin: 0; padding: 0; list-style: none; }
+  .wn-crumbs li + li::before { content: "›"; margin-right: .4rem; color: var(--pico-muted-color); }
+  .wn-crumbs a { margin: 0; padding: 0; }
+  .wn-chips { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+  .wn-chips li { list-style: none; margin: 0; }
+  .wn-chip { display: inline-block; padding: .35rem .9rem; border-radius: 999px; text-decoration: none;
+             border: 1px solid var(--pico-muted-border-color); }
+  .wn-chip:hover { border-color: var(--pico-primary); }
+  .wn-cta { display: inline-block; border-radius: 999px; padding: .55rem 1.2rem; }
+  .wn-reviews { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+                align-items: start; padding: 0; list-style: none; }
+  .wn-reviews li { list-style: none; margin: 0; }
+  .wn-reviews article { margin: 0; }
+  .wn-reviews article::after { content: ""; display: block; clear: both; }
+  .wn-reviews h2 { font-size: 1.15rem; margin: 0 0 .4rem; }
+  .wn-thumb { float: right; width: 6.5rem; margin: 0 0 .5rem 1rem; padding: .5rem;
+              background: #fff; border-radius: var(--pico-border-radius); line-height: 0; }
+  .wn-thumb img { display: block; width: 100%; height: auto; max-height: 9.5rem; object-fit: contain;
+                  transition: transform .2s ease; }
+  .wn-reviews article:hover .wn-thumb img { transform: scale(1.04); }
+  .wn-meta, .wn-notes { font-size: .85rem; color: var(--pico-muted-color); margin: 0 0 .4rem; }
+</style>
+
+<nav aria-label="Breadcrumb" class="wn-crumbs">
+  <ol>
+    <li><a href="{{ SITEURL }}/">{{ SITENAME }}</a></li>
+    <li aria-current="page">{{ flavour.name }}</li>
+  </ol>
+</nav>
+
+<header>
+  <h1>{{ flavour.name }} whiskies</h1>
+  {% if flavour.intro %}<p>{{ flavour.intro }}</p>{% endif %}
+  <p>
+    {{ flavour.count }} {{ "review" if flavour.count == 1 else "reviews" }} tagged
+    <strong>{{ flavour.name | lower }}</strong>.
+    <a class="wn-cta" role="button" href="{{ SITEURL }}/?tag={{ flavour.slug }}">Refine in the flavour finder</a>
+  </p>
+</header>
 
 {% if reviews %}
-<section aria-label="{{ flavour.name }} whisky reviews">
-  <ul>
+<ul class="wn-reviews" aria-label="{{ flavour.name }} whisky reviews">
   {% for review in reviews %}
-    <li>
+  <li>
+    <article>
+      {% if review.image_url %}
+      <a class="wn-thumb" href="{{ SITEURL }}/{{ review.url }}" tabindex="-1" aria-hidden="true">
+        <img src="{{ review.image_url }}" alt="{{ review.image_alt or review.title }}"
+             width="300" height="400" loading="{{ 'eager' if loop.index <= 4 else 'lazy' }}" decoding="async"
+             onerror="this.parentElement.remove()">
+      </a>
+      {% endif %}
       <h2><a href="{{ SITEURL }}/{{ review.url }}">{{ review.title }}</a></h2>
-      {% if review.summary %}<p>{{ review.summary }}</p>{% endif %}
-      <p>
-        {% if review.region %}{{ review.region }}{% endif %}
-        {% if review.style %} · {{ review.style }}{% endif %}
-        {% if review.age_years %} · {{ review.age_years }} years{% endif %}
-        {% if review.abv %} · {{ review.abv }}% ABV{% endif %}
+      <p class="wn-meta">
+        {{ [review.region, review.age_years and review.age_years ~ " years", review.abv and review.abv ~ "% ABV"] | select | join(" · ") }}
       </p>
-    </li>
+      {% if review.summary %}<p>{{ review.summary }}</p>{% endif %}
+      {% if review.flavour_taste %}<p class="wn-notes"><strong>Palate:</strong> {{ review.flavour_taste | replace(";", " ·") }}</p>{% endif %}
+    </article>
+  </li>
   {% endfor %}
-  </ul>
-</section>
+</ul>
 {% else %}
 <p>No reviews are tagged {{ flavour.name | lower }} yet.</p>
 {% endif %}
 
-<p><a href="{{ SITEURL }}/">Back to Whisky Ninja</a></p>
+{% if flavour_tags | length > 1 %}
+<nav aria-label="Other whisky styles">
+  <h2>Explore other styles</h2>
+  <ul class="wn-chips">
+    {% for tag in flavour_tags if tag.slug != flavour.slug %}
+    <li><a class="wn-chip" href="{{ SITEURL }}/{{ tag.url }}">{{ tag.name }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
+
+<script type="application/ld+json">{{ structured_data | tojson }}</script>
 {% endblock %}

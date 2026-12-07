@@ -11,43 +11,11 @@
   .wn-search input { border-radius: 999px; padding-inline: 1.25rem; }
   .wn-label { text-align: center; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase;
               color: var(--pico-muted-color); margin: 1.5rem 0 .75rem; }
-  .wn-chips { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
-  .wn-chip { width: auto; margin: 0; padding: .4rem .95rem; border-radius: 999px; font-size: .95rem;
-             border: 1px solid var(--pico-muted-border-color); background: transparent;
-             color: var(--pico-color); cursor: pointer;
-             transition: transform .12s ease, background-color .12s ease, border-color .12s ease; }
-  .wn-chip:hover { border-color: var(--pico-primary); transform: translateY(-1px); }
-  .wn-chip[aria-pressed="true"] { background: var(--pico-primary-background);
-                                  color: var(--pico-primary-inverse); border-color: transparent; }
-  a.wn-chip { display: inline-block; text-decoration: none; }
-  .wn-chip[aria-disabled="true"] { opacity: .35; cursor: not-allowed; transform: none; }
-  .wn-chip small { opacity: .6; margin-left: .35rem; }
   .wn-chips--big .wn-chip { font-size: 1.1rem; padding: .65rem 1.3rem; font-weight: 600; }
   .wn-stage .wn-chip { font-size: .85rem; padding: .3rem .8rem; }
   .wn-status { text-align: center; color: var(--pico-muted-color); margin: 2rem 0 1rem; min-height: 1.5em; }
   .wn-status button { width: auto; margin: 0 0 0 .5rem; padding: .2rem .7rem; font-size: .85rem; border-radius: 999px; }
   .wn-status a { margin-left: .75rem; }
-  .wn-results { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
-  .wn-results article { margin: 0; }
-  .wn-results article > * + * { margin-top: .4rem; }
-  .wn-thumb { float: right; width: 6.5rem; margin: 0 0 .5rem 1rem; padding: .5rem;
-              background: #fff; border-radius: var(--pico-border-radius); line-height: 0; }
-  .wn-thumb img { display: block; width: 100%; height: auto; max-height: 9.5rem; object-fit: contain;
-                  transition: transform .2s ease; }
-  .wn-results article:hover .wn-thumb img { transform: scale(1.04); }
-  .wn-results h3 { margin: 0; font-size: 1.15rem; }
-  .wn-card-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; padding: 0; list-style: none; }
-  .wn-card-tags li { list-style: none; margin: 0; }
-  .wn-card-tags a { display: inline-block; font-size: .75rem; padding: .1rem .6rem; border-radius: 999px;
-                    text-decoration: none; border: 1px solid var(--pico-muted-border-color); color: var(--pico-muted-color); }
-  .wn-card-tags a:hover { border-color: var(--pico-primary); color: var(--pico-primary); }
-  .wn-card-tags a.is-selected { background: var(--pico-primary-background); color: var(--pico-primary-inverse);
-                                border-color: transparent; }
-  .wn-meta, .wn-similar { font-size: .85rem; color: var(--pico-muted-color); margin: 0; }
-  .wn-notes { font-size: .9rem; margin: 0; }
-  .wn-notes mark { border-radius: .3rem; padding: 0 .25rem; }
-  .wn-badge { display: inline-block; font-size: .75rem; padding: .1rem .6rem; border-radius: 999px;
-              background: var(--pico-primary-background); color: var(--pico-primary-inverse); }
   .wn-about { margin-top: 3rem; }
 </style>
 
@@ -58,23 +26,23 @@
     <input id="wn-q" type="search" placeholder="Try “vanilla”, “peat smoke”, “citrus”…"
            aria-label="Filter flavour notes" autocomplete="off">
   </div>
-  <div id="wn-stage" class="wn-chips wn-stage" role="group" aria-label="Where should the flavour show up?"></div>
+  <div id="wn-stage" class="wn-chips wn-chips--center wn-stage" role="group" aria-label="Where should the flavour show up?"></div>
 </section>
 
 <section aria-label="Choose flavours">
   <h2 class="wn-label">Styles</h2>
-  <nav id="wn-tags" class="wn-chips wn-chips--big" aria-label="Browse whisky by style">
+  <nav id="wn-tags" class="wn-chips wn-chips--center wn-chips--big" aria-label="Browse whisky by style">
     {% for tag in flavour_tags %}
     <a class="wn-chip" href="{{ SITEURL }}/{{ tag.url }}" data-tag="{{ tag.slug }}">{{ tag.name }}<small>{{ tag.count }}</small></a>
     {% endfor %}
   </nav>
   <h2 class="wn-label">Notes</h2>
-  <div id="wn-notes" class="wn-chips"></div>
+  <div id="wn-notes" class="wn-chips wn-chips--center"></div>
 </section>
 
 <section aria-live="polite">
   <p id="wn-status" class="wn-status"></p>
-  <div id="wn-results" class="wn-results"></div>
+  <div id="wn-results" class="wn-cards"></div>
 </section>
 
 <details class="wn-about">

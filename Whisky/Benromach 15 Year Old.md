@@ -13,7 +13,7 @@ Flavour_taste: apple; oak; malt; orange; sherry
 Flavour_finish: peat smoke; dried fruit; toffee; oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benromach/benromach-15-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/benromach/benromach-15-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=42272
+Buy_url: https://www.masterofmalt.com/whiskies/benromach/benromach-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=42272
 
 Benromach 15 Year Old uses first-fill sherry and bourbon casks to frame its fruit, toffee and restrained smoke.
 
@@ -49,4 +49,4 @@ For someone who enjoys sherried Speyside whisky but would welcome a measured smo
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/benromach/benromach-15-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=42272)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/benromach/benromach-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=42272)

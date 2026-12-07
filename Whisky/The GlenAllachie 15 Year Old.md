@@ -14,7 +14,7 @@ Flavour_taste: dark chocolate; dried fruit; sherry; honey; cinnamon
 Flavour_finish: cocoa; sherry; oak; nutmeg
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenallachie/glenallachie-15-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-15-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=134062
+Buy_url: https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=134062
 
 The GlenAllachie 15 Year Old puts sherry wood at the centre, with a dark-fruit and chocolate-led Speyside profile.
 
@@ -51,4 +51,4 @@ For drinkers seeking a deeply sherried Speyside whisky with a dark-chocolate rat
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-15-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=134062)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=134062)

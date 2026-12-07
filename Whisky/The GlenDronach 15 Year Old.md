@@ -13,7 +13,7 @@ Flavour_taste: honey; dried fruit; sherry; dark chocolate; orange
 Flavour_finish: sherry; oak; dried fruit; cocoa
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-15-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-15-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=136299
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=136299
 
 The GlenDronach 15 Year Old takes its depth from Pedro Ximénez and Oloroso sherry casks, with dark fruit, citrus and chocolate notes.
 
@@ -49,4 +49,4 @@ For fans of sherry-matured Highland whisky who want a dark-fruit profile distinc
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-15-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=136299)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-15-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=136299)

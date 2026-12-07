@@ -12,7 +12,7 @@ Flavour_taste: peat smoke; honey; dried fruit; cocoa; black pepper
 Flavour_finish: peat smoke; sherry; cocoa; oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-uigeadail-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-uigeadail-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=2839
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-uigeadail-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=2839
 
 Ardbeg Uigeadail is a full-bodied Islay bottling that brings [peat smoke]({tag}peat smoke) together with [sherry]({tag}sherry) cask depth.
 
@@ -47,4 +47,4 @@ For a smoky-whisky drinker looking for a richer, more sherried counterpoint to [
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-uigeadail-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=2839)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-uigeadail-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=2839)

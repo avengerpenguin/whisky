@@ -14,7 +14,7 @@ Flavour_taste: citrus; apple; oak; vanilla; dried fruit
 Flavour_finish: cinnamon; sherry; oak; walnut
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/arran-10-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/arran/arran-10-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=1743
+Buy_url: https://www.masterofmalt.com/whiskies/arran/arran-10-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1743
 
 Arran 10 Year Old is a fresh island malt, primarily bourbon-cask matured with a portion receiving a short first-fill Oloroso finish.
 
@@ -51,4 +51,4 @@ For drinkers looking for an approachable fruit-forward island malt with modest s
 
 ## Where to buy
 
-- [Master of Malt](https://www.masterofmalt.com/whiskies/arran/arran-10-year-old-whisky/?&amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;sku=1743)
+- [Master of Malt](https://www.masterofmalt.com/whiskies/arran/arran-10-year-old-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=1743)
