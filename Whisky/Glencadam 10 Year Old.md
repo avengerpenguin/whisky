@@ -15,7 +15,7 @@ Flavour_taste: lemon; citrus; vanilla
 Flavour_finish: vanilla; nutmeg
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-10-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/glencadam-10-year-old-whisky/?&amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;sku=3802
+Buy_url: https://www.masterofmalt.com/whiskies/glencadam-10-year-old-whisky/?&amp;amp;amp;amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;amp;amp;amp;sku=3802
 
 Glencadam 10 Year Old is a bright Highland single malt built around ex-bourbon-barrel maturation, with tropical fruit and citrus set against soft vanilla sweetness.
 

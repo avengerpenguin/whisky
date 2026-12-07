@@ -2,7 +2,10 @@
 
 {# A styled link, not an <h1>: each page's own heading is its only <h1>. #}
 {% block site_brand %}
-<a class="site-brand" href="{{ SITEURL }}/">{{ SITENAME }}</a>
+<a class="site-brand" href="{{ SITEURL }}/">
+  <img src="{{ SITEURL }}/logo.svg" alt="" width="32" height="32">
+  <span>Whisky <span class="site-brand__accent">Ninja</span></span>
+</a>
 {% endblock site_brand %}
 
 {% block footer %}

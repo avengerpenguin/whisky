@@ -14,7 +14,7 @@ Flavour_taste: black pepper; sea salt; peat smoke
 Flavour_finish: sea salt; peat smoke
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardnamurchan/ardnamurchan-ad-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://www.masterofmalt.com/whiskies/ardnamurchan/ardnamurchan-ad-whisky/?&amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;sku=118382
+Buy_url: https://www.masterofmalt.com/whiskies/ardnamurchan/ardnamurchan-ad-whisky/?&amp;amp;amp;amp;amp;amp;amp;amp;amp;countryCodeShort=GB&amp;amp;amp;amp;amp;amp;amp;amp;amp;currencyCode=GBP&amp;amp;amp;amp;amp;amp;amp;amp;amp;sku=118382
 
 Ardnamurchan AD/ is the distillery’s core release: a Highland single malt that sets bright orchard-fruit character alongside a deliberately coastal, lightly smoky side.
 

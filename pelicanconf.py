@@ -1,3 +1,4 @@
+from pathlib import Path
 from voltaire.pelican import *
 
 SITENAME = "Whisky Ninja"
@@ -23,15 +24,10 @@ MENUITEMS_START = (
 )
 
 STATIC_PATHS = ["../extra"]
-EXTRA_PATH_METADATA = {
-    "../extra/android-chrome-144x144.png": {"path": "android-chrome-144x144.png"},
-    "../extra/apple-touch-icon.png": {"path": "apple-touch-icon.png"},
-    "../extra/favicon-16x16.png": {"path": "favicon-16x16.png"},
-    "../extra/favicon-32x32.png": {"path": "favicon-32x32.png"},
-    "../extra/logo.svg": {"path": "logo.svg"},
-    "../extra/safari-pinned-tab.svg": {"path": "safari-pinned-tab.svg"},
-    "../extra/site.webmanifest": {"path": "site.webmanifest"},
-}
+
+EXTRA_DIR = Path(__file__).parent / "extra"
+EXTRA_PATH_METADATA = {f"../extra/{f.name}": {"path": f.name} for f in EXTRA_DIR.iterdir() if f.is_file()}
+
 MASK_ICON_COLOR = "#9a5b13"
 TILE_COLOR = "#17120e"
 THEME_COLOR = "#f8f3ea"
