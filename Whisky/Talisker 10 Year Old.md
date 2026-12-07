@@ -1,6 +1,6 @@
 Title: Talisker 10 Year Old
 Summary: A peppery island single malt with maritime peat smoke, citrus, malt and a long chilli-spiced finish.
-Tags: [[Scotch whisky]], [[Single malt]], [[Islands]], [[Talisker]]
+Tags: [[Scotch whisky]], [[Single malt]], [[Islands]], [[Isle of Skye]], [[Talisker]]
 Discovery_tags: smoky; coastal
 Rating:
 Distillery: Talisker

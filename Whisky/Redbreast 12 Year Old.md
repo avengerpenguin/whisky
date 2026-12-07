@@ -1,6 +1,6 @@
 Title: Redbreast 12 Year Old
 Summary: A rich Irish pot still whiskey with apple, creamy malt, sherry, spice and toasted oak.
-Tags: [[Irish whiskey]], [[Single pot still]], [[Ireland]], [[Redbreast]]
+Tags: [[Irish whiskey]], [[Single pot still]], [[Ireland]], [[County Cork]], [[Redbreast]], [[Midleton Distillery]]
 Discovery_tags: fruity; sherried; sweet
 Rating:
 Distillery: Midleton Distillery

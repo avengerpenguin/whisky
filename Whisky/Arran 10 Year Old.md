@@ -1,6 +1,6 @@
 Title: Arran 10 Year Old
 Summary: A bright island single malt with orchard fruit, citrus, vanilla and a gentle Oloroso-cask accent.
-Tags: [[Scotch whisky]], [[Single malt]], [[Islands]], [[Arran]]
+Tags: [[Scotch whisky]], [[Single malt]], [[Islands]], [[Arran]], [[Lochranza Distillery]]
 Discovery_tags: fruity; sweet; sherried
 Distillery: Lochranza Distillery
 Region: Isle of Arran

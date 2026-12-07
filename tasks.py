@@ -30,6 +30,13 @@ REQUIRED_SECTIONS = ("Nose", "Taste", "Finish")
 
 METADATA_LINE = re.compile(r"^([A-Za-z][\w-]*):\s*(.*)$")
 HEADING = re.compile(r"^##\s+(.+?)\s*#*\s*$", re.MULTILINE)
+WIKILINK = re.compile(r"\[\[([^\]]+)\]\]")
+NOTE_FIELDS = ("flavour_nose", "flavour_taste", "flavour_finish")
+
+
+def _slug(text):
+    """Approximate Pelican's slug: lower case, runs of other characters become '-'."""
+    return re.sub(r"[^a-z0-9]+", "-", text.casefold()).strip("-")
 
 
 def _split_review(text):
@@ -75,14 +82,35 @@ def _review_problems(path):
     return problems
 
 
+def _link_targets(reviews):
+    """Every slug that will have a page: review titles, Tags entries and flavour notes."""
+    targets = set()
+    for path in reviews:
+        metadata, _ = _split_review(path.read_text(encoding="utf-8"))
+        targets.add(_slug(metadata.get("title", "")))
+        targets.update(_slug(name) for name in WIKILINK.findall(metadata.get("tags", "")))
+        for field in NOTE_FIELDS:
+            targets.update(_slug(n) for n in metadata.get(field, "").split(";") if n.strip())
+    return targets
+
+
 @task(help={"path": "Folder of reviews to check (default: Whisky/)"})
 def check(c, path=None):
     """Fail unless every review has the required frontmatter and sections."""
     folder = Path(path) if path else CONTENT_DIR
     # Files starting with "_" (e.g. _home.md) are site pages, not reviews.
     reviews = sorted(p for p in folder.glob("*.md") if not p.name.startswith("_"))
+    targets = _link_targets(reviews)
 
-    failures = {p: problems for p in reviews if (problems := _review_problems(p))}
+    failures = {}
+    for review in reviews:
+        problems = _review_problems(review)
+        _, body = _split_review(review.read_text(encoding="utf-8"))
+        for name in WIKILINK.findall(body):
+            if _slug(name) not in targets:
+                problems.append(f"[[{name}]] has no page: add it to a review's Tags or unlink it")
+        if problems:
+            failures[review] = problems
     for review, problems in failures.items():
         print(f"✗ {review.name}")
         for problem in problems:
