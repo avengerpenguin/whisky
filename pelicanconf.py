@@ -6,7 +6,7 @@ AUTHOR = "Ross Fenning"
 
 PICO_THEME = "amber"
 
-PLUGINS += ["voltaire.search", "flavour_discovery", "buyer_taxonomy"]
+PLUGINS += ["voltaire.search", "flavour_discovery", "buyer_taxonomy", "tag_pages"]
 THEME_TEMPLATES_OVERRIDES = ["templates"]
 TEMPLATE_PAGES = {
     "search.html": "search/index.html",
