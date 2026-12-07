@@ -1,0 +1,46 @@
+{% extends "!theme/search.html" %}
+
+{% block extra_head %}
+{{ super() }}
+<style>
+  .wn-search-page { max-width: 46rem; margin-inline: auto; padding-top: 1rem; }
+  .wn-search-page > p { color: var(--pico-muted-color); }
+  .wn-search-page form { display: flex; gap: .5rem; margin-bottom: 1.5rem; }
+  .wn-search-page input[type="search"] { flex: 1; margin: 0; border-radius: 999px; padding-inline: 1.25rem; }
+  .wn-search-page button { width: auto; margin: 0; border-radius: 999px; padding-inline: 1.25rem; }
+
+  /* Tipue Search output */
+  #tipue_search_warning,
+  #tipue_search_results_count { font-size: .9rem; color: var(--pico-muted-color); margin-bottom: 1rem; }
+  .tipue_search_content_title { font-family: var(--wn-serif); font-size: 1.2rem; font-weight: 700; margin-top: 1.25rem; }
+  .tipue_search_content_title a { text-decoration: none; }
+  .tipue_search_content_url { display: none; }
+  .tipue_search_content_text { font-size: .95rem; line-height: 1.55; color: var(--pico-muted-color);
+                               padding-bottom: 1.25rem; border-bottom: 1px solid var(--pico-muted-border-color); }
+  .tipue_search_content_text .h01 { color: var(--pico-mark-color); background: var(--pico-mark-background-color);
+                                    border-radius: .25rem; padding: 0 .2rem; }
+  #tipue_search_foot { margin-top: 2rem; }
+  #tipue_search_foot_boxes { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+  #tipue_search_foot_boxes li { margin: 0; list-style: none; }
+  #tipue_search_foot_boxes a,
+  #tipue_search_foot_boxes li.current { display: inline-block; padding: .3rem .8rem; font-size: .9rem;
+                                        border: 1px solid var(--pico-muted-border-color); border-radius: 999px;
+                                        text-decoration: none; }
+  #tipue_search_foot_boxes li.current { background: var(--pico-primary-background);
+                                        color: var(--pico-primary-inverse); border-color: transparent; }
+</style>
+{% endblock extra_head %}
+
+{% block content %}
+<section class="wn-search-page">
+  <h1>Search the reviews</h1>
+  <p>Search tasting notes, distilleries and regions. After a flavour? Try the
+     <a href="{{ SITEURL }}/">flavour finder</a>.</p>
+  <form action="{{ SITEURL }}/search/" method="get" role="search">
+    <input type="search" name="q" id="tipue_search_input" required autofocus autocomplete="off"
+           placeholder="Try “Islay”, “sherry cask”, “Speyside”…" aria-label="Search reviews">
+    <button type="submit">Search</button>
+  </form>
+  <div id="tipue_search_content" aria-live="polite"></div>
+</section>
+{% endblock content %}

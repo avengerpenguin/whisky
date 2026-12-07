@@ -1,0 +1,33 @@
+{% extends "!theme/base.html" %}
+
+{# A styled link, not an <h1>: each page's own heading is its only <h1>. #}
+{% block site_brand %}
+<a class="site-brand" href="{{ SITEURL }}/">{{ SITENAME }}</a>
+{% endblock site_brand %}
+
+{% block footer %}
+<footer class="site-footer">
+  {% if buyer_taxonomy %}
+  <nav aria-label="Browse whisky by origin and type">
+    <ul>
+      {% for category in buyer_taxonomy %}
+      <li><a href="{{ SITEURL }}/{{ category.url }}">{{ category.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
+  {% if flavour_tags %}
+  <nav aria-label="Browse whisky by flavour style">
+    <ul>
+      {% for tag in flavour_tags %}
+      <li><a href="{{ SITEURL }}/{{ tag.url }}">{{ tag.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
+  <p><small>
+    Tasting notes are personal impressions, not objective scores.
+    Some links are affiliate links: we may earn a commission at no extra cost to you.
+  </small></p>
+</footer>
+{% endblock footer %}
