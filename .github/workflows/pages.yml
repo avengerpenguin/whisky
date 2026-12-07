@@ -28,7 +28,7 @@ jobs:
           cache: npm
 
       - run: pip install -r requirements.txt
-      - run: npm ci
+      - run: npm install
 
       # Editorial checks first, so a bad review fails fast.
       - run: invoke check
