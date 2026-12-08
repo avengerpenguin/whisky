@@ -31,6 +31,9 @@ REQUIRED_SECTIONS = ("Nose", "Taste", "Finish")
 METADATA_LINE = re.compile(r"^([A-Za-z][\w-]*):\s*(.*)$")
 HEADING = re.compile(r"^##\s+(.+?)\s*#*\s*$", re.MULTILINE)
 WIKILINK = re.compile(r"\[\[([^\]]+)\]\]")
+# Three or more layers are unlikely to be deliberate prose. A normal escaped
+# ampersand and the common two-layer form (&amp;amp;) are intentionally excluded.
+REPEATED_ENTITY = re.compile(r"&(amp;){3,}")
 NOTE_FIELDS = ("flavour_nose", "flavour_taste", "flavour_finish")
 
 
@@ -176,5 +179,19 @@ def links(c, output=None):
     print("✓ No broken internal links.")
 
 
+@task
+def entities(c):
+    """Report likely repeated HTML entity escaping in whisky source without failing."""
+    matches = 0
+    for path in sorted(CONTENT_DIR.glob("*.md")):
+        for line_number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+            for match in REPEATED_ENTITY.finditer(line):
+                print(f"{path}:{line_number}: {match.group(0)}")
+                matches += 1
+    if not matches:
+        print("No likely repeated HTML entity escaping found.")
+
+
 namespace.add_task(check)
 namespace.add_task(links)
+namespace.add_task(entities)

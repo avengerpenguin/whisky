@@ -49,7 +49,11 @@
       </a>
       {% endif %}
       <h2><a href="{{ SITEURL }}/{{ review.url }}">{{ review.title }}</a></h2>
-      <p class="wn-meta">{{ [review.country, review.region, review.style, review.age_years and review.age_years ~ " years", review.abv and review.abv ~ "% ABV"] | select | join(" · ") }}</p>
+      {% set location = [review.country] %}
+      {% if review.region and review.region | lower != (review.country or '') | lower %}
+      {% set location = location + [review.region] %}
+      {% endif %}
+      <p class="wn-meta">{{ (location + [review.style, review.age_years and review.age_years ~ " years", review.abv and review.abv ~ "% ABV"]) | select | join(" · ") }}</p>
       {% if review.summary %}<p>{{ review.summary }}</p>{% endif %}
       {% if review.flavour_taste %}<p class="wn-notes"><strong>Palate:</strong> {{ review.flavour_taste | replace(";", " ·") }}</p>{% endif %}
     </article>

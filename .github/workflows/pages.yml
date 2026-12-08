@@ -28,6 +28,7 @@ jobs:
 
       - run: invoke build
       - run: invoke links
+      - run: invoke entities
 
       - run: invoke publish
 
