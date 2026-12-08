@@ -10,3 +10,6 @@ sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
 from pelicanconf import *  # noqa: E402,F403,F401
 
 SITEURL = "https://whisky.ninja"
+
+# Google Analytics 4 web data stream measurement ID.
+GA4_MEASUREMENT_ID = "G-PZ1NCQZK9X"
