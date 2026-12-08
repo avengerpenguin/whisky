@@ -17,7 +17,7 @@ Image_url: https://images.masterofmalt.com/Whiskies/p-2007/deanston/deanston-vir
 Buy_retailer: Master of Malt
 Buy_url: https://www.masterofmalt.com/whiskies/deanston/deanston-virgin-oak-whisky/?&amp;countryCodeShort=GB&amp;currencyCode=GBP&amp;sku=17564
 
-Deanston Virgin Oak is an unpeated [[Highlands|Highland]] single malt that combines honeyed spirit character with a fresh, sweet virgin-oak finish.
+Deanston Virgin Oak is an unpeated Highland single malt that combines honeyed spirit character with a fresh, sweet virgin-oak finish.
 
 <!-- PELICAN_END_SUMMARY -->
 
