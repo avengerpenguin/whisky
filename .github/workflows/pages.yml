@@ -22,19 +22,10 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
 
-      - uses: actions/setup-node@v7
-        with:
-          node-version: lts/*
-          cache: npm
-
       - run: pip install -r requirements.txt
-      - run: npm install
 
-      # Editorial checks first, so a bad review fails fast.
       - run: invoke check
 
-      # The link check needs relative links, so build with the local config.
-      # The published build uses an absolute SITEURL, which the check skips.
       - run: invoke build
       - run: invoke links
 
