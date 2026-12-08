@@ -27,10 +27,17 @@ MENUITEMS_START = (
     ("Search", "/search/"),
 )
 
-STATIC_PATHS = ["../extra"]
+STATIC_PATHS = ["../extra", "../static/css/style.css"]
 
 EXTRA_DIR = Path(__file__).parent / "extra"
-EXTRA_PATH_METADATA = {f"../extra/{f.name}": {"path": f.name} for f in EXTRA_DIR.iterdir() if f.is_file()}
+EXTRA_PATH_METADATA = {
+    "../static/css/style.css": {"path": "static/css/style.css"},
+    **{
+        f"../extra/{f.name}": {"path": f.name}
+        for f in EXTRA_DIR.iterdir()
+        if f.is_file()
+    },
+}
 
 MASK_ICON_COLOR = "#9a5b13"
 TILE_COLOR = "#17120e"
