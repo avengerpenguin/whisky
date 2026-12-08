@@ -18,8 +18,6 @@ charset-normalizer==3.5.3
     # via
     #   plantuml-markdown
     #   requests
-cssmin==0.2.0
-    # via voltaire
 doctrine==0.6.0
     # via voltaire
 docutils==0.23.1
@@ -37,6 +35,7 @@ idna==3.21
     #   requests
 invoke==3.0.3
     # via
+    #   -r requirements.in
     #   doctrine
     #   voltaire
 jinja2==3.1.6
@@ -59,11 +58,8 @@ pelican==4.12.0
     # via
     #   -r requirements.in
     #   pelican-sitemap
-    #   pelican-webassets
     #   voltaire
 pelican-sitemap==1.2.2
-    # via voltaire
-pelican-webassets==2.1.0
     # via voltaire
 plantuml-markdown==3.11.6
     # via voltaire
@@ -75,8 +71,6 @@ python-dateutil==4.0.0
     # via
     #   ghp-import
     #   pelican
-pyyaml==6.0.4
-    # via webassets
 requests==2.34.2
     # via plantuml-markdown
 rich==15.0.0
@@ -103,11 +97,7 @@ urllib3==2.8.0
     # via
     #   plantuml-markdown
     #   requests
-voltaire==0.19.0
+voltaire==1.0.0
     # via -r requirements.in
 watchfiles==1.3.0
     # via pelican
-webassets==3.0.0
-    # via voltaire
-zope-dottedname==7.1
-    # via webassets
