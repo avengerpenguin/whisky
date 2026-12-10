@@ -1,31 +1,28 @@
 Title: Wire Works Coastal Smoke Single Malt Whisky
-Summary: A limited-edition English whisky with a sweet, fruit-led palate and a gently smoky finish.
-Tags: [[Single malt]], [[English whisky]], [[White Peak Distillery]]
+Summary: A lightly peated English single malt with tropical fruit, dessert sweetness and a gentle smoky finish.
+Tags: [[English whisky]]; [[Single malt]]
 Discovery_tags: sweet; smoky; fruity
-Flavour_nose: lemon; vanilla; peat smoke; pineapple
-Flavour_taste: citrus; stone fruit; mango
-Flavour_finish: malt; orange; peat smoke
-ABV: 50%
-Bottle_size: 70cl
-EAN: 5060593480653
+Flavour_nose: lemon; vanilla; pineapple; wood smoke
+Flavour_taste: orange; banana; mango; stone fruit
+Flavour_finish: malt; peat smoke; orange
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143988&fid=3231&url=https://www.masterofmalt.com/whiskies/white-peak-distillery/wire-works-coastal-smoke-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143988
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/white-peak-distillery/wire-works-coastal-smoke-whisky.jpg
 
-[White Peak Distillery]({tag}white peak distillery) made this limited-edition [single malt]({tag}single malt) in Derbyshire. The lightly peated spirit went into first-fill Heaven Hill ex-bourbon barrels before a finish in barrels that had held peated Islay whisky. The release ran to 1,575 bottles, at natural colour and without chill filtration.
-
-## Flavour profile
-
-The published notes put fruit and dessert sweetness ahead of the smoke: [lemon]({tag}lemon) and [vanilla]({tag}vanilla) on the nose, creamy [stone fruit]({tag}stone fruit) on the palate, and [orange]({tag}orange) marmalade alongside lingering [peat smoke]({tag}peat smoke) on the finish.
+White Peak Distillery’s Coastal Smoke is a limited-edition English single malt, bottled at 50% ABV. Its lightly peated spirit was matured first in Heaven Hill ex-bourbon barrels, then finished in barrels previously used for peated Islay whisky. The 70cl release is naturally coloured and non-chill filtered.
 
 ## Nose
 
-Think [lemon]({tag}lemon) meringue against the creaminess of baked [vanilla]({tag}vanilla). Juicy [pineapple]({tag}pineapple) brightens the nose, while a little ashy [peat smoke]({tag}peat smoke) gives the sweetness a savoury edge.
+[lemon]({tag}lemon) meringue and creamy [vanilla]({tag}vanilla) cheesecake sit alongside fresh [pineapple]({tag}pineapple). A touch of ashy [wood smoke]({tag}wood smoke) adds a savoury edge.
 
 ## Taste
 
-There’s a cake-like [citrus]({tag}citrus) note amid the fruit-sweet character. [Mango]({tag}mango) keeps it juicy, while the [stone fruit]({tag}stone fruit) comes through as peaches with cream. A little fennel gives the sweetness an herbal edge.
+Confectionery sweetness carries a chocolate-and-[orange]({tag}orange) note, followed by [banana]({tag}banana), [mango]({tag}mango) and creamy peach-like [stone fruit]({tag}stone fruit). Rhubarb and fennel provide a tangy, herbal contrast.
 
 ## Finish
 
-Biscuit-like [malt]({tag}malt) and a hint of lavender sit alongside soft, lingering [peat smoke]({tag}peat smoke). [Orange]({tag}orange) marmalade keeps the finish bright.
+Biscuity [malt]({tag}malt) and soft [peat smoke]({tag}peat smoke) linger with [orange]({tag}orange) marmalade and a hint of sherbet.
+
+## Flavour profile
+
+A fruity, dessert-led whisky, with [pineapple]({tag}pineapple) and [mango]({tag}mango) set against gentle [peat smoke]({tag}peat smoke).

@@ -1,28 +1,28 @@
 Title: Springbank 5 Year Old 2017 100 Proof - Springbank Society Single Malt Whisky
-Summary: A five-year-old Springbank Society release with coastal notes, light smoke and a lively, oak-spiced palate.
-Tags: [[Scotch]]; [[Single malt]]; [[Springbank]]; [[Campbeltown]]
-Discovery_tags: sweet; smoky; coastal
-Flavour_nose: vanilla; peat smoke; sea salt
-Flavour_taste: oak; caramel; lemon; malt; peat smoke
-Flavour_finish: citrus; peat smoke; sea salt
+Summary: A young Campbeltown single malt with citrus, gentle smoke and a salty edge, bottled for the Springbank Society.
+Tags: [[Scotch]]; [[Single malt]]
+Discovery_tags: sweet; smoky; fruity; coastal
+Flavour_nose: apple; lemon; vanilla; peat smoke
+Flavour_taste: lemon; oak; caramel; sea salt
+Flavour_finish: citrus; oak; sea salt
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=132624&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/springbank-5-year-old-2017-100-proof-springbank-society-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132624
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/springbank-5-year-old-2017-100-proof-springbank-society-whisky.jpg
 
-This [Springbank]({tag}springbank) [single malt]({tag}single malt) was distilled in 2017 and released for Springbank Society members in 2023. Matured for five years in bourbon casks, the Campbeltown [Scotch]({tag}scotch) was bottled at 57.1% ABV. It is a separate release from the later core-range 5 Year Old 100 Proof.
+Distilled in 2017 and bottled in 2023 for the Springbank Society, this five-year-old single malt was matured in fresh bourbon casks. It comes in a 70cl bottle at 57.1% ABV.
 
 ## Nose
 
-Creamy [vanilla]({tag}vanilla) sits alongside a faint thread of [peat smoke]({tag}peat smoke). Give it time and a suggestion of [sea salt]({tag}sea salt) emerges, with a slightly oily, mineral edge.
+Green [apple]({tag}apple) and fresh [lemon]({tag}lemon) sit alongside creamy [vanilla]({tag}vanilla). A light thread of [peat smoke]({tag}peat smoke) adds a savoury edge.
 
 ## Taste
 
-Dry [oak]({tag}oak) and spice meet sweeter [caramel]({tag}caramel), while [lemon]({tag}lemon), biscuit-like [malt]({tag}malt) and a touch of [peat smoke]({tag}peat smoke) add contrast. Water can bring out more sweetness and citrus.
+Bright [lemon]({tag}lemon) meets dry [oak]({tag}oak) and a touch of [caramel]({tag}caramel). A [sea salt]({tag}sea salt) note lends contrast to the sweetness.
 
 ## Finish
 
-A lingering finish carries dried [citrus]({tag}citrus), earthy [peat smoke]({tag}peat smoke) and a hint of [sea salt]({tag}sea salt), with spice gradually easing away.
+The finish carries dried [citrus]({tag}citrus), gentle [oak]({tag}oak) spice and a lingering hint of [sea salt]({tag}sea salt).
 
 ## Flavour profile
 
-A youthful, coastal malt where [vanilla]({tag}vanilla) and [caramel]({tag}caramel) meet dry [oak]({tag}oak), restrained [peat smoke]({tag}peat smoke) and bright [citrus]({tag}citrus).
+A youthful balance of [lemon]({tag}lemon), [vanilla]({tag}vanilla), [peat smoke]({tag}peat smoke) and [sea salt]({tag}sea salt).

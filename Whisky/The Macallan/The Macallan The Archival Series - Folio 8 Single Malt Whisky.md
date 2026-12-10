@@ -1,30 +1,30 @@
-Title: The Macallan Archival Series – Folio 8
-Summary: A sweet, fruit-led release with a bright, zesty palate and a long, gently spicy finish.
-Tags: [[The Macallan]], [[Scotch]], [[Single malt]], [[Speyside]]
+Title: The Macallan The Archival Series - Folio 8 Single Malt Whisky
+Summary: A fruit-rich Macallan with toffee, citrus and ginger, followed by a long, oaky finish.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; fruity; sherried
-Flavour_nose: dried fruit; toffee; lemon; cinnamon
-Flavour_taste: dried fruit; toffee; citrus; oak
-Flavour_finish: oak
+Flavour_nose: dried fruit; berries; toffee; lemon; cinnamon; malt
+Flavour_taste: dried fruit; ginger; orange; toffee; honey; oak
+Flavour_finish: oak; dried fruit; cocoa
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142415&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-the-archival-series-folio-8-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142415
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-the-archival-series-folio-8-whisky.jpg
 
-Folio 8 is the eighth release in [The Macallan]({tag}the macallan)’s Archival Series. This [single malt]({tag}single malt) [Scotch]({tag}scotch) draws on European [oak]({tag}oak) casks seasoned with [sherry]({tag}sherry). Its book-shaped case and booklet revisit “The Colossus of Nose,” a 1980s billboard campaign that borrowed its name from the Colossus of Rhodes.
-
-## Flavour profile
-
-The published notes point to a contrast between the deeper sweetness of [dried fruit]({tag}dried fruit) and [toffee]({tag}toffee) and the lift of [citrus]({tag}citrus). The fruit leads, but sweet [oak]({tag}oak) spice has the last word.
+The eighth release in The Macallan’s Archival Series celebrates its 1980s “Colossus of Nose” advertisement. It comes in a book-shaped box with a commemorative booklet.
 
 ## Nose
 
-[Dates and golden sultanas]({tag}dried fruit) give the nose its rich sweetness, with [toffee]({tag}toffee) brittle alongside. A little [lemon peel]({tag}lemon) lifts those darker notes, while [cinnamon]({tag}cinnamon) adds warmth.
+[Toffee]({tag}toffee) and [dried fruit]({tag}dried fruit), including sultanas and dates, lead into sweet [berries]({tag}berries). [Lemon]({tag}lemon) peel and [cinnamon]({tag}cinnamon) add lift and spice, with a cereal-like [malt]({tag}malt) note beneath.
 
 ## Taste
 
-The sweetness carries through as [raisins and sultanas]({tag}dried fruit) with a thread of [toffee]({tag}toffee). A brighter streak of [citrus zest]({tag}citrus) cuts across the fruit before sweet [oak]({tag}oak) comes through.
+[Dried fruit]({tag}dried fruit) sweetness meets [ginger]({tag}ginger) and [orange]({tag}orange) zest. [Toffee]({tag}toffee) and [honey]({tag}honey) sit alongside warming [oak]({tag}oak).
 
 ## Finish
 
-Long and warming, with the sweet spice of [oak]({tag}oak) lingering after the fruit fades.
+Long and rich, with sweet, spicy [oak]({tag}oak). [Dried fruit]({tag}dried fruit) lingers alongside a touch of bitter [cocoa]({tag}cocoa).
+
+## Flavour profile
+
+A [sherried]({tag}sherried), [fruity]({tag}fruity) profile centred on [dried fruit]({tag}dried fruit) and [toffee]({tag}toffee), with [ginger]({tag}ginger) and [oak]({tag}oak) bringing warmth.

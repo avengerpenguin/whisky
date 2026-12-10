@@ -1,32 +1,30 @@
-Title: The Macallan Concept No.1 (2018)
-Summary: A 2018 travel-retail release that moves from creamy [butterscotch]({tag}butterscotch) to bright [lemon]({tag}lemon) and a dry [oak]({tag}oak) finish.
-Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]], [[Travel retail]]
+Title: The Macallan Concept No.1 2018 Single Malt Whisky
+Summary: A travel-retail single malt with sweet spice, citrus and a drying oak finish.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; fruity
-Flavour_nose: butterscotch; almond; cinnamon; dried fruit
-Flavour_taste: orange; lemon; oak
-Flavour_finish: oak; citrus
+Flavour_nose: butterscotch; almond; ginger; cinnamon; dried fruit; citrus
+Flavour_taste: orange; lemon; ginger; oak; toffee
+Flavour_finish: oak; citrus; ginger
 ABV: 40%
 Bottle_size: 70cl
-Age: No age statement
-GTIN: 5010314307394
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=87762&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-concept-no-1-2018-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=87762
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-concept-no-1-2018-whisky.jpg
 
-Concept No.1 was the first release in [The Macallan]({tag}the macallan)’s travel-retail Concept series. For this [single malt]({tag}single malt) [Scotch]({tag}scotch), the whisky spent as much time in ex-bourbon casks as it had in sherry-seasoned oak. The tasting notes point to a brighter palate than the sweet nose might suggest.
+The first release in The Macallan’s Concept series was created for travel retail. Its whiskies spent equal periods in sherry-seasoned oak and then ex-bourbon casks.
 
 ## Nose
 
-Creamy [butterscotch]({tag}butterscotch) leads, with [almond]({tag}almond) giving the sweetness a nutty edge. There’s a little warmth from [cinnamon]({tag}cinnamon), with [dried fruit]({tag}dried fruit) in the background.
+[Butterscotch]({tag}butterscotch) and [almond]({tag}almond) bring sweetness, followed by [ginger]({tag}ginger) and [cinnamon]({tag}cinnamon). Hints of [dried fruit]({tag}dried fruit) and [citrus]({tag}citrus) add a fruitier edge.
 
 ## Taste
 
-Sweet [orange]({tag}orange) and zesty [lemon]({tag}lemon) bring the fruit into sharper focus. Gentle [oak]({tag}oak) spice sits behind them rather than taking over.
+Sweet [orange]({tag}orange) and [lemon]({tag}lemon) sit alongside fresh [ginger]({tag}ginger) and gentle [oak]({tag}oak) spice. A touch of [toffee]({tag}toffee) rounds out the palate.
 
 ## Finish
 
-The sweetness recedes, leaving dry [oak]({tag}oak) and a trace of [citrus]({tag}citrus). The notes agree more on the drying character than on how long it lasts.
+Medium in length, with sweetness giving way to drier [oak]({tag}oak). [Citrus]({tag}citrus) and [ginger]({tag}ginger) linger.
 
 ## Flavour profile
 
-Sweet and fruity overall: [butterscotch]({tag}butterscotch) and [almond]({tag}almond) on the nose, [orange]({tag}orange) and [lemon]({tag}lemon) on the palate, and a drier turn towards [oak]({tag}oak) at the end.
+A sweet, fruit-led profile built around [butterscotch]({tag}butterscotch), [citrus]({tag}citrus) and [ginger]({tag}ginger), with [oak]({tag}oak) providing a drying counterpoint.

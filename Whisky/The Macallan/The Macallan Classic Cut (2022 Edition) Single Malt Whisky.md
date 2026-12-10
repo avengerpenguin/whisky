@@ -1,31 +1,30 @@
-Title: The Macallan Classic Cut (2022 Edition)
-Summary: Bright [grapefruit]({tag}citrus) on the nose, [caramel]({tag}caramel) and [lemon]({tag}lemon) sponge on the palate, and a sweet, gently warming finish.
-Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]]
+Title: The Macallan Classic Cut (2022 Edition) Single Malt Whisky
+Summary: A high-strength Macallan with bright fruit, caramel and a sweet, warming finish.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; fruity
-Flavour_nose: citrus; stone fruit; apple; orange; vanilla
+Flavour_nose: citrus; stone fruit; vanilla
 Flavour_taste: caramel; lemon; dark chocolate; oak
-Flavour_finish: dark chocolate
+Flavour_finish: vanilla; oak
 ABV: 52.5%
 Bottle_size: 70cl
-EAN: 5010314311872
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=127403&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-classic-cut-2022-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127403
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-classic-cut-2022-edition-whisky.jpg
 
-This is the 70cl bottling of [The Macallan]({tag}the macallan) Classic Cut 2022, a Speyside [single malt]({tag}single malt) [Scotch]({tag}scotch) bottled at 52.5% ABV.
+The 2022 Classic Cut is an annual-release single malt from The Macallan, bottled at 52.5% ABV. It brings together whisky matured in European and American oak casks, with a profile that leans towards fresh fruit and sweetness.
 
 ## Nose
 
-The published notes put [grapefruit]({tag}citrus) up front, with softer [peach]({tag}stone fruit) alongside it. Fresh [apple]({tag}apple) and [orange]({tag}orange) round out the fruit, while [vanilla]({tag}vanilla) sponge gives the nose a softer, sweeter edge.
+Bright [citrus]({tag}citrus), especially grapefruit, sits alongside peach-like [stone fruit]({tag}stone fruit). A soft [vanilla]({tag}vanilla) sponge note rounds out the fruit.
 
 ## Taste
 
-[Caramel]({tag}caramel) gives the palate more weight without losing the lift of [lemon]({tag}lemon) sponge. A little [dark chocolate]({tag}dark chocolate) and gently spicy [oak]({tag}oak) sit behind the sweetness.
+[Caramel]({tag}caramel) sweetness meets a touch of [lemon]({tag}lemon) sponge. There is also [dark chocolate]({tag}dark chocolate) and gently spiced [oak]({tag}oak).
 
 ## Finish
 
-Sweet and creamy, with a gentle warmth. A trace of [dark chocolate]({tag}dark chocolate) lingers after the sweetness starts to fade.
+Sweet and creamy, with warming spice. Review notes also pick up [vanilla]({tag}vanilla) and [oak]({tag}oak).
 
 ## Flavour profile
 
-Bright [citrus]({tag}citrus) leads, with [stone fruit]({tag}stone fruit) softening the nose and [caramel]({tag}caramel) taking over on the palate. The thread of [dark chocolate]({tag}dark chocolate) carries through to the finish.
+The principal notes move from [citrus]({tag}citrus) and [stone fruit]({tag}stone fruit) towards [caramel]({tag}caramel), with [vanilla]({tag}vanilla) and [oak]({tag}oak) carrying into the finish.
