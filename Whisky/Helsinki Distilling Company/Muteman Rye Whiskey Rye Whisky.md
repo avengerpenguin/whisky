@@ -1,30 +1,30 @@
 Title: Muteman Rye Whiskey
-Summary: A Finnish rye whiskey with a sweet, bready nose, a grassy bite on the palate and a spiced finish.
-Tags: [[Finnish whisky]], [[Rye whiskey]], [[Helsinki Distilling Company]]
+Summary: A Finnish rye whiskey with a sherry-cask finish, balancing rye bread and oak with honeyed sweetness and a fruity, spicy finish.
+Tags: [[Finnish whisky]]; [[Rye whiskey]]
 Discovery_tags: sweet; fruity; sherried
-Flavour_nose: honey; oak
+Flavour_nose: honey; oak; sherry
 Flavour_taste: oak; vanilla
-Flavour_finish: rye spice; apple; cinnamon
+Flavour_finish: apple; cinnamon; rye spice; banana
 ABV: 40%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=118782&fid=3231&url=https://www.masterofmalt.com/whiskies/helskini-distilling-company/muteman-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=118782
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/helskini-distilling-company/muteman-rye-whiskey.jpg
 
-This 40% bottling from the [Helsinki Distilling Company]({tag}helsinki distilling company) is made with Finnish malted rye and barley, matured in [oak]({tag}oak) and finished in ex-[sherry]({tag}sherry) casks.
+Muteman is a Finnish rye whiskey from Helsinki Distilling Company, made with Finnish malted rye and barley. It is matured in oak casks and finished in sherry casks.
 
 ## Nose
 
-Rye bread sets the tone, with a faintly bitter edge and a little [oak]({tag}oak). The sweeter side recalls sponge cake with a drizzle of [honey]({tag}honey).
+Rye bread leads, followed by a touch of [honey]({tag}honey) and sponge cake. There is an [oak]({tag}oak) edge, with a suggestion of [sherry]({tag}sherry) behind the sweetness.
 
 ## Taste
 
-Grassy [oak]({tag}oak) brings a herbal bitterness that makes the palate less sweet than the nose suggests. A little [vanilla]({tag}vanilla) softens that edge, with spiced fruit behind it.
+The grainy rye character meets vegetal [oak]({tag}oak), with [vanilla]({tag}vanilla) and spiced fruit. A grassy, herbal bitterness gives the palate a firmer side.
 
 ## Finish
 
-Brisk [rye spice]({tag}rye spice) leads, with crisp [apple]({tag}apple) and a dusting of [cinnamon]({tag}cinnamon). A trace of burnt sugar rounds off the fruit without losing the rye’s bite.
+[Apple]({tag}apple) and [cinnamon]({tag}cinnamon) sit alongside assertive [rye spice]({tag}rye spice). A hint of [banana]({tag}banana) bread and burnt sugar adds sweetness.
 
 ## Flavour profile
 
-The published notes agree most clearly on the finish: [apple]({tag}apple) and [cinnamon]({tag}cinnamon) come through alongside the sharper [rye spice]({tag}rye spice). The contrast is the draw here: [honey]({tag}honey) on the nose, greener [oak]({tag}oak) on the palate, then fruit and spice at the end.
+A rye-led whiskey, with [oak]({tag}oak) and [honey]({tag}honey) giving way to [apple]({tag}apple), [cinnamon]({tag}cinnamon) and [rye spice]({tag}rye spice).

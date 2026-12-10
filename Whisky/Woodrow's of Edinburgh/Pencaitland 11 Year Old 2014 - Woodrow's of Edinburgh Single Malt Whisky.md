@@ -1,28 +1,30 @@
 Title: Pencaitland 11 Year Old 2014 - Woodrow's of Edinburgh Single Malt Whisky
-Summary: An undisclosed Lowland single malt with a rich, fruity and spicy sherry-cask profile.
-Tags: [[Scotch]]; [[Single malt]]; [[Lowland]]; [[Woodrow's of Edinburgh]]
+Summary: A cask-strength Lowland single malt with a fruity, spiced profile and a rich sherry-cask finish.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; sherried; fruity
-Flavour_nose: cinnamon; stone fruit; caramel; toffee; apple
-Flavour_taste: apple; caramel; dark chocolate; dried fruit; berries
-Flavour_finish: dried fruit
+Flavour_nose: cinnamon; clove; berries; caramel
+Flavour_taste: berries; apple; caramel; dark chocolate; dried fruit
+Flavour_finish: dried fruit; sherry; dark chocolate
+ABV: 58.6%
+Bottle_size: 70cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147777&fid=3231&url=https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/pencaitland-11-year-old-2014-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147777
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/woodrows-of-edinburgh/pencaitland-11-year-old-2014-woodrows-of-edinburgh-whisky.jpg
 
-Woodrow’s bottled this 2014 [single malt]({tag}single malt) from an undisclosed Lowland [Scotch]({tag}scotch) distillery near Pencaitland. It spent 11 years maturing, initially in a refill hogshead and then in a selection of oloroso and Pedro Ximénez [sherry]({tag}sherry) bloodtubs. Bottled at 58.6% ABV, the release yielded 273 bottles.
+Woodrow’s bottled this 2014 single malt from an undisclosed Lowland distillery near Pencaitland. After time in a refill hogshead, it was transferred to oloroso and Pedro Ximénez sherry bloodtubs. The 11-year-old release yielded 273 bottles at cask strength.
 
 ## Nose
 
-Tasting notes suggest [cinnamon]({tag}cinnamon) and dark [stone fruit]({tag}stone fruit), with cherry in particular, followed by [caramel]({tag}caramel), [toffee]({tag}toffee) and a hint of [apple]({tag}apple).
+[Cinnamon]({tag}cinnamon) and [clove]({tag}clove) lead into dark [berries]({tag}berries), with [caramel]({tag}caramel) adding sweetness beneath the spice.
 
 ## Taste
 
-Red [apple]({tag}apple) and [berries]({tag}berries) give way to [caramel]({tag}caramel), [dark chocolate]({tag}dark chocolate) and [dried fruit]({tag}dried fruit). The texture is described as oily, with a warming kick towards the end.
+Fresh [berries]({tag}berries) and red [apple]({tag}apple) meet [caramel]({tag}caramel) and [dark chocolate]({tag}dark chocolate). Raisin-like [dried fruit]({tag}dried fruit) adds depth to a rich, warming palate.
 
 ## Finish
 
-Sweetness and soft tannins leave a gently drying impression. With water, [dried fruit]({tag}dried fruit) is reported to linger in the background.
+Sweetness and soft tannins linger, with [dried fruit]({tag}dried fruit), [sherry]({tag}sherry) and [dark chocolate]({tag}dark chocolate) carrying through.
 
 ## Flavour profile
 
-A full, [sherried]({tag}sherry) style built around fruit, [caramel]({tag}caramel) and [dark chocolate]({tag}dark chocolate), with [cinnamon]({tag}cinnamon) adding spice.
+A fruit-forward, richly sherried whisky, centred on [berries]({tag}berries), [dried fruit]({tag}dried fruit) and [dark chocolate]({tag}dark chocolate), with [cinnamon]({tag}cinnamon) spice on the nose.
