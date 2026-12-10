@@ -1,30 +1,32 @@
 Title: Wire Works Caduro Single Malt Whisky
-Summary: A lightly peated English whisky with bright orchard fruit, a creamy palate and just a trace of smoke on the finish.
-Tags: [[Single malt]], [[English whisky]], [[White Peak Distillery]]
-Discovery_tags: sweet; smoky; fruity
-Flavour_nose: apple; citrus; vanilla
+Summary: A lightly peated English single malt with orchard fruit, vanilla sweetness and a gently smoky finish.
+Tags: [[Single malt]]; [[English whisky]]
+Discovery_tags: sweet; fruity; smoky
+Flavour_nose: apple; pear; banana; vanilla
 Flavour_taste: orange; honey; malt; oak
-Flavour_finish: butterscotch; vanilla; peat smoke
+Flavour_finish: butterscotch; vanilla; peat smoke; ginger
+Distillery: White Peak Distillery
+Country: England
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=125950&fid=3231&url=https://www.masterofmalt.com/whiskies/white-peak-distillery/wire-works-caduro-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125950
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/white-peak-distillery/wire-works-caduro-whisky.jpg
 
-Caduro is a lightly peated English [single malt]({tag}single malt) from [White Peak Distillery]({tag}white peak distillery) in Derbyshire. This is the core 70cl bottling at 46.8% ABV. It combines whisky matured in first-fill ex-bourbon barrels and reconditioned wine barriques that were shaved, toasted and re-charred (STR). It’s bottled at natural colour and without chill filtration.
+White Peak’s Caduro is a lightly peated Derbyshire single malt, matured in first-fill ex-bourbon casks and STR wine barriques. It is bottled at natural colour without chill filtration.
 
 ## Nose
 
-Crisp green [apple]({tag}apple) gives the nose a fresh edge, while candied [citrus]({tag}citrus) peel takes it in a sweeter direction. A creamy [vanilla]({tag}vanilla) note sits underneath.
+Green [apple]({tag}apple) and sweet [pear]({tag}pear) sit alongside a hint of [banana]({tag}banana), with soft [vanilla]({tag}vanilla) fudge underneath.
 
 ## Taste
 
-Zesty [orange]({tag}orange) has a chocolate edge, with [honey]({tag}honey) and creamy [malt]({tag}malt) rounding out the palate. Charred [oak]({tag}oak) gives the sweetness a firmer edge.
+Candied [orange]({tag}orange) and [honey]({tag}honey) bring sweetness to a creamy [malt]({tag}malt) palate, with a little charred [oak]({tag}oak) adding depth.
 
 ## Finish
 
-[Butterscotch]({tag}butterscotch) and [vanilla]({tag}vanilla) carry the sweetness through a little spice warmth. The [peat smoke]({tag}peat smoke) is most apparent here, but it stays faint.
+Sweet [butterscotch]({tag}butterscotch) and custardy [vanilla]({tag}vanilla) give way to a gentle wisp of [peat smoke]({tag}peat smoke) and warming [ginger]({tag}ginger).
 
 ## Flavour profile
 
-Fruit leads, from crisp [apple]({tag}apple) on the nose to chocolate-edged [orange]({tag}orange) on the palate. Creamy [vanilla]({tag}vanilla) ties the nose and finish together, with [peat smoke]({tag}peat smoke) more of an accent than the main event.
+Fruit and sweetness lead: [apple]({tag}apple), [orange]({tag}orange) and [vanilla]({tag}vanilla), with [peat smoke]({tag}peat smoke) most evident as the finish develops.

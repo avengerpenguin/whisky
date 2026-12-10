@@ -1,30 +1,28 @@
-Title: Caol Ila 5 Year Old 2018 Madeira Cask – Benchmark (Murray McDavid)
-Summary: Fruit sweetness softens the edges of this smoky Islay whisky without taking away its savoury bite.
-Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Murray McDavid]]
+Title: Caol Ila 5 Year Old 2018 Madeira Cask - Benchmark (Murray McDavid) Single Malt Whisky
+Summary: A young Islay single malt where fruit and spice meet savoury smoke.
+Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
 Discovery_tags: smoky; fruity; sweet; coastal
-Flavour_nose: peat smoke; apple
-Flavour_taste: peat smoke
-Flavour_finish: black pepper; berries
-ABV: 51.5%
-Bottle_size: 70cl
+Flavour_nose: peat smoke; apple; orange
+Flavour_taste: peat smoke; orange; ginger
+Flavour_finish: peat smoke; berries; black pepper
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=133838&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-5-year-old-2018-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133838
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-5-year-old-2018-benchmark-murray-mcdavid-whisky.jpg
 
-Distilled at [Caol Ila]({tag}caol ila) in 2018, this Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) started in bourbon hogsheads and spent four of its five years in first-fill Justino’s Madeira barriques. Murray McDavid bottled this 51.5% Benchmark release in autumn 2023.
+Distilled at Caol Ila in 2018, this five-year-old was bottled by Murray McDavid for its Benchmark range. It spent four years in first-fill Justino’s Madeira barriques after initial maturation in bourbon wood. The 70cl release is bottled at 51.5% ABV.
 
 ## Nose
 
-[Peat smoke]({tag}peat smoke) leads with a savoury, grilled-meat edge. A note of juicy [apple]({tag}apple) cuts through, with a hint of toasted nuts behind it.
+[Peat smoke]({tag}peat smoke) has a savoury, barbecued edge, alongside sweet red [apple]({tag}apple). A little [orange]({tag}orange) peel and maple syrup add brightness and sweetness.
 
 ## Taste
 
-The [peat smoke]({tag}peat smoke) takes on an ashy, ember-like character. Juicy orchard fruit and the sweetness of spiced cake round off that savoury edge without masking it.
+Fruity sweetness meets ashy [peat smoke]({tag}peat smoke), with [orange]({tag}orange) juice and a warming hint of [ginger]({tag}ginger) cake. The smoke has a dry, bonfire-like character.
 
 ## Finish
 
-Cracked [black pepper]({tag}black pepper) gives the finish a bite. [Cooked berries]({tag}berries) and a maple-like sweetness sit alongside the saltiness of butter tablet.
+Coastal [peat smoke]({tag}peat smoke) lingers with stewed [berries]({tag}berries) and a peppery warmth suggestive of [black pepper]({tag}black pepper).
 
 ## Flavour profile
 
-This is a smoke-led whisky: [peat smoke]({tag}peat smoke) carries from nose to palate, with [apple]({tag}apple) providing a bright contrast up front and [black pepper]({tag}black pepper) sharpening the sweet-salty finish.
+A contrast of savoury [peat smoke]({tag}peat smoke), sweet [apple]({tag}apple) and [berries]({tag}berries), with citrus and spice lending definition.

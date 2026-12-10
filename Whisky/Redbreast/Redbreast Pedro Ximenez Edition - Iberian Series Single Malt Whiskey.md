@@ -1,30 +1,30 @@
 Title: Redbreast Pedro Ximénez Edition – Iberian Series
-Summary: A syrupy single pot still whiskey with a bright edge to the palate and a finish that holds on to its fruit sweetness.
-Tags: [[Irish]], [[Single pot still]], [[Midleton]], [[Redbreast]], [[Iberian Series]]
+Summary: A sherry-finished Irish single pot still whiskey with fruit, spice and a lingering sweet finish.
+Tags: [[Irish]]; [[Single pot still]]
 Discovery_tags: sweet; sherried; fruity
-Flavour_nose: dried fruit; sherry
-Flavour_taste: orange; dried fruit; oak
-Flavour_finish: dried fruit
+Flavour_nose: dried fruit; nutmeg
+Flavour_taste: berries; oak
+Flavour_finish: dried fruit; dark chocolate
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=136394&fid=3231&url=https://www.masterofmalt.com/whiskies/redbreast/redbreast-pedro-ximenez-edition-iberian-series-2024-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=136394
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/redbreast/redbreast-pedro-ximenez-edition-iberian-series-2024-whiskey.jpg
 
-Redbreast’s Pedro Ximénez Edition opened the Iberian Series as a limited release and is now part of the permanent range. It’s a triple-distilled [single pot still]({tag}single pot still) [Irish]({tag}irish) whiskey from [Midleton]({tag}midleton), matured in bourbon and oloroso [sherry]({tag}sherry) casks before a finish in Pedro Ximénez hogsheads.
+Redbreast’s Pedro Ximénez Edition is a triple-distilled single pot still whiskey from Midleton. It matures in bourbon and oloroso sherry casks before a finish in Pedro Ximénez hogsheads.
 
 ## Nose
 
-Raisin-like [dried fruit]({tag}dried fruit) gives the nose its sweetness, with a soft [sherry]({tag}sherry) note behind it. Toasted nuttiness and gentle spice keep the aroma from being all fruit.
+[Dried fruit]({tag}dried fruit) and a touch of [nutmeg]({tag}nutmeg) sit alongside toasted nuts and a gentle sweetness.
 
 ## Taste
 
-[Orange]({tag}orange) zest cuts through the syrupy texture. The [dried fruit]({tag}dried fruit) is fuller here, with dates and raisins alongside toasted [oak]({tag}oak) and a little baking spice.
+The palate is syrupy and fruity, with [berries]({tag}berries), a subtle note of [oak]({tag}oak) and a lively, zesty edge.
 
 ## Finish
 
-The spice recedes, leaving the sweetness of [dried fruit]({tag}dried fruit) to linger.
+Sweetness lingers, with [dried fruit]({tag}dried fruit), [dark chocolate]({tag}dark chocolate) and warming spice.
 
 ## Flavour profile
 
-Sweet and [sherry]({tag}sherry)-led, with [dried fruit]({tag}dried fruit) running from nose to finish. The key contrast is on the palate, where [orange]({tag}orange) zest lifts the syrupy sweetness and toasted [oak]({tag}oak) gives it an edge.
+A fruit-led, [sherried]({tag}sherried) whiskey, bringing together [dried fruit]({tag}dried fruit), [berries]({tag}berries) and a touch of [dark chocolate]({tag}dark chocolate).

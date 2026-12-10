@@ -1,6 +1,6 @@
 Title: Old Perth Manzanilla Limited Edition Blended Malt Whisky
-Summary: A Manzanilla-cask blended malt with floral, almond and orchard-fruit notes.
-Tags: [[Scotch]], [[Blended malt]], [[Old Perth]]
+Summary: A Manzanilla-cask blended malt with floral almond aromas, crisp fruit and a sweet, nutty finish.
+Tags: [[Scotch]]; [[Blended malt]]
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: almond; honey
 Flavour_taste: apple; honey; almond
@@ -11,20 +11,20 @@ Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135116&fid=3231&url=https://www.masterofmalt.com/whiskies/old-perth/old-perth-manzanilla-limited-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135116
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/old-perth/old-perth-manzanilla-limited-edition-whisky.jpg
 
-Old Perth Manzanilla is a limited-edition [Scotch]({tag}scotch) blended malt from Morrison Scotch Whisky Distillers. It brings together whisky matured in 11 Manzanilla [sherry]({tag}sherry) casks: six hogsheads and five butts.
+Old Perth Manzanilla is a limited-edition blended malt from Morrison Scotch Whisky Distillers. It brings together whisky from 11 Manzanilla sherry casks and is bottled at 53.4% ABV.
 
 ## Nose
 
-Floral aromas sit alongside toasted [almond]({tag}almond), with a touch of [honey]({tag}honey) and buttery pastry.
+Floral aromas meet toasted [almond]({tag}almond), with a buttery pastry character and a touch of [honey]({tag}honey).
 
 ## Taste
 
-Crisp [apple]({tag}apple) meets [honey]({tag}honey) and sweet [almond]({tag}almond) biscuits, with a hint of gingerbread.
+Crisp [apple]({tag}apple) gives way to [honey]({tag}honey) and sweet [almond]({tag}almond) biscuits, with a little warmth underneath.
 
 ## Finish
 
-Sweet [almond]({tag}almond) and marzipan linger with a buttery [oak]({tag}oak) note.
+Sweet, marzipan-like [almond]({tag}almond) lingers alongside buttery [oak]({tag}oak).
 
 ## Flavour profile
 
-A fragrant, sweet-leaning dram centred on [almond]({tag}almond), [honey]({tag}honey) and fresh [apple]({tag}apple), with [oak]({tag}oak) on the finish.
+A floral, fruity blend centred on [almond]({tag}almond), [apple]({tag}apple) and [honey]({tag}honey), with a nutty, oaky finish.

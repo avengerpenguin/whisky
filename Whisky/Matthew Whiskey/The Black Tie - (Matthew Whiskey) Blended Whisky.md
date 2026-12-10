@@ -1,30 +1,30 @@
-Title: Matthew Whiskey The Black Tie
-Summary: A smoky blend with a sweet, fruit-forward palate and a darker, bittersweet finish.
-Tags: [[Irish]], [[Blended whiskey]], [[Matthew Whiskey]]
-Discovery_tags: sweet; smoky; fruity
-Flavour_nose: honey; peat smoke; walnut; almond; vanilla
-Flavour_taste: peat smoke; apple; vanilla; almond; caramel
-Flavour_finish: peat smoke; cocoa; liquorice
+Title: The Black Tie - Matthew Blended Irish Whiskey
+Summary: A peated Irish blend with fruit, vanilla and smoke, followed by a darker finish.
+Tags: [[Irish]]; [[Blended whiskey]]
+Discovery_tags: smoky; fruity; sweet
+Flavour_nose: peat smoke; honey; berries; almond; vanilla
+Flavour_taste: peat smoke; berries; vanilla; caramel; orange
+Flavour_finish: coffee; cocoa; liquorice; orange
 ABV: 47.2%
-Bottle_size: 70 cl
+Bottle_size: 70cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=136044&fid=3231&url=https://www.masterofmalt.com/whiskies/matthew-whiskey/the-black-tie-matthew-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=136044
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/matthew-whiskey/the-black-tie-matthew-whiskey.jpg
 
-The Black Tie is a blended [Irish]({tag}irish) whiskey that combines triple-distilled peated [single malt]({tag}single malt) with single grain. Published tasting notes differ on how forceful the smoke is on the nose, but agree that there’s fruit alongside it and that the smoke carries through to the finish.
+The Black Tie is a blended Irish whiskey from the Matthew range, combining peated single malt with single grain whiskey. It is bottled at 47.2% ABV.
 
 ## Nose
 
-[Honey]({tag}honey) gives the nose a sweet edge against the [peat smoke]({tag}peat smoke). Retailer notes put the smoke in the background, while an independent review finds it much more assertive. Toasted [walnut]({tag}walnut) and [almond]({tag}almond) add a roasted edge, with [vanilla]({tag}vanilla) rounding it out.
+Reported aromas pair [peat smoke]({tag}peat smoke) with [honey]({tag}honey) and red [berries]({tag}berries). Toasted [almond]({tag}almond) and [vanilla]({tag}vanilla) add a softer, sweeter side.
 
 ## Taste
 
-The [peat smoke]({tag}peat smoke) takes on a bonfire character, with [apple]({tag}apple) lending a brighter note. Fudge-like [vanilla]({tag}vanilla) and [caramel]({tag}caramel) bring the sweetness, while roasted [almond]({tag}almond) keeps the palate from reading as all confectionery.
+[Peat smoke]({tag}peat smoke) meets [berries]({tag}berries), [vanilla]({tag}vanilla) and [caramel]({tag}caramel). One review also finds a bittersweet note of [orange]({tag}orange) zest.
 
 ## Finish
 
-The [peat smoke]({tag}peat smoke) lingers as the sweetness recedes. [Cocoa]({tag}cocoa) adds a bittersweet edge, with [liquorice]({tag}liquorice) lingering alongside it.
+Notes of [coffee]({tag}coffee), [cocoa]({tag}cocoa) and [liquorice]({tag}liquorice) are reported, while another account finds lingering ash and [orange]({tag}orange) zest.
 
 ## Flavour profile
 
-[Peat smoke]({tag}peat smoke) runs through the blend. [Honey]({tag}honey) and [vanilla]({tag}vanilla) soften its edges early on, before [cocoa]({tag}cocoa) and [liquorice]({tag}liquorice) turn the finish darker.
+A smoky, fruity blend centred on [peat smoke]({tag}peat smoke), [berries]({tag}berries) and [vanilla]({tag}vanilla), with darker [coffee]({tag}coffee) and [liquorice]({tag}liquorice) notes in the finish.

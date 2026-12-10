@@ -1,47 +1,35 @@
 Title: Bushmills 10 Year Old Single Malt Whiskey
-Summary: A triple-distilled Irish single malt with honey, vanilla, mocha, dried apricot and a crisp oak finish.
-Tags: [[Irish whiskey]], [[Single malt]], [[Bushmills]]
-Discovery_tags: sweet; fruity; light
-Region: County Antrim
-Country: Northern Ireland
-Style: Irish single malt whiskey
-ABV: 40
-Flavour_nose: honey; vanilla; cocoa
-Flavour_taste: vanilla; cocoa; stone fruit; coffee
-Flavour_finish: oak; stone fruit
+Summary: A light Irish single malt with honey, vanilla and fruit, followed by a crisp, gently drying finish.
+Tags: [[Irish]]; [[Single malt]]
+Discovery_tags: sweet; fruity
+Flavour_nose: honey; citrus; vanilla; banana
+Flavour_taste: vanilla; malt; apple; stone fruit
+Flavour_finish: oak
+Age: 10 years
+ABV: 40%
+Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-10-year-old-whiskey/
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2684&fid=3231&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-10-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2684
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bushmills/bushmills-10-year-old-whiskey.jpg
 
-Bushmills 10 Year Old is a triple-distilled Irish single malt made from 100% malted barley and matured for at least a decade in former sherry and bourbon-seasoned casks. It combines bright honeyed freshness with vanilla, mocha and apricot-like fruit.
-
-<!-- PELICAN_END_SUMMARY -->
-
-## At a glance
-
-- **Distillery:** The Old Bushmills Distillery
-- **Region:** County Antrim, Northern Ireland
-- **Style:** Irish single malt whiskey
-- **Age:** 10 years
-- **ABV:** 40%
-- **Maturation:** Former sherry casks and bourbon-seasoned casks
+Bushmills 10 Year Old is a triple-distilled Irish single malt made from malted barley. It spends at least ten years in bourbon and sherry casks, emerging as a light, fruit-led whiskey with a soft sweetness.
 
 ## Nose
 
-Fresh [honey]({tag}honey) opens the aroma, followed by [vanilla]({tag}vanilla) and soft [cocoa]({tag}cocoa). The triple-distilled style keeps the impression light and clean.
+[Honey]({tag}honey) and bright [citrus]({tag}citrus) lead into [vanilla]({tag}vanilla), with a rounded hint of [banana]({tag}banana).
 
 ## Taste
 
-[Vanilla]({tag}vanilla) bean and [mocha]({tag}coffee)-like [cocoa]({tag}cocoa) sit alongside dried apricot, expressed here as [stone fruit]({tag}stone fruit). The cask influence is present but does not overwhelm the malt's fresh character.
+Soft [vanilla]({tag}vanilla) and [malt]({tag}malt) make a gentle base for tart [apple]({tag}apple) and ripe [stone fruit]({tag}stone fruit). Milk chocolate adds a creamy sweetness.
 
 ## Finish
 
-Crisp and long, with subtle [oak]({tag}oak), lingering [stone fruit]({tag}stone fruit) and a gentle return of honeyed sweetness.
+Crisp and gently drying, with a quiet trace of [oak]({tag}oak) and a little spice.
 
 ## Flavour profile
 
-**[honey]({tag}honey) · [vanilla]({tag}vanilla) · [cocoa]({tag}cocoa) · [stone fruit]({tag}stone fruit) · [oak]({tag}oak)**
+[Honey]({tag}honey), [vanilla]({tag}vanilla), [apple]({tag}apple) and [malt]({tag}malt) give this whiskey its sweet, fruit-led character.
 
 ## Who it may suit
 
-For someone seeking an approachable Irish single malt with more cask-derived depth than a very light blend, while retaining a clean, fruit-led profile. It is a natural choice for a relaxed neat pour or a little water.
+A good choice for someone looking for a lighter Irish single malt to enjoy neat or with a little water.

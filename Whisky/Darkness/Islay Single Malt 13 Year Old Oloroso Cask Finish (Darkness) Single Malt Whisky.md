@@ -1,31 +1,31 @@
-Title: Islay Single Malt 13 Year Old Oloroso Cask Finish (Darkness) Single Malt Whisky
-Summary: An Islay single malt pairing smoky, earthy notes with fruit and toffee sweetness.
-Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Darkness]]
-Discovery_tags: sweet; smoky; sherried; fruity; coastal
-Flavour_nose: peat smoke; cocoa; dried fruit; toffee; coffee
-Flavour_taste: peat smoke; dried fruit; stone fruit; caramel; berries
-Flavour_finish: peat smoke; stone fruit; toffee; oak
+Title: Darkness Islay Single Malt 13 Year Old Oloroso Cask Finish
+Summary: A smoky Islay single malt with rich fruit, coffee and a long, ashy finish.
+Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Discovery_tags: smoky; sherried; fruity; sweet
+Flavour_nose: coffee; cocoa; peat smoke
+Flavour_taste: berries; dried fruit; caramel; peat smoke
+Flavour_finish: wood smoke; stone fruit; toffee
 Age: 13 years
 ABV: 57.7%
-Bottle_size: 50cl
+Size: 50cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=125595&fid=3231&url=https://www.masterofmalt.com/whiskies/darkness/islay-single-malt-13-year-old-oloroso-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125595
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/darkness/islay-single-malt-13-year-old-oloroso-cask-finish-darkness-whisky.jpg
 
-Darkness bottled this 13-year-old [single malt]({tag}single malt) [Scotch]({tag}scotch) from an undisclosed Islay distillery. Its maturation includes a finish in an oloroso [sherry]({tag}sherry) octave cask.
+This Darkness bottling comes from an undisclosed Islay distillery. The 13-year-old single malt was finished in an Oloroso sherry octave cask and bottled at 57.7% ABV.
 
 ## Nose
 
-Sweet [peat smoke]({tag}peat smoke) meets earthy [cocoa]({tag}cocoa) and [coffee]({tag}coffee), with mineral notes alongside [dried fruit]({tag}dried fruit) and [toffee]({tag}toffee).
+Earthy [coffee]({tag}coffee) and [cocoa]({tag}cocoa) meet sweet [peat smoke]({tag}peat smoke), with a mineral edge and stewed fruit underneath.
 
 ## Taste
 
-Dense [peat smoke]({tag}peat smoke) runs through [dried fruit]({tag}dried fruit), stewed plum-like [stone fruit]({tag}stone fruit) and [berries]({tag}berries). Salted [caramel]({tag}caramel) adds sweetness.
+Jammy [berries]({tag}berries) and [dried fruit]({tag}dried fruit) sit alongside salted [caramel]({tag}caramel). Dense [peat smoke]({tag}peat smoke) runs through the sweetness.
 
 ## Finish
 
-Long, ashy [peat smoke]({tag}peat smoke) lingers with syrupy [stone fruit]({tag}stone fruit), a little [toffee]({tag}toffee) and a hint of burnt [oak]({tag}oak).
+Lingering [wood smoke]({tag}wood smoke) and ash give way to syrupy [stone fruit]({tag}stone fruit) and a touch of [toffee]({tag}toffee).
 
 ## Flavour profile
 
-A smoky, fruit-led whisky, with [peat smoke]({tag}peat smoke), [dried fruit]({tag}dried fruit) and [stone fruit]({tag}stone fruit) set against [caramel]({tag}caramel) sweetness.
+A combination of [peat smoke]({tag}peat smoke), [dried fruit]({tag}dried fruit) and [caramel]({tag}caramel), with smoky embers and fruit carrying into the finish.
