@@ -2,6 +2,7 @@ Title: Miltonduff 19 Year Old 2006 (Cask 801424) - The Single Cask Single Malt W
 Summary: A 19-year-old Speyside single malt, independently bottled after a Hillrock rye whiskey cask finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Miltonduff]]; [[The Single Cask]]
 Discovery_tags: fruity
+Tasting_format: overview
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144075&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-19-year-old-2006-cask-801424-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144075
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/miltonduff/miltonduff-19-year-old-2006-cask-801424-the-single-cask-whisky.jpg

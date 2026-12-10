@@ -9,7 +9,7 @@ ABV: 43
 Flavour_nose: dried fruit; sherry; oak
 Flavour_taste: dried fruit; honey; malt; vanilla
 Flavour_finish: oak; sherry
-Image_url: https://cdn.shopify.com/s/files/1/0853/3272/1929/files/Glenfarclas_12_Year_Old_no_tube.jpg?v=1767782795
+Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas-12-year-old-whisky.jpg
 Buy_retailer: The Whisky Barrel
 Buy_url: https://www.thewhiskybarrel.com/products/glenfarclas-12-year-old
 

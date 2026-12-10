@@ -20,10 +20,9 @@ REQUIRED_METADATA = (
     "Summary",
     "Tags",
     "Discovery_tags",
-    "Flavour_nose",
-    "Flavour_taste",
-    "Flavour_finish",
 )
+STAGE_METADATA = ("Flavour_nose", "Flavour_taste", "Flavour_finish")
+OVERVIEW_HEADING = "flavour profile"
 # Optional when editorial rights or approved affiliate tracking are unavailable.
 URL_METADATA = ("Image_url", "Buy_url")
 REQUIRED_SECTIONS = ("Nose", "Taste", "Finish")
@@ -34,7 +33,7 @@ WIKILINK = re.compile(r"\[\[([^\]]+)\]\]")
 # Three or more layers are unlikely to be deliberate prose. A normal escaped
 # ampersand and the common two-layer form (&amp;amp;) are intentionally excluded.
 REPEATED_ENTITY = re.compile(r"&(amp;){3,}")
-NOTE_FIELDS = ("flavour_nose", "flavour_taste", "flavour_finish")
+NOTE_FIELDS = tuple(field.lower() for field in STAGE_METADATA)
 
 
 def _slug(text):
@@ -73,9 +72,23 @@ def _review_problems(path):
             problems.append(f"{field} is not an http(s) URL")
 
     headings = {heading.casefold() for heading in HEADING.findall(body)}
-    for section in REQUIRED_SECTIONS:
-        if section.casefold() not in headings:
-            problems.append(f"missing section: ## {section}")
+    if metadata.get("tasting_format", "").casefold() == "overview":
+        # No fictitious stage-specific flavours when only an overall profile is known.
+        if OVERVIEW_HEADING not in headings:
+            problems.append("overview requires section: ## Flavour profile")
+        if any(metadata.get(field.lower()) for field in STAGE_METADATA):
+            problems.append("overview must not include stage-specific flavour metadata")
+        if any(section.casefold() in headings for section in REQUIRED_SECTIONS):
+            problems.append("overview must not include stage-specific tasting sections")
+    else:
+        if metadata.get("tasting_format"):
+            problems.append("Tasting_format must be overview or omitted")
+        for field in STAGE_METADATA:
+            if not metadata.get(field.lower()):
+                problems.append(f"missing or empty frontmatter: {field}")
+        for section in REQUIRED_SECTIONS:
+            if section.casefold() not in headings:
+                problems.append(f"missing section: ## {section}")
 
     # The page template renders the purchase button and affiliate disclosure from
     # Buy_url/Buy_retailer, so review bodies must not duplicate it.
@@ -99,10 +112,12 @@ def _link_targets(reviews):
 
 @task(help={"path": "Folder of reviews to check (default: Whisky/)"})
 def check(c, path=None):
-    """Fail unless every review has the required frontmatter and sections."""
+    """Check reviews recursively for the required frontmatter and sections."""
     folder = Path(path) if path else CONTENT_DIR
     # Files starting with "_" (e.g. _home.md) are site pages, not reviews.
-    reviews = sorted(p for p in folder.glob("*.md") if not p.name.startswith("_"))
+    reviews = sorted(p for p in folder.rglob("*.md") if p.is_file() and not p.name.startswith("_"))
+    if not reviews:
+        raise Exit(f"No reviews found in {folder}.", code=1)
     targets = _link_targets(reviews)
 
     failures = {}
@@ -115,7 +130,7 @@ def check(c, path=None):
         if problems:
             failures[review] = problems
     for review, problems in failures.items():
-        print(f"✗ {review.name}")
+        print(f"✗ {review.relative_to(folder)}")
         for problem in problems:
             print(f"    - {problem}")
 
