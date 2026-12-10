@@ -3,7 +3,7 @@ Summary: An undisclosed Lowland single malt with a rich, fruity and spicy sherry
 Tags: [[Scotch]]; [[Single malt]]; [[Lowland]]; [[Woodrow's of Edinburgh]]
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: cinnamon; stone fruit; caramel; toffee; apple
-Flavour_taste: apple; caramel; dark chocolate; dried fruit
+Flavour_taste: apple; caramel; dark chocolate; dried fruit; berries
 Flavour_finish: dried fruit
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147777&fid=3231&url=https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/pencaitland-11-year-old-2014-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147777
@@ -17,7 +17,7 @@ Tasting notes suggest [cinnamon]({tag}cinnamon) and dark [stone fruit]({tag}ston
 
 ## Taste
 
-Red [apple]({tag}apple) and berries give way to [caramel]({tag}caramel), [dark chocolate]({tag}dark chocolate) and [dried fruit]({tag}dried fruit). The texture is described as oily, with a warming kick towards the end.
+Red [apple]({tag}apple) and [berries]({tag}berries) give way to [caramel]({tag}caramel), [dark chocolate]({tag}dark chocolate) and [dried fruit]({tag}dried fruit). The texture is described as oily, with a warming kick towards the end.
 
 ## Finish
 

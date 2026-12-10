@@ -4,7 +4,7 @@ Tags: [[Scotch]], [[Single malt]], [[Glen Ord]], [[Highland whisky]]
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; pear; citrus; almond; vanilla
 Flavour_taste: apple; pear; cinnamon; malt
-Flavour_finish: citrus; malt
+Flavour_finish: citrus; malt; ginger
 Age: 38 years
 ABV: 49.6%
 Bottle_size: 70cl

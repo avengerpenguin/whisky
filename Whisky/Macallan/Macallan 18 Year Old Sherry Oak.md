@@ -6,9 +6,9 @@ Region: Speyside
 Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 43
-Flavour_nose: dried fruit; orange; dark chocolate; oak
-Flavour_taste: dried fruit; sherry; orange; cocoa; oak
-Flavour_finish: dried fruit; dark chocolate; oak
+Flavour_nose: dried fruit; orange; dark chocolate; oak; ginger
+Flavour_taste: dried fruit; sherry; orange; cocoa; oak; clove
+Flavour_finish: dried fruit; dark chocolate; oak; ginger
 
 Macallan 18 Year Old Sherry Oak is a mature sherried Speyside whisky. Its profile centres on dried fruit, orange, ginger and oak, with a depth and polish suited to slow, occasional drinking.
 
@@ -25,15 +25,15 @@ Macallan 18 Year Old Sherry Oak is a mature sherried Speyside whisky. Its profil
 
 ## Nose
 
-[Dried fruit]({tag}dried fruit) and [orange]({tag}orange) oil are layered with ginger, [dark chocolate]({tag}dark chocolate) and polished [oak]({tag}oak).
+[Dried fruit]({tag}dried fruit) and [orange]({tag}orange) oil are layered with [ginger]({tag}ginger), [dark chocolate]({tag}dark chocolate) and polished [oak]({tag}oak).
 
 ## Taste
 
-[Dried fruit]({tag}dried fruit) and rich [sherry]({tag}sherry) sweetness meet clove, [orange]({tag}orange), [cocoa]({tag}cocoa) and firm [oak]({tag}oak).
+[Dried fruit]({tag}dried fruit) and rich [sherry]({tag}sherry) sweetness meet [clove]({tag}clove), [orange]({tag}orange), [cocoa]({tag}cocoa) and firm [oak]({tag}oak).
 
 ## Finish
 
-Long and warming, with ginger, [dark chocolate]({tag}dark chocolate), [dried fruit]({tag}dried fruit) and [oak]({tag}oak).
+Long and warming, with [ginger]({tag}ginger), [dark chocolate]({tag}dark chocolate), [dried fruit]({tag}dried fruit) and [oak]({tag}oak).
 
 ## Flavour profile
 

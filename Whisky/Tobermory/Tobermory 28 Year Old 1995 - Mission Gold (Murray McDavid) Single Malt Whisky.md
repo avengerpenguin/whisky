@@ -3,7 +3,7 @@ Summary: A mature Tobermory with red fruit, caramel sweetness and a coastal edge
 Tags: [[Scotch]], [[Single malt]], [[Tobermory]], [[Murray McDavid]]
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: stone fruit; caramel; dried fruit
-Flavour_taste: toffee; liquorice; black pepper
+Flavour_taste: toffee; liquorice; black pepper; berries
 Flavour_finish: sea salt; oak; stone fruit
 Distillery: Tobermory
 Bottler: Murray McDavid
@@ -24,7 +24,7 @@ Dark [stone fruit]({tag}stone fruit), suggesting plum, sits alongside redcurrant
 
 ## Taste
 
-Grilled strawberry and a touch of [toffee]({tag}toffee) give way to darker [liquorice]({tag}liquorice) and [black pepper]({tag}black pepper). A coastal note and a faint hint of smoke add contrast.
+Grilled [strawberry]({tag}berries) and a touch of [toffee]({tag}toffee) give way to darker [liquorice]({tag}liquorice) and [black pepper]({tag}black pepper). A coastal note and a faint hint of smoke add contrast.
 
 ## Finish
 

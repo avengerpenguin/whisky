@@ -2,7 +2,7 @@ Title: Cambus 31 Year Old 1993 (cask 48088) - James Eadie Scotch Whisky
 Summary: A long-aged Cambus single grain with rich fruit, confectionery sweetness and a gently oaky finish.
 Tags: [[Scotch]]; [[Single grain]]; [[Cambus]]; [[James Eadie]]
 Discovery_tags: sweet; fruity; sherried
-Flavour_nose: orange; walnut; dark chocolate
+Flavour_nose: orange; walnut; dark chocolate; coconut
 Flavour_taste: toffee; dried fruit; vanilla; cinnamon; almond
 Flavour_finish: dried fruit; oak
 Buy_retailer: Master of Malt
@@ -13,7 +13,7 @@ James Eadie bottled this [Cambus]({tag}cambus) single grain [Scotch]({tag}scotch
 
 ## Nose
 
-Fig compote and syrupy sweetness meet [orange]({tag}orange) marmalade, with polished [walnut]({tag}walnut), toasted coconut and a hint of [dark chocolate]({tag}dark chocolate).
+Fig compote and syrupy sweetness meet [orange]({tag}orange) marmalade, with polished [walnut]({tag}walnut), [toasted coconut]({tag}coconut) and a hint of [dark chocolate]({tag}dark chocolate).
 
 ## Taste
 

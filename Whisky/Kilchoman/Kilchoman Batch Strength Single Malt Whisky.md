@@ -2,7 +2,7 @@ Title: Kilchoman Batch Strength Single Malt Whisky
 Summary: A powerful Islay single malt balancing peat smoke with fruit, sweetness and spice.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Kilchoman]]
 Discovery_tags: smoky; sweet; fruity; coastal
-Flavour_nose: peat smoke; iodine
+Flavour_nose: peat smoke; iodine; stone fruit
 Flavour_taste: peat smoke; toffee; vanilla; lemon
 Flavour_finish: peat smoke; honey
 ABV: 57%
@@ -15,7 +15,7 @@ Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-b
 
 ## Nose
 
-Intense [peat smoke]({tag}peat smoke) sits alongside [red fruit]({tag}red fruit) and fresh [cherries]({tag}cherry). A hint of [iodine]({tag}iodine) adds a maritime edge.
+Intense [peat smoke]({tag}peat smoke) sits alongside red fruit and fresh [cherries]({tag}stone fruit). A hint of [iodine]({tag}iodine) adds a maritime edge.
 
 ## Taste
 
@@ -27,4 +27,4 @@ Intense [peat smoke]({tag}peat smoke) sits alongside [red fruit]({tag}red fruit)
 
 ## Flavour profile
 
-A smoky, sweet and fruity whisky built around [peat smoke]({tag}peat smoke), [toffee]({tag}toffee) and [red fruit]({tag}red fruit), with a touch of maritime [iodine]({tag}iodine).
+A smoky, sweet and fruity whisky built around [peat smoke]({tag}peat smoke), [toffee]({tag}toffee) and red fruit, with a touch of maritime [iodine]({tag}iodine).

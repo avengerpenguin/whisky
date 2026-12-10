@@ -4,7 +4,7 @@ Tags: [[English whisky]]; [[Single malt]]; [[White Peak Distillery]]; [[Port cas
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: almond; toffee; peat smoke
 Flavour_taste: almond; vanilla; lemon; orange
-Flavour_finish: toffee; honey; cinnamon
+Flavour_finish: toffee; honey; cinnamon; coffee
 ABV: 50.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt

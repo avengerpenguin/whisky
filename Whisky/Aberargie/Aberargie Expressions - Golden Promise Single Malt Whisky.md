@@ -4,7 +4,7 @@ Tags: [[Scotch]], [[Single malt]], [[Lowland]], [[Aberargie]]
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; vanilla
 Flavour_taste: apple; caramel; malt
-Flavour_finish: malt; leather
+Flavour_finish: malt; leather; mint
 ABV: 48.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
@@ -27,4 +27,4 @@ Full-bodied, with stewed [apple]({tag}apple) and a little baking spice. [Caramel
 
 ## Finish
 
-The [malt]({tag}malt) lingers alongside soft [leather]({tag}leather). A faint minty coolness contrasts with the richer sweetness of the palate.
+The [malt]({tag}malt) lingers alongside soft [leather]({tag}leather). A faint [minty]({tag}mint) coolness contrasts with the richer sweetness of the palate.

@@ -3,7 +3,7 @@ Summary: A bold Brooklyn rye with sweet fruit, warming spice and a peppery oak f
 Tags: [[American whiskey]]; [[Rye whiskey]]; [[Kings County]]
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; vanilla; almond
-Flavour_taste: cinnamon; black pepper
+Flavour_taste: cinnamon; black pepper; berries
 Flavour_finish: nutmeg; oak
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=138293&fid=3231&url=https://www.masterofmalt.com/whiskies/kings-county/kings-county-empire-rye-cask-strength-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=138293
@@ -17,7 +17,7 @@ Charred [oak]({tag}oak) and [vanilla]({tag}vanilla) sit alongside creamy [almond
 
 ## Taste
 
-Maple sweetness and jammy berries meet cooked orchard fruit, with [cinnamon]({tag}cinnamon) and a crack of [black pepper]({tag}black pepper).
+Maple sweetness and [jammy berries]({tag}berries) meet cooked orchard fruit, with [cinnamon]({tag}cinnamon) and a crack of [black pepper]({tag}black pepper).
 
 ## Finish
 

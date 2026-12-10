@@ -2,8 +2,8 @@ Title: Helsinki Distilling Company 6 Year Old Rye Whisky — That Boutique-y Whi
 Summary: A six-year-old Finnish rye with a roasty nose, a sweet, fruity palate and a peppery finish.
 Tags: [[Helsinki Distilling Company]], [[Finnish whisky]], [[Rye whisky]], [[That Boutique-y Whisky Company]]
 Discovery_tags: sweet; fruity; smoky
-Flavour_nose: honey; dark chocolate
-Flavour_taste: liquorice; dried fruit; vanilla; caramel; cocoa
+Flavour_nose: honey; dark chocolate; coffee
+Flavour_taste: liquorice; dried fruit; vanilla; caramel; cocoa; wood smoke
 Flavour_finish: caramel; rye spice
 ABV: 58.9%
 Age: 6 years
@@ -15,7 +15,7 @@ This is the second batch of [Helsinki Distilling Company]({tag}helsinki distilli
 
 ## Nose
 
-[Coffee]({tag}coffee) and [linseed oil]({tag}linseed oil) give the nose a roasty, slightly oily edge. Behind them are [toasted rye bread]({tag}toasted rye bread), a light touch of [honey]({tag}honey) and a more bitter note of [dark chocolate]({tag}dark chocolate).
+[Coffee]({tag}coffee) and linseed oil give the nose a roasty, slightly oily edge. Behind them are toasted rye bread, a light touch of [honey]({tag}honey) and a more bitter note of [dark chocolate]({tag}dark chocolate).
 
 ## Taste
 

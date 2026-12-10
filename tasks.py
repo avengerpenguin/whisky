@@ -2,7 +2,7 @@ import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 
 from invoke import task
 from invoke.exceptions import Exit
@@ -136,29 +136,44 @@ class _LinkCollector(HTMLParser):
 
 
 def _target_exists(url, output):
-    """True if a root-relative URL resolves to a file in the output folder."""
+    """True if a site path resolves to a file or directory index in the build."""
     path = unquote(urlsplit(url).path)
-    target = output / path.lstrip("/")
-    if path.endswith("/"):
-        target = target / "index.html"
-    return target.is_file()
+    target = (output / path.lstrip("/")).resolve()
+    return target.is_relative_to(output) and (
+        target.is_file() or (target / "index.html").is_file()
+    )
+
+
+def _internal_path(url, page, site_url):
+    """Resolve a rendered URL in the context of its containing HTML file."""
+    parsed = urlsplit(url)
+    if not parsed.scheme and not parsed.netloc and not parsed.path:
+        return None  # Fragment or query on the current page.
+    target = urlsplit(urljoin(f"{site_url}/{page}", url))
+    if target.scheme not in ("http", "https") or target.netloc != urlsplit(site_url).netloc:
+        return None
+    return target.path or "/"
 
 
 @task(help={"output": "Built site folder to check (default: output/)"})
 def links(c, output=None):
     """Fail if any internal link in the built site points at a missing file."""
-    root = Path(output) if output else OUTPUT_DIR
-    if not root.is_dir():
-        raise Exit(f"{root} does not exist; build the site first.", code=1)
+    from publishconf import SITEURL
+
+    root = (Path(output) if output else OUTPUT_DIR).resolve()
+    pages = sorted(root.rglob("*.html"))
+    if not pages:
+        raise Exit(f"No built HTML in {root}; build the site first.", code=1)
 
     broken = {}
-    for page in sorted(root.rglob("*.html")):
+    for page in pages:
+        source = page.relative_to(root).as_posix()
         collector = _LinkCollector()
         collector.feed(page.read_text(encoding="utf-8"))
         for url in collector.links:
-            # Only root-relative links; skip external, mailto:, data: and #fragments.
-            if url.startswith("/") and not url.startswith("//") and not _target_exists(url, root):
-                broken.setdefault(url, set()).add(str(page.relative_to(root)))
+            path = _internal_path(url, source, SITEURL)
+            if path and not _target_exists(path, root):
+                broken.setdefault(path, set()).add(source)
 
     # The home page builds card and tag links from flavours.json at runtime.
     catalogue = root / "flavours.json"

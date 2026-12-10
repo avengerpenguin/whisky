@@ -3,7 +3,7 @@ Summary: A Port-finished island blend with a coastal nose, a sweet berry palate 
 Tags: [[Scotch]], [[Blended malt]], [[Six Isles]]
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; orange; dried fruit; leather
-Flavour_taste: vanilla; nutmeg; peat smoke
+Flavour_taste: vanilla; nutmeg; peat smoke; berries
 Flavour_finish: peat smoke; cocoa
 ABV: 48%
 Bottle_size: 70cl
@@ -20,7 +20,7 @@ Ashy [peat smoke]({tag}peat smoke) has a breezy coastal edge. A twist of [orange
 
 ## Taste
 
-Juicy red berries and creamy [vanilla]({tag}vanilla) give the palate a soft, sweet start. A little [nutmeg]({tag}nutmeg) adds warmth, while a gentle thread of [peat smoke]({tag}peat smoke) stays in the background.
+Juicy [red berries]({tag}berries) and creamy [vanilla]({tag}vanilla) give the palate a soft, sweet start. A little [nutmeg]({tag}nutmeg) adds warmth, while a gentle thread of [peat smoke]({tag}peat smoke) stays in the background.
 
 ## Finish
 

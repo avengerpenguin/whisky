@@ -4,7 +4,7 @@ Tags: [[English whisky]]; [[Rye whisky]]; [[The Oxford Artisan Distillery]]; [[S
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; rye spice; stone fruit
 Flavour_taste: toffee
-Flavour_finish: honey
+Flavour_finish: honey; ginger
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=127823&fid=3231&url=https://www.masterofmalt.com/whiskies/the-oxford-artisan-distillery/oxford-artisan-3-year-old-2019-single-cask-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127823
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-oxford-artisan-distillery/oxford-artisan-3-year-old-2019-single-cask-master-of-malt-whisky.jpg
@@ -23,7 +23,7 @@ Soft, buttery [toffee]({tag}toffee) sits alongside gingerbread and creamy fruit 
 
 ## Finish
 
-[Honey]({tag}honey) on rye bread gives way to candied ginger, a touch of chilli chocolate and savoury caraway.
+[Honey]({tag}honey) on rye bread gives way to [candied ginger]({tag}ginger), a touch of chilli chocolate and savoury caraway.
 
 ## Flavour profile
 

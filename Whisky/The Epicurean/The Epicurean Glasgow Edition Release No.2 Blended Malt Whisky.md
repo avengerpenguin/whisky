@@ -4,7 +4,7 @@ Tags: [[Scotch]]; [[Blended Malt]]; [[Lowlands]]; [[Douglas Laing]]
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; citrus; apple; pear
 Flavour_taste: honey; vanilla; butterscotch
-Flavour_finish: malt; oak
+Flavour_finish: malt; oak; berries
 ABV: 56.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
@@ -23,7 +23,7 @@ Sweet [honey]({tag}honey) and creamy [vanilla]({tag}vanilla) meet soft [buttersc
 
 ## Finish
 
-[Malt]({tag}malt) sweetness carries through into a gently spiced finish, with a touch of raspberry jam and peppery [oak]({tag}oak).
+[Malt]({tag}malt) sweetness carries through into a gently spiced finish, with a touch of [raspberry jam]({tag}berries) and peppery [oak]({tag}oak).
 
 ## Flavour profile
 

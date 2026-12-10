@@ -6,7 +6,7 @@ Region: Speyside
 Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 46
-Flavour_nose: apple
+Flavour_nose: apple; clove; pineapple
 Flavour_taste: apple; sherry
 Flavour_finish: oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/craigellachie/craigellachie-13-year-old-whisky.jpg
@@ -29,7 +29,7 @@ Craigellachie 13 Year Old is a robust Speyside single malt with baked [apple]({t
 
 ## Nose
 
-The nose is hearty rather than delicate, bringing oven-baked [apple]({tag}apple), grilled pineapple and the browned sweetness of toasted marshmallow. Clove and an earthy mineral note keep it grounded.
+The nose is hearty rather than delicate, bringing oven-baked [apple]({tag}apple), [grilled pineapple]({tag}pineapple) and the browned sweetness of toasted marshmallow. [Clove]({tag}clove) and an earthy mineral note keep it grounded.
 
 ## Taste
 

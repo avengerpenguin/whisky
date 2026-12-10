@@ -6,7 +6,7 @@ Region: Highland
 Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 46
-Flavour_nose: dark chocolate; orange; walnut; vanilla
+Flavour_nose: dark chocolate; orange; walnut; vanilla; mint
 Flavour_taste: dark chocolate; orange; walnut; dried fruit; vanilla
 Flavour_finish: dark chocolate; orange; walnut; oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-the-quinta-ruban-14-year-old-whisky.jpg
@@ -28,7 +28,7 @@ Glenmorangie The Quinta Ruban 14 Year Old is a Highland single malt matured in b
 
 ## Nose
 
-[Dark chocolate]({tag}dark chocolate) and [orange]({tag}orange) arrive with [walnut]({tag}walnut), [vanilla]({tag}vanilla) and a cool minty note.
+[Dark chocolate]({tag}dark chocolate) and [orange]({tag}orange) arrive with [walnut]({tag}walnut), [vanilla]({tag}vanilla) and a cool [minty]({tag}mint) note.
 
 ## Taste
 

@@ -15,7 +15,7 @@ The retailer lists the vintage as 2004, while another account of this Old Mull r
 
 ## Nose
 
-[Peat smoke]({tag}peat smoke) has a clean coastal edge, with charred [lemon]({tag}lemon) and savoury hints of [olive brine]({tag}olive).
+[Peat smoke]({tag}peat smoke) has a clean coastal edge, with charred [lemon]({tag}lemon) and savoury hints of olive brine.
 
 ## Taste
 

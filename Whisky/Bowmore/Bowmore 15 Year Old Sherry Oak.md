@@ -6,7 +6,7 @@ Region: Islay
 Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 43
-Flavour_nose: sea salt; honey; liquorice
+Flavour_nose: sea salt; honey; liquorice; berries; pineapple
 Flavour_taste: toffee; honey; liquorice; peat smoke
 Flavour_finish: cinnamon; peat smoke
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-15-year-old-sherry-oak-whisky.jpg
@@ -28,7 +28,7 @@ Bowmore 15 Year Old Sherry Oak is an Islay single malt matured in Oloroso sherry
 
 ## Nose
 
-Warm pineapple and darker berry fruit are freshened by [sea salt]({tag}sea salt). A little meadow [honey]({tag}honey) and black [liquorice]({tag}liquorice) add depth without obscuring Bowmore’s coastal character.
+Warm [pineapple]({tag}pineapple) and [darker berry fruit]({tag}berries) are freshened by [sea salt]({tag}sea salt). A little meadow [honey]({tag}honey) and black [liquorice]({tag}liquorice) add depth without obscuring Bowmore’s coastal character.
 
 ## Taste
 

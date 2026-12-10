@@ -4,7 +4,7 @@ Tags: [[Scotch]], [[Single malt]], [[The Borders Distillery]], [[Lowland]]
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; vanilla; dried fruit; citrus
 Flavour_taste: caramel; apple; orange
-Flavour_finish: vanilla; oak
+Flavour_finish: vanilla; oak; hazelnut
 Distillery: The Borders Distillery
 Age: 8 years
 ABV: 46%
@@ -30,4 +30,4 @@ Sweet and fruit-led, with [dried fruit]({tag}dried fruit) bringing depth to the 
 
 ## Finish
 
-Buttery [macadamia]({tag}macadamia) and [hazelnut]({tag}hazelnut) come to the fore as the fruit recedes. A little [vanilla]({tag}vanilla) carries the sweetness through, with a restrained touch of [oak]({tag}oak) at the end.
+Buttery macadamia and [hazelnut]({tag}hazelnut) come to the fore as the fruit recedes. A little [vanilla]({tag}vanilla) carries the sweetness through, with a restrained touch of [oak]({tag}oak) at the end.

@@ -3,7 +3,7 @@ Summary: Bright fruit and a briny edge give way to a long, savoury finish in thi
 Tags: [[Caol Ila]], [[Islay]], [[Scotch]], [[Single malt]], [[Cask strength]]
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: citrus; sea salt; peat smoke; iodine
-Flavour_taste: stone fruit; peat smoke
+Flavour_taste: stone fruit; peat smoke; berries
 Flavour_finish: peat smoke; liquorice; malt
 ABV: 58.8%
 Bottle_size: 70cl
@@ -21,7 +21,7 @@ Bright [citrus]({tag}citrus) and a briny lift of [sea salt]({tag}sea salt) lead 
 
 ## Taste
 
-There’s a peach-like sweetness to the [stone fruit]({tag}stone fruit), with red berries behind it. Earthy [peat smoke]({tag}peat smoke) gives the palate a drier, more savoury turn.
+There’s a peach-like sweetness to the [stone fruit]({tag}stone fruit), with [red berries]({tag}berries) behind it. Earthy [peat smoke]({tag}peat smoke) gives the palate a drier, more savoury turn.
 
 ## Finish
 

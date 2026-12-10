@@ -3,7 +3,7 @@ Summary: The 43-bottle Forgotten Gems release balances a jammy palate with firm 
 Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]], [[Forgotten Gems]]
 Discovery_tags: fruity; sherried
 Flavour_nose: leather; oak; honey; orange; dark chocolate; black tea; malt
-Flavour_taste: citrus; stone fruit; oak; cocoa
+Flavour_taste: citrus; stone fruit; oak; cocoa; berries
 Flavour_finish: sherry; caramel
 Age: 24 years
 ABV: 48.9%
@@ -24,7 +24,7 @@ Old [leather]({tag}leather) and charred [oak]({tag}oak) set an earthy tone. Flor
 
 ## Taste
 
-Dark berry jam meets the bittersweet [citrus]({tag}citrus) of marmalade, then creamy [peach]({tag}stone fruit) comes through. Tannic [oak]({tag}oak) keeps the fruit in check, with [cocoa]({tag}cocoa) adding a dry edge.
+[Dark berry jam]({tag}berries) meets the bittersweet [citrus]({tag}citrus) of marmalade, then creamy [peach]({tag}stone fruit) comes through. Tannic [oak]({tag}oak) keeps the fruit in check, with [cocoa]({tag}cocoa) adding a dry edge.
 
 ## Finish
 

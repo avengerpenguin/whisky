@@ -15,7 +15,7 @@ Carpathian Vradiano is a Romanian [single malt]({tag}single malt) from [Alexandr
 
 ## Nose
 
-A moderate aroma of [oak]({tag}oak) and [vanilla]({tag}vanilla), with a delicate touch of [white pepper]({tag}white pepper). A hint of raisin-like [dried fruit]({tag}dried fruit) adds sweetness.
+A moderate aroma of [oak]({tag}oak) and [vanilla]({tag}vanilla), with a delicate touch of white pepper. A hint of raisin-like [dried fruit]({tag}dried fruit) adds sweetness.
 
 ## Taste
 

@@ -4,7 +4,7 @@ Tags: [[Caol Ila]], [[Scotch]], [[Single malt]], [[Islay]]
 Discovery_tags: sweet; smoky; sherried
 Flavour_nose: toffee; butterscotch; peat smoke; malt
 Flavour_taste: peat smoke; vanilla
-Flavour_finish: peat smoke; almond; orange; black pepper
+Flavour_finish: peat smoke; almond; orange; black pepper; coffee
 ABV: 61.1%
 Age: 13 years
 Vintage: 2013
@@ -26,7 +26,7 @@ The texture is described as soft, but the [peat smoke]({tag}peat smoke) is dense
 
 ## Finish
 
-The [peat smoke]({tag}peat smoke) takes on an ashier character, alongside smoked [almond]({tag}almond) and singed [orange peel]({tag}orange). Coffee grounds add a roasted edge, and there’s a last flicker of [black pepper]({tag}black pepper).
+The [peat smoke]({tag}peat smoke) takes on an ashier character, alongside smoked [almond]({tag}almond) and singed [orange peel]({tag}orange). [Coffee grounds]({tag}coffee) add a roasted edge, and there’s a last flicker of [black pepper]({tag}black pepper).
 
 ## Flavour profile
 

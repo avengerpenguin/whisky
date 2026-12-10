@@ -2,9 +2,9 @@ Title: Secret Speyside 14 Year Old 2011 (Cask 900284) – The Whisky Cellar
 Summary: A 57.1% Speyside bottling with ripe fruit, baking spice and a long, sweet finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[The Whisky Cellar]], [[Single cask]]
 Discovery_tags: sweet; fruity; sherried
-Flavour_nose: nutmeg
-Flavour_taste: toffee; orange; cinnamon
-Flavour_finish: dark chocolate
+Flavour_nose: nutmeg; berries; ginger
+Flavour_taste: toffee; orange; cinnamon; ginger
+Flavour_finish: dark chocolate; ginger
 Bottler: The Whisky Cellar
 ABV: 57.1%
 Size: 70cl
@@ -20,7 +20,7 @@ The published notes point to a sweet, fruit-led whisky: [nutmeg]({tag}nutmeg) on
 
 ## Nose
 
-[Ripe dark berries]({tag}berries) and [orchard fruit]({tag}orchard fruit) give the nose a fruity start. [Nutmeg]({tag}nutmeg) and a [ginger biscuit]({tag}ginger) note bring in the baking spice.
+[Ripe dark berries]({tag}berries) and orchard fruit give the nose a fruity start. [Nutmeg]({tag}nutmeg) and a [ginger biscuit]({tag}ginger) note bring in the baking spice.
 
 ## Taste
 

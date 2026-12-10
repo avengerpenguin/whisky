@@ -7,7 +7,7 @@ Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 46
 Flavour_nose: honey; cocoa
-Flavour_taste: orange
+Flavour_taste: orange; hazelnut
 Flavour_finish: dried fruit; cocoa
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-the-twelve-whisky.jpg
 Buy_retailer: Master of Malt
@@ -32,7 +32,7 @@ Rich [honey]({tag}honey) and [cocoa]({tag}cocoa) lead, with maple sweetness and 
 
 ## Taste
 
-Maraschino cherry and baked [orange]({tag}orange) arrive with a hazelnut-like nuttiness.
+Maraschino cherry and baked [orange]({tag}orange) arrive with a [hazelnut]({tag}hazelnut)-like nuttiness.
 
 ## Finish
 

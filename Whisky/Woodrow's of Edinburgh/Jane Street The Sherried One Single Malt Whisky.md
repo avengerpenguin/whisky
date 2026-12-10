@@ -3,7 +3,7 @@ Summary: A rich, fruit-led single malt with sherry character, dark chocolate and
 Tags: [[Scotch]], [[Single malt]], [[Woodrow's of Edinburgh]]
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; sherry; dark chocolate; nutmeg
-Flavour_taste: sherry; cinnamon; oak
+Flavour_taste: sherry; cinnamon; oak; coffee
 Flavour_finish: sherry
 ABV: 48.5%
 Bottle_size: 70cl
@@ -19,7 +19,7 @@ Rich [dried fruit]({tag}dried fruit), suggesting raisins, figs and stewed prunes
 
 ## Taste
 
-Sweet fruit and [sherry]({tag}sherry) lead the palate, with [cinnamon]({tag}cinnamon), a mocha-like note and a touch of [oak]({tag}oak).
+Sweet fruit and [sherry]({tag}sherry) lead the palate, with [cinnamon]({tag}cinnamon), a [mocha]({tag}coffee)-like note and a touch of [oak]({tag}oak).
 
 ## Finish
 

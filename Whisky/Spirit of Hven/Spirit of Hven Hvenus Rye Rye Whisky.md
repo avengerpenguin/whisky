@@ -2,9 +2,9 @@ Title: Spirit of Hven Hvenus Rye Whisky
 Summary: A Swedish rye whisky with a rounded, sweet and gently spicy character.
 Tags: [[Swedish whisky]], [[Rye whisky]], [[Spirit of Hven]]
 Discovery_tags: sweet
-Flavour_nose: vanilla; dark chocolate; almond; oak
+Flavour_nose: vanilla; dark chocolate; almond; oak; mint
 Flavour_taste: rye spice; vanilla; toffee; dark chocolate
-Flavour_finish: vanilla; rye spice
+Flavour_finish: vanilla; rye spice; mint
 ABV: 45.6%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt

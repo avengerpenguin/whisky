@@ -16,11 +16,11 @@ Distilled at [Caol Ila]({tag}caol ila) in 2012, this [single malt]({tag}single m
 
 ## Flavour profile
 
-The published notes agree on the main contrast: [peat smoke]({tag}peat smoke) and savoury [cured meat]({tag}cured meat) against the sweetness of [dried fruit]({tag}dried fruit). [Oak]({tag}oak) is quieter on the palate and easier to pick out as the sweetness fades.
+The published notes agree on the main contrast: [peat smoke]({tag}peat smoke) and savoury cured meat against the sweetness of [dried fruit]({tag}dried fruit). [Oak]({tag}oak) is quieter on the palate and easier to pick out as the sweetness fades.
 
 ## Nose
 
-[Peat smoke]({tag}peat smoke) leads, with a coastal edge and a savoury whiff of [cured meat]({tag}cured meat). [Dried fruit]({tag}dried fruit) adds a darker sweetness behind it.
+[Peat smoke]({tag}peat smoke) leads, with a coastal edge and a savoury whiff of cured meat. [Dried fruit]({tag}dried fruit) adds a darker sweetness behind it.
 
 ## Taste
 
@@ -28,4 +28,4 @@ The published notes agree on the main contrast: [peat smoke]({tag}peat smoke) an
 
 ## Finish
 
-Long and warming, with [peat smoke]({tag}peat smoke) and [cured meat]({tag}cured meat) lingering as the sweetness recedes, leaving a trace of [oak]({tag}oak).
+Long and warming, with [peat smoke]({tag}peat smoke) and cured meat lingering as the sweetness recedes, leaving a trace of [oak]({tag}oak).

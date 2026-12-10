@@ -2,8 +2,8 @@ Title: Caol Ila 12 Year Old 2010 - Hepburn's Choice
 Summary: An independent Islay bottling with a briny, smoky nose, fresh fruit on the palate and a gently sweet finish.
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Hepburn's Choice]], [[Single cask]]
 Discovery_tags: smoky; sherried; fruity; coastal; sweet
-Flavour_nose: sea salt; dried fruit
-Flavour_taste: apple
+Flavour_nose: sea salt; dried fruit; peat smoke
+Flavour_taste: apple; peat smoke
 Flavour_finish: sea salt; dried fruit; peat smoke
 Age: 12 years
 Vintage: 2010
@@ -23,11 +23,11 @@ The published notes point to a whisky that stays coastal even at its sweetest. [
 
 ## Nose
 
-Bonfire-like [wood smoke]({tag}wood smoke) has a briny [sea salt]({tag}sea salt) edge. A little sweet [dried fruit]({tag}dried fruit) softens the savoury opening.
+Bonfire-like [wood smoke]({tag}peat smoke) has a briny [sea salt]({tag}sea salt) edge. A little sweet [dried fruit]({tag}dried fruit) softens the savoury opening.
 
 ## Taste
 
-[Apple]({tag}apple) comes into clearer focus without displacing the [wood smoke]({tag}wood smoke). The palate is medium-bodied and understated, with a touch of [salted fudge]({tag}salted fudge) rounding it out.
+[Apple]({tag}apple) comes into clearer focus without displacing the [wood smoke]({tag}peat smoke). The palate is medium-bodied and understated, with a touch of salted fudge rounding it out.
 
 ## Finish
 

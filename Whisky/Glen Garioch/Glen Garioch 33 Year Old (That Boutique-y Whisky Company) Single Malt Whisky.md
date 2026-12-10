@@ -2,7 +2,7 @@ Title: Glen Garioch 33 Year Old (That Boutique-y Whisky Company) Single Malt Whi
 Summary: A waxy, fruit-led Highland single malt with a honeyed finish and a trace of peat smoke.
 Tags: [[Scotch]], [[Single malt]], [[Glen Garioch]], [[Highland]], [[Independent bottling]]
 Discovery_tags: fruity; sweet; smoky
-Flavour_nose: apple
+Flavour_nose: apple; banana
 Flavour_taste: apple; stone fruit
 Flavour_finish: honey; peat smoke
 Buy_retailer: Master of Malt
@@ -17,7 +17,7 @@ This independently bottled [single malt]({tag}single malt) [Scotch]({tag}scotch)
 
 ## Nose
 
-A waxy aroma brings very ripe [apple]({tag}apple) together with green banana. Camphor, a suggestion of pine and fresh bread dough add a savoury edge.
+A waxy aroma brings very ripe [apple]({tag}apple) together with green [banana]({tag}banana). Camphor, a suggestion of pine and fresh bread dough add a savoury edge.
 
 ## Taste
 

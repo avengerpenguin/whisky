@@ -4,7 +4,7 @@ Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]]
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; sherry; nutmeg
 Flavour_taste: dried fruit; orange; cinnamon
-Flavour_finish: oak
+Flavour_finish: oak; ginger
 Age: 12 years
 ABV: 40%
 Bottle_size: 70cl

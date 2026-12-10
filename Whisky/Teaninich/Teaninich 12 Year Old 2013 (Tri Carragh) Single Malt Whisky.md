@@ -2,7 +2,7 @@ Title: Teaninich 12 Year Old 2013 (Tri Carragh) Single Malt Whisky
 Summary: A fruity Highland single malt with a fresh nose, a gently savoury palate and a smooth finish.
 Tags: [[Scotch]], [[Single malt]], [[Teaninich]], [[Highland]], [[Tri Carragh]]
 Discovery_tags: fruity
-Flavour_nose: lemon; stone fruit
+Flavour_nose: lemon; stone fruit; berries
 Flavour_taste: lemon; oak; walnut; vanilla
 Flavour_finish: stone fruit; pear
 Buy_retailer: Master of Malt
@@ -13,7 +13,7 @@ Tri Carragh’s 12-year-old [Teaninich]({tag}teaninich) is a Highland [single ma
 
 ## Nose
 
-Fresh [lemon]({tag}lemon) zest and floral notes accompany green grapes and gooseberries. There’s also a touch of [stone fruit]({tag}stone fruit), suggesting peach.
+Fresh [lemon]({tag}lemon) zest and floral notes accompany green grapes and [gooseberries]({tag}berries). There’s also a touch of [stone fruit]({tag}stone fruit), suggesting peach.
 
 ## Taste
 

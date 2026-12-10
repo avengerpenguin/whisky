@@ -4,14 +4,14 @@ Tags: [[American whiskey]], [[Rye whiskey]], [[Pursuit Spirits]]
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; lemon; orange; rye spice
 Flavour_taste: lemon; caramel; vanilla
-Flavour_finish: rye spice; citrus
+Flavour_finish: rye spice; citrus; ginger
 ABV: 44%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143365&fid=3231&url=https://www.masterofmalt.com/whiskies/pursuit-spirits/pursuit-triple-mash-rye-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143365
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pursuit-spirits/pursuit-triple-mash-rye-whisky.jpg
 
-Pursuit United Triple Mash Rye is a blend of three straight rye whiskeys from [Bardstown Bourbon Co.]({tag}bardstown bourbon co) and [Sagamore Spirit]({tag}sagamore spirit). One component has a substantial corn content, contributing to the blend’s sweeter character.
+Pursuit United Triple Mash Rye is a blend of three straight rye whiskeys from Bardstown Bourbon Co. and Sagamore Spirit. One component has a substantial corn content, contributing to the blend’s sweeter character.
 
 ## Nose
 
@@ -23,7 +23,7 @@ Sweet pastry and [lemon]({tag}lemon) frosting meet [caramel]({tag}caramel) and [
 
 ## Finish
 
-[rye spice]({tag}rye spice) lingers alongside a little [citrus]({tag}citrus). Ginger sweetness and a soft chamomile note round out the finish.
+[rye spice]({tag}rye spice) lingers alongside a little [citrus]({tag}citrus). [Ginger]({tag}ginger) sweetness and a soft chamomile note round out the finish.
 
 ## Flavour profile
 

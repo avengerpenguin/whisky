@@ -2,7 +2,7 @@ Title: Tales of The Macallan Volume II Single Malt Whisky
 Summary: A 73-year-old bicentenary release with dark fruit, warm spice and a long, gently smoky finish.
 Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]]
 Discovery_tags: sweet; smoky; fruity
-Flavour_nose: oak; nutmeg; cinnamon; vanilla
+Flavour_nose: oak; nutmeg; cinnamon; vanilla; berries; wood smoke
 Flavour_taste: stone fruit; dark chocolate; orange; almond
 Flavour_finish: peat smoke
 Age: 73 years
@@ -20,7 +20,7 @@ The published notes point to a whisky led by fruit rather than smoke: [aged oak]
 
 ## Nose
 
-Dark berries and sweet woodsmoke sit against the scent of [old oak]({tag}oak). [Nutmeg]({tag}nutmeg) and [cinnamon]({tag}cinnamon) bring warmth, with [vanilla]({tag}vanilla) softening the edges and a faint leafy note behind it.
+[Dark berries]({tag}berries) and sweet [woodsmoke]({tag}wood smoke) sit against the scent of [old oak]({tag}oak). [Nutmeg]({tag}nutmeg) and [cinnamon]({tag}cinnamon) bring warmth, with [vanilla]({tag}vanilla) softening the edges and a faint leafy note behind it.
 
 ## Taste
 

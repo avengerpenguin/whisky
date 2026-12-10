@@ -2,8 +2,8 @@ Title: The Macallan M Copper (2023 Release) Single Malt Whisky
 Summary: A fruit-led 2023 release that moves from confectionery sweetness to a long, gently toasted finish.
 Tags: [[The Macallan]], [[Scotch]], [[Single malt]], [[Speyside]]
 Discovery_tags: sweet; fruity
-Flavour_nose: pear; stone fruit; malt; vanilla; lemon
-Flavour_taste: pear; malt; oak
+Flavour_nose: pear; stone fruit; malt; vanilla; lemon; banana
+Flavour_taste: pear; malt; oak; banana
 Flavour_finish: oak
 ABV: 42%
 Bottle_size: 70cl
@@ -20,7 +20,7 @@ The 2023 M Copper is a [Speyside]({tag}speyside) [single malt]({tag}single malt)
 
 ## Taste
 
-The fresh fruit gives way to [pear drops]({tag}pear), caramelised [banana]({tag}banana) and a bright tang of [sherbet]({tag}sherbet). The texture is described as smooth, with [malt]({tag}malt) and spiced [oak]({tag}oak) becoming more prominent as the sweetness recedes.
+The fresh fruit gives way to [pear drops]({tag}pear), caramelised [banana]({tag}banana) and a bright tang of sherbet. The texture is described as smooth, with [malt]({tag}malt) and spiced [oak]({tag}oak) becoming more prominent as the sweetness recedes.
 
 ## Finish
 

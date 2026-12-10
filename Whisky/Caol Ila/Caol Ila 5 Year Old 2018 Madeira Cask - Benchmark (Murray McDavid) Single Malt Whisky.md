@@ -4,7 +4,7 @@ Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Murray McDavid]]
 Discovery_tags: smoky; fruity; sweet; coastal
 Flavour_nose: peat smoke; apple
 Flavour_taste: peat smoke
-Flavour_finish: black pepper
+Flavour_finish: black pepper; berries
 ABV: 51.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
@@ -23,7 +23,7 @@ The [peat smoke]({tag}peat smoke) takes on an ashy, ember-like character. Juicy 
 
 ## Finish
 
-Cracked [black pepper]({tag}black pepper) gives the finish a bite. Cooked berries and a maple-like sweetness sit alongside the saltiness of butter tablet.
+Cracked [black pepper]({tag}black pepper) gives the finish a bite. [Cooked berries]({tag}berries) and a maple-like sweetness sit alongside the saltiness of butter tablet.
 
 ## Flavour profile
 

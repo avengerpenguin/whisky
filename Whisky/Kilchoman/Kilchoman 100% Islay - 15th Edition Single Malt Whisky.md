@@ -3,7 +3,7 @@ Summary: A nine-year-old, farm-grown Islay release matured in ex-bourbon barrels
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Kilchoman]]
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: vanilla; malt; oak
-Flavour_taste: caramel; citrus; lemon; pear; peat smoke
+Flavour_taste: caramel; citrus; lemon; pear; peat smoke; cocoa
 Flavour_finish: peat smoke; honey; malt
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142520&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-100-islay-15th-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142520
@@ -17,7 +17,7 @@ Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-1
 
 ## Taste
 
-Salted [caramel]({tag}caramel) and milk [chocolate]({tag}chocolate) give the palate a sweet start. Candied [citrus]({tag}citrus), [lemon]({tag}lemon) and ripe [pear]({tag}pear) brighten it, with [peat smoke]({tag}peat smoke) and a hint of white pepper following.
+Salted [caramel]({tag}caramel) and milk [chocolate]({tag}cocoa) give the palate a sweet start. Candied [citrus]({tag}citrus), [lemon]({tag}lemon) and ripe [pear]({tag}pear) brighten it, with [peat smoke]({tag}peat smoke) and a hint of white pepper following.
 
 ## Finish
 

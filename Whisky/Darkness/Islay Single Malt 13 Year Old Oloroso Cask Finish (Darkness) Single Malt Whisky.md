@@ -2,8 +2,8 @@ Title: Islay Single Malt 13 Year Old Oloroso Cask Finish (Darkness) Single Malt 
 Summary: An Islay single malt pairing smoky, earthy notes with fruit and toffee sweetness.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Darkness]]
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
-Flavour_nose: peat smoke; cocoa; dried fruit; toffee
-Flavour_taste: peat smoke; dried fruit; stone fruit; caramel
+Flavour_nose: peat smoke; cocoa; dried fruit; toffee; coffee
+Flavour_taste: peat smoke; dried fruit; stone fruit; caramel; berries
 Flavour_finish: peat smoke; stone fruit; toffee; oak
 Age: 13 years
 ABV: 57.7%

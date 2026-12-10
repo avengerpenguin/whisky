@@ -2,7 +2,7 @@ Title: Redbreast 15 Year Old Single Pot Still Whiskey
 Summary: Berry aromas and a creamy, fruit-forward palate give way to a long, drier finish.
 Tags: [[Irish]], [[Single Pot Still]], [[Redbreast]], [[Midleton]]
 Discovery_tags: sweet; sherried; fruity
-Flavour_nose: dried fruit; sherry; honey; citrus
+Flavour_nose: dried fruit; sherry; honey; citrus; berries
 Flavour_taste: apple; butterscotch; nutmeg; oak
 Flavour_finish: citrus
 Age: 15 years
@@ -16,7 +16,7 @@ Redbreast 15 is a single pot still [Irish]({tag}irish) whiskey from [Midleton Di
 
 ## Nose
 
-Berries lead, with a deeper note of [dried fruit]({tag}dried fruit) and a sweet trace of [sherry]({tag}sherry). There’s a waxy [honey]({tag}honey) note, too, lifted by a tang of [citrus]({tag}citrus).
+[Berries]({tag}berries) lead, with a deeper note of [dried fruit]({tag}dried fruit) and a sweet trace of [sherry]({tag}sherry). There’s a waxy [honey]({tag}honey) note, too, lifted by a tang of [citrus]({tag}citrus).
 
 ## Taste
 

@@ -2,8 +2,8 @@ Title: Wire Works Coastal Smoke Single Malt Whisky
 Summary: A limited-edition English whisky with a sweet, fruit-led palate and a gently smoky finish.
 Tags: [[Single malt]], [[English whisky]], [[White Peak Distillery]]
 Discovery_tags: sweet; smoky; fruity
-Flavour_nose: lemon; vanilla; peat smoke
-Flavour_taste: citrus; stone fruit
+Flavour_nose: lemon; vanilla; peat smoke; pineapple
+Flavour_taste: citrus; stone fruit; mango
 Flavour_finish: malt; orange; peat smoke
 ABV: 50%
 Bottle_size: 70cl
@@ -24,8 +24,8 @@ Think [lemon]({tag}lemon) meringue against the creaminess of baked [vanilla]({ta
 
 ## Taste
 
-There’s a cake-like [citrus]({tag}citrus) note amid the fruit-sweet character. [Mango]({tag}mango) keeps it juicy, while the [stone fruit]({tag}stone fruit) comes through as peaches with cream. A little [fennel]({tag}fennel) gives the sweetness an herbal edge.
+There’s a cake-like [citrus]({tag}citrus) note amid the fruit-sweet character. [Mango]({tag}mango) keeps it juicy, while the [stone fruit]({tag}stone fruit) comes through as peaches with cream. A little fennel gives the sweetness an herbal edge.
 
 ## Finish
 
-Biscuit-like [malt]({tag}malt) and a hint of [lavender]({tag}lavender) sit alongside soft, lingering [peat smoke]({tag}peat smoke). [Orange]({tag}orange) marmalade keeps the finish bright.
+Biscuit-like [malt]({tag}malt) and a hint of lavender sit alongside soft, lingering [peat smoke]({tag}peat smoke). [Orange]({tag}orange) marmalade keeps the finish bright.

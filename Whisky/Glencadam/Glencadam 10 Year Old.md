@@ -7,7 +7,7 @@ Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 46
 Flavour_nose: citrus; vanilla; nutmeg
-Flavour_taste: lemon; citrus; vanilla
+Flavour_taste: lemon; citrus; vanilla; pineapple
 Flavour_finish: vanilla; nutmeg
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-10-year-old-whisky.jpg
 Buy_retailer: Master of Malt
@@ -33,7 +33,7 @@ Fresh tropical fruit and [citrus]({tag}citrus) lead the nose, with soft [vanilla
 
 ## Taste
 
-The palate is bright and grassy, moving through pineapple, [lemon]({tag}lemon) curd and brioche. [Citrus]({tag}citrus) zest keeps it lively while [vanilla]({tag}vanilla) rounds the edges.
+The palate is bright and grassy, moving through [pineapple]({tag}pineapple), [lemon]({tag}lemon) curd and brioche. [Citrus]({tag}citrus) zest keeps it lively while [vanilla]({tag}vanilla) rounds the edges.
 
 ## Finish
 

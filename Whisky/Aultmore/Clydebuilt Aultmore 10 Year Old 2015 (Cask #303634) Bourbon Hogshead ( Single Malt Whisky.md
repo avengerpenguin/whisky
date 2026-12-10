@@ -15,7 +15,7 @@ Clydebuilt’s cask #303634 is a 2015 [Aultmore]({tag}aultmore) [single malt]({t
 
 ## Nose
 
-The bottler describes ripe [fig]({tag}fig) and [cinnamon]({tag}cinnamon); the retailer instead finds green [apple]({tag}apple), [vanilla]({tag}vanilla) and fresh grass.
+The bottler describes ripe fig and [cinnamon]({tag}cinnamon); the retailer instead finds green [apple]({tag}apple), [vanilla]({tag}vanilla) and fresh grass.
 
 ## Taste
 

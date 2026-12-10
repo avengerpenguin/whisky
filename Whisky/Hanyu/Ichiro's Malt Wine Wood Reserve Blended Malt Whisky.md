@@ -3,7 +3,7 @@ Summary: A wine-cask-finished blended malt with red fruit, chocolate and spice.
 Tags: [[Japanese]], [[Blended malt]], [[Ichiro's Malt]]
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; liquorice; malt
-Flavour_taste: walnut
+Flavour_taste: walnut; berries
 Flavour_finish: dark chocolate
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=58981&fid=3231&url=https://www.masterofmalt.com/whiskies/hanyu/ichiros-malt-wine-wood-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=58981
@@ -17,7 +17,7 @@ Ichiro’s Malt Wine Wood Reserve is a blended malt from Japan, with a wine-cask
 
 ## Taste
 
-Sweet red berries are joined by oily [walnut]({tag}walnut) and a touch of white pepper. The fruit has a wine-like edge rather than tasting simply sugary.
+Sweet [red berries]({tag}berries) are joined by oily [walnut]({tag}walnut) and a touch of white pepper. The fruit has a wine-like edge rather than tasting simply sugary.
 
 ## Finish
 

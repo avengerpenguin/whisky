@@ -2,7 +2,7 @@ Title: Teaninich 13 Year Old 2009 Vintage Casks (Mossburn) Single Malt Whisky
 Summary: A red-wine-finished Teaninich with berry sweetness, malt and a gently drying finish.
 Tags: [[Scotch]], [[Single malt]], [[Teaninich]], [[Highland]], [[Mossburn]]
 Discovery_tags: fruity; sweet
-Flavour_nose: citrus; malt; oak
+Flavour_nose: citrus; malt; oak; berries; stone fruit
 Flavour_taste: malt; vanilla; caramel
 Flavour_finish: honey; orange; malt
 Buy_retailer: Master of Malt
@@ -13,11 +13,11 @@ Mossburn’s Vintage Casks No. 32 is a 2009 [Teaninich]({tag}teaninich) [single 
 
 ## Nose
 
-[Red berries]({tag}red berries) and [plum jam]({tag}plum) sit alongside fresh [citrus]({tag}citrus), with [malt]({tag}malt) and a touch of fresh [oak]({tag}oak) underneath.
+[Red berries]({tag}berries) and [plum jam]({tag}stone fruit) sit alongside fresh [citrus]({tag}citrus), with [malt]({tag}malt) and a touch of fresh [oak]({tag}oak) underneath.
 
 ## Taste
 
-Sweet [red fruit]({tag}red fruit) meets a cereal-like [malt]({tag}malt) character. Creamy [vanilla]({tag}vanilla) and a hint of [caramel]({tag}caramel) give way to a lightly herbal, tannic edge.
+Sweet red fruit meets a cereal-like [malt]({tag}malt) character. Creamy [vanilla]({tag}vanilla) and a hint of [caramel]({tag}caramel) give way to a lightly herbal, tannic edge.
 
 ## Finish
 

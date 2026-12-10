@@ -2,9 +2,9 @@ Title: Titanic Distillers 5 Year Old Pot Still Single Pot Still Whiskey
 Summary: A creamy Irish pot still whiskey with sweet cereal, nuts and a warming ginger finish.
 Tags: [[Irish]]; [[Single pot still]]; [[Titanic Distillers]]
 Discovery_tags: sweet
-Flavour_nose: oak; vanilla; honey
-Flavour_taste: almond; cinnamon
-Flavour_finish: oak; malt
+Flavour_nose: oak; vanilla; honey; ginger
+Flavour_taste: almond; cinnamon; ginger
+Flavour_finish: oak; malt; ginger
 Age: 5 years
 ABV: 46%
 Bottle_size: 70cl

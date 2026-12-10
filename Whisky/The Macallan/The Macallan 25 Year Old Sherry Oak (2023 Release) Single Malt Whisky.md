@@ -2,8 +2,8 @@ Title: The Macallan 25 Year Old Sherry Oak (2023 Release)
 Summary: Dried orange and raisins lead into toasted almond and candied ginger, with dark chocolate and oak lingering on the finish.
 Tags: [[The Macallan]], [[Scotch]], [[Single malt]], [[Speyside]]
 Discovery_tags: sherried; fruity; sweet
-Flavour_nose: orange; dried fruit; oak
-Flavour_taste: dried fruit; almond
+Flavour_nose: orange; dried fruit; oak; ginger
+Flavour_taste: dried fruit; almond; stone fruit; ginger
 Flavour_finish: dried fruit; dark chocolate; oak
 Age: 25 years
 ABV: 43%
@@ -20,7 +20,7 @@ Dried [orange]({tag}orange) gives the nose a bright edge against the sweeter [dr
 
 ## Taste
 
-The [dried fruit]({tag}dried fruit) carries through, joined by the deeper sweetness of [black cherry]({tag}black cherry). Toasted [almond]({tag}almond) gives the fruit a nutty counterpoint, while [candied ginger]({tag}ginger) adds a sweet, spicy lift.
+The [dried fruit]({tag}dried fruit) carries through, joined by the deeper sweetness of [black cherry]({tag}stone fruit). Toasted [almond]({tag}almond) gives the fruit a nutty counterpoint, while [candied ginger]({tag}ginger) adds a sweet, spicy lift.
 
 ## Finish
 

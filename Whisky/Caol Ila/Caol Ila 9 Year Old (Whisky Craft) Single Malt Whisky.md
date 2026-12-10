@@ -3,7 +3,7 @@ Summary: A 58.2% Islay bottling that opens with coastal smoke, turns bright and 
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Whisky Craft]]
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke
-Flavour_taste: black pepper; lemon; pear; peat smoke
+Flavour_taste: black pepper; lemon; pear; peat smoke; berries
 Flavour_finish: peat smoke; lemon
 ABV: 58.2%
 Age: 9 years
@@ -19,15 +19,15 @@ Whisky Craft bottled this nine-year-old [Caol Ila]({tag}caol ila) from a single 
 
 ## Nose
 
-Coastal [peat smoke]({tag}peat smoke) leads, with the sweet char of a barbecue and a savoury note of [smoked ham]({tag}smoked ham). A trace of [herbs]({tag}herbs) sits in the background.
+Coastal [peat smoke]({tag}peat smoke) leads, with the sweet char of a barbecue and a savoury note of smoked ham. A trace of herbs sits in the background.
 
 ## Taste
 
-Cracked [black pepper]({tag}black pepper) and [lemon]({tag}lemon) zest cut through the sweetness of [strawberry jam]({tag}strawberry jam). There’s a quieter hint of baked [pear]({tag}pear), with an herbal edge to the [peat smoke]({tag}peat smoke).
+Cracked [black pepper]({tag}black pepper) and [lemon]({tag}lemon) zest cut through the sweetness of [strawberry jam]({tag}berries). There’s a quieter hint of baked [pear]({tag}pear), with an herbal edge to the [peat smoke]({tag}peat smoke).
 
 ## Finish
 
-The [peat smoke]({tag}peat smoke) lingers through a long, sweet finish. [Clotted cream]({tag}clotted cream) softens the edges, while a sherbet-like [lemon]({tag}lemon) note keeps it bright.
+The [peat smoke]({tag}peat smoke) lingers through a long, sweet finish. Clotted cream softens the edges, while a sherbet-like [lemon]({tag}lemon) note keeps it bright.
 
 ## Flavour profile
 

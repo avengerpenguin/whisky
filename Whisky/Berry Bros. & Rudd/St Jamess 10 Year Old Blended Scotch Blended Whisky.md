@@ -17,11 +17,11 @@ Berry Bros. & Rudd’s St James’s 10 Year Old is a blended [Scotch]({tag}scotc
 
 ## Nose
 
-Orchard fruit suggests [pear]({tag}pear), with [caramel]({tag}caramel) and [vanilla]({tag}vanilla) sweetness. A touch of [lemon]({tag}lemon) sweetens the brighter edge, while a faint thread of [smoke]({tag}smoke) sits beneath.
+Orchard fruit suggests [pear]({tag}pear), with [caramel]({tag}caramel) and [vanilla]({tag}vanilla) sweetness. A touch of [lemon]({tag}lemon) sweetens the brighter edge, while a faint thread of smoke sits beneath.
 
 ## Taste
 
-[Apple]({tag}apple) and [pear]({tag}pear) meet creamy [caramel]({tag}caramel) and [vanilla]({tag}vanilla). [Black pepper]({tag}black pepper) adds a little warmth, with a gentle hint of [smoke]({tag}smoke) alongside.
+[Apple]({tag}apple) and [pear]({tag}pear) meet creamy [caramel]({tag}caramel) and [vanilla]({tag}vanilla). [Black pepper]({tag}black pepper) adds a little warmth, with a gentle hint of smoke alongside.
 
 ## Finish
 
@@ -29,4 +29,4 @@ Soft and creamy, with orchard fruit, lingering [vanilla]({tag}vanilla) and a lit
 
 ## Flavour profile
 
-A fruit-led blend built around [pear]({tag}pear), [caramel]({tag}caramel) and [vanilla]({tag}vanilla), with [black pepper]({tag}black pepper) and restrained [smoke]({tag}smoke) for contrast.
+A fruit-led blend built around [pear]({tag}pear), [caramel]({tag}caramel) and [vanilla]({tag}vanilla), with [black pepper]({tag}black pepper) and restrained smoke for contrast.

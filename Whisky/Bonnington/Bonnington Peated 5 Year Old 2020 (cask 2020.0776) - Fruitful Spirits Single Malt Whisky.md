@@ -2,7 +2,7 @@ Title: Bonnington Peated 5 Year Old 2020 (cask 2020.0776) - Fruitful Spirits Sin
 Summary: A cask-strength Lowland single malt with bonfire smoke, sweet toffee and a woody finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Bonnington]]; [[Fruitful Spirits]]
 Discovery_tags: sweet; smoky
-Flavour_nose: vanilla
+Flavour_nose: vanilla; peat smoke
 Flavour_taste: toffee; vanilla; black pepper
 Flavour_finish: oak; caramel
 Buy_retailer: Master of Malt
@@ -15,11 +15,11 @@ Cask 2020.0776 yielded 261 bottles at 63.5% ABV. The whisky is uncoloured and no
 
 ## Nose
 
-[Bonfire smoke]({tag}bonfire smoke) sits alongside [cedar]({tag}cedar) and [cigar leaf]({tag}cigar leaf), with a little [vanilla]({tag}vanilla) behind the toasted wood.
+[Bonfire smoke]({tag}peat smoke) sits alongside cedar and cigar leaf, with a little [vanilla]({tag}vanilla) behind the toasted wood.
 
 ## Taste
 
-Sweet [toffee]({tag}toffee) and [vanilla]({tag}vanilla) meet a distinctly [charcoal]({tag}charcoal)-like, barbecue character. A splash of water brings out [black pepper]({tag}black pepper), though the palate remains robust.
+Sweet [toffee]({tag}toffee) and [vanilla]({tag}vanilla) meet a distinctly charcoal-like, barbecue character. A splash of water brings out [black pepper]({tag}black pepper), though the palate remains robust.
 
 ## Finish
 

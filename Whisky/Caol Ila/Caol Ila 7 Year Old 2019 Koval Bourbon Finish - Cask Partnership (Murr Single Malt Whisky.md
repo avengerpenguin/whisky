@@ -11,11 +11,11 @@ Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149626&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-7-year-old-2019-koval-bourbon-finish-cask-partnership-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149626
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-7-year-old-2019-koval-bourbon-finish-cask-partnership-murray-mcdavid-whisky.jpg
 
-Distilled at [Caol Ila]({tag}caol ila) in 2019, this Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) was bottled by Murray McDavid in 2026 for Batch 1 of its Cask Partnership Series. It was finished in 110-litre American oak casks that previously held bourbon from Chicago’s [Koval Distillery]({tag}koval). The release ran to 2,119 bottles.
+Distilled at [Caol Ila]({tag}caol ila) in 2019, this Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) was bottled by Murray McDavid in 2026 for Batch 1 of its Cask Partnership Series. It was finished in 110-litre American oak casks that previously held bourbon from Chicago’s Koval Distillery. The release ran to 2,119 bottles.
 
 ## Flavour profile
 
-The published notes agree on the main contrast: bright [lemon]({tag}lemon) and coastal [peat smoke]({tag}peat smoke) against the sweetness of salted [caramel]({tag}caramel) and [toasted coconut]({tag}toasted coconut).
+The published notes agree on the main contrast: bright [lemon]({tag}lemon) and coastal [peat smoke]({tag}peat smoke) against the sweetness of salted [caramel]({tag}caramel) and [toasted coconut]({tag}coconut).
 
 ## Nose
 

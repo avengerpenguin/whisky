@@ -3,7 +3,7 @@ Summary: Gentle smoke and apricot sweetness on the nose, bright fruit on the pal
 Tags: [[Caol Ila]], [[Scotch]], [[Single malt]], [[Islay]], [[Gordon & MacPhail]]
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: vanilla; stone fruit; peat smoke
-Flavour_taste: lemon; malt
+Flavour_taste: lemon; malt; banana; pineapple
 Flavour_finish: peat smoke
 Age: 13 years
 ABV: 43%
@@ -21,7 +21,7 @@ Soft [vanilla]({tag}vanilla) and an apricot-jam note give the nose its [stone fr
 
 ## Taste
 
-Banana and pineapple bring the sweetness, while [lemon]({tag}lemon) peel cuts through it. A light [malt]({tag}malt) note and a dry, oatcake-like edge keep the fruit from dominating.
+[Banana]({tag}banana) and [pineapple]({tag}pineapple) bring the sweetness, while [lemon]({tag}lemon) peel cuts through it. A light [malt]({tag}malt) note and a dry, oatcake-like edge keep the fruit from dominating.
 
 ## Finish
 

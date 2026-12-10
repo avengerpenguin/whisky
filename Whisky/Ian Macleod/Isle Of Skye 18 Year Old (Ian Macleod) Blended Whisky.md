@@ -2,7 +2,7 @@ Title: Isle of Skye 18 Year Old (Ian Macleod) Blended Whisky
 Summary: A fruit-led blend with a coastal nose, a sweet middle and a smoky finish.
 Tags: [[Scotch]], [[Blended whisky]], [[Ian Macleod Distillers]]
 Discovery_tags: fruity; sweet; smoky; coastal
-Flavour_nose: cinnamon; citrus; black pepper
+Flavour_nose: cinnamon; citrus; black pepper; berries
 Flavour_taste: citrus; orange; toffee
 Flavour_finish: peat smoke; malt; dark chocolate
 Age: 18 years
@@ -16,11 +16,11 @@ Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ian-macleod/isle-of-s
 
 ## Nose
 
-Tart [gooseberry]({tag}gooseberry) and a lift of [lime]({tag}citrus) keep the aroma fresh, with a suggestion of [sea spray]({tag}coastal). [Cinnamon]({tag}cinnamon) brings warmth, while [black pepper]({tag}black pepper) adds a sharper edge.
+Tart [gooseberry]({tag}berries) and a lift of [lime]({tag}citrus) keep the aroma fresh, with a suggestion of [sea spray]({tag}coastal). [Cinnamon]({tag}cinnamon) brings warmth, while [black pepper]({tag}black pepper) adds a sharper edge.
 
 ## Taste
 
-A light thread of [smoke]({tag}smoky) runs through the palate without crowding out the fruit. [Citrus zest]({tag}citrus), with a distinct [orange]({tag}orange) note, cuts across the richer sweetness of [fruitcake]({tag}fruitcake) and dark [toffee]({tag}toffee).
+A light thread of [smoke]({tag}smoky) runs through the palate without crowding out the fruit. [Citrus zest]({tag}citrus), with a distinct [orange]({tag}orange) note, cuts across the richer sweetness of fruitcake and dark [toffee]({tag}toffee).
 
 ## Finish
 

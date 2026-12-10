@@ -3,8 +3,8 @@ Summary: The 55% ABV release opens with date sweetness and a bright edge, then t
 Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]]
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; cinnamon; orange; cocoa
-Flavour_taste: oak; dried fruit; orange; dark chocolate
-Flavour_finish: toffee; cinnamon
+Flavour_taste: oak; dried fruit; orange; dark chocolate; ginger
+Flavour_finish: toffee; cinnamon; coffee
 ABV: 55%
 Age: 12 years
 Bottle_size: 70cl
@@ -25,7 +25,7 @@ Firm [oak]({tag}oak) and the warmth of [stem ginger]({tag}ginger) give the palat
 
 ## Finish
 
-Treacly [toffee]({tag}toffee) carries the sweetness into the finish, with a roasted [mocha]({tag}mocha) note taking the edge off it. [Cinnamon]({tag}cinnamon) leaves a lingering warmth.
+Treacly [toffee]({tag}toffee) carries the sweetness into the finish, with a roasted [mocha]({tag}coffee) note taking the edge off it. [Cinnamon]({tag}cinnamon) leaves a lingering warmth.
 
 ## Flavour profile
 

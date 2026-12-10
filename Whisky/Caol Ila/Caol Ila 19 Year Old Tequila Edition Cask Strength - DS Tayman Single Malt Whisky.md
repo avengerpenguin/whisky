@@ -2,8 +2,8 @@ Title: Caol Ila 19 Year Old Tequila Edition Cask Strength – DS Tayman
 Summary: A 19-year-old Islay whisky with a tequila-cask finish, pairing bright pineapple sweetness with gentle peat smoke and a fresh agave note on the finish.
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[DS Tayman]], [[Cask strength]]
 Discovery_tags: sweet; smoky; fruity; coastal
-Flavour_nose: peat smoke
-Flavour_taste: peat smoke
+Flavour_nose: peat smoke; pineapple
+Flavour_taste: peat smoke; pineapple
 Flavour_finish: peat smoke
 ABV: 50.5%
 Bottle_size: 70cl
@@ -16,7 +16,7 @@ Independent bottler DS Tayman gave this 19-year-old [Caol Ila]({tag}caol ila) a 
 
 ## Nose
 
-[Charred pineapple]({tag}pineapple) and the tangy sweetness of [tropical sherbet]({tag}tropical sherbet) sit over soft [peat smoke]({tag}peat smoke). A savoury hint of [barbecue char]({tag}barbecue char) offsets the sweetness.
+[Charred pineapple]({tag}pineapple) and the tangy sweetness of tropical sherbet sit over soft [peat smoke]({tag}peat smoke). A savoury hint of barbecue char offsets the sweetness.
 
 ## Taste
 
@@ -24,8 +24,8 @@ The [pineapple]({tag}pineapple) comes across juicier here, with a gentle thread 
 
 ## Finish
 
-[Tropical fruit]({tag}tropical fruit) lingers as the [peat smoke]({tag}peat smoke) fades to a trace of embers. A fresh [agave]({tag}agave) note marks the tail end.
+Tropical fruit lingers as the [peat smoke]({tag}peat smoke) fades to a trace of embers. A fresh agave note marks the tail end.
 
 ## Flavour profile
 
-Fruit leads and [peat smoke]({tag}peat smoke) stays in the background. The clearest shift is from charred to juicy [pineapple]({tag}pineapple), then to fresh [agave]({tag}agave) on the long finish.
+Fruit leads and [peat smoke]({tag}peat smoke) stays in the background. The clearest shift is from charred to juicy [pineapple]({tag}pineapple), then to fresh agave on the long finish.

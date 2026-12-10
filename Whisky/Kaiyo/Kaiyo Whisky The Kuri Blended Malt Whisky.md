@@ -3,8 +3,8 @@ Summary: A floral, fruity blended malt with a drying wood character and a gently
 Tags: [[Japanese]], [[Blended malt]], [[Kaiyo]]
 Discovery_tags: fruity
 Flavour_nose: malt; dried fruit
-Flavour_taste: oak; orange
-Flavour_finish: leather; stone fruit
+Flavour_taste: oak; orange; coffee
+Flavour_finish: leather; stone fruit; berries
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
@@ -15,15 +15,15 @@ Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kaiyo/kaiyo-whisky-th
 
 ## Nose
 
-Floral [malt]({tag}malt) meets [dried fruit]({tag}dried fruit), particularly sultanas, with a delicate hint of [hibiscus]({tag}hibiscus).
+Floral [malt]({tag}malt) meets [dried fruit]({tag}dried fruit), particularly sultanas, with a delicate hint of hibiscus.
 
 ## Taste
 
-Drying [oak]({tag}oak)-like notes sit alongside dried [orange]({tag}orange) peel. There is a light [jasmine tea]({tag}jasmine tea) character, followed by earthier [coffee]({tag}coffee).
+Drying [oak]({tag}oak)-like notes sit alongside dried [orange]({tag}orange) peel. There is a light jasmine tea character, followed by earthier [coffee]({tag}coffee).
 
 ## Finish
 
-A touch of [leather]({tag}leather) and soft [stone fruit]({tag}stone fruit), with [raspberry]({tag}raspberry), toasted [nuts]({tag}nuts) and a suggestion of [gingerbread]({tag}gingerbread).
+A touch of [leather]({tag}leather) and soft [stone fruit]({tag}stone fruit), with [raspberry]({tag}berries), toasted nuts and a suggestion of gingerbread.
 
 ## Flavour profile
 

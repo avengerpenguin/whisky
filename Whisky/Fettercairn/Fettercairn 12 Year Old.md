@@ -8,7 +8,7 @@ Style: Single malt Scotch whisky
 ABV: 40
 Flavour_nose: pear; vanilla
 Flavour_taste: stone fruit
-Flavour_finish: dried fruit; toffee
+Flavour_finish: dried fruit; toffee; coffee
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/fettercairn/fettercairn-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/fettercairn/fettercairn-12-year-old-whisky/
@@ -36,7 +36,7 @@ Ripe [stone fruit]({tag}stone fruit) recalls nectarine on a light, juicy palate,
 
 ## Finish
 
-[Dried fruit]({tag}dried fruit) develops into raisin-like depth, followed by roasted coffee and dark [toffee]({tag}toffee).
+[Dried fruit]({tag}dried fruit) develops into raisin-like depth, followed by roasted [coffee]({tag}coffee) and dark [toffee]({tag}toffee).
 
 ## Flavour profile
 

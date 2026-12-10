@@ -2,7 +2,7 @@ Title: The Six Isles Batch Strength Blended Malt Whisky
 Summary: A 58% ABV island blend with a briny edge, bright fruit and a long, smoky finish.
 Tags: [[Scotch]], [[Blended malt]], [[The Six Isles]], [[Ian Macleod Distillers]]
 Discovery_tags: smoky; coastal; fruity; sweet
-Flavour_nose: peat smoke; sea salt
+Flavour_nose: peat smoke; sea salt; berries
 Flavour_taste: peat smoke; sea salt; citrus; apple; vanilla; black pepper
 Flavour_finish: peat smoke; sea salt
 ABV: 58%
@@ -15,7 +15,7 @@ Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ian-macleod/the-six-i
 
 ## Nose
 
-Bonfire-like [peat smoke]({tag}peat smoke) comes with a cool [sea salt]({tag}sea salt) edge. A softer, creamy berry sweetness sits behind it.
+Bonfire-like [peat smoke]({tag}peat smoke) comes with a cool [sea salt]({tag}sea salt) edge. A softer, creamy [berry sweetness]({tag}berries) sits behind it.
 
 ## Taste
 

@@ -3,7 +3,7 @@ Summary: The fourth Classic Cut is sweet and fruit-led, with a warming palate an
 Tags: [[The Macallan]], [[Scotch]], [[Single malt]]
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; dried fruit; honey; vanilla
-Flavour_taste: vanilla; orange; oak
+Flavour_taste: vanilla; orange; oak; ginger
 Flavour_finish: citrus
 ABV: 55%
 Size: 70cl
@@ -23,7 +23,7 @@ Creamy [vanilla]({tag}vanilla) and sweet [orange]({tag}orange) sit alongside the
 
 ## Finish
 
-A bright [citrus]({tag}citrus) note carries the sweetness into the finish, then fades to a more savoury, fresh-herb note reminiscent of [thyme]({tag}thyme).
+A bright [citrus]({tag}citrus) note carries the sweetness into the finish, then fades to a more savoury, fresh-herb note reminiscent of thyme.
 
 ## Flavour profile
 

@@ -6,7 +6,7 @@ Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 46
 Flavour_nose: toffee; apple; vanilla; cinnamon
-Flavour_taste: orange
+Flavour_taste: orange; coffee
 Flavour_finish: dark chocolate
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-steam-and-fire-whisky.jpg
 Buy_retailer: Master of Malt
@@ -30,7 +30,7 @@ Sweet [toffee]({tag}toffee), [apple]({tag}apple), fudge and [vanilla]({tag}vanil
 
 ## Taste
 
-A silky palate brings [orange]({tag}orange), peach, marmalade, coffee, melted brown sugar and roasted marshmallow.
+A silky palate brings [orange]({tag}orange), peach, marmalade, [coffee]({tag}coffee), melted brown sugar and roasted marshmallow.
 
 ## Finish
 

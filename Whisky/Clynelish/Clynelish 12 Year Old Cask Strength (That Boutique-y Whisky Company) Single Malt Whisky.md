@@ -2,9 +2,9 @@ Title: Clynelish 12 Year Old Cask Strength (That Boutique-y Whisky Company) Sing
 Summary: A waxy, fruity Highland single malt with creamy sweetness and a softly salty edge.
 Tags: [[Scotch]], [[Single malt]], [[Clynelish]], [[Highland]], [[That Boutique-y Whisky Company]]
 Discovery_tags: sweet; fruity; coastal
-Flavour_nose: vanilla
+Flavour_nose: vanilla; banana
 Flavour_taste: sea salt; vanilla
-Flavour_finish: malt; orange
+Flavour_finish: malt; orange; coconut
 Age: 12 years
 ABV: 54%
 Bottle_size: 70cl

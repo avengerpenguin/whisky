@@ -7,7 +7,7 @@ Country: Northern Ireland
 Style: Irish single malt whiskey
 ABV: 40
 Flavour_nose: honey; vanilla; cocoa
-Flavour_taste: vanilla; cocoa; stone fruit
+Flavour_taste: vanilla; cocoa; stone fruit; coffee
 Flavour_finish: oak; stone fruit
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-10-year-old-whiskey/
@@ -32,7 +32,7 @@ Fresh [honey]({tag}honey) opens the aroma, followed by [vanilla]({tag}vanilla) a
 
 ## Taste
 
-[Vanilla]({tag}vanilla) bean and mocha-like [cocoa]({tag}cocoa) sit alongside dried apricot, expressed here as [stone fruit]({tag}stone fruit). The cask influence is present but does not overwhelm the malt's fresh character.
+[Vanilla]({tag}vanilla) bean and [mocha]({tag}coffee)-like [cocoa]({tag}cocoa) sit alongside dried apricot, expressed here as [stone fruit]({tag}stone fruit). The cask influence is present but does not overwhelm the malt's fresh character.
 
 ## Finish
 

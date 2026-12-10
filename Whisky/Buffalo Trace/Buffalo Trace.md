@@ -5,7 +5,7 @@ Discovery_tags: sweet; fruity
 Country: United States
 Style: Kentucky straight bourbon whiskey
 ABV: 45
-Flavour_nose: vanilla
+Flavour_nose: vanilla; mint
 Flavour_taste: toffee; oak
 Flavour_finish: oak
 Buy_retailer: Master of Malt
@@ -26,7 +26,7 @@ Buffalo Trace is a Kentucky straight bourbon whiskey, matured for many years in 
 
 ## Nose
 
-[Vanilla]({tag}vanilla), mint and molasses set a sweet, aromatic opening.
+[Vanilla]({tag}vanilla), [mint]({tag}mint) and molasses set a sweet, aromatic opening.
 
 ## Taste
 

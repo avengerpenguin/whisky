@@ -3,7 +3,7 @@ Summary: The 28-bottle Forgotten Gems release pairs fruit sweetness with a firml
 Tags: [[Scotch]], [[Single malt]], [[Macallan]], [[Speyside]], [[Forgotten Gems]], [[Independent bottling]]
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; leather; dried fruit; orange
-Flavour_taste: stone fruit; orange; walnut; liquorice
+Flavour_taste: stone fruit; orange; walnut; liquorice; berries
 Flavour_finish: oak; malt; dried fruit; stone fruit
 ABV: 47.7%
 Age: 24 years
@@ -24,7 +24,7 @@ Old [oak]({tag}oak) and [leather]({tag}leather) give the aroma depth. Sticky [dr
 
 ## Taste
 
-Dark berry jam leads into a softer, almost creamy [stone fruit]({tag}stone fruit) note. Dried [orange]({tag}orange) keeps the fruit from feeling one-note, with earthy [walnut]({tag}walnut) and a small touch of [liquorice]({tag}liquorice) alongside.
+[Dark berry jam]({tag}berries) leads into a softer, almost creamy [stone fruit]({tag}stone fruit) note. Dried [orange]({tag}orange) keeps the fruit from feeling one-note, with earthy [walnut]({tag}walnut) and a small touch of [liquorice]({tag}liquorice) alongside.
 
 ## Finish
 

@@ -3,7 +3,7 @@ Summary: A limited-edition blended Scotch inspired by Indian festive flavours, w
 Tags: [[Scotch]], [[Blended whisky]], [[Johnnie Walker]]
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: citrus; honey
-Flavour_taste: honey; cinnamon; citrus
+Flavour_taste: honey; cinnamon; citrus; cocoa; clove
 Flavour_finish: citrus; caramel
 ABV: 40.8%
 Bottle_size: 70cl
@@ -15,16 +15,16 @@ Image_url: https://images.masterofmalt.com/Whiskies/p-2007/johnnie-walker/johnni
 
 ## Nose
 
-Bright [citrus]({tag}citrus) and a touch of [honey]({tag}honey) sit alongside fragrant [cardamom]({tag}cardamom), [saffron]({tag}saffron) and a delicate [rosewater]({tag}rosewater) note.
+Bright [citrus]({tag}citrus) and a touch of [honey]({tag}honey) sit alongside fragrant cardamom, saffron and a delicate rosewater note.
 
 ## Taste
 
-[Honey]({tag}honey) gives the palate its sweetness, with [chocolate]({tag}chocolate)-coated fruit and warming [cinnamon]({tag}cinnamon) and [clove]({tag}clove). A little [citrus]({tag}citrus) peel and floral character lift the richer flavours.
+[Honey]({tag}honey) gives the palate its sweetness, with [chocolate]({tag}cocoa)-coated fruit and warming [cinnamon]({tag}cinnamon) and [clove]({tag}clove). A little [citrus]({tag}citrus) peel and floral character lift the richer flavours.
 
 ## Finish
 
-Long and gently spiced, with lingering [citrus]({tag}citrus), soft [caramel]({tag}caramel) sweetness and a delicate thread of [smoke]({tag}smoke).
+Long and gently spiced, with lingering [citrus]({tag}citrus), soft [caramel]({tag}caramel) sweetness and a delicate thread of smoke.
 
 ## Flavour profile
 
-A fragrant, sweet-spiced blend built around [citrus]({tag}citrus), [honey]({tag}honey) and [cinnamon]({tag}cinnamon), with [smoke]({tag}smoke) kept in the background.
+A fragrant, sweet-spiced blend built around [citrus]({tag}citrus), [honey]({tag}honey) and [cinnamon]({tag}cinnamon), with smoke kept in the background.

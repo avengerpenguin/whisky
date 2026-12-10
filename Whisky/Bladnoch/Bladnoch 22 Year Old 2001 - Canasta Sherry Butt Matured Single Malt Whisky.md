@@ -17,7 +17,7 @@ Creamy apricot leads the [stone fruit]({tag}stone fruit) character, with a subtl
 
 ## Taste
 
-Sweet [stone fruit]({tag}stone fruit) takes on an apricot-jam character, accompanied by a note of [tobacco leaf]({tag}tobacco leaf).
+Sweet [stone fruit]({tag}stone fruit) takes on an apricot-jam character, accompanied by a note of tobacco leaf.
 
 ## Finish
 

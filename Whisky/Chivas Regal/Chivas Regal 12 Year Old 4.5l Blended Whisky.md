@@ -12,7 +12,7 @@ Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=6043&fid=3231&url=https://www.masterofmalt.com/whiskies/chivas/chivas-regal-12-year-old-45l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=6043
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chivas/chivas-regal-12-year-old-45l-whisky.jpg
 
-Chivas Regal 12 is a blended [Scotch]({tag}scotch) made from malt and grain whiskies, including [Strathisla]({tag}strathisla) single malt. This 4.5-litre bottling comes with a cradle to help with pouring.
+Chivas Regal 12 is a blended [Scotch]({tag}scotch) made from malt and grain whiskies, including Strathisla single malt. This 4.5-litre bottling comes with a cradle to help with pouring.
 
 ## Nose
 

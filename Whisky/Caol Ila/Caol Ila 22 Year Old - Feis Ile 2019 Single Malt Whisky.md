@@ -3,7 +3,7 @@ Summary: A 22-year-old Islay festival bottling at 58.4% ABV, with gentle [peat s
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Fèis Ìle]]
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
 Flavour_nose: peat smoke; apple; leather
-Flavour_taste: citrus; iodine; sea salt; dried fruit
+Flavour_taste: citrus; iodine; sea salt; dried fruit; mint
 Flavour_finish: peat smoke; caramel
 ABV: 58.4%
 Bottle_size: 70cl
@@ -24,7 +24,7 @@ Bright [citrus]({tag}citrus) and cool [mint]({tag}mint) give the palate a fresh 
 
 ## Finish
 
-Long, with [peat smoke]({tag}peat smoke) lingering alongside a darker note of burnt [caramel]({tag}caramel). A warm prickle of [spice]({tag}spice) carries through the aftertaste.
+Long, with [peat smoke]({tag}peat smoke) lingering alongside a darker note of burnt [caramel]({tag}caramel). A warm prickle of spice carries through the aftertaste.
 
 ## Flavour profile
 

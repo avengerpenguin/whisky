@@ -2,9 +2,9 @@ Title: The Macallan 25 Year Old Sherry Oak (2022 Release) Single Malt Whisky
 Summary: Bright citrus on the nose gives way to a full, dried-fruit palate and a long, spicy finish threaded with wood smoke.
 Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]]
 Discovery_tags: sweet; smoky; sherried; fruity
-Flavour_nose: orange; lemon; cinnamon; sherry
-Flavour_taste: dried fruit; nutmeg; black pepper
-Flavour_finish: dried fruit
+Flavour_nose: orange; lemon; cinnamon; sherry; wood smoke
+Flavour_taste: dried fruit; nutmeg; black pepper; wood smoke
+Flavour_finish: dried fruit; wood smoke
 Age: 25 years
 ABV: 43%
 Bottle_size: 70cl

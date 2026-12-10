@@ -3,8 +3,8 @@ Summary: A 12-year-old blend with [vanilla]({tag}vanilla) sweetness, a tart frui
 Tags: [[Scotch]], [[Blended whisky]], [[Ian Macleod]]
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: vanilla; orange; honey; peat smoke
-Flavour_taste: dried fruit
-Flavour_finish: peat smoke; citrus; dark chocolate
+Flavour_taste: dried fruit; berries
+Flavour_finish: peat smoke; citrus; dark chocolate; mint
 Age: 12 years
 ABV: 40%
 Size: 70cl
@@ -20,7 +20,7 @@ Creamy [vanilla]({tag}vanilla) and a little [honey]({tag}honey) set a sweet base
 
 ## Taste
 
-The [dried fruit]({tag}dried fruit) has the soft sweetness of apricot, sharpened by tart [gooseberry]({tag}gooseberry). A gentle touch of spice sits behind the fruit rather than competing with it.
+The [dried fruit]({tag}dried fruit) has the soft sweetness of apricot, sharpened by tart [gooseberry]({tag}berries). A gentle touch of spice sits behind the fruit rather than competing with it.
 
 ## Finish
 

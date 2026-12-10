@@ -56,25 +56,24 @@ print(json.dumps(
           section. Use the exact canonical term as the {{tag}} target on the first
           useful mention in each section. Do not force a mapping that changes the
           meaning. In ## Flavour profile, link the principal canonical notes.
+        - Use {{tag}} links only for exact terms declared in this review's Tags,
+          Discovery_tags or Flavour_* fields. Use spaces, not percent escapes, in
+          the target. Leave other descriptors and incidental producer mentions as
+          plain text. Do not invent tags or assign notes to unsupported stages.
         - Syntax only: `Flavour_nose: peat smoke; vanilla` and
           `[peat smoke]({{tag}}peat smoke)`. These are not facts about the stub.
 
         Canonical flavour terms: {canonical_flavours()}
-        
-        The Tags: metadata can be other ways of categorising. Include at a minimum whether it fits any of:
-        
+
+        Include the following in Tags when applicable:
+
         - Scotch
         - Japanese
         - Irish
         - Single malt
-        
-        Any mentions of flavours, distilleries and the tags above should be rendered in the Pelican tag
-        syntax, e.g. [Glenmorangie]({{tag}}glenmorangie) so we have tag pages on all distilleries, flavour tags
-        and broad categories like scotch, irish etc.
 
-        The Buy_url: must be a tracker link starting with something like https://go.adt253.net/ and with
-        the product page URL as a url param.
-       
+        If the bottle or required review details cannot be verified, return
+        only NEEDS_REVIEW: <short reason>. Do not output reasoning or drafts.
 
         <stub>
         """) + stub_article + "\n</stub>\n",

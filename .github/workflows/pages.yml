@@ -31,6 +31,7 @@ jobs:
       - run: invoke entities
 
       - run: invoke publish
+      - run: invoke links --output dist
 
       - uses: actions/upload-pages-artifact@v5
         with:

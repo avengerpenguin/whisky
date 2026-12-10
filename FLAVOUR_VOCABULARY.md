@@ -38,9 +38,22 @@ Use this controlled vocabulary when writing whisky-review tasting notes. It keep
 | peat smoke | `peat smoke` | peat, smoky, smoke-led | smoke, smoky |
 | sea salt | `sea salt` | saline, maritime salinity, sea spray | salt, coastal brine, brine |
 | sherry | `sherry` | sherried, sherry sweetness | — |
-| stone fruit | `stone fruit` | peach, apricot, plum | peach, apricot, plum |
+| stone fruit | `stone fruit` | peach, apricot, plum, cherry, nectarine | peach, apricot, plum, cherry, nectarine |
 | toffee | `toffee` | caramel-like toffee | — |
 | vanilla | `vanilla` | vanilla sweetness | — |
 | walnut | `walnut` | walnuts, nutty walnut | nuts |
+| banana | `banana` | green banana, banana milkshake | — |
+| berries | `berries` | red or dark berries, blackberry, gooseberry, raspberry, strawberry jam | individual berry names |
+| clove | `clove` | cloves | — |
+| coconut | `coconut` | toasted coconut | toasted coconut |
+| coffee | `coffee` | espresso, coffee grounds, mocha | espresso, mocha |
+| ginger | `ginger` | ginger biscuit, stem ginger, candied ginger | — |
+| hazelnut | `hazelnut` | hazelnuts, candied hazelnut | — |
+| mango | `mango` | fresh or ripe mango | — |
+| mint | `mint` | minty, peppermint | peppermint |
+| pineapple | `pineapple` | charred or grilled pineapple | — |
+| wood smoke | `wood smoke` | woodsmoke | — |
+
+Use `peat smoke` when the prose identifies peat or describes smoke in a verified peated whisky. Do not relabel wood smoke or unspecified smoke as peat. Keep unspecified smoke as plain prose or link to the `smoky` discovery facet when applicable.
 
 Add a new canonical term only when it describes a recurring, independently useful discovery note. Record its aliases here at the same time. Where a broader or more precise term already exists, prefer that existing canonical term.

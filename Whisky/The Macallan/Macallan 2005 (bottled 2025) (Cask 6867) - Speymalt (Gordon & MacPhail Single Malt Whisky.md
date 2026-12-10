@@ -2,7 +2,7 @@ Title: Macallan 2005 Speymalt 20 Year Old (2025), Cask 6867 — Gordon & MacPhai
 Summary: A single-cask Speymalt with a fruitcake-like nose, a bittersweet palate and a peppery finish.
 Tags: [[Scotch]], [[Single malt]], [[Macallan]], [[Speyside]], [[Gordon & MacPhail]], [[Speymalt]], [[Single cask]]
 Discovery_tags: sweet; sherried; fruity
-Flavour_nose: orange; cinnamon; dried fruit
+Flavour_nose: orange; cinnamon; dried fruit; hazelnut
 Flavour_taste: orange; dried fruit; dark chocolate
 Flavour_finish: dried fruit; black pepper
 ABV: 56.7%
@@ -20,7 +20,7 @@ The published notes point to a contrast between bright [orange peel]({tag}orange
 
 ## Nose
 
-Bitter [orange peel]({tag}orange) and warm [cinnamon]({tag}cinnamon) give the fruitcake-like aroma some lift. The [dried fruit]({tag}dried fruit) sweetness sits alongside a nutty whiff of toasted hazelnuts.
+Bitter [orange peel]({tag}orange) and warm [cinnamon]({tag}cinnamon) give the fruitcake-like aroma some lift. The [dried fruit]({tag}dried fruit) sweetness sits alongside a nutty whiff of toasted [hazelnuts]({tag}hazelnut).
 
 ## Taste
 

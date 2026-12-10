@@ -3,7 +3,7 @@ Summary: [Peat smoke]({tag}peat smoke) meets [peach and apricot]({tag}stone frui
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[The Single Cask]]
 Discovery_tags: smoky; fruity
 Flavour_nose: peat smoke; stone fruit; citrus; malt; oak; cinnamon
-Flavour_taste: peat smoke; citrus
+Flavour_taste: peat smoke; citrus; mango
 Flavour_finish: peat smoke; lemon
 ABV: 52.8%
 Bottle_size: 70cl
@@ -20,7 +20,7 @@ The published notes suggest a whisky that keeps its [peat smoke]({tag}peat smoke
 
 ## Nose
 
-[Peat smoke]({tag}peat smoke) sits alongside [peach and apricot]({tag}stone fruit), with a tang of [lime]({tag}citrus). [Malt]({tag}malt) and [oak]({tag}oak) give the fruit a grainy, woody backdrop, while [cinnamon]({tag}cinnamon) and [white pepper]({tag}white pepper) add spice.
+[Peat smoke]({tag}peat smoke) sits alongside [peach and apricot]({tag}stone fruit), with a tang of [lime]({tag}citrus). [Malt]({tag}malt) and [oak]({tag}oak) give the fruit a grainy, woody backdrop, while [cinnamon]({tag}cinnamon) and white pepper add spice.
 
 ## Taste
 

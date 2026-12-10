@@ -11,7 +11,7 @@ Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=132523&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-12-year-old-2011-old-malt-cask-25th-anniversary-hunter-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132523
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-12-year-old-2011-old-malt-cask-25th-anniversary-hunter-laing-whisky.jpg
 
-Hunter Laing bottled this 12-year-old [Caol Ila]({tag}caol malt) for the Old Malt Cask 25th Anniversary series. The Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) was distilled in 2011 and bottled in 2023, with 750 bottles drawn from a Manzanilla [sherry]({tag}sherry) butt.
+Hunter Laing bottled this 12-year-old [Caol Ila]({tag}caol ila) for the Old Malt Cask 25th Anniversary series. The Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) was distilled in 2011 and bottled in 2023, with 750 bottles drawn from a Manzanilla [sherry]({tag}sherry) butt.
 
 ## Flavour profile
 

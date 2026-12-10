@@ -3,7 +3,7 @@ Summary: A fruity independent Speyburn with pear, confectionery sweetness and a 
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Speyburn]], [[That Boutique-y Whisky Company]]
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; toffee; citrus
-Flavour_taste: caramel; malt; dark chocolate; pear
+Flavour_taste: caramel; malt; dark chocolate; pear; mint
 Flavour_finish: pear; lemon
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=88942&fid=3231&url=https://www.masterofmalt.com/whiskies/speyburn/speyburn-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88942
@@ -17,7 +17,7 @@ Juicy [pear]({tag}pear) meets soft [toffee]({tag}toffee), with a buttery, bready
 
 ## Taste
 
-A tangy arrival gives way to salted [caramel]({tag}caramel) and cereal-like [malt]({tag}malt). [Pear]({tag}pear) and [dark chocolate]({tag}dark chocolate) add fruit and richness, with a hint of mint.
+A tangy arrival gives way to salted [caramel]({tag}caramel) and cereal-like [malt]({tag}malt). [Pear]({tag}pear) and [dark chocolate]({tag}dark chocolate) add fruit and richness, with a hint of [mint]({tag}mint).
 
 ## Finish
 

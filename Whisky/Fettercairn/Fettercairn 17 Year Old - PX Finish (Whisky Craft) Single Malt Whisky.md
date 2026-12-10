@@ -2,9 +2,9 @@ Title: Fettercairn 17 Year Old - PX Finish (Whisky Craft) Single Malt Whisky
 Summary: A cask-strength Highland single malt with baked fruit, warming spice and a drying walnut finish.
 Tags: [[Scotch]], [[Single malt]], [[Fettercairn]], [[Whisky Craft]], [[Highland]]
 Discovery_tags: sweet; fruity; sherried
-Flavour_nose: apple; honey; dried fruit; oak
+Flavour_nose: apple; honey; dried fruit; oak; ginger
 Flavour_taste: dried fruit; walnut; cinnamon; sherry
-Flavour_finish: walnut; cinnamon; dried fruit
+Flavour_finish: walnut; cinnamon; dried fruit; ginger
 Age: 17 years
 ABV: 53.4%
 Bottle_size: 70cl
@@ -16,7 +16,7 @@ Whisky Craft’s Season Five bottling brings together 17-year-old [Fettercairn](
 
 ## Nose
 
-Baked [apple]({tag}apple) and [honey]({tag}honey) meet raisin-like [dried fruit]({tag}dried fruit), with mature [oak]({tag}oak) and a warming spice note behind them. A little water brings out fresh ginger.
+Baked [apple]({tag}apple) and [honey]({tag}honey) meet raisin-like [dried fruit]({tag}dried fruit), with mature [oak]({tag}oak) and a warming spice note behind them. A little water brings out [fresh ginger]({tag}ginger).
 
 ## Taste
 
@@ -24,7 +24,7 @@ Rich [dried fruit]({tag}dried fruit) takes a darker turn, balanced by savoury [w
 
 ## Finish
 
-The finish becomes drier, with [walnut]({tag}walnut), ginger and [cinnamon]({tag}cinnamon), before juicy raisin-like [dried fruit]({tag}dried fruit) returns.
+The finish becomes drier, with [walnut]({tag}walnut), [ginger]({tag}ginger) and [cinnamon]({tag}cinnamon), before juicy raisin-like [dried fruit]({tag}dried fruit) returns.
 
 ## Flavour profile
 

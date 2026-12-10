@@ -2,7 +2,7 @@ Title: Robusto Cigar Malt 11 Year Old, Batch 2 – The Whisky Cellar
 Summary: A rich, savoury blended malt with just enough sweetness to balance its bitterness and a long, gently smoky finish.
 Tags: [[Scotch]], [[Blended Malt]], [[The Whisky Cellar]]
 Discovery_tags: sweet; smoky; sherried; fruity
-Flavour_nose: dried fruit; peat smoke
+Flavour_nose: dried fruit; peat smoke; coffee
 Flavour_taste: dark chocolate; orange
 Flavour_finish: peat smoke
 Age: 11 years
@@ -16,11 +16,11 @@ Batch 2 of Robusto is an 11-year-old [blended malt]({tag}blended malt) [Scotch](
 
 ## Nose
 
-Raisin-like [dried fruit]({tag}dried fruit) meets the earthiness of [coffee grounds]({tag}coffee) and the fragrance of [pipe tobacco]({tag}tobacco). There's a little [beef broth]({tag}beef broth) underneath, with a faint, ashy thread of [peat smoke]({tag}peat smoke) in the background.
+Raisin-like [dried fruit]({tag}dried fruit) meets the earthiness of [coffee grounds]({tag}coffee) and the fragrance of pipe tobacco. There's a little beef broth underneath, with a faint, ashy thread of [peat smoke]({tag}peat smoke) in the background.
 
 ## Taste
 
-Bitter [dark chocolate]({tag}dark chocolate) gives the sweetness of candied [orange]({tag}orange) peel something to push against. A note of [smoked salami]({tag}smoked meat) tips the palate firmly towards the savoury.
+Bitter [dark chocolate]({tag}dark chocolate) gives the sweetness of candied [orange]({tag}orange) peel something to push against. A note of smoked salami tips the palate firmly towards the savoury.
 
 ## Finish
 

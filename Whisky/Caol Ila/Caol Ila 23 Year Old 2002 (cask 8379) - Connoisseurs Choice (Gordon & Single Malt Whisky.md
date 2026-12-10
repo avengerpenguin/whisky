@@ -2,9 +2,9 @@ Title: Caol Ila 23 Year Old 2002 (Cask 8379) – Gordon & MacPhail Connoisseurs 
 Summary: A 23-year-old Islay bottling with a bright fruit profile and a finish that lingers like a dying bonfire.
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Gordon & MacPhail]]
 Discovery_tags: fruity; smoky; sweet; coastal
-Flavour_nose: vanilla; peat smoke
+Flavour_nose: vanilla; peat smoke; pineapple
 Flavour_taste: apple; lemon; peat smoke; cocoa; orange; oak
-Flavour_finish: peat smoke
+Flavour_finish: peat smoke; mango
 Distillery: Caol Ila
 Bottler: Gordon & MacPhail
 Age: 23 years
@@ -26,7 +26,7 @@ The published notes point to a fruit-led whisky rather than a smoke-heavy one: [
 
 ## Nose
 
-Bright [pineapple]({tag}pineapple) sits against the softer sweetness of [white chocolate]({tag}white chocolate) and [vanilla]({tag}vanilla), with [peat smoke]({tag}peat smoke) giving the nose a savoury edge.
+Bright [pineapple]({tag}pineapple) sits against the softer sweetness of white chocolate and [vanilla]({tag}vanilla), with [peat smoke]({tag}peat smoke) giving the nose a savoury edge.
 
 ## Taste
 
@@ -34,4 +34,4 @@ Red [apple]({tag}apple) and a slightly salty [lemon]({tag}lemon) note bring a cr
 
 ## Finish
 
-[Mango]({tag}mango) and [lychee]({tag}lychee) carry the fruit sweetness into the finish, while the [peat smoke]({tag}peat smoke) lingers like the last embers of a bonfire.
+[Mango]({tag}mango) and lychee carry the fruit sweetness into the finish, while the [peat smoke]({tag}peat smoke) lingers like the last embers of a bonfire.

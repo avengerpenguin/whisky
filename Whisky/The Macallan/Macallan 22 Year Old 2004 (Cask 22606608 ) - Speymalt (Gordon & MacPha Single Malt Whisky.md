@@ -4,7 +4,7 @@ Tags: [[Scotch]], [[Single malt]], [[Macallan]], [[Speyside]], [[Gordon & MacPha
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; vanilla; cinnamon
 Flavour_taste: orange; dried fruit; dark chocolate
-Flavour_finish: oak; cocoa
+Flavour_finish: oak; cocoa; berries
 ABV: 59.3%
 Size: 70cl
 Buy_retailer: Master of Malt
@@ -27,4 +27,4 @@ Stewed raisins lead the [dried fruit]({tag}dried fruit) aromas. [Vanilla]({tag}v
 
 ## Finish
 
-Toasted [oak]({tag}oak) lingers, with a tart flicker of [raspberry]({tag}raspberry) against the darker taste of [cocoa]({tag}cocoa).
+Toasted [oak]({tag}oak) lingers, with a tart flicker of [raspberry]({tag}berries) against the darker taste of [cocoa]({tag}cocoa).

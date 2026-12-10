@@ -7,7 +7,7 @@ Country: United States
 Style: Kentucky straight bourbon whiskey
 ABV: 45
 Flavour_nose: caramel; oak; vanilla
-Flavour_taste: caramel; cinnamon; oak
+Flavour_taste: caramel; cinnamon; oak; berries
 Flavour_finish: oak; cinnamon
 Buy_retailer: Master of Malt
 Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/four-roses-small-batch-bourbon-whiskey/
@@ -32,7 +32,7 @@ Four Roses Small Batch is a Kentucky straight bourbon blended from four of the d
 
 ## Taste
 
-The palate moves from red berries into [caramel]({tag}caramel), dry [oak]({tag}oak) and [cinnamon]({tag}cinnamon)-like spice. The four-recipe blend gives the sweetness and spice room to sit alongside one another.
+The palate moves from [red berries]({tag}berries) into [caramel]({tag}caramel), dry [oak]({tag}oak) and [cinnamon]({tag}cinnamon)-like spice. The four-recipe blend gives the sweetness and spice room to sit alongside one another.
 
 ## Finish
 

@@ -19,11 +19,11 @@ Moncreiffe Signature is a blended [Scotch]({tag}scotch) bottled at 46% ABV in a 
 
 ## Nose
 
-Buttery [caramel]({tag}caramel) sits alongside fresh [apricot]({tag}stone fruit), with [raisins]({tag}dried fruit) giving the aroma a deeper sweetness. A faint [cigar-box note]({tag}cigar box) offsets the fruit.
+Buttery [caramel]({tag}caramel) sits alongside fresh [apricot]({tag}stone fruit), with [raisins]({tag}dried fruit) giving the aroma a deeper sweetness. A faint cigar-box note offsets the fruit.
 
 ## Taste
 
-The [apricot]({tag}stone fruit) turns jammy on the palate. Soft [toffee]({tag}toffee) and fudge-like [vanilla]({tag}vanilla) carry the sweetness, with a touch of [toast]({tag}toast) underneath.
+The [apricot]({tag}stone fruit) turns jammy on the palate. Soft [toffee]({tag}toffee) and fudge-like [vanilla]({tag}vanilla) carry the sweetness, with a touch of toast underneath.
 
 ## Finish
 

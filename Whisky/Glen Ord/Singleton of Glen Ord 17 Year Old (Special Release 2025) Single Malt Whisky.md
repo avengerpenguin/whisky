@@ -3,7 +3,7 @@ Summary: A fruity, savoury Highland single malt with a smoky mezcal-cask influen
 Tags: [[Scotch]], [[Single malt]], [[Glen Ord]], [[Highland]]
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: pear; apple; dried fruit; nutmeg
-Flavour_taste: dried fruit; cocoa; oak
+Flavour_taste: dried fruit; cocoa; oak; ginger
 Flavour_finish: leather; oak
 Age: 17 years
 ABV: 55.5%
@@ -24,7 +24,7 @@ Smooth and sweet at first, with [dried fruit]({tag}dried fruit), a little [cocoa
 
 ## Finish
 
-Long and warming, with [leather]({tag}leather), drying [oak]({tag}oak), peppery spice and a faint wisp of mezcal-like [smoke]({tag}smoke).
+Long and warming, with [leather]({tag}leather), drying [oak]({tag}oak), peppery spice and a faint wisp of mezcal-like smoke.
 
 ## Flavour profile
 

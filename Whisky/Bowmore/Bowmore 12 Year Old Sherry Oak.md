@@ -6,7 +6,7 @@ Region: Islay
 Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 40
-Flavour_nose: vanilla; caramel
+Flavour_nose: vanilla; caramel; berries
 Flavour_taste: vanilla; caramel
 Flavour_finish: oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-12-year-old-sherry-oak-whisky.jpg
@@ -28,7 +28,7 @@ Bowmore 12 Year Old Sherry Oak is an Islay single malt matured in Oloroso sherry
 
 ## Nose
 
-Red-berry fruit and peach sit alongside rich [vanilla]({tag}vanilla) and [caramel]({tag}caramel).
+[Red-berry fruit]({tag}berries) and peach sit alongside rich [vanilla]({tag}vanilla) and [caramel]({tag}caramel).
 
 ## Taste
 

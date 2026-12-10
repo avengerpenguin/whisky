@@ -2,8 +2,8 @@ Title: Auchentoshan American Oak Single Malt Whisky
 Summary: A light Lowland single malt with creamy sweetness, soft fruit and a fresh citrus finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Auchentoshan]]; [[Lowland]]
 Discovery_tags: sweet; fruity
-Flavour_nose: vanilla; citrus; toffee
-Flavour_taste: vanilla; stone fruit; toffee
+Flavour_nose: vanilla; citrus; toffee; coconut
+Flavour_taste: vanilla; stone fruit; toffee; coconut
 Flavour_finish: citrus; toffee
 ABV: 40%
 Bottle_size: 70cl

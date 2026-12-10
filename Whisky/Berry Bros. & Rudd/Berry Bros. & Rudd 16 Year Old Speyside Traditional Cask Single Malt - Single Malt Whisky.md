@@ -2,7 +2,7 @@ Title: Berry Bros. & Rudd 16 Year Old Speyside Traditional Cask Single Malt
 Summary: A sweet, nutty Speyside single malt with a gentle fruity finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Berry Bros. & Rudd]]
 Discovery_tags: sweet; fruity
-Flavour_nose: butterscotch
+Flavour_nose: butterscotch; hazelnut
 Flavour_taste: honey; malt; oak
 Flavour_finish: oak; stone fruit
 Age: 16 years

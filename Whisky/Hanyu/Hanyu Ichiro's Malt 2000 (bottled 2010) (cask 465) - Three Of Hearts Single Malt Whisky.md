@@ -2,7 +2,7 @@ Title: Hanyu Ichiro's Malt 2000 Three of Hearts, Cask 465
 Summary: A fruit-forward Hanyu Card Series single malt, bottled in 2010 after a Port pipe finish.
 Tags: [[Japanese]], [[Single malt]], [[Hanyu]], [[Ichiro's Malt]], [[Single cask]]
 Discovery_tags: sweet; fruity
-Flavour_nose: apple; orange; vanilla; cinnamon
+Flavour_nose: apple; orange; vanilla; cinnamon; berries
 Flavour_taste: apple; pear; cinnamon; oak
 Flavour_finish: cinnamon
 ABV: 61.2%
@@ -15,7 +15,7 @@ Three of Hearts is a [Japanese]({tag}japanese) [single malt]({tag}single malt) d
 
 ## Nose
 
-Fresh [apple]({tag}apple) and [orange]({tag}orange) mingle with berries, a little [vanilla]({tag}vanilla) and [cinnamon]({tag}cinnamon).
+Fresh [apple]({tag}apple) and [orange]({tag}orange) mingle with [berries]({tag}berries), a little [vanilla]({tag}vanilla) and [cinnamon]({tag}cinnamon).
 
 ## Taste
 

@@ -6,8 +6,8 @@ Region: Speyside
 Country: Scotland
 Style: Unpeated single malt Scotch whisky
 ABV: 46
-Flavour_nose: dark chocolate; honey; cinnamon; dried fruit
-Flavour_taste: apple; cocoa; nutmeg
+Flavour_nose: dark chocolate; honey; cinnamon; dried fruit; coffee
+Flavour_taste: apple; cocoa; nutmeg; coffee
 Flavour_finish: dark chocolate; dried fruit; oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenallachie/glenallachie-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
@@ -29,11 +29,11 @@ The GlenAllachie 12 Year Old is an unpeated Speyside malt that builds dark [choc
 
 ## Nose
 
-[Dark chocolate]({tag}dark chocolate) and treacle meet heather [honey]({tag}honey), with [cinnamon]({tag}cinnamon), espresso and sticky [dried fruit]({tag}dried fruit) adding depth.
+[Dark chocolate]({tag}dark chocolate) and treacle meet heather [honey]({tag}honey), with [cinnamon]({tag}cinnamon), [espresso]({tag}coffee) and sticky [dried fruit]({tag}dried fruit) adding depth.
 
 ## Taste
 
-Marzipan-like richness gives way to stewed [apple]({tag}apple), mocha, [cocoa]({tag}cocoa) and grated [nutmeg]({tag}nutmeg). The texture is rounded, sweet and spice-led.
+Marzipan-like richness gives way to stewed [apple]({tag}apple), [mocha]({tag}coffee), [cocoa]({tag}cocoa) and grated [nutmeg]({tag}nutmeg). The texture is rounded, sweet and spice-led.
 
 ## Finish
 

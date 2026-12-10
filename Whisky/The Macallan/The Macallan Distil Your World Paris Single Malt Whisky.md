@@ -20,12 +20,12 @@ The published notes point to a sweet, pastry-led whisky. [Almond]({tag}almond) a
 
 ## Nose
 
-Think of the [almond]({tag}almond) filling in a baked croissant, with [vanilla]({tag}vanilla) and sweet [nectarine]({tag}stone fruit) alongside. A trace of [rose]({tag}rose) and [sandalwood]({tag}sandalwood) gives the aroma a perfumed edge.
+Think of the [almond]({tag}almond) filling in a baked croissant, with [vanilla]({tag}vanilla) and sweet [nectarine]({tag}stone fruit) alongside. A trace of rose and sandalwood gives the aroma a perfumed edge.
 
 ## Taste
 
-[Buttered brioche]({tag}brioche) sets the tone. The fruit is more [peach dessert]({tag}stone fruit) than fresh nectarine here, with toasted [oak]({tag}oak) offsetting the pastry sweetness.
+Buttered brioche sets the tone. The fruit is more [peach dessert]({tag}stone fruit) than fresh nectarine here, with toasted [oak]({tag}oak) offsetting the pastry sweetness.
 
 ## Finish
 
-Warm [oak]({tag}oak) and a little [gentle spice]({tag}spice) mark the finish.
+Warm [oak]({tag}oak) and a little gentle spice mark the finish.
