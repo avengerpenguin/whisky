@@ -65,7 +65,6 @@ def _review_record(page):
         "region": _value(page, "region"),
         "country": _value(page, "country"),
         "style": _value(page, "style"),
-        "age_years": _value(page, "age_years"),
         "abv": _value(page, "abv"),
         "flavour_taste": _value(page, "flavour_taste"),
     }

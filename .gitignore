@@ -1,0 +1,7 @@
+/Specs
+venv
+.direnv
+.build-venv
+.junie
+/output
+.envrc.local

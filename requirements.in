@@ -1,3 +1,9 @@
 voltaire >= 1.0.1
 pelican
 invoke
+pydantic
+langchain
+langchain-openai
+fastmcp
+pytest
+pytest-asyncio
