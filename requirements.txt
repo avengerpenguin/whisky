@@ -74,9 +74,9 @@ email-validator==2.4.0
     # via pydantic
 exceptiongroup==1.3.2
     # via fastmcp-slim
-fastmcp==4.2.7
+fastmcp==4.2.8
     # via -r requirements.in
-fastmcp-slim[client,server]==4.2.7
+fastmcp-slim[client,server]==4.2.8
     # via fastmcp
 feedgenerator==2.2.1
     # via pelican
@@ -113,6 +113,8 @@ idna==3.21
     #   httpx2
     #   plantuml-markdown
     #   requests
+iniconfig==2.3.1
+    # via pytest
 invoke==3.0.3
     # via
     #   -r requirements.in
@@ -207,6 +209,7 @@ packaging==26.4
     #   fastmcp-slim
     #   langchain-core
     #   langsmith
+    #   pytest
 pathable==0.6.0
     # via jsonschema-path
 pelican==4.12.0
@@ -220,6 +223,8 @@ plantuml-markdown==3.11.6
     # via voltaire
 platformdirs==4.14.10
     # via fastmcp-slim
+pluggy==1.7.0
+    # via pytest
 py-key-value-aio[filetree,memory]==0.5.0
     # via fastmcp-slim
 pycparser==3.12
@@ -244,12 +249,19 @@ pydantic-settings==2.16.4
 pygments==2.19.2
     # via
     #   pelican
+    #   pytest
     #   rich
     #   rich-rst
 pyjwt[crypto]==2.15.1
     # via mcp
 pyperclip==1.11.0
     # via fastmcp-slim
+pytest==9.2.0
+    # via
+    #   -r requirements.in
+    #   pytest-asyncio
+pytest-asyncio==1.5.0
+    # via -r requirements.in
 python-dateutil==4.0.0
     # via
     #   ghp-import
