@@ -126,7 +126,7 @@
   const params = new URLSearchParams(location.search);
   const state = {
     types: new Set(params.getAll("type")),
-    tags: new Set(params.getAll("tag")),
+    tags: new Set(params.getAll("tag").filter((slug) => tagsBySlug.has(slug))),
     notes: new Set(params.getAll("note")),
     stage: params.get("in") || "any",
     q: "",

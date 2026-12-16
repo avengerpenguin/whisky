@@ -1,7 +1,7 @@
 Title: Nc'nean Organic Single Malt
 Summary: An elegant organic single malt with lemon, peach and apricot fruit, rye-like spice and a clean cask-led finish.
 Tags: [[Scotch whisky]], [[Single malt]], [[Nc'nean]]
-Discovery_tags: fruity; spicy
+Discovery_tags: fruity
 Country: Scotland
 Style: Organic single malt Scotch whisky
 ABV: 46

@@ -1,7 +1,7 @@
 Title: Lochlea Our Barley
 Summary: A 46% single malt with bright pear and marmalade, peppery cereal depth, and a long citrus finish.
 Tags: [[Scotch whisky]], [[Single malt]], [[Lochlea]]
-Discovery_tags: fruity; spicy
+Discovery_tags: fruity
 Country: Scotland
 Style: Single malt Scotch whisky
 ABV: 46

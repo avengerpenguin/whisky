@@ -1,7 +1,7 @@
 Title: Glen Scotia Victoriana
 Summary: A robust Campbeltown single malt with charred-bourbon and PX-sherry finishing, bringing caramel, oak and dark-chocolate notes.
 Tags: [[Scotch whisky]], [[Single malt]], [[Campbeltown]], [[Glen Scotia]]
-Discovery_tags: sherried; sweet; rich; spicy
+Discovery_tags: sherried; sweet
 Region: Campbeltown
 Country: Scotland
 Style: Single malt Scotch whisky

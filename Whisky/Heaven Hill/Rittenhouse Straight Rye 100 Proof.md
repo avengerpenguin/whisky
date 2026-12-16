@@ -1,7 +1,7 @@
 Title: Rittenhouse Straight Rye 100 Proof
 Summary: A four-year-old Bottled-in-Bond Pennsylvania-style rye with rye spice, restrained sweetness and a robust 50% ABV bottling strength.
 Tags: [[Rittenhouse]]
-Discovery_tags: spicy; sweet
+Discovery_tags: sweet
 Country: United States
 Style: Bottled-in-Bond straight rye whiskey
 ABV: 50

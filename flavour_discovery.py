@@ -14,14 +14,16 @@ from pelican.utils import slugify
 
 
 # Discovery tags are an editorial vocabulary, deliberately separate from the
-# broader whisky taxonomy in each review's ``Tags`` metadata field.
+# broader whisky taxonomy in each review's ``Tags`` metadata field. This
+# mapping defines both the allowed styles and their browsing order.
 DISPLAY_NAMES = {
     "sweet": "Sweet",
+    "fruity": "Fruity",
     "smoky": "Smoky",
     "sherried": "Sherried",
-    "fruity": "Fruity",
     "coastal": "Coastal",
 }
+
 
 # Short, unique editorial copy for each tag landing page. Unique intro text is
 # what lets these pages rank as more than thin lists of links.
@@ -41,7 +43,8 @@ def _discovery_tags(page):
         values = value
     else:
         values = str(value).split(";")
-    return sorted({slugify(value.strip()) for value in values if value.strip()})
+    slugs = {slugify(value.strip()) for value in values if value.strip()}
+    return [slug for slug in DISPLAY_NAMES if slug in slugs]
 
 
 def _plain_text(value):
@@ -85,12 +88,15 @@ def _review_record(page):
 def _build_catalogue(pages):
     """Group reviews by discovery tag and build the public catalogue."""
     reviews_by_tag = defaultdict(list)
+    catalogue_reviews = {}
     for page in pages:
-        tags = _discovery_tags(page)
-        if not tags:
+        # Keep retired-style-only reviews in the finder so their tasting notes
+        # and type filters remain available even without a supported style.
+        if not getattr(page, "discovery_tags", None):
             continue
         record = _review_record(page)
-        for tag in tags:
+        catalogue_reviews[record["url"]] = record
+        for tag in record["discovery_tags"]:
             reviews_by_tag[tag].append(record)
 
     for reviews in reviews_by_tag.values():
@@ -99,18 +105,14 @@ def _build_catalogue(pages):
     tags = [
         {
             "slug": slug,
-            "name": DISPLAY_NAMES.get(slug, slug.replace("-", " ").title()),
+            "name": DISPLAY_NAMES[slug],
             "url": f"{slug}/",
             "count": len(reviews_by_tag[slug]),
-            "intro": TAG_INTROS.get(slug, ""),
+            "intro": TAG_INTROS[slug],
         }
-        for slug in sorted(reviews_by_tag)
+        for slug in DISPLAY_NAMES if slug in reviews_by_tag
     ]
-    # A review can appear under several tags; de-duplicate by URL.
-    reviews = sorted(
-        {review["url"]: review for group in reviews_by_tag.values() for review in group}.values(),
-        key=lambda review: review["title"].casefold(),
-    )
+    reviews = sorted(catalogue_reviews.values(), key=lambda review: review["title"].casefold())
     return {"tags": tags, "reviews": reviews}, reviews_by_tag
 
 
