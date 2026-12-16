@@ -8,7 +8,7 @@ Flavour_finish: honey; oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144457&fid=3231&url=https://www.masterofmalt.com/whiskies/virginia-distillery-co/courage-and-conviction-signature-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144457
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144457&fid=3231&url=https://www.masterofmalt.com/whiskies/virginia-distillery-co/courage-and-conviction-signature-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144457
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/virginia-distillery-co/courage-and-conviction-signature-malt-whisky.jpg
 
 Virginia Distillery Co.’s Signature Malt brings together American single malt matured in bourbon, sherry and European red wine casks.

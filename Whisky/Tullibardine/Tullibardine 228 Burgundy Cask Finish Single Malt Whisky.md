@@ -8,7 +8,7 @@ Flavour_finish: stone fruit; oak
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=22167&fid=3231&url=https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-228-burgundy-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=22167
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=22167&fid=3231&url=https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-228-burgundy-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=22167
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tullibardine/tullibardine-228-burgundy-cask-finish-whisky.jpg
 
 Tullibardine 228 is a Highland single malt finished in 228-litre Burgundy barriques that previously held Pinot Noir. The wine casks lend it an auburn hue and a fruity character.

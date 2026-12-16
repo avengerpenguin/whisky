@@ -11,7 +11,7 @@ ABV: 50.9%
 Bottle_size: 70cl
 Cask: Ex-bourbon barrels
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146732&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-14-years-old-bourbon-cask-matured-rockside-barley-100-islay-family-casks-1st-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146732
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146732&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-14-years-old-bourbon-cask-matured-rockside-barley-100-islay-family-casks-1st-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146732
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-14-years-old-bourbon-cask-matured-rockside-barley-100-islay-family-casks-1st-edition-whisky.jpg
 
 This first-edition Family Collection release was distilled in 2011 from Rockside barley grown and malted at Kilchoman. Matured in ex-bourbon barrels, it brings a lighter peat character together with sweet malt and fresh citrus.

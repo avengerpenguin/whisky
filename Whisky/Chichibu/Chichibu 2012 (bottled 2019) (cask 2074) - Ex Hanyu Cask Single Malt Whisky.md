@@ -12,7 +12,7 @@ Cask_number: 2074
 ABV: 62%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=97643&fid=3231&url=https://www.masterofmalt.com/whiskies/chichibu/chichibu-2012-bottled-2019-cask-2074-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=97643
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=97643&fid=3231&url=https://www.masterofmalt.com/whiskies/chichibu/chichibu-2012-bottled-2019-cask-2074-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=97643
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chichibu/chichibu-2012-bottled-2019-cask-2074-whisky.jpg
 
 This Selfridges bottling is Chichibu spirit rather than Hanyu whisky, though cask 2074 has an ex-Hanyu connection. Distilled in 2012 and bottled in 2019, it brings a smoky, maritime character to the Japanese single malt.

@@ -10,7 +10,7 @@ ABV: 54.1%
 Bottle_size: 50cl
 Bottler: That Boutique-y Whisky Company
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=127355&fid=3231&url=https://www.masterofmalt.com/whiskies/zuidam/millstone-4-year-old-batch-8-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127355
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127355&fid=3231&url=https://www.masterofmalt.com/whiskies/zuidam/millstone-4-year-old-batch-8-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127355
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/zuidam/millstone-4-year-old-batch-8-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s eighth batch of Millstone is a four-year-old Dutch single malt from Zuidam. Matured in a Pedro Ximénez sherry hogshead, it was bottled at 54.1% ABV for the World of Smoke collection.

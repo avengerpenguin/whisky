@@ -6,7 +6,7 @@ Flavour_nose: leather
 Flavour_taste: malt; cocoa; pineapple
 Flavour_finish: oak; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=88430&fid=3231&url=https://www.masterofmalt.com/whiskies/langatun/langatun-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88430
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88430&fid=3231&url=https://www.masterofmalt.com/whiskies/langatun/langatun-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88430
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/langatun/langatun-that-boutiquey-whisky-company-whisky.jpg
 
 This five-year-old Swiss [single malt]({tag}single malt) was distilled at [Langatun]({tag}langatun) and bottled by That Boutique-y Whisky Company. The retailer identifies this 50cl release as Batch 4.

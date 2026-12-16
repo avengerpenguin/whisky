@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; iodine; oak
 Flavour_taste: malt; oak
 Flavour_finish: peat smoke; iodine; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148537&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-28-year-old-1974-old-malt-cask-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148537
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148537&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-28-year-old-1974-old-malt-cask-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148537
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-28-year-old-1974-old-malt-cask-douglas-laing-whisky.jpg
 
 Distilled at Ardbeg in 1974, this 28-year-old single malt was bottled by Douglas Laing for its Old Malt Cask range in 2003. The single-cask release yielded 264 bottles at 50% ABV.

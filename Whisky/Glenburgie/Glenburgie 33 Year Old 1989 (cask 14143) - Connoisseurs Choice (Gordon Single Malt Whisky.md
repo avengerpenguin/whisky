@@ -6,7 +6,7 @@ Flavour_nose: dried fruit; berries; vanilla; orange; coffee; walnut
 Flavour_taste: citrus; cinnamon; ginger; pear; cocoa
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=133390&fid=3231&url=https://www.masterofmalt.com/whiskies/glenburgie/glenburgie-33-year-old-1989-cask-14143-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133390
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133390&fid=3231&url=https://www.masterofmalt.com/whiskies/glenburgie/glenburgie-33-year-old-1989-cask-14143-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133390
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenburgie/glenburgie-33-year-old-1989-cask-14143-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this Glenburgie single malt for its Connoisseurs Choice range. Distilled in 1989, it spent 33 years in a sherry hogshead before bottling in 2022. Cask 14143 yielded 219 bottles at 56.9% ABV.

@@ -8,7 +8,7 @@ Flavour_finish: black tea; oak
 ABV: 52%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=137472&fid=3231&url=https://www.masterofmalt.com/whiskies/the-lakes/the-lakes-whiskymakers-editions-volar-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137472
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137472&fid=3231&url=https://www.masterofmalt.com/whiskies/the-lakes/the-lakes-whiskymakers-editions-volar-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137472
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-lakes/the-lakes-whiskymakers-editions-volar-whisky.jpg
 
 Volar is a Whiskymaker’s Editions release from The Lakes Distillery in England. It brings together mountain wine and sherry cask influences and is bottled at 52% ABV, without chill filtration or added colour.

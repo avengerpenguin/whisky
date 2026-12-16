@@ -14,7 +14,7 @@ Bottled: 2026
 ABV: 43.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147008&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-31-year-old-1995-mission-gold-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147008
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147008&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-31-year-old-1995-mission-gold-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147008
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/miltonduff/miltonduff-31-year-old-1995-mission-gold-murray-mcdavid-whisky.jpg
 
 Murray McDavid’s Mission Gold bottling presents Miltonduff distilled in 1995 and bottled at 31 years old. It was initially matured in bourbon hogsheads, then finished separately in Pedro Ximénez sherry and Margaux wine casks before the whiskies were married.

@@ -6,7 +6,7 @@ Flavour_nose: citrus; orange; lemon; vanilla; peat smoke
 Flavour_taste: peat smoke; malt; dried fruit; berries
 Flavour_finish: peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=59656&fid=3231&url=https://www.masterofmalt.com/whiskies/highland-park/highland-park-15-year-old-old-design-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=59656
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=59656&fid=3231&url=https://www.masterofmalt.com/whiskies/highland-park/highland-park-15-year-old-old-design-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=59656
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/highland-park/highland-park-15-year-old-old-design-whisky.jpg
 
 This pre-2017 Highland Park is a 15-year-old single malt from Orkney, bottled at 40% ABV in a 70cl bottle. It is distinct from the later 15-year-old releases.

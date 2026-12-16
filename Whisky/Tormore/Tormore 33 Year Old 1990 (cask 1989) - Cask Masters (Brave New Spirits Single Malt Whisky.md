@@ -14,7 +14,7 @@ Cask: 1989, first-fill bourbon barrel
 ABV: 49.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=139459&fid=3231&url=https://www.masterofmalt.com/whiskies/tormore/tormore-33-year-old-1990-cask-1989-cask-masters-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139459
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=139459&fid=3231&url=https://www.masterofmalt.com/whiskies/tormore/tormore-33-year-old-1990-cask-1989-cask-masters-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139459
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tormore/tormore-33-year-old-1990-cask-1989-cask-masters-brave-new-spirits-whisky.jpg
 
 Brave New Spirits selected this Tormore for its Cask Masters range. Distilled in 1990 and bottled in 2023, the Speyside single malt spent 33 years in a first-fill bourbon barrel, yielding 190 bottles.

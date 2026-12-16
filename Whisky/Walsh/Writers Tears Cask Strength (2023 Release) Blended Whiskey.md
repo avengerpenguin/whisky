@@ -8,7 +8,7 @@ Flavour_finish: oak; ginger; orange; stone fruit
 ABV: 54.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=127223&fid=3231&url=https://www.masterofmalt.com/whiskies/writers-tears/writers-tears-cask-strength-2023-release-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=127223
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127223&fid=3231&url=https://www.masterofmalt.com/whiskies/writers-tears/writers-tears-cask-strength-2023-release-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=127223
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/writers-tears/writers-tears-cask-strength-2023-release-whiskey.jpg
 
 The 2023 Writers’ Tears Cask Strength is a marriage of triple-distilled Irish single pot still and single malt whiskeys, matured in American oak bourbon barrels. Bottled without chill filtration at 54.8% ABV, it is the 13th release in the series, with 8,700 bottles produced.

@@ -6,7 +6,7 @@ Flavour_nose: honey; apple; pear; vanilla
 Flavour_taste: malt; oak; cinnamon; vanilla
 Flavour_finish: oak; vanilla; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2535&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-fine-oak-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2535
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2535&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-fine-oak-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2535
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-fine-oak-10-year-old-whisky.jpg
 
 The Macallan Fine Oak 10 Year Old is a Speyside single malt matured for at least ten years. Its cask selection combines sherry-seasoned European and American oak with ex-bourbon American oak. This 70cl bottling is 40% ABV.

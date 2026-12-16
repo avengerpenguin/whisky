@@ -11,7 +11,7 @@ Flavour_taste: sherry; dried fruit; oak; honey; sea salt
 Flavour_finish: sea salt; black pepper; oak; dried fruit
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-18-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-18-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-18-year-old-whisky/
 
 Bunnahabhain 18 Year Old is an unpeated Islay malt matured in Oloroso sherry casks, with rich fruit and a maritime close.
 

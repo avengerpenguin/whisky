@@ -10,7 +10,7 @@ Region: Speyside
 ABV: 55%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=105679&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-classic-cut-2020-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105679
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105679&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-classic-cut-2020-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105679
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-classic-cut-2020-edition-whisky.jpg
 
 The fourth release in The Macallan’s annual Classic Cut series combines whisky from sherry-seasoned European oak casks and ex-bourbon American oak casks. Bottled at 55% ABV, the 2020 edition pairs a sweet, fruity character with warming spice and fresh herbs.

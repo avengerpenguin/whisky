@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; vanilla; caramel; apple
 Flavour_taste: peat smoke; caramel; vanilla; lemon; oak
 Flavour_finish: peat smoke; citrus; malt; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135035&fid=3231&url=https://www.masterofmalt.com/whiskies/ballechin/ballechin-20-year-old-2004-bourbon-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135035
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135035&fid=3231&url=https://www.masterofmalt.com/whiskies/ballechin/ballechin-20-year-old-2004-bourbon-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135035
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ballechin/ballechin-20-year-old-2004-bourbon-cask-whisky.jpg
 
 Ballechin is the heavily peated malt made at Edradour. This 2004 vintage spent 20 years in first-fill bourbon barrels before bottling in 2024 at 52.8% ABV.

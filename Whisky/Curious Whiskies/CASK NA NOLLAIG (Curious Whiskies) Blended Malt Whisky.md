@@ -8,7 +8,7 @@ Flavour_finish: dried fruit; peat smoke
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143596&fid=3231&url=https://www.masterofmalt.com/whiskies/curious-whiskies/cask-na-nollaig-curious-whiskies-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143596
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143596&fid=3231&url=https://www.masterofmalt.com/whiskies/curious-whiskies/cask-na-nollaig-curious-whiskies-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143596
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/curious-whiskies/cask-na-nollaig-curious-whiskies-whisky.jpg
 
 Curious Whiskies’ Cask Na Nollaig is an Islay blended malt released for Christmas 2025. Bottled at 46% ABV, it brings together a fruity, wine-like richness and a pronounced smoky character. The contributing distilleries are undisclosed.

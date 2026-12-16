@@ -8,7 +8,7 @@ Flavour_finish: vanilla
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=134435&fid=3231&url=https://www.masterofmalt.com/whiskies/wildmoor/wildmoor-40-year-old-black-mountain-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134435
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134435&fid=3231&url=https://www.masterofmalt.com/whiskies/wildmoor/wildmoor-40-year-old-black-mountain-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134435
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wildmoor/wildmoor-40-year-old-black-mountain-whisky.jpg
 
 Wildmoor Black Mountain combines grain whisky and Highland malts, including stocks from closed distilleries. The blend is finished in a Pedro Ximénez cask.

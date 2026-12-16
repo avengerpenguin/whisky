@@ -8,7 +8,7 @@ Flavour_finish: apple; cinnamon; rye spice; banana
 ABV: 40%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=118782&fid=3231&url=https://www.masterofmalt.com/whiskies/helskini-distilling-company/muteman-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=118782
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=118782&fid=3231&url=https://www.masterofmalt.com/whiskies/helskini-distilling-company/muteman-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=118782
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/helskini-distilling-company/muteman-rye-whiskey.jpg
 
 Muteman is a Finnish rye whiskey from Helsinki Distilling Company, made with Finnish malted rye and barley. It is matured in oak casks and finished in sherry casks.

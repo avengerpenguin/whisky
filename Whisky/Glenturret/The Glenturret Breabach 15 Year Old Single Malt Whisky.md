@@ -9,7 +9,7 @@ Age: 15 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=104035&fid=3231&url=https://www.masterofmalt.com/whiskies/glenturret/the-glenturret-breabach-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=104035
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=104035&fid=3231&url=https://www.masterofmalt.com/whiskies/glenturret/the-glenturret-breabach-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=104035
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenturret/the-glenturret-breabach-15-year-old-whisky.jpg
 
 The Glenturret created this limited-edition single malt with Scottish folk band Breabach to mark the group’s 15th anniversary. It brings together fruit and sweetness with a gentle warmth of oak and spice.

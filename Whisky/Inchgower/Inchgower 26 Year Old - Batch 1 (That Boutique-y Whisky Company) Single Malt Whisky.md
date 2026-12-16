@@ -11,7 +11,7 @@ Age: 26 years
 ABV: 48.7%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=62770&fid=3231&url=https://www.masterofmalt.com/whiskies/inchgower/inchgower-26-year-old-batch-1-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62770
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=62770&fid=3231&url=https://www.masterofmalt.com/whiskies/inchgower/inchgower-26-year-old-batch-1-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62770
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/inchgower/inchgower-26-year-old-batch-1-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s first Inchgower batch is a 26-year-old Speyside single malt, released in an outturn of 285 bottles.

@@ -6,7 +6,7 @@ Flavour_nose: toffee; vanilla; coconut
 Flavour_taste: banana; pineapple; honey; peat smoke
 Flavour_finish: cinnamon; nutmeg; citrus
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=139376&fid=3231&url=https://www.masterofmalt.com/whiskies/highland-park/highland-park-33-year-old-1989-limited-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139376
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=139376&fid=3231&url=https://www.masterofmalt.com/whiskies/highland-park/highland-park-33-year-old-1989-limited-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139376
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/highland-park/highland-park-33-year-old-1989-limited-whisky.jpg
 
 Distilled at Highland Park in 1989, this single malt was bottled independently by Limited in 2023. Cask 3004 was a bourbon hogshead, yielding 166 bottles at 49.1% ABV.

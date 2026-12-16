@@ -9,7 +9,7 @@ Distillery: Chichibu
 ABV: 49.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144533&fid=3231&url=https://www.masterofmalt.com/whiskies/chichibu/chichibu-paris-edition-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144533
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144533&fid=3231&url=https://www.masterofmalt.com/whiskies/chichibu/chichibu-paris-edition-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144533
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chichibu/chichibu-paris-edition-2023-whisky.jpg
 
 Chichibu’s 2023 Paris Edition is a Japanese single malt released with five Parisian department-store labels. This bottle carries the Le Bon Marché design and is bottled at 49.5% ABV.

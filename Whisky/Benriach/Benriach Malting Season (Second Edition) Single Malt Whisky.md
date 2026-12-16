@@ -1,30 +1,32 @@
 Title: Benriach Malting Season (Second Edition) Single Malt Whisky
-Summary: A Speyside single malt celebrating Benriach’s traditional floor malting.
-Tags: [[Scotch]]; [[Single malt]]; [[Benriach]]; [[Speyside]]
+Summary: A sweet, malty Speyside single malt with vanilla, citrus and a gently spiced finish.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; fruity
-Flavour_nose: malt; orange; vanilla; almond
-Flavour_taste: malt; vanilla; citrus; apple; caramel
+Flavour_nose: malt; vanilla; orange; almond
+Flavour_taste: malt; vanilla; caramel; citrus
 Flavour_finish: malt
+Distillery: Benriach
+Region: Speyside
 ABV: 48.9%
-Size: 70cl
+Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=124226&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-malting-season-second-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124226
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124226&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-malting-season-second-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124226
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-malting-season-second-edition-whisky.jpg
 
-[Benriach]({tag}benriach)’s second Malting Season edition is a Speyside [single malt]({tag}single malt) [Scotch]({tag}scotch) made with Concerto barley malted on the distillery’s own floor. It was matured in first-fill bourbon casks and bottled at 48.9% ABV.
+Benriach’s second Malting Season edition celebrates its traditional floor maltings. Made with Concerto barley malted at the distillery, it was matured in first-fill bourbon casks and bottled in 2022.
 
 ## Nose
 
-Sweet [malt]({tag}malt) leads, with [orange]({tag}orange) peel, creamy [vanilla]({tag}vanilla) and a touch of [almond]({tag}almond).
+Buttery [malt]({tag}malt) and sweet [vanilla]({tag}vanilla) meet [orange]({tag}orange) peel, with a hint of [almond]({tag}almond).
 
 ## Taste
 
-Buttery [malt]({tag}malt) and [vanilla]({tag}vanilla) sit alongside bright [citrus]({tag}citrus) and orchard [apple]({tag}apple), with a [caramel]({tag}caramel) sweetness and gentle baking spice.
+Creamy [malt]({tag}malt) and [vanilla]({tag}vanilla) lead into [caramel]({tag}caramel), with a touch of [citrus]({tag}citrus) and drying spice.
 
 ## Finish
 
-Sweet [malt]({tag}malt) lingers with a soft warmth and a little spice.
+Sweet [malt]({tag}malt) lingers with a gentle suggestion of baking spice.
 
 ## Flavour profile
 
-A cereal-forward whisky, balancing [malt]({tag}malt) and [vanilla]({tag}vanilla) with fresh [citrus]({tag}citrus) and orchard fruit.
+A cereal-led, sweet profile, centred on [malt]({tag}malt) and [vanilla]({tag}vanilla), with [orange]({tag}orange) and [caramel]({tag}caramel) adding contrast.

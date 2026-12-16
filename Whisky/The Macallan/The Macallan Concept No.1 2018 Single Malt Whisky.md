@@ -8,7 +8,7 @@ Flavour_finish: oak; citrus; ginger
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=87762&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-concept-no-1-2018-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=87762
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=87762&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-concept-no-1-2018-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=87762
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-concept-no-1-2018-whisky.jpg
 
 The first release in The Macallan’s Concept series was created for travel retail. Its whiskies spent equal periods in sherry-seasoned oak and then ex-bourbon casks.

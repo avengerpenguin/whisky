@@ -8,7 +8,7 @@ Flavour_finish: berries; sea salt
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135208&fid=3231&url=https://www.masterofmalt.com/whiskies/the-antiquary/the-antiquary-21-year-old-port-casks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135208
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135208&fid=3231&url=https://www.masterofmalt.com/whiskies/the-antiquary/the-antiquary-21-year-old-port-casks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135208
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-antiquary/the-antiquary-21-year-old-port-casks-whisky.jpg
 
 The Antiquary 21 Year Old blends Highland and Speyside malts with Lowland grain whiskies. Tomatin married the blend for three years in tawny Port casks from Portugal’s Symington Family Estates.

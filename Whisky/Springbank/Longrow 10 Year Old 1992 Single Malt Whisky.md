@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; dried fruit; orange
 Flavour_taste: peat smoke; orange; caramel
 Flavour_finish: peat smoke; citrus; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=70902&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/longrow-10-year-old-1992-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=70902
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=70902&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/longrow-10-year-old-1992-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=70902
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/longrow-10-year-old-1992-whisky.jpg
 
 Distilled at Springbank in Campbeltown, this Longrow was distilled in 1992 and bottled as a 10-year-old single malt at 46% ABV. The bottle holds 70cl.

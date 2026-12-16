@@ -8,7 +8,7 @@ Flavour_finish: oak; toffee
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=1752&fid=3231&url=https://www.masterofmalt.com/whiskies/auchentoshan/auchentoshan-three-wood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1752
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1752&fid=3231&url=https://www.masterofmalt.com/whiskies/auchentoshan/auchentoshan-three-wood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1752
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/auchentoshan/auchentoshan-three-wood-whisky.jpg
 
 Auchentoshan Three Wood is a triple-distilled Lowland single malt matured in American ex-bourbon, Oloroso sherry and Pedro Ximénez sherry casks.

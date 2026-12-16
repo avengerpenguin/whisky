@@ -10,7 +10,7 @@ Bottle_size: 70cl
 Distilled: 2012
 Cask: Oloroso sherry hogshead AS076
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142529&fid=3231&url=https://www.masterofmalt.com/whiskies/ardgowan/clydebuilt-2012-oloroso-single-cask-ardgowan-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142529
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142529&fid=3231&url=https://www.masterofmalt.com/whiskies/ardgowan/clydebuilt-2012-oloroso-single-cask-ardgowan-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142529
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardgowan/clydebuilt-2012-oloroso-single-cask-ardgowan-whisky.jpg
 
 Ardgowan selected this Speyside single malt for its Clydebuilt range. Distilled in 2012, it matured in Oloroso hogshead AS076 and yielded 342 bottles. It is bottled without added colouring or chill filtration.

@@ -9,7 +9,7 @@ ABV: 46%
 Age: 13 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=117378&fid=3231&url=https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-13-year-old-bas-armagnac-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=117378
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=117378&fid=3231&url=https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-13-year-old-bas-armagnac-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=117378
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/craigellachie/craigellachie-13-year-old-bas-armagnac-cask-finish-whisky.jpg
 
 Craigellachie’s 13-year-old single malt takes a French detour: after initial maturation in ex-bourbon and ex-sherry casks, it spends just over a year in Bas-Armagnac casks. It is bottled without chill filtration or caramel colouring.

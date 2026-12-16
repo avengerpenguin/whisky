@@ -8,7 +8,7 @@ Flavour_finish: wood smoke
 ABV: 45%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=32619&fid=3231&url=https://www.masterofmalt.com/whiskies/spirit-of-hven/spirit-of-hven-seven-stars-no2-merak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=32619
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=32619&fid=3231&url=https://www.masterofmalt.com/whiskies/spirit-of-hven/spirit-of-hven-seven-stars-no2-merak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=32619
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/spirit-of-hven/spirit-of-hven-seven-stars-no2-merak-whisky.jpg
 
 Merak is the second release in Spirit of Hven’s Seven Stars series. This Swedish single malt brings together whisky matured in American, French and Spanish oak, with 25 casks blended for the release.

@@ -11,7 +11,7 @@ Flavour_taste: apple; sherry
 Flavour_finish: oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/craigellachie/craigellachie-13-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-13-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-13-year-old-whisky/
 
 Craigellachie 13 Year Old is a robust Speyside single malt with baked [apple]({tag}apple), tropical fruit, toasted sweetness and a distinctive mineral, cordite-like edge often associated with the distillery.
 

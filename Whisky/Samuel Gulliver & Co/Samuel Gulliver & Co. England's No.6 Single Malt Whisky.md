@@ -11,7 +11,7 @@ Age: 6 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=116553&fid=3231&url=https://www.masterofmalt.com/whiskies/samuel-gulliver-co/samuel-gulliver-co-englands-no6-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116553
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116553&fid=3231&url=https://www.masterofmalt.com/whiskies/samuel-gulliver-co/samuel-gulliver-co-englands-no6-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116553
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/samuel-gulliver-co/samuel-gulliver-co-englands-no6-whisky.jpg
 
 Samuel Gulliver & Co. bottled England's No.6 to celebrate the players who have worn the number six shirt for England Rugby. Distilled at St George's in Norfolk, this six-year-old single malt was finished in ex-rum casks.

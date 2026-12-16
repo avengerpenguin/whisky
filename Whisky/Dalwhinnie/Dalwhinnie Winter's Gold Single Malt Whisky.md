@@ -10,7 +10,7 @@ Region: Highland
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=44751&fid=3231&url=https://www.masterofmalt.com/whiskies/dalwhinnie/dalwhinnie-winters-gold-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=44751
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=44751&fid=3231&url=https://www.masterofmalt.com/whiskies/dalwhinnie/dalwhinnie-winters-gold-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=44751
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalwhinnie/dalwhinnie-winters-gold-whisky.jpg
 
 Dalwhinnie Winter’s Gold is a Highland single malt without an age statement. The producer suggests serving it straight from the freezer, though it can also be explored at room temperature.

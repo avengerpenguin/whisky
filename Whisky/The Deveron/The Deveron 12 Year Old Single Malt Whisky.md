@@ -10,7 +10,7 @@ ABV: 40%
 Bottle_size: 70cl
 Distillery: Macduff
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=48194&fid=3231&url=https://www.masterofmalt.com/whiskies/the-deveron/the-deveron-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=48194
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=48194&fid=3231&url=https://www.masterofmalt.com/whiskies/the-deveron/the-deveron-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=48194
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-deveron/the-deveron-12-year-old-whisky.jpg
 
 The Deveron 12 is a single malt Scotch from Macduff distillery, near the mouth of the River Deveron. Its character leans towards orchard fruit and sweetness, with a gentle spice.

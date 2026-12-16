@@ -8,7 +8,7 @@ Flavour_finish: cocoa; mint; berries; peat smoke; sea salt
 ABV: 50.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146695&fid=3231&url=https://www.masterofmalt.com/whiskies/port-askaig/port-askaig-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146695
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146695&fid=3231&url=https://www.masterofmalt.com/whiskies/port-askaig/port-askaig-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146695
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/port-askaig/port-askaig-sherry-cask-whisky.jpg
 
 Port Askaig Sherry Cask is an Islay single malt matured in Oloroso sherry butts. Bottled at 50.5% ABV, it is non-chill-filtered and has no added colouring.

@@ -10,7 +10,7 @@ Age: 6 years
 ABV: 58%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135856&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glasgow-distillery-co/glasgow-1770-cognac-cask-finish-batch-2-lightly-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135856
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135856&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glasgow-distillery-co/glasgow-1770-cognac-cask-finish-batch-2-lightly-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135856
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glasgow-distillery-co/glasgow-1770-cognac-cask-finish-batch-2-lightly-peated-whisky.jpg
 
 Glasgow Distillery’s lightly peated second batch marries whisky from three unpeated casks with two peated casks. After initial maturation in first-fill ex-bourbon barrels, it spent three years and four months in Cognac casks. The 2024 release comprises 2,250 bottles.

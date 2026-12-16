@@ -8,7 +8,7 @@ Flavour_finish: vanilla; orange
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=118227&fid=3231&url=https://www.masterofmalt.com/whiskies/mars/mars-komagatake-single-malt-2021-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=118227
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=118227&fid=3231&url=https://www.masterofmalt.com/whiskies/mars/mars-komagatake-single-malt-2021-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=118227
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mars/mars-komagatake-single-malt-2021-edition-whisky.jpg
 
 Mars Komagatake’s 2021 Edition is a Japanese single malt from Mars Shinshu Distillery, now known as Mars Komagatake Distillery. Bottled at 48% ABV, it is composed mainly of whisky matured in ex-bourbon barrels and sherry casks.

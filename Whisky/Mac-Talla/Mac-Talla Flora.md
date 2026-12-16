@@ -11,7 +11,7 @@ Flavour_taste: vanilla; peat smoke
 Flavour_finish: cinnamon; sea salt; peat smoke
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mac-talla/mac-talla-flora-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/mac-talla/mac-talla-flora-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/mac-talla/mac-talla-flora-whisky/
 
 Mac-Talla Flora is an Islay single malt matured in sherry and bourbon casks. Its floral character is framed by coastal [sea salt]({tag}sea salt), soft fruit, vanilla-like sweetness and restrained [peat smoke]({tag}peat smoke).
 

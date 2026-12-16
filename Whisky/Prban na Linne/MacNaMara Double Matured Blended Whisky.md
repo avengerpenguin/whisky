@@ -8,7 +8,7 @@ Flavour_finish: dried fruit
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=8063&fid=3231&url=https://www.masterofmalt.com/whiskies/praban-na-linne/macnamara-double-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=8063
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=8063&fid=3231&url=https://www.masterofmalt.com/whiskies/praban-na-linne/macnamara-double-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=8063
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/praban-na-linne/macnamara-double-matured-whisky.jpg
 
 MacNaMara Double Matured is a blended Scotch from Pràban na Linne, finished in Guyanese rum casks and bottled without chill-filtration. Its sweetness is balanced by a light, biscuity character.

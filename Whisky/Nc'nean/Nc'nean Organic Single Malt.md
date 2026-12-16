@@ -10,7 +10,7 @@ Flavour_taste: stone fruit; citrus; rye spice
 Flavour_finish: lemon; citrus
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ncnean/ncnean-organic-single-malt-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/ncnean/ncnean-organic-single-malt-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/ncnean/ncnean-organic-single-malt-whisky/
 
 Nc'nean Organic Single Malt is the distillery's flagship organic whisky, made with organic Scottish barley and bottled at 46% ABV. It combines specially treated red-wine and American-whiskey casks with a small proportion of Oloroso sherry casks for a fresh, fruit-led style.
 

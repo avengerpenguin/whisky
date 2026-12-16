@@ -14,7 +14,7 @@ Cask: Bourbon barrel
 ABV: 54.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147003&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-22-year-old-2004-celebration-of-the-cask-carn-mor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147003
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147003&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-22-year-old-2004-celebration-of-the-cask-carn-mor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147003
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-22-year-old-2004-celebration-of-the-cask-carn-mor-whisky.jpg
 
 Càrn Mòr bottled this 2004 Laphroaig from a single bourbon barrel for its Celebration of the Cask range. Released at cask strength after 22 years, it puts smoky Islay character alongside a creamy vanilla sweetness.

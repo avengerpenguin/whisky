@@ -10,7 +10,7 @@ Vintage: 2013
 ABV: 57.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149637&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/ardmore-12-year-old-2013-100-proof-edition-74-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149637
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149637&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/ardmore-12-year-old-2013-100-proof-edition-74-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149637
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardmore/ardmore-12-year-old-2013-100-proof-edition-74-signatory-whisky.jpg
 
 Distilled at [Ardmore]({tag}ardmore) in 2013, this 12-year-old Highland [single malt]({tag}single malt) was independently bottled by Signatory for its 100 Proof series. Edition #74 arrives at 57.1% ABV.

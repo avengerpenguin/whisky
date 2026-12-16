@@ -10,7 +10,7 @@ Region: Lowland
 ABV: 49.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=113347&fid=3231&url=https://www.masterofmalt.com/whiskies/lindores-abbey/lindores-abbey-the-casks-of-lindores-bourbon-barrel-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113347
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=113347&fid=3231&url=https://www.masterofmalt.com/whiskies/lindores-abbey/lindores-abbey-the-casks-of-lindores-bourbon-barrel-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113347
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lindores-abbey/lindores-abbey-the-casks-of-lindores-bourbon-barrel-whisky.jpg
 
 The first Casks of Lindores release showcases whisky matured exclusively in bourbon barrels. Bottled without chill filtration, it offers a fruit-led style with a creamy sweetness and some lively spice.

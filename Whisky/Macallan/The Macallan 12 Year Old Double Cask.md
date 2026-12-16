@@ -10,7 +10,7 @@ Flavour_nose: orange; lemon; vanilla; toffee
 Flavour_taste: dried fruit; toffee; orange; cinnamon
 Flavour_finish: oak; cinnamon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-double-cask-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-double-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-12-year-old-double-cask-whisky.jpg
 
 The Macallan 12 Year Old Double Cask is a Speyside single malt matured in sherry-seasoned American and European oak. Its profile balances [orange]({tag}orange) and [lemon]({tag}lemon) with [vanilla]({tag}vanilla), [toffee]({tag}toffee) and sweet [oak]({tag}oak).

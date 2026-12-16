@@ -9,7 +9,7 @@ Age: 18 years
 ABV: 54.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147352&fid=3231&url=https://www.masterofmalt.com/whiskies/balblair/balblair-18-year-old-whisky-craft-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147352
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147352&fid=3231&url=https://www.masterofmalt.com/whiskies/balblair/balblair-18-year-old-whisky-craft-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147352
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balblair/balblair-18-year-old-whisky-craft-whisky.jpg
 
 Whisky Craft bottled this 18-year-old Balblair from a single Marsala hogshead at cask strength. The Highland single malt is a release of 254 bottles.

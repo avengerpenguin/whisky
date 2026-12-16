@@ -8,7 +8,7 @@ Flavour_finish: vanilla; rye spice
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=134907&fid=3231&url=https://www.masterofmalt.com/whiskies/two-stacks/two-stacks-single-pot-still-double-barrel-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=134907
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134907&fid=3231&url=https://www.masterofmalt.com/whiskies/two-stacks/two-stacks-single-pot-still-double-barrel-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=134907
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/two-stacks/two-stacks-single-pot-still-double-barrel-whiskey.jpg
 
 Two Stacks’ Double Barrel is an [Irish]({tag}irish) [single pot still]({tag}single pot still) whiskey finished in American rye whiskey casks. Bottled at 43%, it balances fruit and creamy sweetness with a savoury, spicy edge.

@@ -11,7 +11,7 @@ Age: 5 years
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=129377&fid=3231&url=https://www.masterofmalt.com/whiskies/glenallachie/meikle-toir-the-chinquapin-one-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129377
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129377&fid=3231&url=https://www.masterofmalt.com/whiskies/glenallachie/meikle-toir-the-chinquapin-one-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129377
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenallachie/meikle-toir-the-chinquapin-one-whisky.jpg
 
 Meikle Tòir is The GlenAllachie’s peated single malt range. The Chinquapin One spends five years in cask, initially in American oak ex-bourbon barrels and then in virgin Chinquapin oak barrels. It is bottled at 48% ABV without chill filtration or added colouring.

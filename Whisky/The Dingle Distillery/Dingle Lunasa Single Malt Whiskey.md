@@ -8,7 +8,7 @@ Flavour_finish: ginger; caramel; cocoa
 ABV: 50.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=129077&fid=3231&url=https://www.masterofmalt.com/whiskies/the-dingle-distillery/dingle-lunasa-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129077
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129077&fid=3231&url=https://www.masterofmalt.com/whiskies/the-dingle-distillery/dingle-lunasa-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129077
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-dingle-distillery/dingle-lunasa-whisky.jpg
 
 Dingle Lúnasa is the fourth release in the distillery’s Wheel of the Year series. This Irish single malt was matured in bourbon casks and finished in Widow Jane bourbon casks.

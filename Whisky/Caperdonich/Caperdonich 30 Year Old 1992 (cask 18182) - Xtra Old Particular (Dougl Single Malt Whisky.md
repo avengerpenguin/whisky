@@ -6,7 +6,7 @@ Flavour_nose: honey; oak
 Flavour_taste: lemon; oak; black pepper
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135830&fid=3231&url=https://www.masterofmalt.com/whiskies/caperdonich/caperdonich-30-year-old-1992-cask-18182-xtra-old-particular-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135830
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135830&fid=3231&url=https://www.masterofmalt.com/whiskies/caperdonich/caperdonich-30-year-old-1992-cask-18182-xtra-old-particular-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135830
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caperdonich/caperdonich-30-year-old-1992-cask-18182-xtra-old-particular-douglas-laing-whisky.jpg
 
 Douglas Laing bottled this Caperdonich single malt for its Xtra Old Particular range. Distilled in 1992 and bottled in 2023, it comes from refill hogshead 18182, which yielded 281 bottles at 49.7% ABV.

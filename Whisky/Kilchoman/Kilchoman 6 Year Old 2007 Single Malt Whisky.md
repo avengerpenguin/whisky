@@ -12,7 +12,7 @@ Bottled: 2013
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=26954&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-6-year-old-2007-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=26954
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=26954&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-6-year-old-2007-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=26954
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-6-year-old-2007-whisky.jpg
 
 Kilchoman’s 2007 Vintage is a six-year-old Islay single malt, bottled in 2013 after maturation in bourbon barrels. Its smoky character is offset by citrus and confectionery sweetness.

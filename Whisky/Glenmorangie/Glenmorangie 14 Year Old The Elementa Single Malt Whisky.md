@@ -9,7 +9,7 @@ Age: 14 years
 ABV: 43%
 Bottle_size: 100cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=105688&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-the-elementa-14-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105688
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105688&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-the-elementa-14-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105688
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-the-elementa-14-year-old-whisky.jpg
 
 Glenmorangie The Elementa is a 14-year-old Highland single malt originally released for travel retail. It is matured in bourbon casks and finished in new charred oak casks. This one-litre bottling is 43% ABV.

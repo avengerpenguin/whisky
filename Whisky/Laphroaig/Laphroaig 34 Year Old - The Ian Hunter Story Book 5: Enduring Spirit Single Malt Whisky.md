@@ -9,7 +9,7 @@ Age: 34 years
 ABV: 45.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=129955&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-34-year-old-the-ian-hunter-story-book-5-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129955
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129955&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-34-year-old-the-ian-hunter-story-book-5-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129955
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-34-year-old-the-ian-hunter-story-book-5-whisky.jpg
 
 The final release in Laphroaig’s Ian Hunter Story series honours the last member of the Johnston family to own and manage the distillery. This 34-year-old single malt was double matured in first-fill American oak ex-bourbon barrels and European oak Pedro Ximénez hogsheads. It was bottled without chill-filtration.

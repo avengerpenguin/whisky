@@ -11,7 +11,7 @@ Age: No age statement
 ABV: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=31205&fid=3231&url=https://www.masterofmalt.com/whiskies/hakushu/the-hakushu-single-malt-whisky-distillers-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=31205
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=31205&fid=3231&url=https://www.masterofmalt.com/whiskies/hakushu/the-hakushu-single-malt-whisky-distillers-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=31205
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/hakushu/the-hakushu-single-malt-whisky-distillers-reserve-whisky.jpg
 
 Hakushu Distiller’s Reserve is a no-age-statement single malt from Suntory’s mountain distillery in Japan. Its character leans fresh and herbal, with fruit and gentle smoke rather than heavy richness.

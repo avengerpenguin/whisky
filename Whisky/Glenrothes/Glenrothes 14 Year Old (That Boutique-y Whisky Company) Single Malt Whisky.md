@@ -11,7 +11,7 @@ Age: 14 years
 ABV: 59.6%
 Size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=129030&fid=3231&url=https://www.masterofmalt.com/whiskies/glenrothes/glenrothes-14-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129030
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129030&fid=3231&url=https://www.masterofmalt.com/whiskies/glenrothes/glenrothes-14-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129030
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenrothes/glenrothes-14-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s Batch 13 is a 14-year-old Glenrothes single malt, finished in oloroso sherry casks and bottled at 59.6% ABV.

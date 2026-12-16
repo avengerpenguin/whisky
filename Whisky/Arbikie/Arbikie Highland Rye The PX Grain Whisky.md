@@ -8,7 +8,7 @@ Flavour_finish: citrus; dried fruit; cocoa
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144633&fid=3231&url=https://www.masterofmalt.com/whiskies/arbikie/arbikie-highland-rye-the-px-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144633
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144633&fid=3231&url=https://www.masterofmalt.com/whiskies/arbikie/arbikie-highland-rye-the-px-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144633
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arbikie/arbikie-highland-rye-the-px-whisky.jpg
 
 Arbikie makes The PX from estate-grown rye, malted barley and wheat. The single grain Scotch whisky is matured in new charred American oak before a finish in Pedro Ximénez sherry casks.

@@ -10,7 +10,7 @@ Flavour_nose: peat smoke; sea salt; iodine; vanilla; citrus
 Flavour_taste: peat smoke; black pepper; vanilla; dried fruit; malt
 Flavour_finish: peat smoke; black pepper; liquorice; oak; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-10-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-10-year-old-whisky.jpg
 
 Ledaig 10 Year Old is Tobermory’s peated Isle of Mull single malt: [peat smoke]({tag}peat smoke), [sea salt]({tag}sea salt), [iodine]({tag}iodine) and creamy [vanilla]({tag}vanilla) run through its character.

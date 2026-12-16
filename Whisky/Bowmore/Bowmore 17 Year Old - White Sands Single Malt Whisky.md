@@ -9,7 +9,7 @@ ABV: 43%
 Size: 70cl
 Age: 17 years
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=38426&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-white-sands-17-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=38426
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=38426&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-white-sands-17-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=38426
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-white-sands-17-year-old-whisky.jpg
 
 Bowmore White Sands is a 17-year-old Islay single malt originally released for travel retail. Matured in ex-bourbon casks, it brings together sweet fruit and a relatively gentle smoky character.

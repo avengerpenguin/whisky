@@ -14,7 +14,7 @@ Cask: 759, refill bourbon barrel
 Abv: 52.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145321&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmunach/dalmunach-9-year-old-2016-cask-759-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145321
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145321&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmunach/dalmunach-9-year-old-2016-cask-759-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145321
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalmunach/dalmunach-9-year-old-2016-cask-759-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s of Edinburgh bottled this Dalmunach single malt from a refill bourbon barrel. Distilled in 2016 and bottled nine years later, cask 759 yielded 255 bottles at 52.8% ABV.

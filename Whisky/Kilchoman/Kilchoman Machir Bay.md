@@ -11,7 +11,7 @@ Flavour_taste: dried fruit; honey; malt; peat smoke
 Flavour_finish: sherry; black pepper; sea salt; citrus; peat smoke
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-machir-bay-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-machir-bay-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-machir-bay-whisky/
 
 Kilchoman Machir Bay is Kilchoman’s non-age-statement peated Islay single malt, with bourbon-led maturation and a smaller Oloroso-sherry element. Bright [lemon]({tag}lemon), [vanilla]({tag}vanilla) and [peat smoke]({tag}peat smoke) keep its sherried fruit in proportion.
 

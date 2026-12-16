@@ -8,7 +8,7 @@ Flavour_finish: honey; peat smoke; mint
 ABV: 58.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=137809&fid=3231&url=https://www.masterofmalt.com/whiskies/bimber/bimber-shoulders-of-giants-newton-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137809
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137809&fid=3231&url=https://www.masterofmalt.com/whiskies/bimber/bimber-shoulders-of-giants-newton-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137809
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bimber/bimber-shoulders-of-giants-newton-whisky.jpg
 
 Bimber’s tribute to Isaac Newton is a lightly peated English single malt from London. It was matured in first-fill American oak ex-bourbon cask 467 and bottled at 58.3% ABV.

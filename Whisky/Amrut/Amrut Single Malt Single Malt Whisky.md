@@ -8,7 +8,7 @@ Flavour_finish: oak; toffee; apple; stone fruit
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2679&fid=3231&url=https://www.masterofmalt.com/whiskies/amrut-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2679
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2679&fid=3231&url=https://www.masterofmalt.com/whiskies/amrut-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2679
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/amrut-single-malt-whisky.jpg
 
 Amrut’s Indian single malt is made with locally grown barley and matured in Bengaluru. Bottled at 46% ABV, it brings together cereal richness, fruit and a bittersweet confectionery character.

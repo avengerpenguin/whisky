@@ -6,7 +6,7 @@ Flavour_nose: lemon; vanilla; butterscotch; apple
 Flavour_taste: lemon; apple; vanilla; berries; black tea
 Flavour_finish: lemon; walnut; black tea
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145264&fid=3231&url=https://www.masterofmalt.com/whiskies/aultmore/aultmore-19-year-old-2005-cask-307162-fragrant-drops-keeble-cask-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145264
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145264&fid=3231&url=https://www.masterofmalt.com/whiskies/aultmore/aultmore-19-year-old-2005-cask-307162-fragrant-drops-keeble-cask-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145264
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aultmore/aultmore-19-year-old-2005-cask-307162-fragrant-drops-keeble-cask-company-whisky.jpg
 
 Keeble Cask Company bottled this 19-year-old Aultmore for its Fragrant Drops range. Cask 307162 was a refill bourbon hogshead, filled in 2006 and bottled in 2025 at 55.2% ABV, yielding 254 bottles.

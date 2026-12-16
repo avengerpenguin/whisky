@@ -8,7 +8,7 @@ Flavour_finish: honey; black pepper; dark chocolate
 ABV: 58%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=128153&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-special-release-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128153
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128153&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-special-release-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128153
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-special-release-2023-whisky.jpg
 
 Mortlach’s 2023 Special Release, The Katana’s Edge, is a cask-strength Speyside single malt. Part was finished in ex-Kanosuke Japanese whisky casks and the remainder in ex-Pinot Noir casks.

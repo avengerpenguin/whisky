@@ -10,7 +10,7 @@ Flavour_taste: apple; stone fruit; vanilla; honey; malt
 Flavour_finish: peat smoke; orange; cocoa
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-12-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-12-year-old-whisky/
 
 Loch Lomond 12 Year Old is a 46% single malt made with spirit from the distillery’s straight-neck and traditional swan-neck stills. Three styles of American oak give its orchard fruit and [malt]({tag}malt) a soft [vanilla]({tag}vanilla) and [honey]({tag}honey) backdrop, with discreet smoke.
 

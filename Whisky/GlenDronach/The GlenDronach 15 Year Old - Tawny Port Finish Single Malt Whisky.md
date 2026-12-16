@@ -6,7 +6,7 @@ Flavour_nose: stone fruit; dried fruit; almond; honey
 Flavour_taste: berries; dried fruit; vanilla; coffee; malt
 Flavour_finish: dried fruit; orange; coffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=7704&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-15-year-old-tawny-port-cask-finish-collection-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=7704
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=7704&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-15-year-old-tawny-port-cask-finish-collection-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=7704
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-15-year-old-tawny-port-cask-finish-collection-whisky.jpg
 
 The GlenDronach 15 Year Old Tawny Port Finish was initially matured in European oak before a finish in tawny Port casks. Bottled at 46% ABV in a 70cl bottle, it is non-chill filtered and naturally coloured.

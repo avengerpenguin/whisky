@@ -9,7 +9,7 @@ Age: 8 years
 ABV: 42%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147594&fid=3231&url=https://www.masterofmalt.com/whiskies/cornish-rock/cornish-rock-8-year-old-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=147594
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147594&fid=3231&url=https://www.masterofmalt.com/whiskies/cornish-rock/cornish-rock-8-year-old-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=147594
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cornish-rock/cornish-rock-8-year-old-single-malt-whiskey.jpg
 
 Cornish Rock’s eight-year-old single malt is triple distilled from pale malted barley and matured in ex-French red wine barrels. It is bottled at 42% ABV with Cornish spring water.

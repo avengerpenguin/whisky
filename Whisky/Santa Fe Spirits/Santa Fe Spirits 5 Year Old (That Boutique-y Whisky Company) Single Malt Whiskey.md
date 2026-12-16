@@ -11,7 +11,7 @@ Age: 5 years
 ABV: 65.7%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=120804&fid=3231&url=https://www.masterofmalt.com/whiskies/santa-fe-spirits/santa-fe-spirits-5-year-old-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=120804
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=120804&fid=3231&url=https://www.masterofmalt.com/whiskies/santa-fe-spirits/santa-fe-spirits-5-year-old-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=120804
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/santa-fe-spirits/santa-fe-spirits-5-year-old-that-boutiquey-whisky-company-whiskey.jpg
 
 Santa Fe Spirits’ New Mexican single malt is bottled here by That Boutique-y Whisky Company as Batch 1. Thirty per cent of the malted barley was smoked with mesquite, and the five-year-old whiskey was bottled at natural cask strength.

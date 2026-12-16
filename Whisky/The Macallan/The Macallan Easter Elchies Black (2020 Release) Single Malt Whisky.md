@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; cocoa
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=120149&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-easter-elchies-black-2020-release-whiskies-120149/?&countryCodeShort=GB&currencyCode=GBP&sku=120149
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=120149&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-easter-elchies-black-2020-release-whiskies-120149/?&countryCodeShort=GB&currencyCode=GBP&sku=120149
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-easter-elchies-black-2020-release-whiskies-120149.jpg
 
 The 2020 Easter Elchies Black is the third and final release in The Macallan’s smoky single malt series, named for the house on its Speyside estate.

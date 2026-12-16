@@ -8,7 +8,7 @@ Flavour_finish: apple; cinnamon
 ABV: 48.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=136851&fid=3231&url=https://www.masterofmalt.com/whiskies/ncnean/ncnean-quiet-rebels-amy-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136851
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136851&fid=3231&url=https://www.masterofmalt.com/whiskies/ncnean/ncnean-quiet-rebels-amy-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136851
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ncnean/ncnean-quiet-rebels-amy-whisky.jpg
 
 Nc’nean’s Quiet Rebels Amy is an organic Highland single malt selected by the distillery’s head of sustainability, Amy. Its cask mix includes STR red wine and ex-bourbon casks, along with whisky finished in ex-Maury fortified wine casks. Bottled in 2024, it is unpeated, naturally coloured and non-chill filtered.

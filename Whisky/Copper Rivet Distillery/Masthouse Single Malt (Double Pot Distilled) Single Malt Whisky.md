@@ -10,7 +10,7 @@ Country: England
 ABV: 45%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=105307&fid=3231&url=https://www.masterofmalt.com/whiskies/copper-rivet-distilery/masthouse-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105307
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105307&fid=3231&url=https://www.masterofmalt.com/whiskies/copper-rivet-distilery/masthouse-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105307
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/copper-rivet-distilery/masthouse-single-malt-whisky.jpg
 
 Copper Rivet’s double-pot-distilled single malt is made in Chatham, Kent, from Kentish malted barley. It is matured in ex-bourbon and virgin American white oak barrels.

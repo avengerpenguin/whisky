@@ -6,7 +6,7 @@ Flavour_nose: apple; pear; honey
 Flavour_taste: toffee; stone fruit; nutmeg
 Flavour_finish: caramel; apple
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=128157&fid=3231&url=https://www.masterofmalt.com/whiskies/glendullan/singleton-of-glendullan-14-year-old-20cl-special-release-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128157
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128157&fid=3231&url=https://www.masterofmalt.com/whiskies/glendullan/singleton-of-glendullan-14-year-old-20cl-special-release-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128157
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendullan/singleton-of-glendullan-14-year-old-20cl-special-release-2023-whisky.jpg
 
 The Silken Gown is Glendullan’s 14-year-old single malt from Diageo’s 2023 Special Releases. Finished in Chardonnay de Bourgogne French oak casks, this 20cl bottling comes at 55% ABV.

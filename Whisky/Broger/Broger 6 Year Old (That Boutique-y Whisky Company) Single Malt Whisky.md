@@ -11,7 +11,7 @@ Age: 6 years
 ABV: 62.3%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=111820&fid=3231&url=https://www.masterofmalt.com/whiskies/broger/broger-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=111820
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=111820&fid=3231&url=https://www.masterofmalt.com/whiskies/broger/broger-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=111820
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/broger/broger-that-boutiquey-whisky-company-whisky.jpg
 
 Broger’s Austrian single malt meets That Boutique-y Whisky Company in this first-batch release. Made from heavily peated malt, it spent six years in a French Limousin oak cask before bottling at 62.3% ABV. The batch yielded 374 bottles.

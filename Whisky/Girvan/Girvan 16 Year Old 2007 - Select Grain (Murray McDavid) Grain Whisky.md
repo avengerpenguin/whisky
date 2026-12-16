@@ -13,7 +13,7 @@ Bottled: 2023
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=133847&fid=3231&url=https://www.masterofmalt.com/whiskies/girvan/girvan-16-year-old-2007-select-grain-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133847
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133847&fid=3231&url=https://www.masterofmalt.com/whiskies/girvan/girvan-16-year-old-2007-select-grain-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133847
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/girvan/girvan-16-year-old-2007-select-grain-murray-mcdavid-whisky.jpg
 
 Murray McDavid’s Select Grain release brings together Girvan single grain matured in bourbon hogsheads and finished in first-fill oloroso sherry, Madeira and Koval bourbon casks.

@@ -8,7 +8,7 @@ Flavour_finish: dark chocolate; wood smoke
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=127620&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-steam-and-fire-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127620
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127620&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-steam-and-fire-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127620
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-steam-and-fire-whisky.jpg
 
 Loch Lomond Steam & Fire brings together spirit from the distillery’s straight-neck and traditional swan-neck stills. Matured in American oak, it receives a further ten months in heavily charred casks prepared at the distillery’s own cooperage.

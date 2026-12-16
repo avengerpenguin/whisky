@@ -11,7 +11,7 @@ Region: Virginia
 Abv: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=69632&fid=3231&url=https://www.masterofmalt.com/whiskies/reservoir-distillery/reservoir-wheat-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=69632
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=69632&fid=3231&url=https://www.masterofmalt.com/whiskies/reservoir-distillery/reservoir-wheat-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=69632
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/reservoir-distillery/reservoir-wheat-whiskey.jpg
 
 Reservoir Wheat Whiskey is made in Richmond, Virginia, from 100% Virginia-grown wheat. Bottled at 50% ABV, it is a soft-textured whiskey with a sweet, floral character.

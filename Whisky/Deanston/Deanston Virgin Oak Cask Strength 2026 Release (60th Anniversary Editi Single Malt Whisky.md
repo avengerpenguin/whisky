@@ -8,7 +8,7 @@ Flavour_finish: vanilla; citrus
 ABV: 60.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148037&fid=3231&url=https://www.masterofmalt.com/whiskies/deanston/deanston-virgin-oak-cask-strength-2026-release-60th-anniversary-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148037
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148037&fid=3231&url=https://www.masterofmalt.com/whiskies/deanston/deanston-virgin-oak-cask-strength-2026-release-60th-anniversary-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148037
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/deanston/deanston-virgin-oak-cask-strength-2026-release-60th-anniversary-edition-whisky.jpg
 
 Deanston’s 2026 Virgin Oak Cask Strength marks the distillery’s 60th anniversary. Matured first in ex-bourbon casks, it spends up to 12 months in virgin American oak before bottling at 60.7% ABV, without chill filtration or added colour.

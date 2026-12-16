@@ -8,7 +8,7 @@ Flavour_finish: oak
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=139898&fid=3231&url=https://www.masterofmalt.com/whiskies/great-northern-distillery/two-stacks-apricot-brandy-cask-finish-fruit-drops-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=139898
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=139898&fid=3231&url=https://www.masterofmalt.com/whiskies/great-northern-distillery/two-stacks-apricot-brandy-cask-finish-fruit-drops-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=139898
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/great-northern-distillery/two-stacks-apricot-brandy-cask-finish-fruit-drops-whiskey.jpg
 
 Two Stacks gives this blended Irish whiskey a finish in apricot brandy casks. Bottled at 50% ABV, it puts fruit at the centre while retaining a malty, nutty character.

@@ -1,47 +1,30 @@
 Title: Wild Turkey 101 Bourbon Whiskey
-Summary: A 50.5% ABV Kentucky straight bourbon with vanilla, caramel, baking spice, oak and orange peel.
-Tags: [[Bourbon whiskey]], [[Wild Turkey]]
-Discovery_tags: spicy; sweet; bold
-Region: Kentucky
-Country: United States
-Style: Kentucky straight bourbon whiskey
-ABV: 50.5
-Flavour_nose: vanilla; cinnamon; oak
-Flavour_taste: vanilla; caramel; cinnamon; oak
-Flavour_finish: orange; rye spice; oak
+Summary: A bold Kentucky bourbon with sweet vanilla and caramel, toasted oak and a warming, citrus-tinged finish.
+Tags: [[Bourbon]]; [[American whiskey]]; [[Wild Turkey]]
+Discovery_tags: sweet
+Flavour_nose: vanilla; oak; cinnamon; toffee; citrus
+Flavour_taste: caramel; vanilla; honey; black pepper; oak
+Flavour_finish: orange
+ABV: 50.5%
+Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/wild-turkey-101-whiskey/
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2676&fid=3231&url=https://www.masterofmalt.com/whiskies/wild-turkey-101-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2676
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wild-turkey-101-whiskey.jpg
 
-Wild Turkey 101 is a Kentucky straight bourbon bottled at 50.5% ABV. Aged for six to eight years in deeply charred American white oak, its high-rye recipe gives the familiar vanilla and caramel profile a firmer, more spice-led shape.
-
-<!-- PELICAN_END_SUMMARY -->
-
-## At a glance
-
-- **Distillery:** Wild Turkey Distilling Co.
-- **Region:** Kentucky, United States
-- **Style:** Kentucky straight bourbon whiskey
-- **Age:** 6–8 years
-- **ABV:** 50.5%
-- **Maturation:** American white oak barrels with No. 4 “alligator” char
+Wild Turkey 101 is a Kentucky straight bourbon bottled at 101 proof. Its high-rye recipe and charred American white oak maturation make for a whiskey that balances sweetness with spice.
 
 ## Nose
 
-[Vanilla]({tag}vanilla), [cinnamon]({tag}cinnamon) and seasoned [oak]({tag}oak) make for a direct, warming opening. The higher bottling strength gives the aroma useful lift rather than concealing the sweeter notes.
+Creamy [vanilla]({tag}vanilla) and toasted [oak]({tag}oak) sit alongside [cinnamon]({tag}cinnamon). There is [toffee]({tag}toffee) sweetness, too, with a touch of [citrus]({tag}citrus).
 
 ## Taste
 
-An initial sweetness of [vanilla]({tag}vanilla) and [caramel]({tag}caramel) is followed by [oak]({tag}oak) and baking spice. It is full-bodied, with the rye-led spice keeping the palate from becoming overly sweet.
+Full and rich, with [caramel]({tag}caramel), [vanilla]({tag}vanilla) and [honey]({tag}honey) giving way to [black pepper]({tag}black pepper), toasted [oak]({tag}oak) and baking spice.
 
 ## Finish
 
-The close is bold and persistent: [orange]({tag}orange) peel, [rye spice]({tag}rye spice) and dry [oak]({tag}oak) remain after the caramel has receded.
+Long and warming, with lingering spice, toast and a lift of [orange]({tag}orange) peel.
 
 ## Flavour profile
 
-**[vanilla]({tag}vanilla) · [caramel]({tag}caramel) · [cinnamon]({tag}cinnamon) · [orange]({tag}orange) · [rye spice]({tag}rye spice) · [oak]({tag}oak)**
-
-## Who it may suit
-
-For a drinker who wants more weight and spice than a standard-strength bourbon, whether served neat, over ice or in an Old Fashioned. It may be less suited to someone looking for a notably soft, low-intensity first bourbon.
+A sweet, spicy bourbon built around [vanilla]({tag}vanilla), [caramel]({tag}caramel) and [oak]({tag}oak), with [orange]({tag}orange) brightening the finish.

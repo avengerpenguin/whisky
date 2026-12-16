@@ -11,7 +11,7 @@ Flavour_taste: dried fruit; sherry; orange; honey; oak
 Flavour_finish: sherry; dried fruit; oak; cinnamon
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamdhu/tamdhu-15-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-15-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-15-year-old-whisky/
 
 Tamdhu 15 Year Old is a Speyside single malt matured entirely in sherry oak, balancing orchard fruit with [dried fruit]({tag}dried fruit) richness and polished wood.
 

@@ -9,7 +9,7 @@ ABV: 47%
 Bottle_size: 70cl
 Bottled: 2021
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=114516&fid=3231&url=https://www.masterofmalt.com/whiskies/yoichi/yoichi-non-peated-bottled-2021-nikka-discovery-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=114516
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=114516&fid=3231&url=https://www.masterofmalt.com/whiskies/yoichi/yoichi-non-peated-bottled-2021-nikka-discovery-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=114516
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yoichi/yoichi-non-peated-bottled-2021-nikka-discovery-whisky.jpg
 
 This [Japanese]({tag}japanese) [single malt]({tag}single malt) was part of the first Nikka Discovery release. Made at [Yoichi]({tag}yoichi) entirely from unpeated malt, it offers a fruit-led contrast to the distillery’s more familiar peated style.

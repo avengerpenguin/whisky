@@ -8,7 +8,7 @@ Flavour_finish: oak
 ABV: 40%
 Bottle_size: 1.5L
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=1993&fid=3231&url=https://www.masterofmalt.com/whiskies/famous-grouse-blended-scotch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1993
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1993&fid=3231&url=https://www.masterofmalt.com/whiskies/famous-grouse-blended-scotch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1993
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/famous-grouse-blended-scotch-whisky-1point5l.jpg
 
 The Famous Grouse is a blend of malt and grain Scotch whiskies. This large-format bottling offers a soft, sweet style suited to sipping or mixing.

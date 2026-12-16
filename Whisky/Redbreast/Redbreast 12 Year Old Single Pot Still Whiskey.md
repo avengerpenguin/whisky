@@ -9,7 +9,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2710&fid=3231&url=https://www.masterofmalt.com/whiskies/redbreast/redbreast-12-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2710
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2710&fid=3231&url=https://www.masterofmalt.com/whiskies/redbreast/redbreast-12-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2710
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/redbreast/redbreast-12-year-old-whiskey.jpg
 
 Redbreast 12 is a single pot still Irish whiskey made at Midleton from malted and unmalted barley. Triple-distilled and matured in bourbon and sherry casks, it balances fruit and spice with a silky texture.

@@ -6,7 +6,7 @@ Flavour_nose: dried fruit; lemon; orange
 Flavour_taste: dried fruit; lemon; mint
 Flavour_finish: citrus; mango
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=141106&fid=3231&url=https://www.masterofmalt.com/whiskies/auchroisk/auchroisk-12-year-old-whiskyheroes-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141106
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141106&fid=3231&url=https://www.masterofmalt.com/whiskies/auchroisk/auchroisk-12-year-old-whiskyheroes-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141106
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/auchroisk/auchroisk-12-year-old-whiskyheroes-brave-new-spirits-whisky.jpg
 
 Brave New Spirits bottled this 12-year-old Auchroisk for its WhiskyHeroes series. Named The Might of the Moor, it was finished in a first-fill Oloroso sherry barrique and bottled at 57.2% ABV. The release yielded 302 bottles.

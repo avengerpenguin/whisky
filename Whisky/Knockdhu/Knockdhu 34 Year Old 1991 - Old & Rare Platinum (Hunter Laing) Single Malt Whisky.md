@@ -6,7 +6,7 @@ Flavour_nose: toffee; oak; sherry
 Flavour_taste: dried fruit; oak
 Flavour_finish: dried fruit; sherry; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144023&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-34-year-old-1991-old-and-rare-platinum-hunter-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144023
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144023&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-34-year-old-1991-old-and-rare-platinum-hunter-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144023
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/knockdhu/knockdhu-34-year-old-1991-old-and-rare-platinum-hunter-laing-whisky.jpg
 
 Distilled at Knockdhu in 1991, this single malt spent 34 years in a sherry hogshead before Hunter Laing bottled it for the Old & Rare Platinum collection. The 2025 release yielded 237 bottles at 42.6% ABV.

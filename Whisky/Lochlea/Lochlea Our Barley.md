@@ -10,7 +10,7 @@ Flavour_taste: black pepper; rye spice; malt
 Flavour_finish: citrus; orange
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lochlea/lochlea-our-barley-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-our-barley-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-our-barley-whisky/
 
 Lochlea Our Barley is a 46% single malt from the distillery's Single Estate Range, made to put its estate-grown barley at the centre of the glass. Bourbon, Oloroso and STR casks bring fruit, spice and a little rounded sweetness around that cereal core.
 

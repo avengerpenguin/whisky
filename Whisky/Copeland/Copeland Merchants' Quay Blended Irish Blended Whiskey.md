@@ -8,7 +8,7 @@ Flavour_finish: oak
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=109491&fid=3231&url=https://www.masterofmalt.com/whiskies/copeland/copeland-merchants-quay-blended-irish-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=109491
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=109491&fid=3231&url=https://www.masterofmalt.com/whiskies/copeland/copeland-merchants-quay-blended-irish-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=109491
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/copeland/copeland-merchants-quay-blended-irish-whiskey.jpg
 
 Copeland’s Merchants’ Quay brings together grain whiskey and two malt whiskeys, one double distilled and the other triple distilled. The components were matured in virgin oak, re-char bourbon, first-fill bourbon and Oloroso sherry casks. The blend is bottled at natural colour and without chill filtration.

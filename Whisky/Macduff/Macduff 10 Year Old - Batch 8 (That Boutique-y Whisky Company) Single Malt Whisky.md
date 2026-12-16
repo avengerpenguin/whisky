@@ -6,7 +6,7 @@ Flavour_nose: caramel; cocoa
 Flavour_taste: apple; dried fruit; stone fruit; lemon
 Flavour_finish: apple; lemon; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=84544&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-10-year-old-batch-8-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=84544
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=84544&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-10-year-old-batch-8-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=84544
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/macduff/macduff-10-year-old-batch-8-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s eighth batch of Macduff is a 10-year-old single malt Scotch, bottled at 50.2% ABV in a 50cl bottle.

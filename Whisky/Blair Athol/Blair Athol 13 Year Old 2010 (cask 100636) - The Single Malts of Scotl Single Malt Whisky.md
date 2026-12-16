@@ -6,7 +6,7 @@ Flavour_nose: almond; orange; apple; vanilla
 Flavour_taste: orange; ginger; caramel; oak
 Flavour_finish: ginger; nutmeg; coffee; malt; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=141186&fid=3231&url=https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-13-year-old-2010-cask-100636-the-single-malts-of-scotland-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141186
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141186&fid=3231&url=https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-13-year-old-2010-cask-100636-the-single-malts-of-scotland-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141186
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/blair-athol/blair-athol-13-year-old-2010-cask-100636-the-single-malts-of-scotland-whisky.jpg
 
 This Blair Athol was distilled in 2010 and bottled by Elixir Distillers for The Single Malts of Scotland after 13 years in refill barrel 100636. The 70cl release contains 209 bottles at 60.2% ABV.

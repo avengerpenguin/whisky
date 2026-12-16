@@ -13,7 +13,7 @@ Bottled: 2025
 ABV: 53.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=141406&fid=3231&url=https://www.masterofmalt.com/whiskies/inchgower/inchgower-14-year-old-2010-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141406
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141406&fid=3231&url=https://www.masterofmalt.com/whiskies/inchgower/inchgower-14-year-old-2010-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141406
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/inchgower/inchgower-14-year-old-2010-benchmark-murray-mcdavid-whisky.jpg
 
 Murray McDavid’s Benchmark bottling brings together Inchgower’s maritime character and a Tokaji wine finish. Distilled in 2010, it spent its final four years in first-fill Tokaji wine barriques after maturation in bourbon hogsheads. It was bottled in spring 2025 as a release of 721 bottles.

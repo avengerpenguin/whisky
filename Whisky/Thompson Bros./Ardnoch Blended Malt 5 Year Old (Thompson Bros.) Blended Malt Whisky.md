@@ -9,7 +9,7 @@ Age: 5 years
 ABV: 52.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149713&fid=3231&url=https://www.masterofmalt.com/whiskies/thompson-bros/ardnoch-blended-malt-5-year-old-thompson-bros-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149713
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149713&fid=3231&url=https://www.masterofmalt.com/whiskies/thompson-bros/ardnoch-blended-malt-5-year-old-thompson-bros-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149713
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/thompson-bros/ardnoch-blended-malt-5-year-old-thompson-bros-whisky.jpg
 
 Thompson Bros. brings together malt whiskies from Ardnamurchan and Dornoch in this five-year-old Scotch. Bottled at 52.1% ABV, the release is naturally coloured and non-chill filtered.

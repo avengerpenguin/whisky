@@ -8,7 +8,7 @@ Flavour_finish: pear; vanilla; cinnamon
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=22165&fid=3231&url=https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-sovereign-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=22165
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=22165&fid=3231&url=https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-sovereign-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=22165
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tullibardine/tullibardine-sovereign-whisky.jpg
 
 Tullibardine Sovereign is a Highland single malt matured in first-fill ex-bourbon barrels. Its profile balances sweet cereal and creamy notes with fruit and gentle spice.

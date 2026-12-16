@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; sea salt; black pepper
 ABV: 45.8%
 Bottle_size: 1L
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=41006&fid=3231&url=https://www.masterofmalt.com/whiskies/talisker/talisker-dark-storm-1l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=41006
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=41006&fid=3231&url=https://www.masterofmalt.com/whiskies/talisker/talisker-dark-storm-1l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=41006
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/talisker/talisker-dark-storm-1l-whisky.jpg
 
 Talisker Dark Storm is a single malt from the Isle of Skye, matured in heavily charred casks and originally released for travel retail. Bottled at 45.8% ABV, it balances a smoky, savoury character with fruit and sweetness.

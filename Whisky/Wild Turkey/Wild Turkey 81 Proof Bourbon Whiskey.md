@@ -8,7 +8,7 @@ Flavour_finish: oak; caramel; coffee; dried fruit
 ABV: 40.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=13567&fid=3231&url=https://www.masterofmalt.com/whiskies/wild-turkey/wild-turkey-81-proof-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=13567
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=13567&fid=3231&url=https://www.masterofmalt.com/whiskies/wild-turkey/wild-turkey-81-proof-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=13567
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wild-turkey/wild-turkey-81-proof-whiskey.jpg
 
 Wild Turkey 81 is a Kentucky straight bourbon bottled at 40.5% ABV. Created by Eddie Russell, it is matured in American white oak barrels with a deep No. 4 char.

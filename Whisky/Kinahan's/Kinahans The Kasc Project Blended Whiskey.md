@@ -8,7 +8,7 @@ Flavour_finish: nutmeg; clove; orange; pineapple
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=88978&fid=3231&url=https://www.masterofmalt.com/whiskies/kinahans/kinahans-the-kasc-project-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=88978
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88978&fid=3231&url=https://www.masterofmalt.com/whiskies/kinahans/kinahans-the-kasc-project-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=88978
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kinahans/kinahans-the-kasc-project-whiskey.jpg
 
 Kinahan’s The Kasc Project is a blend of Irish malt and grain whiskeys matured in hybrid casks. Each cask combines Portuguese, American, French and Hungarian oak with chestnut.

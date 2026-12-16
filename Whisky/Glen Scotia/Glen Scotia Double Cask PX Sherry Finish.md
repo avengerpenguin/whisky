@@ -11,7 +11,7 @@ Flavour_taste: vanilla; sea salt; dried fruit; sherry; cinnamon
 Flavour_finish: sherry; dried fruit; oak; sea salt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-double-cask-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-double-cask-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-double-cask-whisky/
 
 Glen Scotia Double Cask PX Sherry Finish is a Campbeltown single malt that pairs bourbon-cask [vanilla]({tag}vanilla) and [sea salt]({tag}sea salt) with a Pedro Ximénez sherry finish.
 

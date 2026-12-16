@@ -8,7 +8,7 @@ Flavour_finish: toffee; butterscotch; cinnamon
 ABV: 53.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=138481&fid=3231&url=https://www.masterofmalt.com/whiskies/mac-talla/mac-talla-virgin-oak-limited-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138481
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138481&fid=3231&url=https://www.masterofmalt.com/whiskies/mac-talla/mac-talla-virgin-oak-limited-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138481
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mac-talla/mac-talla-virgin-oak-limited-edition-whisky.jpg
 
 Mac-Talla Virgin Oak is a limited-edition Islay single malt with no age statement. It was matured in bourbon barrels and heavily charred virgin American oak casks, followed by a final period in virgin oak. The distillery is undisclosed.

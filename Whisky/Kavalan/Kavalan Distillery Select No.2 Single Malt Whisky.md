@@ -8,7 +8,7 @@ Flavour_finish: oak; pineapple; honey
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=108925&fid=3231&url=https://www.masterofmalt.com/whiskies/kavalan/kavalan-distillery-select-no-2-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=108925
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=108925&fid=3231&url=https://www.masterofmalt.com/whiskies/kavalan/kavalan-distillery-select-no-2-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=108925
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kavalan/kavalan-distillery-select-no-2-whisky.jpg
 
 Kavalan Distillery Select No.2 is a Taiwanese single malt that puts floral and herbal character alongside fruit and sweetness. It is bottled at 40% ABV.

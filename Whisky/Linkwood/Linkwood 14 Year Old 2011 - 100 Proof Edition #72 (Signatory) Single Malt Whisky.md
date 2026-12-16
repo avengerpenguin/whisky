@@ -6,7 +6,7 @@ Flavour_nose: apple; dried fruit; malt; caramel
 Flavour_taste: berries; vanilla; malt; ginger
 Flavour_finish: dried fruit; oak; malt; cinnamon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145154&fid=3231&url=https://www.masterofmalt.com/whiskies/linkwood/linkwood-14-year-old-2011-100-proof-edition-72-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145154
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145154&fid=3231&url=https://www.masterofmalt.com/whiskies/linkwood/linkwood-14-year-old-2011-100-proof-edition-72-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145154
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/linkwood/linkwood-14-year-old-2011-100-proof-edition-72-signatory-whisky.jpg
 
 Signatory Vintage’s 100 Proof Edition #72 is a 14-year-old Linkwood distilled in 2011. Matured in first-fill oloroso sherry and refill hogsheads, this Speyside single malt comes in a 70cl bottle at 57.1% ABV.

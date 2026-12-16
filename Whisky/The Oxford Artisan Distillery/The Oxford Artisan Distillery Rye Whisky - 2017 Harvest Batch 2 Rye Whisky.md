@@ -8,7 +8,7 @@ Flavour_finish: banana; berries; leather
 ABV: 47.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=111194&fid=3231&url=https://www.masterofmalt.com/whiskies/the-oxford-artisan-distillery/the-oxford-artisan-distillery-rye-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=111194
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=111194&fid=3231&url=https://www.masterofmalt.com/whiskies/the-oxford-artisan-distillery/the-oxford-artisan-distillery-rye-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=111194
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-oxford-artisan-distillery/the-oxford-artisan-distillery-rye-whisky.jpg
 
 The Oxford Artisan Distillery’s second rye whisky batch uses grains from its 2017 harvest. It was matured in virgin American oak and freshly emptied vintage Port casks.

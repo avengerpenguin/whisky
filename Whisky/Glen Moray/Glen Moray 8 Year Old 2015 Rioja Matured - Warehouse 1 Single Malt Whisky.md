@@ -12,7 +12,7 @@ Vintage: 2015
 ABV: 59.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=132115&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-8-year-old-2015-rioja-matured-warehouse-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132115
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132115&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-8-year-old-2015-rioja-matured-warehouse-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132115
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-moray/glen-moray-8-year-old-2015-rioja-matured-warehouse-1-whisky.jpg
 
 Glen Moray distilled this Warehouse 1 release in 2015 and matured it for eight years entirely in Rioja red wine casks. Bottled at cask strength, it takes a fruit-led direction with a drying, tannic edge.

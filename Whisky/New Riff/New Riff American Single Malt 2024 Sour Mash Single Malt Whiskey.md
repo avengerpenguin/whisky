@@ -11,7 +11,7 @@ Age: 7 years
 Abv: 57.25%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=141293&fid=3231&url=https://www.masterofmalt.com/whiskies/new-riff/new-riff-american-single-malt-2024-sour-mash-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=141293
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141293&fid=3231&url=https://www.masterofmalt.com/whiskies/new-riff/new-riff-american-single-malt-2024-sour-mash-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=141293
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/new-riff/new-riff-american-single-malt-2024-sour-mash-whiskey.jpg
 
 New Riff’s 2024 Sour Mash Single Malt brings together five malted-barley mash bills, including a peated malt. Aged for at least seven years, it is bottled at cask strength without chill filtration.

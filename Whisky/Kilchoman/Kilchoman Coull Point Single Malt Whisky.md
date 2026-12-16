@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; sea salt
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=136754&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-coull-point-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136754
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136754&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-coull-point-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136754
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-coull-point-whisky.jpg
 
 [Kilchoman]({tag}kilchoman) Coull Point is an Islay [single malt]({tag}single malt) [Scotch]({tag}scotch), named after a headland near the distillery. Originally released for travel retail, it pairs a peaty character with a sweeter, fruit-led side.

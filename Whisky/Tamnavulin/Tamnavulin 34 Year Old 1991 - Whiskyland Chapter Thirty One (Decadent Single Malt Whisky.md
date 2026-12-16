@@ -12,7 +12,7 @@ Vintage: 1991
 ABV: 48.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145923&fid=3231&url=https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-34-year-old-1991-whiskyland-chapter-thirty-one-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145923
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145923&fid=3231&url=https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-34-year-old-1991-whiskyland-chapter-thirty-one-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145923
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamnavulin/tamnavulin-34-year-old-1991-whiskyland-chapter-thirty-one-decadent-drinks-whisky.jpg
 
 Decadent Drinks’ Whiskyland Chapter Thirty One is a 1991 Tamnavulin single malt matured in a first-fill sherry hogshead. At 34 years old, it brings together generous fruit and a more savoury, mature side.

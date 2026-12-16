@@ -11,7 +11,7 @@ Age: 10 years
 Distillery: Balblair
 Bottler: The Single Cask
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=117778&fid=3231&url=https://www.masterofmalt.com/whiskies/balblair/balblair-10-year-old-2011-cask-800130-explorations-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=117778
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=117778&fid=3231&url=https://www.masterofmalt.com/whiskies/balblair/balblair-10-year-old-2011-cask-800130-explorations-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=117778
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balblair/balblair-10-year-old-2011-cask-800130-explorations-the-single-cask-whisky.jpg
 
 The Single Cask bottled this Balblair for its Explorations series. Distilled in 2011, the Highland single malt spent 10 years in an Oloroso sherry hogshead, cask 800130, before bottling at 57.1% ABV.

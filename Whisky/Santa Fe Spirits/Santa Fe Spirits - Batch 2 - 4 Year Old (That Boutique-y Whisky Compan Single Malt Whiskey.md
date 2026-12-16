@@ -11,7 +11,7 @@ Age: 4 years
 ABV: 59.9%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=127011&fid=3231&url=https://www.masterofmalt.com/whiskies/santa-fe-spirits/santa-fe-spirits-batch-2-4-year-old-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=127011
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127011&fid=3231&url=https://www.masterofmalt.com/whiskies/santa-fe-spirits/santa-fe-spirits-batch-2-4-year-old-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=127011
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/santa-fe-spirits/santa-fe-spirits-batch-2-4-year-old-that-boutiquey-whisky-company-whiskey.jpg
 
 Santa Fe Spirits made this New Mexico single malt using barley partly smoked with local mesquite. Matured in a new American oak barrel, Batch 2 was bottled at natural cask strength for That Boutique-y Whisky Company’s World of Smoke series. The release yielded 294 bottles.

@@ -11,7 +11,7 @@ Age: 9 years
 ABV: 58.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=85602&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/ardmore-9-year-old-2009-cask-1312-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=85602
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=85602&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/ardmore-9-year-old-2009-cask-1312-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=85602
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardmore/ardmore-9-year-old-2009-cask-1312-the-single-cask-whisky.jpg
 
 Ardmore’s Highland single malt was distilled in 2009 and bottled by The Single Cask in 2018, exactly nine years later. Cask 1312 was an ex-bourbon American oak cask, yielding 217 bottles at a cask strength of 58.5% ABV.

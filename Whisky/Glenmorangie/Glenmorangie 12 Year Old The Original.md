@@ -11,7 +11,7 @@ Flavour_taste: vanilla; citrus; honey
 Flavour_finish: vanilla; citrus; honey
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-12-year-old-the-original-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-12-year-old-the-original-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-12-year-old-the-original-whisky/
 
 Glenmorangie 12 Year Old The Original is the distillery's signature [[Highland]] single malt, aged in bourbon casks. It keeps its bright fruitiness in view, balancing [citrus]({tag}citrus), [honey]({tag}honey) and creamy [vanilla]({tag}vanilla).
 

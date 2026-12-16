@@ -9,7 +9,7 @@ Age: 21 years
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=107834&fid=3231&url=https://www.masterofmalt.com/whiskies/white-heather/white-heather-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=107834
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=107834&fid=3231&url=https://www.masterofmalt.com/whiskies/white-heather/white-heather-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=107834
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/white-heather/white-heather-21-year-old-whisky.jpg
 
 White Heather 21 Year Old is a blended Scotch assembled by Billy Walker, combining malt and grain whiskies, including GlenAllachie and peated Islay malt. The whiskies were initially aged in American oak and sherry casks, then given further maturation after blending in Pedro Ximénez, Oloroso and Appalachian virgin oak casks.

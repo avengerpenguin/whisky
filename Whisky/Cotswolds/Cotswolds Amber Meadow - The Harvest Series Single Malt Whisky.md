@@ -10,7 +10,7 @@ Country: England
 ABV: 51.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=137239&fid=3231&url=https://www.masterofmalt.com/whiskies/cotswolds/cotswolds-amber-meadow-the-harvest-series-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137239
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137239&fid=3231&url=https://www.masterofmalt.com/whiskies/cotswolds/cotswolds-amber-meadow-the-harvest-series-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137239
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cotswolds/cotswolds-amber-meadow-the-harvest-series-whisky.jpg
 
 Amber Meadow is the third release in Cotswolds Distillery’s Harvest Series. This English single malt brings together whisky from Moscatel and ex-bourbon casks, with a subtle peaty edge to its fruit-forward character.

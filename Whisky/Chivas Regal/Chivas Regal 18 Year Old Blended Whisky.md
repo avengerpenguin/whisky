@@ -9,7 +9,7 @@ Age: 18 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=1925&fid=3231&url=https://www.masterofmalt.com/whiskies/chivas-regal/chivas-regal-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1925
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1925&fid=3231&url=https://www.masterofmalt.com/whiskies/chivas-regal/chivas-regal-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1925
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chivas-regal/chivas-regal-18-year-old-whisky.jpg
 
 Chivas Regal 18 is a blended Scotch whisky created by master blender Colin Scott. It brings together a rich, sweet profile with gentle spice and a restrained touch of smoke.

@@ -1,31 +1,32 @@
 Title: The Macallan Distil Your World Paris Single Malt Whisky
-Summary: The Paris edition takes its cues from a pâtisserie: floral on the nose, buttery and fruity on the palate, with a gently spiced finish.
-Tags: [[The Macallan]], [[Scotch]], [[Single malt]]
+Summary: A Paris-inspired single malt with pastry, stone fruit and gently spiced oak notes.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; fruity
 Flavour_nose: almond; stone fruit; vanilla
-Flavour_taste: stone fruit; oak
+Flavour_taste: almond; stone fruit; oak
 Flavour_finish: oak
 ABV: 47.2%
 Bottle_size: 70cl
-Age: No age statement
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145661&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-distil-your-world-paris-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145661
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145661&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-distil-your-world-paris-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145661
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-distil-your-world-paris-whisky.jpg
 
-For the fifth Distil Your World release, [The Macallan]({tag}the macallan) took its cue from Parisian dining. Whisky maker Kirsteen Campbell brought together [sherry]({tag}sherry)-seasoned American and European [oak]({tag}oak) casks, ex-bourbon casks and Cognac casks for this [single malt]({tag}single malt) [Scotch]({tag}scotch).
+The Macallan’s Paris edition of Distil Your World is a Speyside single malt created by whisky maker Kirsteen Campbell in collaboration with the Roca brothers. Its cask selection includes sherry-seasoned American and European oak, ex-bourbon and Cognac casks.
 
-## Flavour profile
-
-The published notes point to a sweet, pastry-led whisky. [Almond]({tag}almond) and [vanilla]({tag}vanilla) frame the nose, [stone fruit]({tag}stone fruit) carries through to the palate, and [oak]({tag}oak) lends the finish its warmth.
+The following profile draws on producer and specialist retailer tasting notes.
 
 ## Nose
 
-Think of the [almond]({tag}almond) filling in a baked croissant, with [vanilla]({tag}vanilla) and sweet [nectarine]({tag}stone fruit) alongside. A trace of rose and sandalwood gives the aroma a perfumed edge.
+Buttery pastry carries [almond]({tag}almond), joined by sweet [stone fruit]({tag}stone fruit) reminiscent of nectarine. Rose and sandalwood lend a perfumed edge, with [vanilla]({tag}vanilla) behind them.
 
 ## Taste
 
-Buttered brioche sets the tone. The fruit is more [peach dessert]({tag}stone fruit) than fresh nectarine here, with toasted [oak]({tag}oak) offsetting the pastry sweetness.
+Brioche and buttered pastry meet sugared [almond]({tag}almond) and peach-like [stone fruit]({tag}stone fruit). Toasted [oak]({tag}oak) gives the sweetness a drier counterpoint.
 
 ## Finish
 
-Warm [oak]({tag}oak) and a little gentle spice mark the finish.
+Gentle spice lingers alongside warm [oak]({tag}oak).
+
+## Flavour profile
+
+A sweet, pastry-led whisky, with [almond]({tag}almond) and [stone fruit]({tag}stone fruit) leading towards a softly spiced [oak]({tag}oak) finish.

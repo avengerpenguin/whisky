@@ -11,7 +11,7 @@ Flavour_taste: caramel; oak; sherry
 Flavour_finish: cocoa; dark chocolate; dried fruit
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-victoriana-cask-strength-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-victoriana-cask-strength-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-victoriana-cask-strength-whisky/
 
 Glen Scotia Victoriana is a non-age-statement Campbeltown single malt, combining bourbon-cask maturation with heavily charred bourbon and Pedro Ximénez sherry finishing.
 

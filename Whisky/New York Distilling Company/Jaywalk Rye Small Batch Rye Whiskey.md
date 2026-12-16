@@ -8,7 +8,7 @@ Flavour_finish: vanilla; rye spice
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147005&fid=3231&url=https://www.masterofmalt.com/whiskies/new-york-distilling-company/jaywalk-rye-small-batch-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=147005
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147005&fid=3231&url=https://www.masterofmalt.com/whiskies/new-york-distilling-company/jaywalk-rye-small-batch-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=147005
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/new-york-distilling-company/jaywalk-rye-small-batch-whiskey.jpg
 
 New York Distilling Company’s Jaywalk Small Batch is a straight rye built around Horton heirloom rye. Its core combines six-, seven- and eight-year-old Horton rye whiskeys matured in medium-charred new oak, supported by other straight ryes.

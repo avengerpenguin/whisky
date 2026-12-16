@@ -6,7 +6,7 @@ Flavour_nose: apple; lemon; malt; vanilla
 Flavour_taste: malt; citrus; pineapple; honey
 Flavour_finish: oak; mint; lemon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142919&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-contrasts-high-enzyme-2012-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142919
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142919&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-contrasts-high-enzyme-2012-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142919
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benromach/benromach-contrasts-high-enzyme-2012-whisky.jpg
 
 Benromach’s High Enzyme explores the use of unpeated, enzyme-rich barley in a Speyside single malt. Distilled in 2012, it spent 12 years in first-fill bourbon barrels before bottling in 2024 at 46% ABV. This is the 70cl release.

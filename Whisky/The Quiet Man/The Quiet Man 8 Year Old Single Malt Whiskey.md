@@ -9,7 +9,7 @@ Age: 8 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=57244&fid=3231&url=https://www.masterofmalt.com/whiskies/the-quiet-man/the-quiet-man-8-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=57244
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=57244&fid=3231&url=https://www.masterofmalt.com/whiskies/the-quiet-man/the-quiet-man-8-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=57244
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-quiet-man/the-quiet-man-8-year-old-whiskey.jpg
 
 The Quiet Man 8 Year Old is an Irish single malt finished in first-fill bourbon barrels. Its profile leans towards fruit and sweetness, with a light palate and a touch of spice.

@@ -6,7 +6,7 @@ Flavour_nose: oak; stone fruit
 Flavour_taste: ginger; stone fruit; caramel; malt
 Flavour_finish: caramel; ginger; oak; stone fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147396&fid=3231&url=https://www.masterofmalt.com/whiskies/benrinnes/benrinnes-14-year-old-2012-cask-7110-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147396
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147396&fid=3231&url=https://www.masterofmalt.com/whiskies/benrinnes/benrinnes-14-year-old-2012-cask-7110-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147396
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benrinnes/benrinnes-14-year-old-2012-cask-7110-infrequent-flyers-alistair-walker-whisky.jpg
 
 Alistair Walker’s Infrequent Flyers series presents this 2012 Benrinnes as a 14-year-old single malt. Cask 7110 spent three years and eight months finishing in a Barolo barrique before bottling at 57.4% ABV.

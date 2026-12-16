@@ -6,7 +6,7 @@ Flavour_nose: dark chocolate; dried fruit; oak
 Flavour_taste: coffee; dried fruit; hazelnut; orange
 Flavour_finish: cocoa; dried fruit; walnut
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143215&fid=3231&url=https://www.masterofmalt.com/whiskies/edradour/edradour-35-year-old-1989-cask-355-enigma-no-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143215
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143215&fid=3231&url=https://www.masterofmalt.com/whiskies/edradour/edradour-35-year-old-1989-cask-355-enigma-no-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143215
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/edradour/edradour-35-year-old-1989-cask-355-enigma-no-1-whisky.jpg
 
 Edradour released Enigma No. 1 for its 200th anniversary. Distilled in 1989 and bottled in 2025, this 35-year-old single malt came from first-fill oloroso sherry butt 355. The 70cl bottling is at 52.6% ABV.

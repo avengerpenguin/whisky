@@ -11,7 +11,7 @@ Flavour_taste: vanilla; lemon; malt; honey
 Flavour_finish: lemon; oak; malt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenkinchie/glenkinchie-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glenkinchie/glenkinchie-12-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glenkinchie/glenkinchie-12-year-old-whisky/
 
 Glenkinchie 12 Year Old is a fresh, understated Lowland malt that combines creamy vanilla, lemon brightness and a clean, floral lift.
 

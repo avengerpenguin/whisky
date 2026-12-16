@@ -8,7 +8,7 @@ Flavour_finish: cinnamon; oak
 ABV: 46%
 Bottle_size: 1L
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=121764&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-quarter-cask-1l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121764
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121764&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-quarter-cask-1l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121764
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-quarter-cask-1l-whisky.jpg
 
 Benriach Quarter Cask is a Speyside single malt matured first in bourbon barrels, then in smaller quarter casks. This one-litre bottling comes at 46% ABV.

@@ -8,7 +8,7 @@ Flavour_finish: dark chocolate; oak
 ABV: 53%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=78408&fid=3231&url=https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-whisky-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=78408
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=78408&fid=3231&url=https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-whisky-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=78408
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kaiyo/kaiyo-whisky-cask-strength-whisky.jpg
 
 Kaiyo Cask Strength is a Japanese blended malt matured in mizunara oak, with part of its maturation taking place at sea. It is bottled without chill filtration.

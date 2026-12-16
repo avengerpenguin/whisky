@@ -9,7 +9,7 @@ Age: 35 years
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=133950&fid=3231&url=https://www.masterofmalt.com/whiskies/wolfcraig/wolfcraig-35-year-old-premium-blended-grain-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133950
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133950&fid=3231&url=https://www.masterofmalt.com/whiskies/wolfcraig/wolfcraig-35-year-old-premium-blended-grain-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133950
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wolfcraig/wolfcraig-35-year-old-premium-blended-grain-whisky.jpg
 
 Wolfcraig’s 35 Year Old brings together grain whiskies from distilleries no longer in production. Selected by Richard Paterson and Ian Macmillan, the whiskies matured in American white oak ex-bourbon barrels. The release was limited to 1,112 bottles.

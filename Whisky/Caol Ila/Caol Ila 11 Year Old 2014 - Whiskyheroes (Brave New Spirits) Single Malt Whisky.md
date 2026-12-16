@@ -1,30 +1,34 @@
-Title: Caol Ila 11 Year Old 2014 – Widow’s Cove (WhiskyHeroes)
-Summary: Brave New Spirits’ Widow’s Cove opens with a touch of sweetness before turning distinctly dry and coastal.
-Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Brave New Spirits]], [[WhiskyHeroes]]
-Discovery_tags: smoky; sherried; coastal
-Flavour_nose: caramel; honey
-Flavour_taste: peat smoke
-Flavour_finish: peat smoke; sherry
+Title: Caol Ila 11 Year Old 2014 - Whiskyheroes (Brave New Spirits) Single Malt Whisky
+Summary: Widow’s Cove brings fruity, ashy Caol Ila together with a dry Fino sherry cask finish.
+Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Discovery_tags: smoky; fruity; sherried; coastal
+Flavour_nose: citrus; apple; pear; peat smoke
+Flavour_taste: stone fruit; apple; citrus; peat smoke; coconut
+Flavour_finish: peat smoke; banana; pineapple
+Distillery: Caol Ila
+Bottler: Brave New Spirits
+Age: 11 years
+Vintage: 2014
 ABV: 50.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145143&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-11-year-old-2014-whiskyheroes-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145143
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145143&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-11-year-old-2014-whiskyheroes-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145143
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-11-year-old-2014-whiskyheroes-brave-new-spirits-whisky.jpg
 
-Brave New Spirits bottled Widow’s Cove for WhiskyHeroes Batch 4. Distilled at [Caol Ila]({tag}caol ila) in 2014, this Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) was aged for 11 years and finished in a first-fill Fino [sherry]({tag}sherry) hogshead. The release yielded 380 bottles at 50.4% ABV.
-
-## Flavour profile
-
-Published tasting notes point to a whisky that smells sweeter than it finishes. [Caramel]({tag}caramel) rounds out the nose, but [peat smoke]({tag}peat smoke) and dry [sherry]({tag}sherry) define the aftertaste. There’s a lift of [citrus]({tag}citrus) in the broader profile, though the lasting impression is savoury.
+Widow’s Cove is an 11-year-old Islay single malt distilled at Caol Ila in 2014 and bottled by Brave New Spirits for its Whiskyheroes range. It was finished in a first-fill Fino sherry hogshead, yielding 380 bottles.
 
 ## Nose
 
-Salted [caramel]({tag}caramel) and a touch of [honey]({tag}honey) give the nose its sweetness. A flinty edge and a briny tang keep it from smelling like confectionery.
+Fresh and dried [citrus]({tag}citrus) meet [apple]({tag}apple) and [pear]({tag}pear), with an ashy edge and a little tarry [peat smoke]({tag}peat smoke).
 
 ## Taste
 
-The first impression is sweet, but [peat smoke]({tag}peat smoke) takes over as the palate dries. A little oiliness sits alongside the briny, savoury character.
+Juicy [stone fruit]({tag}stone fruit), [apple]({tag}apple) and sweet [citrus]({tag}citrus) lead into ashy [peat smoke]({tag}peat smoke). Hints of [coconut]({tag}coconut) and a salty, nutty edge add contrast to the oily texture.
 
 ## Finish
 
-Dry [sherry]({tag}sherry) and [peat smoke]({tag}peat smoke) carry through to a salty aftertaste. The sweetness of the opening is much less apparent here.
+Long and ashy, with herbal [peat smoke]({tag}peat smoke), [banana]({tag}banana) and a suggestion of grilled [pineapple]({tag}pineapple).
+
+## Flavour profile
+
+[Peat smoke]({tag}peat smoke) and [citrus]({tag}citrus) frame a fruity profile, with [apple]({tag}apple) and [stone fruit]({tag}stone fruit) giving way to tropical notes on the finish.

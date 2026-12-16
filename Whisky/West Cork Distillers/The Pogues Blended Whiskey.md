@@ -8,7 +8,7 @@ Flavour_finish: dark chocolate; vanilla
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=45517&fid=3231&url=https://www.masterofmalt.com/whiskies/west-cork-distillers/the-pogues-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=45517
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=45517&fid=3231&url=https://www.masterofmalt.com/whiskies/west-cork-distillers/the-pogues-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=45517
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/west-cork-distillers/the-pogues-whiskey.jpg
 
 This is The Pogues’ original black-bottle [Irish]({tag}irish) whiskey, made in collaboration with [West Cork Distillers]({tag}west cork distillers). It’s the triple-distilled blend of malt and grain whiskeys, bottled at 40% ABV.

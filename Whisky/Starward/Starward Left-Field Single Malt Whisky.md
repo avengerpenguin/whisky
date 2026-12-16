@@ -8,7 +8,7 @@ Flavour_finish: berries; oak; cinnamon
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=106791&fid=3231&url=https://www.masterofmalt.com/whiskies/starward/starward-left-field-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106791
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106791&fid=3231&url=https://www.masterofmalt.com/whiskies/starward/starward-left-field-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106791
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/starward/starward-left-field-whisky.jpg
 
 Starward Left-Field is a Melbourne single malt fully matured in French oak barrels that previously held red wine. Its profile leans towards bright fruit, with sweetness and spice alongside the wine-cask character.

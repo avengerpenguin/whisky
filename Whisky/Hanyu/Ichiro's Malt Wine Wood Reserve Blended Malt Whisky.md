@@ -6,7 +6,7 @@ Flavour_nose: orange; liquorice; malt
 Flavour_taste: walnut; berries
 Flavour_finish: dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=58981&fid=3231&url=https://www.masterofmalt.com/whiskies/hanyu/ichiros-malt-wine-wood-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=58981
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=58981&fid=3231&url=https://www.masterofmalt.com/whiskies/hanyu/ichiros-malt-wine-wood-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=58981
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/hanyu/ichiros-malt-wine-wood-reserve-whisky.jpg
 
 Ichiro’s Malt Wine Wood Reserve is a blended malt from Japan, with a wine-cask influence that brings fruit and spice to the fore. This 70cl edition was finished in French wine casks.

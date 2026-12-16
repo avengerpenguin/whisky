@@ -9,7 +9,7 @@ Age: 18 years
 ABV: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=126228&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmore/dalmore-18-year-old-2023-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126228
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126228&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmore/dalmore-18-year-old-2023-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126228
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalmore/dalmore-18-year-old-2023-edition-whisky.jpg
 
 The 2023 edition of Dalmore 18 is a Highland single malt matured in American white oak bourbon barrels and Matusalem Oloroso sherry casks.

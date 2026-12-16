@@ -8,7 +8,7 @@ Flavour_finish: vanilla
 ABV: 48.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135282&fid=3231&url=https://www.masterofmalt.com/whiskies/ichiro/ichiros-malt-and-grain-world-blended-whisky-48-5-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135282
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135282&fid=3231&url=https://www.masterofmalt.com/whiskies/ichiro/ichiros-malt-and-grain-world-blended-whisky-48-5-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135282
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ichiro/ichiros-malt-and-grain-world-blended-whisky-48-5-whisky.jpg
 
 Ichiro Akuto’s limited-edition world blend brings Japanese malt from Chichibu together with malt and grain whiskies from outside Japan. Bottled at 48.5% ABV, it offers a sweet, fruit-led profile with a savoury edge.

@@ -10,7 +10,7 @@ Flavour_taste: orange; coffee
 Flavour_finish: dark chocolate
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-steam-and-fire-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-steam-and-fire-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-steam-and-fire-whisky/
 
 Loch Lomond Steam & Fire combines spirit from straight-neck and traditional swan-neck stills, then finishes it in heavily charred American oak.
 

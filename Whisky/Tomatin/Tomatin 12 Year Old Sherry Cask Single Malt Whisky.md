@@ -11,7 +11,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=134616&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-12-year-old-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134616
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134616&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-12-year-old-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134616
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/tomatin-12-year-old-sherry-cask-whisky.jpg
 
 Tomatin’s 12 Year Old Sherry Cask is a Highland single malt matured entirely in sherry casks. It offers a fruit-led nose and a sweeter, richer palate.

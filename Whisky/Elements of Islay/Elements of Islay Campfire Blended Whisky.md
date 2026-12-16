@@ -8,7 +8,7 @@ Flavour_finish: dark chocolate
 ABV: 54.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142337&fid=3231&url=https://www.masterofmalt.com/whiskies/elements-of-islay/elements-of-islay-campfire-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142337
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142337&fid=3231&url=https://www.masterofmalt.com/whiskies/elements-of-islay/elements-of-islay-campfire-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142337
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/elements-of-islay/elements-of-islay-campfire-whisky.jpg
 
 Elements of Islay Campfire is a 2025 limited-release blended malt made from three Islay single malts. Its components were matured in Pedro Ximénez and oloroso sherry butts, first-fill bourbon barrels, and lightly charred and toasted new oak barrels.

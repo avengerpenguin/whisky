@@ -8,7 +8,7 @@ Flavour_finish: black pepper
 ABV: 56.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148783&fid=3231&url=https://www.masterofmalt.com/whiskies/midleton/midleton-very-rare-chestnut-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=148783
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148783&fid=3231&url=https://www.masterofmalt.com/whiskies/midleton/midleton-very-rare-chestnut-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=148783
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/midleton/midleton-very-rare-chestnut-whiskey.jpg
 
 Midleton Very Rare Irish Chestnut Edition brings together single pot still whiskeys initially matured in first-fill and refill bourbon barrels, then finished for five years in Irish sweet chestnut casks. It is bottled at natural cask strength.

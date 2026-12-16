@@ -8,7 +8,7 @@ Flavour_finish: dried fruit; oak; honey
 ABV: 58%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146467&fid=3231&url=https://www.masterofmalt.com/whiskies/edradour/edradour-12-year-old-2013-sherry-cask-strength-batch-8-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146467
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146467&fid=3231&url=https://www.masterofmalt.com/whiskies/edradour/edradour-12-year-old-2013-sherry-cask-strength-batch-8-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146467
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/edradour/edradour-12-year-old-2013-sherry-cask-strength-batch-8-whisky.jpg
 
 Edradour’s eighth batch of 12-year-old sherry cask strength single malt was distilled in 2013 and matured in first- and second-fill Oloroso sherry butts. Bottled at 58% ABV, it offers a rich, fruit-led profile.

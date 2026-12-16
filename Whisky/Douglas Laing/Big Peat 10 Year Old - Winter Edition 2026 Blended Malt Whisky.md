@@ -10,7 +10,7 @@ Age: 10 years
 Abv: 48%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149669&fid=3231&url=https://www.masterofmalt.com/whiskies/douglas-laing/big-peat-winter-edition-2026-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149669
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149669&fid=3231&url=https://www.masterofmalt.com/whiskies/douglas-laing/big-peat-winter-edition-2026-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149669
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/douglas-laing/big-peat-winter-edition-2026-10-year-old-whisky.jpg
 
 Douglas Laing’s 2026 Winter Edition is a 10-year-old Islay blended malt that spent its final 16 months in French red wine casks. Bottled at 48% ABV, it has no added colour and is non-chill-filtered.

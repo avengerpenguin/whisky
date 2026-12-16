@@ -8,7 +8,7 @@ Flavour_finish: mint; toffee
 ABV: 50%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=128880&fid=3231&url=https://www.masterofmalt.com/whiskies/wilderness-trail/wilderness-trail-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=128880
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128880&fid=3231&url=https://www.masterofmalt.com/whiskies/wilderness-trail/wilderness-trail-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=128880
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wilderness-trail/wilderness-trail-rye-whiskey.jpg
 
 Wilderness Trail’s Kentucky straight rye is bottled in bond at 50% ABV and aged for at least four years. Its mash bill combines rye, corn and malted barley.

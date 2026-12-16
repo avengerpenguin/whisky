@@ -13,7 +13,7 @@ Bottled: 2024
 ABV: 49.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=137436&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/tobermory-28-year-old-1995-mission-gold-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137436
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137436&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/tobermory-28-year-old-1995-mission-gold-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137436
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/tobermory-28-year-old-1995-mission-gold-murray-mcdavid-whisky.jpg
 
 This 1995 [Tobermory]({tag}tobermory) is a 28-year-old [single malt]({tag}single malt) [Scotch]({tag}scotch) bottled by Murray McDavid for its Mission Gold range. Matured in bourbon hogsheads and finished in red wine barriques, it was bottled in 2024 at 49.8% ABV.

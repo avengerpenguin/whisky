@@ -6,7 +6,7 @@ Flavour_nose: honey; leather
 Flavour_taste: honey; vanilla
 Flavour_finish: oak; orange; cocoa
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=81176&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-30-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=81176
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=81176&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-30-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=81176
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/tomatin-30-year-old-whisky.jpg
 
 Tomatin’s 30-year-old Highland single malt is matured in a combination of ex-bourbon and traditional oak casks. This 70cl bottling comes at 46% ABV.

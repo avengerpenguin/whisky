@@ -9,7 +9,7 @@ Age: 10 years
 ABV: 47%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=85502&fid=3231&url=https://www.masterofmalt.com/whiskies/egans/egans-10-year-old-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=85502
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=85502&fid=3231&url=https://www.masterofmalt.com/whiskies/egans/egans-10-year-old-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=85502
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/egans/egans-10-year-old-single-malt-whiskey.jpg
 
 Egan’s 10 Year Old is an Irish single malt bottled by the Egan’s brand. The distillery is undisclosed; the whiskey has spent at least ten years in oak.

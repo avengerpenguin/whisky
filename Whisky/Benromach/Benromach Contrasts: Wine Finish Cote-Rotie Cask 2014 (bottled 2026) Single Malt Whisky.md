@@ -6,7 +6,7 @@ Flavour_nose: berries; vanilla; cocoa
 Flavour_taste: berries; black pepper; orange; ginger; oak
 Flavour_finish: berries; peat smoke; clove
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147073&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-contrasts-wine-finish-cote-rotie-cask-2014-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147073
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147073&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-contrasts-wine-finish-cote-rotie-cask-2014-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147073
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benromach/benromach-contrasts-wine-finish-cote-rotie-cask-2014-whisky.jpg
 
 Benromach’s limited-edition Contrasts Wine Finish was distilled in 2014 and bottled in 2026 at 12 years old. It matured first in first-fill bourbon casks, followed by 26 months in Côte-Rôtie wine casks. The 70cl bottle is at 46% ABV.

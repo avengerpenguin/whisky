@@ -9,7 +9,7 @@ Age: 18 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=1857&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1857
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1857&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1857
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-18-year-old-whisky.jpg
 
 Bowmore’s 18-year-old core expression is an Islay single malt matured in American oak ex-bourbon and European oak Oloroso sherry casks. Its fruit and sweetness sit alongside a measured smoky character.

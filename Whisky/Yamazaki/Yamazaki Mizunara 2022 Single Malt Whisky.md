@@ -9,7 +9,7 @@ Distillery: Yamazaki
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=125347&fid=3231&url=https://www.masterofmalt.com/whiskies/yamazaki/yamazaki-mizunara-oak-2022-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125347
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125347&fid=3231&url=https://www.masterofmalt.com/whiskies/yamazaki/yamazaki-mizunara-oak-2022-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125347
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yamazaki/yamazaki-mizunara-oak-2022-whisky.jpg
 
 Yamazaki Mizunara is one of four single malts in Suntory’s 2022 Tsukuriwake Selection. It brings together long-matured malt whiskies that showcase Japanese Mizunara oak.

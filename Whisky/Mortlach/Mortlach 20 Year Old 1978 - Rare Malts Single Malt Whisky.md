@@ -11,7 +11,7 @@ Bottled: 1998
 ABV: 62.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=16500&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-20-year-old-1978-rare-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=16500
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=16500&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-20-year-old-1978-rare-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=16500
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-20-year-old-1978-rare-malts-whisky.jpg
 
 Mortlach distilled this single malt in 1978 and bottled it in May 1998 for the Rare Malts Selection. At 62.2% ABV, it is a substantial cask-strength expression.

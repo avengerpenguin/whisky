@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; citrus; honey
 Flavour_taste: peat smoke; oak; citrus
 Flavour_finish: wood smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=122592&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-surf-1l-early-2000s-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122592
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=122592&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-surf-1l-early-2000s-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122592
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-surf-1l-early-2000s-whisky.jpg
 
 Bowmore Surf was a travel-retail single malt from Islay. This one-litre bottling predates the range’s 2007 rebrand and is bottled at 40% ABV, without an age statement.

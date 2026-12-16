@@ -11,7 +11,7 @@ Age: 4 years
 ABV: 46.8%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=125236&fid=3231&url=https://www.masterofmalt.com/whiskies/corowa/corowa-4-year-old-batch-2-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125236
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125236&fid=3231&url=https://www.masterofmalt.com/whiskies/corowa/corowa-4-year-old-batch-2-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125236
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/corowa/corowa-4-year-old-batch-2-that-boutiquey-whisky-company-whisky.jpg
 
 Corowa’s second batch for That Boutique-y Whisky Company’s Cinema Series is a four-year-old Australian single malt matured in an ex-Muscat cask. Bottled at 46.8% ABV, the release yielded 300 bottles.

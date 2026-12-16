@@ -10,7 +10,7 @@ Age: 8 years
 ABV: 50.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=113767&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-8-year-old-for-discussion-committee-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113767
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=113767&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-8-year-old-for-discussion-committee-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113767
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-8-year-old-for-discussion-committee-release-whisky.jpg
 
 Ardbeg made this eight-year-old Islay single malt for its Committee, inviting members to compare it with the distillery’s older expressions. Bottled at 50.8% ABV, it sets smoky, savoury flavours against a streak of sweetness.

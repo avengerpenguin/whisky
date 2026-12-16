@@ -8,7 +8,7 @@ Flavour_finish: honey; mint
 ABV: 56.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=122166&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-feis-ile-2021-laddie-origins-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122166
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=122166&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-feis-ile-2021-laddie-origins-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122166
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/bruichladdich-feis-ile-2021-laddie-origins-whisky.jpg
 
 Bruichladdich created Laddie Origins for Fèis Ìle 2021, marking 20 years since the Islay distillery’s revival. Its reported character brings cereal sweetness together with fruit and spice.

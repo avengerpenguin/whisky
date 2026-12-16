@@ -6,7 +6,7 @@ Flavour_nose: almond; pineapple; dark chocolate
 Flavour_taste: malt; berries; cinnamon; vanilla
 Flavour_finish: cocoa; vanilla
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=120843&fid=3231&url=https://www.masterofmalt.com/whiskies/fettercairn/fettercairn-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=120843
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=120843&fid=3231&url=https://www.masterofmalt.com/whiskies/fettercairn/fettercairn-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=120843
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/fettercairn/fettercairn-18-year-old-whisky.jpg
 
 Fettercairn’s 18-year-old Highland single malt is matured in first-fill and refill American white oak ex-bourbon casks, then finished in Scottish oak. It is bottled at 46.8% ABV in a 70cl bottle.

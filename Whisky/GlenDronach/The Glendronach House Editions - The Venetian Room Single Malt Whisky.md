@@ -8,7 +8,7 @@ Flavour_finish: berries; hazelnut; coffee; almond
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149244&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-house-editions-the-venetian-room-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149244
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149244&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-house-editions-the-venetian-room-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149244
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-house-editions-the-venetian-room-whisky.jpg
 
 The Venetian Room is a Highland single malt from The Glendronach’s House Editions, originally released for travel retail. It brings together whisky matured in Pedro Ximénez and Oloroso sherry casks and Italian Amarone wine casks.

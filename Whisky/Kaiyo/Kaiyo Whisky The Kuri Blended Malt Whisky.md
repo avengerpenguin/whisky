@@ -1,30 +1,28 @@
 Title: Kaiyo Whisky The Kuri Blended Malt Whisky
-Summary: A floral, fruity blended malt with a drying wood character and a gently spiced finish.
-Tags: [[Japanese]], [[Blended malt]], [[Kaiyo]]
-Discovery_tags: fruity
-Flavour_nose: malt; dried fruit
-Flavour_taste: oak; orange; coffee
-Flavour_finish: leather; stone fruit; berries
-ABV: 46%
-Bottle_size: 70cl
+Summary: A fruity Japanese blended malt with citrus, vanilla and a berry-led finish.
+Tags: [[Japanese]]
+Discovery_tags: fruity; sweet
+Flavour_nose: orange; citrus; pear; black pepper
+Flavour_taste: vanilla; citrus; honey; clove; ginger
+Flavour_finish: berries
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=134979&fid=3231&url=https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-whisky-the-kuri-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134979
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134979&fid=3231&url=https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-whisky-the-kuri-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134979
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kaiyo/kaiyo-whisky-the-kuri-whisky.jpg
 
-[Japanese]({tag}japanese) blended malt from [Kaiyo]({tag}kaiyo), The Kuri takes its name from the Japanese chestnut wood used for its casks. At 46% ABV, it offers a profile that moves from floral fragrance towards drying wood and fruit.
+Kaiyo The Kuri is a Japanese blended malt matured in kuri, or Japanese chestnut, wood casks. This 70cl bottling is presented at 46% ABV.
 
 ## Nose
 
-Floral [malt]({tag}malt) meets [dried fruit]({tag}dried fruit), particularly sultanas, with a delicate hint of hibiscus.
+Creamy fruit aromas bring [orange]({tag}orange) zest, tangy [citrus]({tag}citrus) and pale [pear]({tag}pear), with a touch of [black pepper]({tag}black pepper).
 
 ## Taste
 
-Drying [oak]({tag}oak)-like notes sit alongside dried [orange]({tag}orange) peel. There is a light jasmine tea character, followed by earthier [coffee]({tag}coffee).
+Soft fruit meets [vanilla]({tag}vanilla), buttery shortbread and bright [citrus]({tag}citrus). [Honey]({tag}honey) adds sweetness, while [clove]({tag}clove) and [ginger]({tag}ginger) bring gentle spice.
 
 ## Finish
 
-A touch of [leather]({tag}leather) and soft [stone fruit]({tag}stone fruit), with [raspberry]({tag}berries), toasted nuts and a suggestion of gingerbread.
+Long, with a hint of ripe [berries]({tag}berries), particularly raspberry.
 
 ## Flavour profile
 
-Floral [malt]({tag}malt) and [dried fruit]({tag}dried fruit) give way to drying [oak]({tag}oak), [orange]({tag}orange) and a fruity, gently spiced finish.
+A fruity profile led by [citrus]({tag}citrus) and [pear]({tag}pear), rounded by [vanilla]({tag}vanilla) and followed by [berries]({tag}berries).

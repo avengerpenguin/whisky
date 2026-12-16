@@ -6,7 +6,7 @@ Flavour_nose: sherry; orange; dried fruit; vanilla; toffee
 Flavour_taste: cinnamon; dried fruit; stone fruit; walnut
 Flavour_finish: dried fruit; caramel
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=81117&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnhahabhain/bunnahabhain-11-year-old-discovery-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=81117
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=81117&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnhahabhain/bunnahabhain-11-year-old-discovery-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=81117
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnhahabhain/bunnahabhain-11-year-old-discovery-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this 11-year-old Bunnahabhain for its Discovery range. Matured in sherry casks, the Islay single malt is presented at 43% ABV in a 70cl bottle.

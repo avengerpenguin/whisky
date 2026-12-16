@@ -8,7 +8,7 @@ Flavour_finish: ginger; vanilla
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2685&fid=3231&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-original-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2685
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2685&fid=3231&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-original-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2685
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bushmills/bushmills-original-whiskey.jpg
 
 Bushmills Original combines the distillery’s single malt whiskey with a lighter grain whiskey. This 70cl Irish blend is bottled at 40% ABV.

@@ -8,7 +8,7 @@ Flavour_finish: apple; wood smoke; oak
 ABV: 47%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=97121&fid=3231&url=https://www.masterofmalt.com/whiskies/st-george-spirits/st-george-baller-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=97121
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=97121&fid=3231&url=https://www.masterofmalt.com/whiskies/st-george-spirits/st-george-baller-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=97121
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/st-george-spirits/st-george-baller-single-malt-whiskey.jpg
 
 St. George’s Baller is an American single malt made in California with Japanese-style highballs in mind. It is aged in used bourbon and French oak wine casks, filtered through maple charcoal, then finished in casks that held the distillery’s own umeshu, a Japanese-style stone-fruit liqueur.

@@ -11,7 +11,7 @@ Age: 20 years
 ABV: 51.9%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=62808&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-ord/glen-ord-20-year-old-batch-1-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62808
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=62808&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-ord/glen-ord-20-year-old-batch-1-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62808
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-ord/glen-ord-20-year-old-batch-1-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s first Glen Ord batch is a 20-year-old Highland single malt, released in 2018 as 293 bottles.

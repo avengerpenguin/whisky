@@ -11,7 +11,7 @@ Flavour_taste: apple; vanilla; oak; honey
 Flavour_finish: oak; nutmeg; citrus
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/deanston/deanston-18-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/deanston/deanston-18-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/deanston/deanston-18-year-old-whisky/
 
 Deanston 18 Year Old is an unpeated Highland single malt fully matured in American white oak ex-bourbon barrels, with sweet barley, vanilla and crisp apple in balance.
 

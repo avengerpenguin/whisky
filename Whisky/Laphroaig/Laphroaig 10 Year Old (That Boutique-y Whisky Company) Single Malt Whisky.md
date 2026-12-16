@@ -9,7 +9,7 @@ Age: 10 years
 ABV: 45.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147626&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-that-boutique-y-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147626
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147626&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-that-boutique-y-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147626
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-10-year-old-that-boutique-y-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company bottled this 10-year-old Laphroaig from a refill ex-bourbon barrel. At 45.8% ABV, it is distinct from the bottler’s cask-strength release.

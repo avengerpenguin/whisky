@@ -11,7 +11,7 @@ Age: 24 years
 ABV: 61.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145402&fid=3231&url=https://www.masterofmalt.com/whiskies/balmenach/balmenach-24-year-old-wormtub-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145402
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145402&fid=3231&url=https://www.masterofmalt.com/whiskies/balmenach/balmenach-24-year-old-wormtub-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145402
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balmenach/balmenach-24-year-old-wormtub-single-cask-whisky.jpg
 
 This Balmenach single malt spent 24 years in an oloroso sherry butt before Wormtub bottled it at natural cask strength. The single cask yielded 309 bottles.

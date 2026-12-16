@@ -1,32 +1,31 @@
 Title: The Macallan 12 Year Old Double Cask Single Malt Whisky
-Summary: A sweet, fruit-led Speyside whisky with a creamy palate, gentle spice and a warm finish.
-Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]]
+Summary: A Speyside single malt with creamy sweetness, orange and dried fruit, followed by a gently oaky finish.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; fruity; sherried
-Flavour_nose: butterscotch; orange; vanilla; dried fruit
-Flavour_taste: honey; orange; cinnamon
+Flavour_nose: butterscotch; dried fruit; orange; vanilla
+Flavour_taste: honey; orange; toffee; dried fruit; cinnamon
 Flavour_finish: oak; vanilla; dried fruit
+Buy_retailer: Master of Malt
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=55069&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-double-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=55069
+Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-12-year-old-double-cask-whisky.jpg
 Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
-EAN: 5010314302863
-Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=55069&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-double-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=55069
-Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-12-year-old-double-cask-whisky.jpg
 
-[The Macallan]({tag}the macallan) matures this [single malt]({tag}single malt) [Scotch]({tag}scotch) for at least 12 years in American and European [oak]({tag}oak) casks, both seasoned with [sherry]({tag}sherry) in Jerez. Double Cask refers to the two kinds of wood, not two different seasoning wines.
+The Macallan’s Double Cask 12 Year Old is a Speyside single malt matured in sherry-seasoned American and European oak casks.
 
 ## Nose
 
-[Butterscotch]({tag}butterscotch) gives the nose a creamy sweetness, with candied [orange]({tag}orange) adding a brighter edge. A softer layer of [vanilla]({tag}vanilla) sits alongside [dried fruit]({tag}dried fruit).
+Sweet [butterscotch]({tag}butterscotch) and [dried fruit]({tag}dried fruit) sit alongside candied [orange]({tag}orange) and soft [vanilla]({tag}vanilla).
 
 ## Taste
 
-Creamy [honey]({tag}honey) sweetness meets the bite of [orange]({tag}orange) marmalade. A little [cinnamon]({tag}cinnamon) gives the palate warmth without taking over.
+A creamy palate brings [honey]({tag}honey), marmalade-like [orange]({tag}orange) and [toffee]({tag}toffee), with [dried fruit]({tag}dried fruit) and a gentle touch of [cinnamon]({tag}cinnamon).
 
 ## Finish
 
-Warm [oak]({tag}oak) carries the finish, with [vanilla]({tag}vanilla) and a trace of [sultana]({tag}dried fruit) keeping it sweet.
+Medium in length, with sweet [oak]({tag}oak), [vanilla]({tag}vanilla) and a lingering hint of [dried fruit]({tag}dried fruit).
 
 ## Flavour profile
 
-[Butterscotch]({tag}butterscotch) and [vanilla]({tag}vanilla) set the sweet tone, but [orange]({tag}orange) gives the whisky its clearest thread, shifting from candied peel on the nose to marmalade on the palate. [Dried fruit]({tag}dried fruit) is more of a background note, leaving warm [oak]({tag}oak) to close.
+A sweet, fruit-led whisky, balancing [orange]({tag}orange) and [dried fruit]({tag}dried fruit) with creamy [toffee]({tag}toffee) and gentle [oak]({tag}oak).

@@ -8,7 +8,7 @@ Flavour_finish: oak; malt
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146561&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-red-wine-cask-2026-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146561
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146561&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-red-wine-cask-2026-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146561
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lochlea/lochlea-red-wine-cask-2026-whisky.jpg
 
 Lochlea’s 2026 Red Wine Cask release begins in first-fill bourbon barrels before a finish in Tuscan Sangiovese wine casks. This Lowland single malt is bottled at 46% ABV, without chill filtration or added colouring.

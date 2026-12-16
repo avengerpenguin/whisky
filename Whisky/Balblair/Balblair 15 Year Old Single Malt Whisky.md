@@ -9,7 +9,7 @@ ABV: 46%
 Age: 15 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=88124&fid=3231&url=https://www.masterofmalt.com/whiskies/balblair/balblair-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88124
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88124&fid=3231&url=https://www.masterofmalt.com/whiskies/balblair/balblair-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88124
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balblair/balblair-15-year-old-whisky.jpg
 
 Balblair 15 Year Old is a Highland single malt matured in ex-bourbon casks and finished in first-fill Spanish oak butts. Bottled at 46% ABV, it combines fruit and spice with a rich, chocolatey palate.

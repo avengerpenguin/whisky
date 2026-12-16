@@ -6,7 +6,7 @@ Flavour_nose: berries; apple; toffee; pear; cinnamon; ginger
 Flavour_taste: dried fruit; orange; banana; almond; black pepper; wood smoke
 Flavour_finish: banana; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149344&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149344
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149344&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149344
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benromach/benromach-25-year-old-whisky.jpg
 
 Benromach’s 25-year-old Speyside single malt is matured in bourbon and sherry casks. Bottled at 46% ABV without chill filtration, it brings fruit and a delicate smoky character together.

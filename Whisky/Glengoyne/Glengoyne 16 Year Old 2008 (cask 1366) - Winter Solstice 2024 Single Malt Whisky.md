@@ -6,7 +6,7 @@ Flavour_nose: vanilla; toffee; dark chocolate; cinnamon; oak; orange; stone frui
 Flavour_taste: berries; dried fruit; almond; sherry; clove; coffee
 Flavour_finish: sherry; oak; dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149407&fid=3231&url=https://www.masterofmalt.com/whiskies/glengoyne/glengoyne-16-year-old-2008-cask-1366-winter-solstice-2024-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149407
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149407&fid=3231&url=https://www.masterofmalt.com/whiskies/glengoyne/glengoyne-16-year-old-2008-cask-1366-winter-solstice-2024-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149407
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glengoyne/glengoyne-16-year-old-2008-cask-1366-winter-solstice-2024-whisky.jpg
 
 Glengoyne’s 2024 Winter Solstice is a 16-year-old Highland single malt distilled in 2008. Drawn from European oak sherry hogshead 1366, it yielded 285 bottles at 59.9% ABV.

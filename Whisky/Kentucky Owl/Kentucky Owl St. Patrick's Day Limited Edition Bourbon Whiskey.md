@@ -8,7 +8,7 @@ Flavour_finish: vanilla; oak; caramel
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=116165&fid=3231&url=https://www.masterofmalt.com/whiskies/kentucky-owl/kentucky-owl-st-patricks-day-limited-edition-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=116165
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116165&fid=3231&url=https://www.masterofmalt.com/whiskies/kentucky-owl/kentucky-owl-st-patricks-day-limited-edition-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=116165
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kentucky-owl/kentucky-owl-st-patricks-day-limited-edition-whiskey.jpg
 
 Kentucky Owl’s limited-edition bourbon was created by master blender John Rhea with Irish whiskey bonder Louise McGuane. It brings an Irish-inspired approach to a blend of Kentucky bourbons, bottled here at 50% ABV.

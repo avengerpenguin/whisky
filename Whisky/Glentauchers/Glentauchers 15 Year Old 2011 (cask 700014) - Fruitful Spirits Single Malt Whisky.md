@@ -14,7 +14,7 @@ Cask: 700014
 ABV: 50.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147410&fid=3231&url=https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-15-year-old-2011-cask-700014-fruitful-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147410
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147410&fid=3231&url=https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-15-year-old-2011-cask-700014-fruitful-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147410
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glentauchers/glentauchers-15-year-old-2011-cask-700014-fruitful-spirits-whisky.jpg
 
 Fruitful Spirits bottled this 2011 Glentauchers after a finish in an oloroso sherry quarter cask. The release yielded 178 bottles, without added colouring or chill filtration.

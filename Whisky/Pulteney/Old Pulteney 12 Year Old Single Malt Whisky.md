@@ -9,7 +9,7 @@ ABV: 40%
 Age: 12 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=79678&fid=3231&url=https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=79678
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=79678&fid=3231&url=https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=79678
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pulteney/old-pulteney-12-year-old-whisky.jpg
 
 Old Pulteney 12 is a Highland single malt from Wick, matured in ex-bourbon casks. Its sweetness is balanced by a distinctive saline character.

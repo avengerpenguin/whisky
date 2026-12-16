@@ -9,7 +9,7 @@ Age: 13 years
 ABV: 55.8%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=95676&fid=3231&url=https://www.masterofmalt.com/whiskies/strathisla/strathisla-13-year-old-moscatel-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=95676
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=95676&fid=3231&url=https://www.masterofmalt.com/whiskies/strathisla/strathisla-13-year-old-moscatel-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=95676
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/strathisla/strathisla-13-year-old-moscatel-cask-finish-darkness-whisky.jpg
 
 This 13-year-old Speyside single malt was independently bottled for the Darkness range after a finish in a Moscatel sherry octave cask.

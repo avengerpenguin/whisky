@@ -8,7 +8,7 @@ Flavour_finish: orange; liquorice; oak; black pepper
 ABV: 40%
 Bottle_size: 150cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2654&fid=3231&url=https://www.masterofmalt.com/whiskies/whyte-and-mackay-blended-scotch-whisky-1-5l/?&countryCodeShort=GB&currencyCode=GBP&sku=2654
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2654&fid=3231&url=https://www.masterofmalt.com/whiskies/whyte-and-mackay-blended-scotch-whisky-1-5l/?&countryCodeShort=GB&currencyCode=GBP&sku=2654
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/whyte-and-mackay-blended-scotch-whisky-1-5l.jpg
 
 Whyte & Mackay’s classic blended Scotch comes here in a 1.5-litre bottle at 40% ABV. The blend is triple matured, with malt and grain whiskies married in sherry casks.

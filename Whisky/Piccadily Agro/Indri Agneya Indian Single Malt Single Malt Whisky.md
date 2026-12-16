@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; liquorice
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143332&fid=3231&url=https://www.masterofmalt.com/whiskies/piccadily-agro/indri-agneya-indian-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143332
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143332&fid=3231&url=https://www.masterofmalt.com/whiskies/piccadily-agro/indri-agneya-indian-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143332
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/piccadily-agro/indri-agneya-indian-single-malt-whisky.jpg
 
 Indri Agneya is a lightly peated single malt made by Piccadily Distillery in Haryana, India. Matured in ex-bourbon and Pedro Ximénez sherry casks, it is bottled without chill filtration or added colour.

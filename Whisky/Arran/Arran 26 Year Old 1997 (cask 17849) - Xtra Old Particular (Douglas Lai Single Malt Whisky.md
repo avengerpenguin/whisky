@@ -15,7 +15,7 @@ Cask_type: refill butt
 ABV: 51.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=134001&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/arran-26-year-old-1997-cask-17849-xtra-old-particular-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134001
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134001&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/arran-26-year-old-1997-cask-17849-xtra-old-particular-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134001
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/arran-26-year-old-1997-cask-17849-xtra-old-particular-douglas-laing-whisky.jpg
 
 Douglas Laing bottled this 1997 Arran for its Xtra Old Particular range after 26 years in a refill butt. The single cask yielded 306 bottles at 51.9% ABV, without added colouring or chill-filtration.

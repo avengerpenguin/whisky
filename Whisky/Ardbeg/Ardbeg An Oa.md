@@ -10,7 +10,7 @@ Flavour_nose: peat smoke; toffee; dried fruit; sea salt; liquorice
 Flavour_taste: peat smoke; toffee; orange; black tea; nutmeg
 Flavour_finish: peat smoke; liquorice; malt; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-an-oa-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-an-oa-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-an-oa-whisky.jpg
 
 Ardbeg An Oa is a no-age-statement [[Islay]] single malt that brings [peat smoke]({tag}peat smoke) together with [toffee]({tag}toffee), [dried fruit]({tag}dried fruit) and a briny [sea salt]({tag}sea salt) note.

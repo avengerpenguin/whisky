@@ -8,7 +8,7 @@ Flavour_finish: vanilla; oak
 ABV: 43%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=78133&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-tottori-bourbon-barrel-50cl-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=78133
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=78133&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-tottori-bourbon-barrel-50cl-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=78133
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kurayoshi/the-kurayoshi-tottori-bourbon-barrel-50cl-whisky.jpg
 
 The Tottori Bourbon Barrel is a malt-and-grain blend from Matsui Shuzo, presented here in a 50cl bottle. Bourbon casks are part of its story, while the flavour profile balances sweetness with a little smoke.

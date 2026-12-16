@@ -1,31 +1,28 @@
-Title: Secret Speyside 14 Year Old 2011 (Cask 900284) – The Whisky Cellar
-Summary: A 57.1% Speyside bottling with ripe fruit, baking spice and a long, sweet finish.
-Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[The Whisky Cellar]], [[Single cask]]
+Title: Secret Speyside 14 Year Old 2011 (cask 900284) - The Whisky Cellar Single Malt Whisky
+Summary: A fruit-led Speyside single malt with baking spice and a lingering ginger and dark chocolate finish.
+Tags: [[Scotch]]; [[Single malt]]
 Discovery_tags: sweet; fruity; sherried
-Flavour_nose: nutmeg; berries; ginger
-Flavour_taste: toffee; orange; cinnamon; ginger
-Flavour_finish: dark chocolate; ginger
-Bottler: The Whisky Cellar
-ABV: 57.1%
-Size: 70cl
+Flavour_nose: berries; ginger; nutmeg
+Flavour_taste: berries; ginger
+Flavour_finish: ginger; dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149492&fid=3231&url=https://www.masterofmalt.com/whiskies/the-whisky-cellar/secret-speyside-14-year-old-2011-cask-900284-the-whisky-cellar-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149492
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149492&fid=3231&url=https://www.masterofmalt.com/whiskies/the-whisky-cellar/secret-speyside-14-year-old-2011-cask-900284-the-whisky-cellar-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149492
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-whisky-cellar/secret-speyside-14-year-old-2011-cask-900284-the-whisky-cellar-whisky.jpg
 
-[The Whisky Cellar]({tag}the whisky cellar) bottled this [single malt]({tag}single malt) [Scotch]({tag}scotch) from an unnamed [Speyside]({tag}speyside) distillery. Distilled in October 2011, it matured in a first-fill Oloroso [sherry]({tag}sherry) butt, cask 900284, which yielded 429 bottles in July 2026.
+The Whisky Cellar bottled this single malt from an undisclosed Speyside distillery. Distilled in 2011, it spent 14 years in first-fill Oloroso sherry butt 900284. The 70cl bottling is 57.1% ABV.
 
 ## Flavour profile
 
-The published notes point to a sweet, fruit-led whisky: [nutmeg]({tag}nutmeg) on the nose, dark [toffee]({tag}toffee) and [orange peel]({tag}orange) on the palate, and [dark chocolate]({tag}dark chocolate) carrying through the finish.
+Published tasting notes suggest a sweet, fruit-led whisky, with [berries]({tag}berries) and baking spice giving way to [ginger]({tag}ginger) and [dark chocolate]({tag}dark chocolate).
 
 ## Nose
 
-[Ripe dark berries]({tag}berries) and orchard fruit give the nose a fruity start. [Nutmeg]({tag}nutmeg) and a [ginger biscuit]({tag}ginger) note bring in the baking spice.
+Ripe dark [berries]({tag}berries) and orchard fruit are joined by [ginger]({tag}ginger) biscuit and a touch of [nutmeg]({tag}nutmeg).
 
 ## Taste
 
-Dark [toffee]({tag}toffee) brings a deeper sweetness, with [orange peel]({tag}orange) for contrast. The spice has a candied [ginger]({tag}ginger) warmth and a touch of [cinnamon]({tag}cinnamon).
+Fruit and [berries]({tag}berries) sit alongside chocolate and crystallised [ginger]({tag}ginger), with a treacle-tart sweetness.
 
 ## Finish
 
-The sweetness lingers, with [dark chocolate]({tag}dark chocolate) and the gentle heat of [stem ginger]({tag}ginger).
+The finish is lingering and sweet, with stem [ginger]({tag}ginger) and [dark chocolate]({tag}dark chocolate).

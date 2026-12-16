@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; apple; honey
 Flavour_taste: peat smoke; honey; almond; dried fruit; leather
 Flavour_finish: peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=14530&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-17-year-old-septendecim-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=14530
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=14530&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-17-year-old-septendecim-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=14530
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-17-year-old-septendecim-whisky.jpg
 
 BenRiach Septendecim is a 17-year-old peated Speyside single malt matured in ex-bourbon casks. Bottled at 46% ABV in a 70cl bottle, it is non-chill filtered and naturally coloured.

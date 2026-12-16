@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=113884&fid=3231&url=https://www.masterofmalt.com/whiskies/caisteal-chamuis/caisteal-chamuis-blended-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113884
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=113884&fid=3231&url=https://www.masterofmalt.com/whiskies/caisteal-chamuis/caisteal-chamuis-blended-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113884
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caisteal-chamuis/caisteal-chamuis-blended-malt-whisky.jpg
 
 Caisteal Chamuis is a blended malt from Mossburn, made with whiskies distilled on Scotland’s islands. The malts are initially aged in refill and first-fill American oak hogsheads, then finished in first-fill bourbon barrels. It carries no age statement.

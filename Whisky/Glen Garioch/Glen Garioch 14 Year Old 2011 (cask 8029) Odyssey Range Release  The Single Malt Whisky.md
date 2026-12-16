@@ -12,7 +12,7 @@ Vintage: 2011
 ABV: 55.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146922&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-garioch/glen-garioch-14-year-old-2011-cask-8029-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146922
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146922&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-garioch/glen-garioch-14-year-old-2011-cask-8029-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146922
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-garioch/glen-garioch-14-year-old-2011-cask-8029-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky.jpg
 
 Berry Bros. & Rudd bottled this Highland single malt for its Odyssey collection, The Auld & The Bold. Distilled at Glen Garioch in 2011, it spent 14 years maturing in an oloroso butt before bottling from cask 8029 at 55.1% ABV.

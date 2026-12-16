@@ -11,7 +11,7 @@ Flavour_taste: vanilla; honey; oak; orange; sherry
 Flavour_finish: sea salt; oak; cinnamon; sherry
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-15-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-15-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-15-year-old-whisky/
 
 Glen Scotia 15 Year Old is an unpeated Campbeltown malt where American oak sweetness meets a restrained Oloroso finish and coastal lift.
 

@@ -6,7 +6,7 @@ Flavour_nose: apple; pear; stone fruit; vanilla; toffee
 Flavour_taste: pear; stone fruit; honey; banana; ginger
 Flavour_finish: citrus; leather; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135190&fid=3231&url=https://www.masterofmalt.com/whiskies/clynelish/clynelish-30-year-old-1993-casks-11082-and-11104-halcyon-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135190
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135190&fid=3231&url=https://www.masterofmalt.com/whiskies/clynelish/clynelish-30-year-old-1993-casks-11082-and-11104-halcyon-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135190
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/clynelish/clynelish-30-year-old-1993-casks-11082-and-11104-halcyon-spirits-whisky.jpg
 
 Halcyon Spirits’ third release brings together Clynelish from casks 11082 and 11104. Distilled in 1993 and bottled in 2023 at 30 years old, it yielded 154 bottles at 42.1% ABV.

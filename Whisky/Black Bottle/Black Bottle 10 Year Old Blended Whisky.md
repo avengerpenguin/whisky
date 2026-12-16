@@ -9,7 +9,7 @@ Age: 10 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=97468&fid=3231&url=https://www.masterofmalt.com/whiskies/black-bottle/black-bottle-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=97468
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=97468&fid=3231&url=https://www.masterofmalt.com/whiskies/black-bottle/black-bottle-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=97468
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/black-bottle/black-bottle-10-year-old-whisky.jpg
 
 Black Bottle 10 Year Old is a blended Scotch whisky with an Islay influence. Bottled at 40% ABV, it brings a fruity sweetness to its smoky character.

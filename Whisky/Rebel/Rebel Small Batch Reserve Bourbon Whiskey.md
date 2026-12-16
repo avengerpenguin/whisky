@@ -8,7 +8,7 @@ Flavour_finish: orange; dark chocolate
 ABV: 45.3%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=44898&fid=3231&url=https://www.masterofmalt.com/whiskies/rebel/rebel-small-batch-reserve-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=44898
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=44898&fid=3231&url=https://www.masterofmalt.com/whiskies/rebel/rebel-small-batch-reserve-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=44898
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rebel/rebel-small-batch-reserve-whiskey.jpg
 
 Rebel Small Batch Reserve is a wheated bourbon bottled at 45.3% ABV. Its profile leans towards sweetness, with toasted wood adding a drier counterpoint.

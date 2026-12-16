@@ -9,7 +9,7 @@ Age: 16 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=112853&fid=3231&url=https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-16-year-old-sauternes-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112853
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=112853&fid=3231&url=https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-16-year-old-sauternes-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112853
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomintoul/tomintoul-16-year-old-sauternes-cask-finish-whisky.jpg
 
 Tomintoul’s 16-year-old Sauternes finish is a Speyside single malt distilled in 2004. Finished in wine casks, this limited release brings fruit and sweetness to the fore.

@@ -6,7 +6,7 @@ Flavour_nose: berries; citrus; cinnamon
 Flavour_taste: orange; cinnamon; honey; walnut; berries
 Flavour_finish: honey; walnut
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148227&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-12-year-old-2013-pride-of-islay-thompson-bros-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148227
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148227&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-12-year-old-2013-pride-of-islay-thompson-bros-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148227
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-12-year-old-2013-pride-of-islay-thompson-bros-whisky.jpg
 
 Thompson Bros. bottled this 12-year-old Bunnahabhain for its Pride of Islay range. Distilled in 2013, it spent five years of its maturation in first-fill Madeira barriques. The 70cl release is bottled at 46.1% ABV, without chill filtration or added colour.

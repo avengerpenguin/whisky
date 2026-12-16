@@ -10,7 +10,7 @@ ABV: 43%
 Bottle_size: 70cl
 EAN: 5010314308469
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=101175&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-15-year-old-double-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=101175
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=101175&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-15-year-old-double-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=101175
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-15-year-old-double-cask-whisky.jpg
 
 [The Macallan]({tag}the macallan) matures this Speyside [single malt]({tag}single malt) [Scotch]({tag}scotch) for at least 15 years in American and European [oak]({tag}oak) casks, both seasoned with [sherry]({tag}sherry). The Double Cask name refers to those two types of wood.

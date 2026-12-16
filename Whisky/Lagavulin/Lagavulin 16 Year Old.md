@@ -10,7 +10,7 @@ Flavour_nose: peat smoke; sea salt; dried fruit; black tea; vanilla
 Flavour_taste: peat smoke; sea salt; leather; dried fruit
 Flavour_finish: peat smoke; black tea; black pepper; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/
 
 Lagavulin 16 Year Old is an Islay single malt where [peat smoke]({tag}peat smoke) meets [dried fruit]({tag}dried fruit), dry [oak]({tag}oak) and [sea salt]({tag}sea salt).
 

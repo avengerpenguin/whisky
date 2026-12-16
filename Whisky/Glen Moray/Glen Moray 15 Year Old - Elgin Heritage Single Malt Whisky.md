@@ -10,7 +10,7 @@ Age: 15 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=62173&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-15-year-old-elgin-heritage-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62173
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=62173&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-15-year-old-elgin-heritage-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62173
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-moray/glen-moray-15-year-old-elgin-heritage-whisky.jpg
 
 Glen Moray’s 15-year-old Heritage expression brings together whisky matured in American oak and Oloroso sherry casks. Bottled at 40% ABV, it balances sweet confectionery notes with a more savoury, spicy oak character.

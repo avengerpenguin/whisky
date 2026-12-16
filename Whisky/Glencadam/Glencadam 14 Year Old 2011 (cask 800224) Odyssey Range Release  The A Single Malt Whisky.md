@@ -6,7 +6,7 @@ Flavour_nose: stone fruit; mango; honey; lemon; vanilla
 Flavour_taste: stone fruit; toffee; oak
 Flavour_finish: honey; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146925&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-14-year-old-2011-cask-800224-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146925
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146925&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-14-year-old-2011-cask-800224-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146925
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-14-year-old-2011-cask-800224-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky.jpg
 Distillery: Glencadam
 Bottler: Berry Bros. & Rudd

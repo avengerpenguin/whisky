@@ -8,7 +8,7 @@ Flavour_finish: wood smoke; sherry; coffee; clove
 ABV: 52%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142751&fid=3231&url=https://www.masterofmalt.com/whiskies/isle-of-raasay/isle-of-raasay-dun-cana-third-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142751
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142751&fid=3231&url=https://www.masterofmalt.com/whiskies/isle-of-raasay/isle-of-raasay-dun-cana-third-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142751
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/isle-of-raasay/isle-of-raasay-dun-cana-third-edition-whisky.jpg
 
 The third edition of Dùn Cana combines peated and unpeated spirit from the Isle of Raasay Distillery. It was first matured in ex-American rye whiskey casks, then given a second maturation in Pedro Ximénez and oloroso sherry quarter casks. Released in 2025 at 52% ABV, it is naturally coloured and non-chill filtered.

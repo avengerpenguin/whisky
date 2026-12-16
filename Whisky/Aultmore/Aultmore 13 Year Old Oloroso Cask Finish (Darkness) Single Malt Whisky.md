@@ -6,7 +6,7 @@ Flavour_nose: sea salt
 Flavour_taste: malt; black tea
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=133835&fid=3231&url=https://www.masterofmalt.com/whiskies/aultmore/aultmore-13-year-old-oloroso-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133835
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133835&fid=3231&url=https://www.masterofmalt.com/whiskies/aultmore/aultmore-13-year-old-oloroso-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133835
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aultmore/aultmore-13-year-old-oloroso-cask-finish-darkness-whisky.jpg
 
 Darkness bottled this 13-year-old Aultmore single malt after a finish in an oloroso sherry octave cask. The 50cl bottling is at 61.4% ABV.

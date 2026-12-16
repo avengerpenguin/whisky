@@ -6,7 +6,7 @@ Flavour_nose: honey; apple; pear; vanilla; citrus; malt; oak
 Flavour_taste: butterscotch; toffee; vanilla; malt; dried fruit; nutmeg
 Flavour_finish: stone fruit; mango; dried fruit; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=129033&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/speyside-2-25-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129033
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129033&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/speyside-2-25-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129033
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/speyside-2-25-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s Speyside #2 is a 25-year-old single malt from an undisclosed distillery. Batch 3 is bottled at 51.6% ABV in a 50cl bottle, with refill barrels lending a restrained wood influence.

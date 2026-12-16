@@ -6,7 +6,7 @@ Flavour_nose: stone fruit; cinnamon; pear; pineapple
 Flavour_taste: honey; stone fruit; dark chocolate; oak
 Flavour_finish: dried fruit; cocoa; oak; cinnamon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=88390&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-21-year-old-batch-9-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88390
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88390&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-21-year-old-batch-9-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88390
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/macduff/macduff-21-year-old-batch-9-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s ninth Macduff batch is a 21-year-old Highland single malt, bottled at 51% ABV in a 50cl bottle. The release comprises 1,733 bottles.

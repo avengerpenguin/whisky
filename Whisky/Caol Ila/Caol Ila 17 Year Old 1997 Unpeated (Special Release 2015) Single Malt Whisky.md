@@ -6,7 +6,7 @@ Flavour_nose: orange; toffee; vanilla
 Flavour_taste: toffee; ginger; sea salt
 Flavour_finish: dark chocolate; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=45547&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-17-year-old-1997-unpeated-special-release-2015-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=45547
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=45547&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-17-year-old-1997-unpeated-special-release-2015-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=45547
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-17-year-old-1997-unpeated-special-release-2015-whisky.jpg
 
 Caol Ila’s 2015 Special Release offers an unpeated-style take on the Islay distillery’s single malt. Distilled in 1997 and bottled at 17 years old, this 70cl release comes at a cask strength of 55.9% ABV. Despite the name, tasting notes point to a thread of smoke among its sweeter, fruitier flavours.

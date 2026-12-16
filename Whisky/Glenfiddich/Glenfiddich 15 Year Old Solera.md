@@ -10,7 +10,7 @@ Flavour_nose: honey; vanilla; dried fruit; toffee
 Flavour_taste: sherry; oak; cinnamon; honey
 Flavour_finish: honey; oak; toffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-15-year-old-solera-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-15-year-old-solera-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfiddich/glenfiddich-15-year-old-solera-whisky.jpg
 
 Glenfiddich 15 Year Old Solera is a Speyside single malt matured in bourbon, new American oak and sherry casks, then brought together in the distillery's Solera Vat. It combines [honey]({tag}honey), [dried fruit]({tag}dried fruit), [sherry]({tag}sherry) and warming spice.

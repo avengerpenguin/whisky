@@ -8,7 +8,7 @@ Flavour_finish: oak; malt; coffee
 ABV: 57%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148966&fid=3231&url=https://www.masterofmalt.com/whiskies/broken-bones/broken-bones-cask-strengh-unpeated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148966
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148966&fid=3231&url=https://www.masterofmalt.com/whiskies/broken-bones/broken-bones-cask-strengh-unpeated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148966
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/broken-bones/broken-bones-cask-strengh-unpeated-whisky.jpg
 
 Broken Bones’ unpeated single malt is double-distilled in pot stills and matured in Slovenian and American oak casks. This 57% ABV bottling is non-chill filtered and has no added colouring.

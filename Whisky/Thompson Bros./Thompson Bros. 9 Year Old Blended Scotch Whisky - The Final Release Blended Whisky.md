@@ -9,7 +9,7 @@ Age: 9 years
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145424&fid=3231&url=https://www.masterofmalt.com/whiskies/thompson-bros/thompson-bros-9-year-old-blended-scotch-whisky-the-final-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145424
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145424&fid=3231&url=https://www.masterofmalt.com/whiskies/thompson-bros/thompson-bros-9-year-old-blended-scotch-whisky-the-final-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145424
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/thompson-bros/thompson-bros-9-year-old-blended-scotch-whisky-the-final-release-whisky.jpg
 
 The Final Release of Thompson Bros.’ TB/BSW is a nine-year-old blended Scotch bottled at 45% ABV. Its profile leans towards rich fruit and dessert flavours, with a drying edge to balance the sweetness.

@@ -11,7 +11,7 @@ Age: 23 years
 ABV: 49.5%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=84530&fid=3231&url=https://www.masterofmalt.com/whiskies/allt-a-bhainne/allt-a-bhainne-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=84530
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=84530&fid=3231&url=https://www.masterofmalt.com/whiskies/allt-a-bhainne/allt-a-bhainne-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=84530
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/allt-a-bhainne/allt-a-bhainne-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s ninth batch of Allt-a-Bhainne is a 23-year-old single malt drawn from a single butt. The release comprises 430 bottles.

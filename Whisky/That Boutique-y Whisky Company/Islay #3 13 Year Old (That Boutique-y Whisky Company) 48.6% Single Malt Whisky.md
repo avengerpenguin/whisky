@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; leather; pineapple
 Flavour_taste: pineapple; honey; mint; wood smoke
 Flavour_finish: peat smoke; honey
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=83716&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/islay-3-batch-4-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=83716
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=83716&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/islay-3-batch-4-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=83716
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/islay-3-batch-4-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company bottled this 13-year-old single malt from an undisclosed Islay distillery. Batch 4 comprises 1,479 bottles, at 48.6% ABV.

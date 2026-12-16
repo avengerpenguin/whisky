@@ -9,7 +9,7 @@ Age: 25 years
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=109330&fid=3231&url=https://www.masterofmalt.com/whiskies/balvenie/balvenie-25-year-old-rare-marriages-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=109330
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=109330&fid=3231&url=https://www.masterofmalt.com/whiskies/balvenie/balvenie-25-year-old-rare-marriages-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=109330
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balvenie/balvenie-25-year-old-rare-marriages-whisky.jpg
 
 Balvenie’s 25-year-old Rare Marriages is a Speyside single malt made from whiskies matured in American and European oak casks, then brought together in a marrying tun. Bottled at 48% ABV, it balances fruit and sweetness with a distinct oak presence.

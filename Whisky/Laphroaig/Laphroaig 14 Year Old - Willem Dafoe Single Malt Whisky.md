@@ -9,7 +9,7 @@ Age: 14 years
 ABV: 53.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146178&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-14-year-old-willem-dafoe-limited-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146178
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146178&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-14-year-old-willem-dafoe-limited-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146178
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-14-year-old-willem-dafoe-limited-edition-whisky.jpg
 
 Laphroaig’s Willem Dafoe limited edition is a 14-year-old Islay single malt selected with the actor. Matured in American oak and finished in Oloroso sherry casks, it is bottled at 53.7% ABV without chill filtration.

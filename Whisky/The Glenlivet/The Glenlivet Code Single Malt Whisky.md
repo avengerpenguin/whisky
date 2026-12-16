@@ -6,7 +6,7 @@ Flavour_nose: apple; toffee; cinnamon
 Flavour_taste: pineapple; pear; ginger; liquorice
 Flavour_finish: orange
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=73822&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glenlivet/the-glenlivet-code-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=73822
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=73822&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glenlivet/the-glenlivet-code-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=73822
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glenlivet/the-glenlivet-code-whisky.jpg
 
 The Glenlivet Code was released as a sensory challenge, with its cask details and tasting notes initially kept secret. The distillery later revealed that it was matured in American oak barrels and selectively finished in first-fill ex-Canadian rye barrels.

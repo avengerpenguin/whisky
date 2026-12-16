@@ -1,31 +1,31 @@
 Title: Singleton of Glen Ord 17 Year Old (Special Release 2025) Single Malt Whisky
-Summary: A fruity, savoury Highland single malt with a smoky mezcal-cask influence.
-Tags: [[Scotch]], [[Single malt]], [[Glen Ord]], [[Highland]]
+Summary: A Highland single malt that brings orchard fruit and ginger together with savoury, gently smoky notes.
+Tags: [[Scotch]], [[Single malt]]
 Discovery_tags: sweet; fruity; smoky
-Flavour_nose: pear; apple; dried fruit; nutmeg
-Flavour_taste: dried fruit; cocoa; oak; ginger
-Flavour_finish: leather; oak
+Flavour_nose: apple; dried fruit; cinnamon
+Flavour_taste: ginger; citrus; black pepper
+Flavour_finish: leather; oak; lemon
 Age: 17 years
 ABV: 55.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142199&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-ord/singleton-of-glen-ord-17-year-old-special-release-2025-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142199
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142199&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-ord/singleton-of-glen-ord-17-year-old-special-release-2025-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142199
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-ord/singleton-of-glen-ord-17-year-old-special-release-2025-whisky.jpg
 
-The Singleton’s 2025 Special Release, *Into the Blue*, is a 17-year-old [single malt]({tag}single malt) [Scotch]({tag}scotch) from [Glen Ord]({tag}glen ord). It combines two parcels: one finished in ex-mezcal casks, the other in second-fill Spanish [sherry]({tag}sherry) casks.
+Into the Blue combines two parcels of Glen Ord whisky: one finished in Mexican ex-mezcal casks and the other in second-fill Spanish sherry casks. The result balances fruit and sweetness against a more savoury, vegetal character.
 
 ## Nose
 
-[pear]({tag}pear) and baked [apple]({tag}apple) sit alongside raisin-like [dried fruit]({tag}dried fruit). A light touch of [nutmeg]({tag}nutmeg) and a drier, vegetal note add contrast.
+A restrained, aromatic opening, with [apple]({tag}apple), raisin-like [dried fruit]({tag}dried fruit) and a light dusting of [cinnamon]({tag}cinnamon). A vegetal note adds a drier edge.
 
 ## Taste
 
-Smooth and sweet at first, with [dried fruit]({tag}dried fruit), a little [cocoa]({tag}cocoa) and toasted [oak]({tag}oak). Roasted agave, [ginger]({tag}ginger) and a slightly salty edge make the palate more savoury.
+Smooth and initially sweet, with [ginger]({tag}ginger), a touch of [citrus]({tag}citrus) and [black pepper]({tag}black pepper). A little saltiness and smoke bring a savoury counterpoint.
 
 ## Finish
 
-Long and warming, with [leather]({tag}leather), drying [oak]({tag}oak), peppery spice and a faint wisp of mezcal-like smoke.
+Long and warming, with hints of [leather]({tag}leather), drying [oak]({tag}oak) and [lemon]({tag}lemon), alongside a faint smoky note.
 
 ## Flavour profile
 
-[pear]({tag}pear) and [dried fruit]({tag}dried fruit) meet savoury spice and [oak]({tag}oak). The smoky note is an earthy accent rather than an assertion of peat.
+[Apple]({tag}apple) and [dried fruit]({tag}dried fruit) meet [ginger]({tag}ginger), while [oak]({tag}oak) and [lemon]({tag}lemon) add definition to the savoury finish.

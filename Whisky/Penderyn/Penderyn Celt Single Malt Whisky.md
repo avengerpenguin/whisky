@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; citrus
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=129072&fid=3231&url=https://www.masterofmalt.com/whiskies/penderyn/penderyn-celt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129072
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129072&fid=3231&url=https://www.masterofmalt.com/whiskies/penderyn/penderyn-celt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129072
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/penderyn/penderyn-celt-whisky.jpg
 
 Penderyn Celt is a Welsh single malt from the Dragon Range, finished in quarter casks that previously held peated whisky. Its smoke is measured rather than overwhelming, with sweetness and a fresh citrus edge alongside it.

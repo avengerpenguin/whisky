@@ -9,7 +9,7 @@ Age: 16 years
 ABV: 47.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=115396&fid=3231&url=https://www.masterofmalt.com/whiskies/balvenie/balvenie-16-year-old-french-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=115396
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=115396&fid=3231&url=https://www.masterofmalt.com/whiskies/balvenie/balvenie-16-year-old-french-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=115396
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balvenie/balvenie-16-year-old-french-oak-whisky.jpg
 
 Balvenie French Oak 16 is a Speyside single malt matured in American oak and finished in French oak casks that previously held Pineau des Charentes. Its floral and fruity character is balanced by lively citrus and spice.

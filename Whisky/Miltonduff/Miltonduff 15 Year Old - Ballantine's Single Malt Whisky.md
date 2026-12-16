@@ -11,7 +11,7 @@ Age: 15 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=83264&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-15-year-old-ballantines-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=83264
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=83264&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-15-year-old-ballantines-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=83264
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/miltonduff/miltonduff-15-year-old-ballantines-whisky.jpg
 
 Ballantine’s puts one of its blending malts in the spotlight with this 15-year-old Miltonduff. The Speyside single malt leans towards fruit and floral sweetness, with a gently spiced palate.

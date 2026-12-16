@@ -13,7 +13,7 @@ ABV: 55.6%
 Bottle_size: 70cl
 Cask: 1806
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143993&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-17-year-old-2007-cask-1806-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143993
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143993&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-17-year-old-2007-cask-1806-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143993
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/macduff/macduff-17-year-old-2007-cask-1806-infrequent-flyers-alistair-walker-whisky.jpg
 
 Alistair Walker bottled this 2007 Macduff for the Infrequent Flyers range. Cask 1806 received a Madeira finish and yielded 311 bottles at 55.6% ABV.

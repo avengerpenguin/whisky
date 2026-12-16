@@ -12,7 +12,7 @@ Vintage: 1990
 ABV: 44.5%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=145173&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ola-35-year-old-1990-whiskyland-chapter-eight-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145173
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145173&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ola-35-year-old-1990-whiskyland-chapter-eight-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145173
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ola-35-year-old-1990-whiskyland-chapter-eight-decadent-drinks-whisky.jpg
 
 Decadent Drinks bottled this 1990 Caol Ila from a single refill hogshead. The producer calls it Whiskyland Chapter Twenty Eight; the retailer lists it as Chapter Eight.

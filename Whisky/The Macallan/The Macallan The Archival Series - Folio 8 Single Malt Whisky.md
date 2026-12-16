@@ -8,7 +8,7 @@ Flavour_finish: oak; dried fruit; cocoa
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142415&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-the-archival-series-folio-8-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142415
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142415&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-the-archival-series-folio-8-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142415
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-the-archival-series-folio-8-whisky.jpg
 
 The eighth release in The Macallan’s Archival Series celebrates its 1980s “Colossus of Nose” advertisement. It comes in a book-shaped box with a commemorative booklet.

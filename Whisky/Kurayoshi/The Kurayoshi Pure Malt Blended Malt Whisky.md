@@ -6,7 +6,7 @@ Flavour_nose: malt; oak; honey
 Flavour_taste: malt; dried fruit; cinnamon; vanilla
 Flavour_finish: malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=75290&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-pure-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=75290
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=75290&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-pure-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=75290
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kurayoshi/the-kurayoshi-pure-malt-whisky.jpg
 
 The Kurayoshi Pure Malt is a blended malt from Matsui Shuzo, combining Scottish and Japanese whiskies. This 70cl bottling has no age statement and is bottled at 43% ABV.

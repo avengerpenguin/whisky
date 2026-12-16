@@ -6,7 +6,7 @@ Flavour_nose: wood smoke; berries; oak; cinnamon; nutmeg
 Flavour_taste: almond; cocoa; ginger
 Flavour_finish: peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=133371&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/tales-of-the-macallan-volume-ii-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133371
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133371&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/tales-of-the-macallan-volume-ii-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133371
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/tales-of-the-macallan-volume-ii-whisky.jpg
 
 Tales of The Macallan Volume II is a 73-year-old single malt distilled in 1949 and bottled in 2022. Released for the distillery’s 200th anniversary, it honours founder Alexander Reid. The 70cl Lalique decanter is bottled at 44.8% ABV and presented in an illustrated book.

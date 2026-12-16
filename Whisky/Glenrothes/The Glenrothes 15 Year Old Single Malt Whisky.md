@@ -9,7 +9,7 @@ Age: 15 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=136611&fid=3231&url=https://www.masterofmalt.com/whiskies/glenrothes/the-glenrothes-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136611
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136611&fid=3231&url=https://www.masterofmalt.com/whiskies/glenrothes/the-glenrothes-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136611
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenrothes/the-glenrothes-15-year-old-whisky.jpg
 
 The Glenrothes 15 Year Old is a Speyside single malt matured in European oak sherry-seasoned casks. Bottled at 43% ABV, it combines fruit-led sweetness with chocolate and baking spice.

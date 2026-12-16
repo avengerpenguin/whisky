@@ -9,7 +9,7 @@ Age: 15 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=138632&fid=3231&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-15-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=138632
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138632&fid=3231&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-15-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=138632
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bushmills/bushmills-15-year-old-whiskey.jpg
 
 Bushmills’ World Wood Series 15 Year Old is an Irish single malt matured in first- and second-fill ex-bourbon American oak casks. Bottled at 46% ABV, it brings together the distillery’s fruity character and the sweeter notes of bourbon cask maturation.

@@ -15,7 +15,7 @@ ABV: 66.3%
 Bottle_size: 70cl
 Outturn: 218 bottles
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144049&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmunach/dalmunach-7-year-old-2016-cask-51-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144049
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144049&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmunach/dalmunach-7-year-old-2016-cask-51-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144049
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalmunach/dalmunach-7-year-old-2016-cask-51-the-single-cask-whisky.jpg
 
 The Single Cask bottled this Speyside single malt from Dalmunach after seven years in a refill barrel. Cask 51 yielded 218 bottles at a substantial 66.3% ABV.

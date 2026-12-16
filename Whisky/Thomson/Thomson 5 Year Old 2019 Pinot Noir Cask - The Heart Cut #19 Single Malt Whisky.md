@@ -13,7 +13,7 @@ Bottled: 2025
 ABV: 51.5%
 Size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143440&fid=3231&url=https://www.masterofmalt.com/whiskies/thomson/thomson-whisky-new-zealand-single-malt-pinot-noir-cask-2019-the-heart-cut-19-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143440
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143440&fid=3231&url=https://www.masterofmalt.com/whiskies/thomson/thomson-whisky-new-zealand-single-malt-pinot-noir-cask-2019-the-heart-cut-19-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143440
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/thomson/thomson-whisky-new-zealand-single-malt-pinot-noir-cask-2019-the-heart-cut-19-whisky.jpg
 
 The Heart Cut’s 19th release is a five-year-old single malt from New Zealand’s Thomson Distillery. Distilled in 2019 and bottled in 2025, it was matured in a fresh New Zealand Pinot Noir cask. The release yielded 412 bottles and is non-chill filtered, with no added caramel colouring.

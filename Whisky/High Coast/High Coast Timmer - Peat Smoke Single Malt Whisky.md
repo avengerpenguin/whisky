@@ -1,30 +1,28 @@
 Title: High Coast Timmer - Peat Smoke Single Malt Whisky
-Summary: A Swedish single malt pairing peat smoke with vanilla sweetness, orchard fruit and a citrus-edged finish.
-Tags: [[High Coast]], [[Swedish Whisky]], [[Single Malt]]
-Discovery_tags: smoky; sweet; fruity
-Flavour_nose: peat smoke; vanilla; apple; malt
-Flavour_taste: peat smoke; vanilla; pear; lemon
-Flavour_finish: citrus; vanilla; oak
-ABV: 48%
-Size: 70cl
+Summary: A Swedish single malt combining fruity sweetness and vanilla with peat smoke and an ashy citrus finish.
+Tags: [[Single malt]]; [[Swedish whisky]]
+Discovery_tags: sweet; smoky; fruity
+Flavour_nose: pear; vanilla; peat smoke
+Flavour_taste: peat smoke; vanilla; lemon
+Flavour_finish: citrus; vanilla
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=89743&fid=3231&url=https://www.masterofmalt.com/whiskies/high-coast-distillery/high-coast-timmer-peat-smoke-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=89743
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=89743&fid=3231&url=https://www.masterofmalt.com/whiskies/high-coast-distillery/high-coast-timmer-peat-smoke-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=89743
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/high-coast-distillery/high-coast-timmer-peat-smoke-whisky.jpg
 
-Timmer is a peated Swedish [single malt]({tag}single malt) from [High Coast]({tag}high coast), matured in first-fill bourbon barrels. Part of the Origins range, it takes its name from the timber once transported along the local river.
+High Coast Timmer is a peated Swedish single malt from the distillery’s Origins range. Matured in first-fill bourbon barrels, this 70cl bottling is presented at 48% ABV.
 
 ## Nose
 
-A gentle layer of [peat smoke]({tag}peat smoke) sits over creamy [vanilla]({tag}vanilla), green [apple]({tag}apple) and grassy [malt]({tag}malt).
+[pear]({tag}pear) and creamy [vanilla]({tag}vanilla) lead, with a lighter thread of [peat smoke]({tag}peat smoke) and a grassy edge.
 
 ## Taste
 
-The [peat smoke]({tag}peat smoke) becomes more prominent on the palate, with a campfire character alongside sweet [vanilla]({tag}vanilla). Notes of [pear]({tag}pear) and [lemon]({tag}lemon) bring a fresher edge.
+[peat smoke]({tag}peat smoke) brings a campfire character to the palate, balanced by sweet [vanilla]({tag}vanilla) and a sharper touch of [lemon]({tag}lemon).
 
 ## Finish
 
-[Citrus]({tag}citrus) and a little [vanilla]({tag}vanilla) remain with an ashy note, while [oak]({tag}oak) adds a drying touch.
+Fresh [citrus]({tag}citrus) and a little [vanilla]({tag}vanilla) linger alongside gentle ash.
 
 ## Flavour profile
 
-A contrast of [peat smoke]({tag}peat smoke) and [vanilla]({tag}vanilla), lifted by orchard fruit and [citrus]({tag}citrus).
+A fruity, sweet opening gives way to [peat smoke]({tag}peat smoke), with [vanilla]({tag}vanilla) and [citrus]({tag}citrus) keeping the profile bright.

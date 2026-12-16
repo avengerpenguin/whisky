@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; vanilla; coconut; sea salt
 ABV: 58.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143940&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-machir-bay-cask-strength-2025-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143940
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143940&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-machir-bay-cask-strength-2025-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143940
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-machir-bay-cask-strength-2025-edition-whisky.jpg
 
 Kilchoman’s 2025 cask-strength Machir Bay gives the Islay single malt a bigger, smokier presentation. Matured predominantly in bourbon casks with a smaller share of sherry casks, it balances its coastal character with bright fruit and sweetness.

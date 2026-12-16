@@ -6,7 +6,7 @@ Flavour_nose: malt; honey
 Flavour_taste: citrus; pineapple; nutmeg
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2492&fid=3231&url=https://www.masterofmalt.com/whiskies/north-port/north-port-1979-20-year-old-1979-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2492
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2492&fid=3231&url=https://www.masterofmalt.com/whiskies/north-port/north-port-1979-20-year-old-1979-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2492
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/north-port/north-port-1979-20-year-old-1979-whisky.jpg
 
 North Port’s 1979 vintage was bottled in October 1999 as a 20-year-old for the Rare Malts Selection. This 70cl Highland single malt comes at a natural cask strength of 61.2% ABV.

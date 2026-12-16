@@ -8,7 +8,7 @@ Flavour_finish: leather; dried fruit; ginger; coffee
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=36094&fid=3231&url=https://www.masterofmalt.com/whiskies/michael-couvreur/michel-couvreur-special-vatting-peaty-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=36094
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=36094&fid=3231&url=https://www.masterofmalt.com/whiskies/michael-couvreur/michel-couvreur-special-vatting-peaty-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=36094
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/michael-couvreur/michel-couvreur-special-vatting-peaty-malt-whisky.jpg
 
 Michel Couvreur’s Special Vatting brings together malt whiskies matured in Burgundy. Sherry-cask richness is central to its character, with peat providing a smoky counterpoint rather than overwhelming it.

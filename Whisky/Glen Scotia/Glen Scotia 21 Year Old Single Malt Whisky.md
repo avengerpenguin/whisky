@@ -9,7 +9,7 @@ Age: 21 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=124865&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124865
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124865&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124865
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-21-year-old-whisky.jpg
 
 Glen Scotia’s 21-year-old single malt was matured in refill bourbon barrels and refill American oak hogsheads, then finished for six months in first-fill Oloroso sherry casks. It is bottled at natural colour without chill-filtration.

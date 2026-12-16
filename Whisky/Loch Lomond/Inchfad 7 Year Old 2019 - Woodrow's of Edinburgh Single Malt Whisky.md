@@ -11,7 +11,7 @@ Age: 7 years
 ABV: 60.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149433&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/inchfad-7-year-old-2019-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149433
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149433&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/inchfad-7-year-old-2019-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149433
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/inchfad-7-year-old-2019-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s of Edinburgh bottled this unpeated Inchfad from Loch Lomond after seven years in a first-fill medium-charred barrel. Drawn from cask 1214 at 60.6% ABV, it pairs fruit with an oily, savoury character.

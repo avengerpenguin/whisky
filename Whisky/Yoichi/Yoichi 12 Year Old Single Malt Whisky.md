@@ -10,7 +10,7 @@ Size: 70cl
 Age: 12 years
 Distillery: Yoichi
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2794&fid=3231&url=https://www.masterofmalt.com/whiskies/yoichi/yoichi-12-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2794
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2794&fid=3231&url=https://www.masterofmalt.com/whiskies/yoichi/yoichi-12-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2794
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yoichi/yoichi-12-year-old-whiskey.jpg
 
 Yoichi 12 Year Old is a Japanese single malt from Nikka’s Hokkaido distillery, bottled at 45% ABV. Its sweet fruit and caramel character sits alongside the distillery’s smoky style.

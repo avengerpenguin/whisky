@@ -9,7 +9,7 @@ Age: 14 years
 ABV: 47.6%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=74218&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/irish-single-malt-1-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=74218
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=74218&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/irish-single-malt-1-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=74218
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/irish-single-malt-1-that-boutiquey-whisky-company-whiskey.jpg
 
 That Boutique-y Whisky Company’s fourth batch of Irish Single Malt #1 comes from an undisclosed distillery. This 14-year-old release was bottled at 47.6% ABV.

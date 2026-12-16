@@ -8,7 +8,7 @@ Flavour_finish: honey
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147436&fid=3231&url=https://www.masterofmalt.com/whiskies/cooper-king/cooper-king-x-spirit-of-yorkshire-many-hands-yorkshire-blended-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147436
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147436&fid=3231&url=https://www.masterofmalt.com/whiskies/cooper-king/cooper-king-x-spirit-of-yorkshire-many-hands-yorkshire-blended-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147436
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cooper-king/cooper-king-x-spirit-of-yorkshire-many-hands-yorkshire-blended-malt-whisky.jpg
 
 Many Hands brings together malt whiskies from Cooper King and Spirit of Yorkshire. The collaboration grew out of a helping hand when Cooper King’s still broke down in 2021.

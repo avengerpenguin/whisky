@@ -10,7 +10,7 @@ Age: 10 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143170&fid=3231&url=https://www.masterofmalt.com/whiskies/spot-whiskey/green-spot-10-year-old-100-year-anniversary-limited-edition-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=143170
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143170&fid=3231&url=https://www.masterofmalt.com/whiskies/spot-whiskey/green-spot-10-year-old-100-year-anniversary-limited-edition-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=143170
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/spot-whiskey/green-spot-10-year-old-100-year-anniversary-limited-edition-whiskey.jpg
 
 Green Spot’s centenary edition returns to the 10-year age statement associated with the original whiskey. Made at Midleton, this limited-edition single pot still whiskey was matured in bourbon and sherry casks and bottled at 46% ABV.

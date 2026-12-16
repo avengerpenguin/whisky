@@ -6,7 +6,7 @@ Flavour_nose: dried fruit; cocoa; caramel; orange
 Flavour_taste: dried fruit; cocoa; honey; cinnamon
 Flavour_finish: cocoa; caramel; sherry
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148025&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-10-year-old-2016-100-proof-edition-84-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148025
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148025&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-10-year-old-2016-100-proof-edition-84-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148025
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-10-year-old-2016-100-proof-edition-84-signatory-whisky.jpg
 
 Signatory Vintage’s 100 Proof Edition #84 is a 10-year-old Mortlach distilled in 2016. This Speyside single malt was finished in first-fill Pedro Ximénez sherry butts and bottled at 57.1% ABV.

@@ -9,7 +9,7 @@ Flavour_nose: malt; oak; sherry
 Flavour_taste: honey; dried fruit
 Flavour_finish: vanilla; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/gonzalez-byass/nomad-outland-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/gonzalez-byass/nomad-outland-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/gonzalez-byass/nomad-outland-whisky.jpg
 
 Nomad Outland Whisky is a blended whisky made from 30 malt and grain whiskies from Speyside, then refined in old Pedro Ximénez sherry casks in Jerez, with [sherry]({tag}sherry), [honey]({tag}honey) and [dried fruit]({tag}dried fruit) at its centre.

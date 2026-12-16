@@ -8,7 +8,7 @@ Flavour_finish: cocoa; berries
 ABV: 55.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=112792&fid=3231&url=https://www.masterofmalt.com/whiskies/starward/starward-single-barrel-pour-and-sip-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112792
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=112792&fid=3231&url=https://www.masterofmalt.com/whiskies/starward/starward-single-barrel-pour-and-sip-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112792
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/starward/starward-single-barrel-pour-and-sip-whisky.jpg
 
 Starward distilled this Australian single malt in 2017 for Pour & Sip. It matured in a single American oak ex-red wine barrel, number 10361, and was bottled in June 2021. The cask yielded 396 bottles.

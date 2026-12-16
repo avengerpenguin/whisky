@@ -12,7 +12,7 @@ Distilled: 2013
 ABV: 54.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142086&fid=3231&url=https://www.masterofmalt.com/whiskies/teaninch/tri-carragh-teaninich-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142086
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142086&fid=3231&url=https://www.masterofmalt.com/whiskies/teaninch/tri-carragh-teaninich-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142086
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/teaninch/tri-carragh-teaninich-12-year-old-whisky.jpg
 
 Tri Carragh’s 12-year-old Teaninich was distilled in 2013 and reracked in November 2023 into a first-fill ex-Cheval Blanc wine barrique. The Highland single malt was bottled at 54.6% ABV.

@@ -9,7 +9,7 @@ Age: 26 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144148&fid=3231&url=https://www.masterofmalt.com/whiskies/royal-salute/royal-salute-26-year-old-colheita-port-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144148
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144148&fid=3231&url=https://www.masterofmalt.com/whiskies/royal-salute/royal-salute-26-year-old-colheita-port-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144148
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/royal-salute/royal-salute-26-year-old-colheita-port-cask-finish-whisky.jpg
 
 Royal Salute’s final Kingdom Collection edition is a 26-year-old blended Scotch, fully finished in Colheita Port casks from Portugal’s Douro Valley.

@@ -6,7 +6,7 @@ Flavour_nose: wood smoke; dried fruit; dark chocolate
 Flavour_taste: malt; dried fruit; peat smoke
 Flavour_finish: peat smoke; cocoa; oak; sherry
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=138740&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/ardmore-10-year-old-2014-cask-944-lady-of-the-glen-hannah-whisky-merchants-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138740
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138740&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/ardmore-10-year-old-2014-cask-944-lady-of-the-glen-hannah-whisky-merchants-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138740
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardmore/ardmore-10-year-old-2014-cask-944-lady-of-the-glen-hannah-whisky-merchants-whisky.jpg
 
 Distilled at Ardmore in 2014 and bottled in 2024 by Hannah Whisky Merchants, this 10-year-old single malt began in a refill hogshead before a three-year finish in a first-fill oloroso cask. Cask 944 yielded 313 bottles at 57.1% ABV.

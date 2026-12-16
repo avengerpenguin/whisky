@@ -9,7 +9,7 @@ Age: 44 years
 ABV: 42.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=101493&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-44-year-old-directors-special-the-single-malts-of-scotland-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=101493
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=101493&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-44-year-old-directors-special-the-single-malts-of-scotland-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=101493
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-44-year-old-directors-special-the-single-malts-of-scotland-whisky.jpg
 
 Bunnahabhain’s Islay spirit spent 44 years in a single cask before Elixir Distillers bottled it for The Single Malts of Scotland’s Director’s Special series. The release comprises 492 bottles at 42.4% ABV.

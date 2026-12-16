@@ -9,7 +9,7 @@ Age: 21 years
 ABV: 52.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142453&fid=3231&url=https://www.masterofmalt.com/whiskies/scapa/scapa-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142453
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142453&fid=3231&url=https://www.masterofmalt.com/whiskies/scapa/scapa-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142453
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/scapa/scapa-21-year-old-whisky.jpg
 
 Scapa 21 Year Old is an Orkney single malt matured in first-fill American oak barrels. This 70cl bottling is presented at cask strength.

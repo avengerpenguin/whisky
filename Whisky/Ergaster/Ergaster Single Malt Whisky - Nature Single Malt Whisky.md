@@ -10,7 +10,7 @@ Country: France
 ABV: 45%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=121812&fid=3231&url=https://www.masterofmalt.com/whiskies/ergaster/ergaster-single-malt-whisky-nature-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121812
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121812&fid=3231&url=https://www.masterofmalt.com/whiskies/ergaster/ergaster-single-malt-whisky-nature-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121812
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ergaster/ergaster-single-malt-whisky-nature-whisky.jpg
 
 Ergaster’s Nature is an organic single malt from Picardy, made with barley grown in Hauts-de-France. Its rounded fruit and nut character is balanced by a toasted, malty finish.

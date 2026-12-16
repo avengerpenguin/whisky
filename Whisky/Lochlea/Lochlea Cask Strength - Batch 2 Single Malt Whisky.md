@@ -8,7 +8,7 @@ Flavour_finish: black pepper; dried fruit
 ABV: 60%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=135221&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-cask-strength-batch-2-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135221
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135221&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-cask-strength-batch-2-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135221
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lochlea/lochlea-cask-strength-batch-2-whisky.jpg
 
 Lochlea’s second Cask Strength release brings together whisky matured in Pedro Ximénez sherry, oloroso sherry and STR casks. It is bottled at 60% ABV, without chill filtration or added colour.

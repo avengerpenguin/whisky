@@ -6,7 +6,7 @@ Flavour_nose: lemon; banana; apple
 Flavour_taste: malt; vanilla; toffee
 Flavour_finish: toffee; vanilla; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147012&fid=3231&url=https://www.masterofmalt.com/whiskies/glengoyne/glengoyne-11-year-old-2014-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147012
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147012&fid=3231&url=https://www.masterofmalt.com/whiskies/glengoyne/glengoyne-11-year-old-2014-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147012
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glengoyne/glengoyne-11-year-old-2014-benchmark-murray-mcdavid-whisky.jpg
 
 Distilled at Glengoyne in 2014, this Highland single malt spent 11 years in first-fill bourbon barrels before Murray McDavid bottled it for the Benchmark range. The 70cl release is bottled at 56.6% ABV.

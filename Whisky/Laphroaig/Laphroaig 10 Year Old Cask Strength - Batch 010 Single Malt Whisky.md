@@ -11,7 +11,7 @@ Age: 10 years
 ABV: 58%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=82217&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82217
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=82217&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82217
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-10-year-old-cask-strength-batch-010-whisky.jpg
 
 Batch 010 brings Laphroaig’s medicinal, maritime character to the fore at cask strength. Its smoky intensity is tempered by sweetness rather than hidden by it.

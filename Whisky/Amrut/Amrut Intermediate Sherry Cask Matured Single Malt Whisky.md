@@ -8,7 +8,7 @@ Flavour_finish: caramel; oak
 ABV: 57.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=6214&fid=3231&url=https://www.masterofmalt.com/whiskies/amrut/amrut-intermediate-sherry-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=6214
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=6214&fid=3231&url=https://www.masterofmalt.com/whiskies/amrut/amrut-intermediate-sherry-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=6214
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/amrut/amrut-intermediate-sherry-cask-matured-whisky.jpg
 
 Amrut’s Intermediate Sherry takes an unusual route through its casks: after initial maturation, the whisky spends time in sherry butts before returning to ex-bourbon casks. It is bottled at 57.1% ABV.

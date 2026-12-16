@@ -9,7 +9,7 @@ ABV: 40%
 Bottle_size: 70cl
 GTIN: 088004021085
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=2953&fid=3231&url=https://www.masterofmalt.com/whiskies/benchmark/benchmark-bourbonold-number-8-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2953
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2953&fid=3231&url=https://www.masterofmalt.com/whiskies/benchmark/benchmark-bourbonold-number-8-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2953
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benchmark/benchmark-bourbonold-number-8-whisky.jpg
 
 Old No. 8 is the original Benchmark [bourbon]({tag}bourbon), made at [Buffalo Trace Distillery]({tag}buffalo trace distillery) in Kentucky. This is the 70cl bottling at 40% ABV. The “8” is part of the name, not an eight-year age statement.

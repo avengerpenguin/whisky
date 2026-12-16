@@ -6,7 +6,7 @@ Flavour_nose: berries; stone fruit
 Flavour_taste: dried fruit; orange; almond; toffee; vanilla
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=137483&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-15-year-old-2008-cask-800062-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137483
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137483&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-15-year-old-2008-cask-800062-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137483
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-spey/glen-spey-15-year-old-2008-cask-800062-infrequent-flyers-alistair-walker-whisky.jpg
 
 Alistair Walker bottled this Speyside single malt for the Infrequent Flyers range. Distilled in 2008 and bottled in 2024, it spent part of its 15 years in a ruby Port cask. Cask 800062 yielded 308 bottles at 54.8% ABV.

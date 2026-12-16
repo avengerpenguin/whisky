@@ -6,7 +6,7 @@ Flavour_nose: toffee; honey; vanilla
 Flavour_taste: dried fruit; honey; vanilla; oak
 Flavour_finish: dried fruit; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=149644&fid=3231&url=https://www.masterofmalt.com/whiskies/strathclyde/strathclyde-36-year-old-1990-cask-6444059-the-octave-duncan-taylor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149644
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149644&fid=3231&url=https://www.masterofmalt.com/whiskies/strathclyde/strathclyde-36-year-old-1990-cask-6444059-the-octave-duncan-taylor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149644
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/strathclyde/strathclyde-36-year-old-1990-cask-6444059-the-octave-duncan-taylor-whisky.jpg
 
 This 1990 [Strathclyde]({tag}strathclyde) is a Lowland single grain [Scotch]({tag}scotch), independently bottled by Duncan Taylor for The Octave. After 36 years of maturation, including a finish in an Oloroso-seasoned octave cask, cask 6444059 yielded 85 bottles at 46.6% ABV.

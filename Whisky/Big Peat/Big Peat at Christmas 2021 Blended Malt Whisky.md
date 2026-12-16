@@ -9,7 +9,7 @@ Bottler: Douglas Laing
 ABV: 52.8%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=112265&fid=3231&url=https://www.masterofmalt.com/whiskies/big-peat/big-peat-at-christmas-2021-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112265
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=112265&fid=3231&url=https://www.masterofmalt.com/whiskies/big-peat/big-peat-at-christmas-2021-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112265
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/big-peat/big-peat-at-christmas-2021-whisky.jpg
 
 Douglas Laing’s 2021 Christmas edition brings together Islay malt whiskies at natural cask strength. It was bottled without added colour or chill-filtration.

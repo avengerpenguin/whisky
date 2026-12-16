@@ -10,7 +10,7 @@ Age: 21 years
 ABV: 47.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=141670&fid=3231&url=https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-21-year-old-sherry-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141670
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141670&fid=3231&url=https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-21-year-old-sherry-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141670
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamdhu/tamdhu-21-year-old-sherry-cask-matured-whisky.jpg
 
 Tamdhu’s 21-year-old single malt is matured entirely in Oloroso sherry casks. It brings together fruit-cake richness and a gentle, drying oak character.

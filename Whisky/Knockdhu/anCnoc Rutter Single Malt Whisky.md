@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; vanilla; leather
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=32114&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/ancnoc-rutter-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=32114
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=32114&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/ancnoc-rutter-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=32114
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/knockdhu/ancnoc-rutter-whisky.jpg
 
 anCnoc Rutter is a peated Highland single malt from Knockdhu distillery. Named after a spade used to separate peat blocks, it is bottled at 46% ABV and carries a stated phenol level of 11 ppm.

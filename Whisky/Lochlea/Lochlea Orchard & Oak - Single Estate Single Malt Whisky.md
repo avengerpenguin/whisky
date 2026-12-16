@@ -8,7 +8,7 @@ Flavour_finish: oak; citrus; apple
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142501&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-single-estate-orchard-and-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142501
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142501&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-single-estate-orchard-and-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142501
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lochlea/lochlea-single-estate-orchard-and-oak-whisky.jpg
 
 Lochlea makes Orchard & Oak with barley grown on its Ayrshire farm. This single estate malt is matured in first-fill bourbon, virgin American oak and Calvados casks, then bottled at natural colour without chill filtration.

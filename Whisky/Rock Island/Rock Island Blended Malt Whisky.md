@@ -9,7 +9,7 @@ Bottler: Douglas Laing
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=90537&fid=3231&url=https://www.masterofmalt.com/whiskies/rock-island/rock-island-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=90537
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=90537&fid=3231&url=https://www.masterofmalt.com/whiskies/rock-island/rock-island-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=90537
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rock-island/rock-island-whisky.jpg
 
 Douglas Laing’s Rock Island brings together single malts from Scottish islands including Islay, Arran, Jura and Orkney. This blended malt is bottled without added colouring or chill-filtration.

@@ -8,7 +8,7 @@ Flavour_finish: oak; caramel
 ABV: 45.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=143875&fid=3231&url=https://www.masterofmalt.com/whiskies/barton-1792/1792-sweet-wheat-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=143875
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143875&fid=3231&url=https://www.masterofmalt.com/whiskies/barton-1792/1792-sweet-wheat-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=143875
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/barton-1792/1792-sweet-wheat-whiskey.jpg
 
 1792 Sweet Wheat is a Kentucky straight bourbon made with wheat in place of the more customary rye. It leans towards a soft, sweet character, with enough oak dryness to provide contrast.

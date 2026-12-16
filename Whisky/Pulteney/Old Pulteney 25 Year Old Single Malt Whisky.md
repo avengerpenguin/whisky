@@ -10,7 +10,7 @@ Age: 25 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=89098&fid=3231&url=https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=89098
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=89098&fid=3231&url=https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=89098
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pulteney/old-pulteney-25-year-old-whisky.jpg
 
 Old Pulteney 25 Year Old is a Highland single malt from Pulteney Distillery in Wick. It is matured first in American oak ex-bourbon casks, then in Oloroso sherry butts, and bottled at 46% ABV.

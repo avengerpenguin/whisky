@@ -12,7 +12,7 @@ Vintage: 2014
 ABV: 67.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144513&fid=3231&url=https://www.masterofmalt.com/whiskies/breuckelen/breuckelen-7-year-old-2014-cask-142-2-the-scotch-malt-whisky-society-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144513
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144513&fid=3231&url=https://www.masterofmalt.com/whiskies/breuckelen/breuckelen-7-year-old-2014-cask-142-2-the-scotch-malt-whisky-society-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144513
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/breuckelen/breuckelen-7-year-old-2014-cask-142-2-the-scotch-malt-whisky-society-whisky.jpg
 
 Breuckelen’s New York single malt was distilled in 2014 and bottled by the Scotch Malt Whisky Society after seven years. Named Americana Smoothie, cask 142.2 came from a first-fill #1 char barrel.

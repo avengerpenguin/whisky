@@ -9,7 +9,7 @@ Age: 12 years
 Abv: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147603&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147603
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147603&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147603
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benromach/benromach-12-year-old-whisky.jpg
 
 Benromach’s 12-year-old Speyside single malt is matured exclusively in first-fill sherry casks and bottled without chill filtration. Its rich fruit and spice are accompanied by the distillery’s subtle smoke.

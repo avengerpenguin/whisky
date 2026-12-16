@@ -9,7 +9,7 @@ Age: 14 years
 ABV: 52.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=147000&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-14-year-old-2012-strictly-limited-carn-mor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147000
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147000&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-14-year-old-2012-strictly-limited-carn-mor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147000
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-14-year-old-2012-strictly-limited-carn-mor-whisky.jpg
 
 Distilled at [Caol Ila]({tag}caol ila) in 2012, this [single malt]({tag}single malt) [Scotch]({tag}scotch) matured in an [Oloroso sherry]({tag}sherry) butt and was bottled in 2026 by Morrison Scotch Whisky Distillers for Càrn Mòr’s Strictly Limited range.

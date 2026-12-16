@@ -10,7 +10,7 @@ Age: 7 years
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=82812&fid=3231&url=https://www.masterofmalt.com/whiskies/murray-mcdavid/peatside-7-year-old-2011-the-vatting-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82812
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=82812&fid=3231&url=https://www.masterofmalt.com/whiskies/murray-mcdavid/peatside-7-year-old-2011-the-vatting-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82812
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/murray-mcdavid/peatside-7-year-old-2011-the-vatting-murray-mcdavid-whisky.jpg
 
 Murray McDavid bottled this seven-year-old blended malt for The Vatting range. It was matured in a bourbon hogshead before a finish in first-fill Pedro Ximénez sherry casks; the release comprised 848 bottles.

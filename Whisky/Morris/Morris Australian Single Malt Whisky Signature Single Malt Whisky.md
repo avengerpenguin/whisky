@@ -8,7 +8,7 @@ Flavour_finish: dried fruit; berries; cocoa; cinnamon
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=113303&fid=3231&url=https://www.masterofmalt.com/whiskies/morris/morris-australian-single-malt-whisky-signature-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113303
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=113303&fid=3231&url=https://www.masterofmalt.com/whiskies/morris/morris-australian-single-malt-whisky-signature-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=113303
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/morris/morris-australian-single-malt-whisky-signature-whisky.jpg
 
 Morris Signature is a single malt from Rutherglen, Victoria. It matures in Australian red wine barrels before a finish in Morris fortified wine casks.

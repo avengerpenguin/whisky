@@ -8,7 +8,7 @@ Flavour_finish: caramel; oak; rye spice
 ABV: 58.95%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=144097&fid=3231&url=https://www.masterofmalt.com/whiskies/green-river/green-river-full-proof-bourbon-58-95-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=144097
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144097&fid=3231&url=https://www.masterofmalt.com/whiskies/green-river/green-river-full-proof-bourbon-58-95-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=144097
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/green-river/green-river-full-proof-bourbon-58-95-whiskey.jpg
 
 Green River’s Full Proof is a Kentucky straight bourbon from Owensboro. This batch is bottled at 58.95% ABV, bringing considerable warmth to a sweet, spice-led profile.

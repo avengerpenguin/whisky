@@ -10,7 +10,7 @@ Age: 5 years
 ABV: 59.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148235&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/octomore-17-2-5-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148235
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148235&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/octomore-17-2-5-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148235
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/octomore-17-2-5-year-old-whisky.jpg
 
 Bruichladdich’s Octomore 17.2 is a five-year-old Islay single malt made from Scottish mainland Concerto barley, malted to 81.0 ppm. It spent four years in second-fill French oak casks that had held Californian red wine and then bourbon, before a finish in first-fill Port barriques.

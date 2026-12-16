@@ -12,7 +12,7 @@ ABV: 43%
 Bottle_size: 70cl
 Cask: Sherry
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=76917&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-10-year-old-discovery-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=76917
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=76917&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-10-year-old-discovery-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=76917
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/miltonduff/miltonduff-10-year-old-discovery-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail’s Discovery bottling gives Miltonduff a distinctly sherried setting. This 10-year-old Speyside single malt was matured in sherry casks and bottled at 43% ABV.

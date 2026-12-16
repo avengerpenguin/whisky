@@ -6,7 +6,7 @@ Flavour_nose: dark chocolate; dried fruit
 Flavour_taste: berries; toffee; oak
 Flavour_finish: coffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=146728&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-20-year-old-canasta-sherry-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146728
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146728&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-20-year-old-canasta-sherry-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146728
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-20-year-old-canasta-sherry-cask-matured-whisky.jpg
 
 Bunnahabhain distilled this Islay single malt in 2005 and matured it in a Canasta sherry cask. The 20-year-old release is bottled at 53.8% ABV.

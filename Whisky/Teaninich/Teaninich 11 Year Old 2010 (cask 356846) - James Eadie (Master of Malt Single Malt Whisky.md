@@ -6,7 +6,7 @@ Flavour_nose: caramel; coffee; orange; walnut; almond
 Flavour_taste: dried fruit; coconut; nutmeg
 Flavour_finish: almond
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=112976&fid=3231&url=https://www.masterofmalt.com/whiskies/teaninich/teaninich-11-year-old-2010-cask-356846-james-eadie-master-of-malt-exclusive-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112976
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=112976&fid=3231&url=https://www.masterofmalt.com/whiskies/teaninich/teaninich-11-year-old-2010-cask-356846-james-eadie-master-of-malt-exclusive-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112976
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/teaninich/teaninich-11-year-old-2010-cask-356846-james-eadie-master-of-malt-exclusive-whisky.jpg
 
 James Eadie bottled this 11-year-old Teaninich single malt exclusively for Master of Malt. Distilled in 2010 and bottled in 2021, it spent its final 16 months in a first-fill European oak Amontillado sherry hogshead. The 70cl bottling is at cask strength, 54.3% ABV.

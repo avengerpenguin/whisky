@@ -8,7 +8,7 @@ Flavour_finish: peat smoke; citrus
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=136842&fid=3231&url=https://www.masterofmalt.com/whiskies/ardnahoe/ardnahoe-infinite-loch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136842
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136842&fid=3231&url=https://www.masterofmalt.com/whiskies/ardnahoe/ardnahoe-infinite-loch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136842
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardnahoe/ardnahoe-infinite-loch-whisky.jpg
 
 Ardnahoe’s first core-range single malt takes its name from the loch near the Islay distillery. Matured in ex-bourbon and ex-oloroso sherry casks, it is bottled without chill-filtration or artificial colouring.

@@ -9,7 +9,7 @@ Age: 22 years
 ABV: 46.7%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=139085&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-153rd-royal-portrush-open-course-collection-2025-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139085
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=139085&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-153rd-royal-portrush-open-course-collection-2025-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139085
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-153rd-royal-portrush-open-course-collection-2025-whisky.jpg
 
 Loch Lomond created this 2025 Open Course Collection release for the 153rd Open at Royal Portrush. Distilled in 2002, the single malt matured in American oak before a six-month finish in virgin Spanish oak. It is bottled without chill filtration and at natural colour.

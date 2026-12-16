@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; leather
 Flavour_taste: vanilla; peat smoke
 Flavour_finish: peat smoke; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=107117&fid=3231&url=https://www.masterofmalt.com/whiskies/hunter-laing/scarabus-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=107117
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=107117&fid=3231&url=https://www.masterofmalt.com/whiskies/hunter-laing/scarabus-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=107117
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/hunter-laing/scarabus-10-year-old-whisky.jpg
 
 Hunter Laing’s Scarabus 10 Year Old is an Islay single malt from an undisclosed distillery. Matured for at least ten years in refill, ex-bourbon and virgin American oak casks, it is bottled at 46% ABV without colouring or chill filtration.

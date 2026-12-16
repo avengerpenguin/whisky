@@ -11,7 +11,7 @@ Flavour_taste: honey; vanilla
 Flavour_finish: vanilla
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aberfeldy/aberfeldy-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/aberfeldy/aberfeldy-12-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/aberfeldy/aberfeldy-12-year-old-whisky/
 
 Aberfeldy 12 Year Old is a gently honeyed Highland single malt, combining soft [vanilla]({tag}vanilla), ripe fruit and a restrained touch of smoke.
 

@@ -12,7 +12,7 @@ Age: 5 years
 ABV: 49.4%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=59856&fid=3231&url=https://www.masterofmalt.com/whiskies/langatun/langatun-5-year-old-batch-1-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=59856
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=59856&fid=3231&url=https://www.masterofmalt.com/whiskies/langatun/langatun-5-year-old-batch-1-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=59856
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/langatun/langatun-5-year-old-batch-1-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s first Langatun batch is a five-year-old Swiss single malt, bottled at 49.4% ABV. The release comprised 314 bottles.

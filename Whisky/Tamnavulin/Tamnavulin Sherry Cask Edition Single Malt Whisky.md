@@ -8,7 +8,7 @@ Flavour_finish: stone fruit; citrus; malt
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=99810&fid=3231&url=https://www.masterofmalt.com/whiskies/tannavulin/tamnavulin-sherry-cask-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=99810
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=99810&fid=3231&url=https://www.masterofmalt.com/whiskies/tannavulin/tamnavulin-sherry-cask-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=99810
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tannavulin/tamnavulin-sherry-cask-edition-whisky.jpg
 
 Tamnavulin Sherry Cask Edition is a Speyside single malt matured in American ex-bourbon casks and finished in seasoned sherry casks. Its profile brings together soft sweetness, fruit and warming spice.

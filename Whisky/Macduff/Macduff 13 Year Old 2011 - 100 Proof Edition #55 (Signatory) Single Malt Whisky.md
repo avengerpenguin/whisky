@@ -6,7 +6,7 @@ Flavour_nose: sherry; vanilla; dried fruit; oak
 Flavour_taste: dark chocolate; leather; dried fruit; cinnamon
 Flavour_finish: sherry; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=142163&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-13-year-old-2011-100-proof-edition-55-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142163
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142163&fid=3231&url=https://www.masterofmalt.com/whiskies/macduff/macduff-13-year-old-2011-100-proof-edition-55-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142163
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/macduff/macduff-13-year-old-2011-100-proof-edition-55-signatory-whisky.jpg
 
 Signatory’s 100 Proof Edition #55 is a Highland single malt distilled at Macduff in 2011. It spent 13 years in first-fill and refill Oloroso sherry butts before bottling at 57.1% ABV.

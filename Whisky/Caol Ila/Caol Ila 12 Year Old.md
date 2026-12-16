@@ -11,7 +11,7 @@ Flavour_taste: citrus; peat smoke; sea salt
 Flavour_finish: peat smoke; sea salt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2061609749&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/caol-ila-12-year-old-whisky/
+Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/caol-ila-12-year-old-whisky/
 
 Caol Ila 12 Year Old is a fresh Islay single malt that balances [citrus]({tag}citrus) fruit with light [peat smoke]({tag}peat smoke) and a maritime [sea salt]({tag}sea salt) edge.
 

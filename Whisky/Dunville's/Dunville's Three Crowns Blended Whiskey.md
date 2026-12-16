@@ -8,7 +8,7 @@ Flavour_finish: dried fruit; vanilla; walnut; cinnamon
 ABV: 43.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=58781&fid=3231&url=https://www.masterofmalt.com/whiskies/dunvilles/dunvilles-three-crowns-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=58781
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=58781&fid=3231&url=https://www.masterofmalt.com/whiskies/dunvilles/dunvilles-three-crowns-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=58781
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dunvilles/dunvilles-three-crowns-whisky.jpg
 
 Dunville’s Three Crowns is an Irish blended whiskey from the revived Dunville’s brand, finished in Oloroso sherry casks. Its profile moves from sweet aromas to a fruitier, gently spiced palate.

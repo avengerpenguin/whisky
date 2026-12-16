@@ -12,7 +12,7 @@ Vintage: 1983
 ABV: 47.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=122418&fid=3231&url=https://www.masterofmalt.com/whiskies/port-ellen/port-ellen-35-year-old-1983-single-cask-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122418
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=122418&fid=3231&url=https://www.masterofmalt.com/whiskies/port-ellen/port-ellen-35-year-old-1983-single-cask-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122418
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/port-ellen/port-ellen-35-year-old-1983-single-cask-master-of-malt-whisky.jpg
 
 Distilled at Port Ellen in 1983, this single malt spent 35 years in a single refill barrel before being bottled by Master of Malt. The release produced 48 bottles.

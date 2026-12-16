@@ -6,7 +6,7 @@ Flavour_nose: peat smoke; honey; dried fruit; iodine
 Flavour_taste: pear; vanilla; toffee; black pepper
 Flavour_finish: peat smoke; oak; honey; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=82915&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-28-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82915
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=82915&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-28-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82915
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-28-year-old-whisky.jpg
 
 Laphroaig’s 2018 limited release is a 28-year-old Islay single malt, bottled at 44.4% ABV in this 70cl edition. Whisky from a selection of casks was married in sherry casks for its final 12 months.

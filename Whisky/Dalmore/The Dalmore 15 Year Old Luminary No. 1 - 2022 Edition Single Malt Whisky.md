@@ -9,7 +9,7 @@ Age: 15 years
 ABV: 46.8%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=122042&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmore/the-dalmore-15-year-old-luminary-no-1-2022-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122042
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=122042&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmore/the-dalmore-15-year-old-luminary-no-1-2022-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122042
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalmore/the-dalmore-15-year-old-luminary-no-1-2022-edition-whisky.jpg
 
 The first Luminary release brings together whisky making and design in a partnership with V&A Dundee. This 15-year-old Dalmore was matured in American white oak, then finished in Amarone red wine casks and bespoke Kintsugi casks made from Scottish Tay oak, Japanese Mizunara and American white oak.

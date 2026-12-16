@@ -9,7 +9,7 @@ Age: 18 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2061609749&t=2&tk=1&cupa_sku=148713&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-18-year-old-port-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148713
+Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148713&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-18-year-old-port-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148713
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfiddich/glenfiddich-18-year-old-port-cask-finish-whisky.jpg
 
 Glenfiddich’s 18 Year Old Port Cask Finish is a Speyside single malt created for travel retail. Finished in port pipes and bottled at 43% ABV, it brings a jammy fruit character to the distillery’s orchard-fruit style.
