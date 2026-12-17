@@ -1,6 +1,8 @@
 Title: Timorous Beastie x WEST Brewery Beer Cask Finish Blended Malt Whisky
 Summary: A Highland blended malt with honeyed oak, chocolate and malt, finished in casks that held WEST Brewery’s Doppelbock.
 Tags: [[Scotch]]; [[Blended malt]]; [[Highland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet
 Flavour_nose: oak; honey
 Flavour_taste: malt; dark chocolate
@@ -9,7 +11,7 @@ ABV: 48%
 Bottle_size: 70cl
 Bottler: Douglas Laing
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142467&fid=3231&url=https://www.masterofmalt.com/whiskies/timorous-beastie/timorous-beastie-x-west-brewery-beer-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142467
+Buy_url: https://www.masterofmalt.com/whiskies/timorous-beastie/timorous-beastie-x-west-brewery-beer-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/timorous-beastie/timorous-beastie-x-west-brewery-beer-cask-finish-whisky.jpg
 
 Douglas Laing’s limited-edition Highland blended malt was finished in casks that had held WESTWERK03, a Doppelbock from Glasgow’s WEST Brewery. It is bottled without added colouring or chill filtration.

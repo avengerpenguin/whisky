@@ -1,6 +1,8 @@
 Title: Boisdale 16 Year Old Blend (Duncan Taylor)
 Summary: A gently sweet blended Scotch with vanilla, cereal and soft oak.
 Tags: [[Scotch]]; [[Blended Scotch]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet
 Flavour_nose: vanilla; oak
 Flavour_taste: vanilla; oak
@@ -9,7 +11,7 @@ Age: 16 years
 ABV: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148583&fid=3231&url=https://www.masterofmalt.com/whiskies/duncan-taylor/boisdale-16-year-old-blend-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148583
+Buy_url: https://www.masterofmalt.com/whiskies/duncan-taylor/boisdale-16-year-old-blend-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/duncan-taylor/boisdale-16-year-old-blend-whisky.jpg
 
 Duncan Taylor created this 16-year-old blended Scotch for Boisdale, combining grain whisky with single malts from the Highlands, Islands and Speyside.

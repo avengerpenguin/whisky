@@ -1,6 +1,8 @@
 Title: The Macallan Edition No.3 Single Malt Whisky
 Summary: An aroma-led Speyside single malt, balancing floral citrus and vanilla with orchard fruit and gentle spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; orange; oak; cinnamon
 Flavour_taste: apple; vanilla; toffee; ginger
@@ -8,7 +10,7 @@ Flavour_finish: honey; oak
 ABV: 48.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=68424&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-edition-no3-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=68424
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-edition-no3-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-edition-no3-whisky.jpg
 
 The Macallan Edition No.3 is a Speyside single malt created with input from perfumer Roja Dove. Drawn from American and European oak casks, it puts aroma at the centre of its fruity, gently spiced character.

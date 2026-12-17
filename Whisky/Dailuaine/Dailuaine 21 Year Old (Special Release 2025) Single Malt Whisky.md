@@ -1,6 +1,8 @@
 Title: Dailuaine 21 Year Old (Special Release 2025) Single Malt Whisky
 Summary: A richly sherried Speyside single malt with dried fruit, dark chocolate and warming spice.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Dailuaine]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sherried; fruity; sweet
 Flavour_nose: sherry; dried fruit; dark chocolate; apple; cinnamon
 Flavour_taste: dried fruit; coffee; dark chocolate; black pepper
@@ -9,7 +11,7 @@ ABV: 54.3%
 Age: 21 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142193&fid=3231&url=https://www.masterofmalt.com/whiskies/dailuaine/dailuaine-21-year-old-special-release-2025-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142193
+Buy_url: https://www.masterofmalt.com/whiskies/dailuaine/dailuaine-21-year-old-special-release-2025-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dailuaine/dailuaine-21-year-old-special-release-2025-whisky.jpg
 
 Dailuaine’s Marbled Treasures is a 21-year-old Speyside single malt from the 2025 Special Releases. Matured throughout in Spanish oak ex-sherry casks, it is bottled at cask strength.

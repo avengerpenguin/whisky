@@ -1,6 +1,7 @@
 Title: Green River Wheated Bourbon Whiskey
 Summary: A soft, fruit-led Kentucky bourbon with caramel sweetness and a honeyed finish.
 Tags: [[Bourbon]]; [[American whiskey]]; [[Green River]]
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; caramel; cinnamon
 Flavour_taste: stone fruit; orange; toffee; hazelnut; cinnamon
@@ -11,7 +12,7 @@ Region: Kentucky
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138134&fid=3231&url=https://www.masterofmalt.com/whiskies/green-river/green-river-wheated-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=138134
+Buy_url: https://www.masterofmalt.com/whiskies/green-river/green-river-wheated-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/green-river/green-river-wheated-bourbon-whiskey.jpg
 
 Green River’s Kentucky straight wheated bourbon is made in Owensboro with a mash bill of 70% corn, 21% wheat and 9% malted barley. Bottled at 45% ABV, it leans towards a rounded, gently sweet style.

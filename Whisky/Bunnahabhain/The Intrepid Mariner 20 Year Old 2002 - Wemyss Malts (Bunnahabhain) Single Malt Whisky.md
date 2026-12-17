@@ -1,6 +1,8 @@
 Title: The Intrepid Mariner 20 Year Old 2002 - Wemyss Malts (Bunnahabhain) Single Malt Whisky
 Summary: A coastal Bunnahabhain single malt with sherry on the nose, a creamy, salty-sweet palate and a lingering dried-fruit finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity; coastal
 Flavour_nose: sherry; sea salt
 Flavour_taste: dried fruit; sea salt; caramel
@@ -12,7 +14,7 @@ Vintage: 2002
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133117&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/the-intrepid-mariner-20-year-old-2002-wemyss-malts-bunnahabhain-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133117
+Buy_url: https://www.masterofmalt.com/whiskies/bunnahabhain/the-intrepid-mariner-20-year-old-2002-wemyss-malts-bunnahabhain-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/the-intrepid-mariner-20-year-old-2002-wemyss-malts-bunnahabhain-whisky.jpg
 
 The Intrepid Mariner is a 2002-vintage Bunnahabhain bottled by Wemyss Malts after 20 years in a hogshead. This unpeated Islay single malt is presented at 46% ABV.

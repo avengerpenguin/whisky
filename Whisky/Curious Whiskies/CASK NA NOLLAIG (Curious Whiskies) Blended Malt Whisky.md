@@ -1,6 +1,8 @@
 Title: Cask Na Nollaig (Curious Whiskies) Blended Malt Whisky
 Summary: An Islay blended malt that pairs rich fruit and sweetness with peat smoke and a coastal edge.
 Tags: [[Scotch]]; [[Blended malt]]; [[Islay]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; berries; caramel
 Flavour_taste: berries; dark chocolate; wood smoke
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit; peat smoke
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143596&fid=3231&url=https://www.masterofmalt.com/whiskies/curious-whiskies/cask-na-nollaig-curious-whiskies-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143596
+Buy_url: https://www.masterofmalt.com/whiskies/curious-whiskies/cask-na-nollaig-curious-whiskies-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/curious-whiskies/cask-na-nollaig-curious-whiskies-whisky.jpg
 
 Curious Whiskies’ Cask Na Nollaig is an Islay blended malt released for Christmas 2025. Bottled at 46% ABV, it brings together a fruity, wine-like richness and a pronounced smoky character. The contributing distilleries are undisclosed.

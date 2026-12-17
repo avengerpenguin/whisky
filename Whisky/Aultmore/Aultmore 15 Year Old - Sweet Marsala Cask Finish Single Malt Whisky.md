@@ -1,12 +1,14 @@
 Title: Aultmore 15 Year Old - Sweet Marsala Cask Finish Single Malt Whisky
 Summary: A Speyside single malt with mandarin brightness, nutty oak and honeyed fruit.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; honey
 Flavour_taste: citrus; oak
 Flavour_finish: honey; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142538&fid=3231&url=https://www.masterofmalt.com/whiskies/aultmore/aultmore-15-year-old-sweet-marsala-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142538
+Buy_url: https://www.masterofmalt.com/whiskies/aultmore/aultmore-15-year-old-sweet-marsala-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aultmore/aultmore-15-year-old-sweet-marsala-cask-finish-whisky.jpg
 
 Aultmore’s 15-year-old Speyside single malt spent six months finishing in Sicilian Marsala Superiore Ambra Secco wine casks. It is bottled at 46% ABV, without chill filtration or added colouring.

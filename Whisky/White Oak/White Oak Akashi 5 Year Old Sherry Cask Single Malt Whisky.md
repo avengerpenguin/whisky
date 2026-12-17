@@ -1,6 +1,8 @@
 Title: White Oak Akashi 5 Year Old Sherry Cask Single Malt Whisky
 Summary: A sherried Japanese single malt with dried fruit, vanilla and a sweet, oaky palate.
 Tags: [[Japanese]]; [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: malt; caramel; dried fruit; berries; vanilla
 Flavour_taste: oak; toffee; berries; dried fruit; almond
@@ -10,7 +12,7 @@ Age: 5 years
 ABV: 50%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=110815&fid=3231&url=https://www.masterofmalt.com/whiskies/white-oak/white-oak-akashi-5-year-old-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=110815
+Buy_url: https://www.masterofmalt.com/whiskies/white-oak/white-oak-akashi-5-year-old-sherry-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/white-oak/white-oak-akashi-5-year-old-sherry-cask-whisky.jpg
 
 Akashi’s five-year-old single malt comes from Eigashima distillery in Japan and was matured in sherry casks. Its profile brings together fruit and confectionery sweetness with a charred-oak edge.

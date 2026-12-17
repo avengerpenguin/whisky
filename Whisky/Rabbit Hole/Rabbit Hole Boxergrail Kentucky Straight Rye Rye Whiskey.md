@@ -1,6 +1,8 @@
 Title: Rabbit Hole Boxergrail Kentucky Straight Rye Whiskey
 Summary: A Kentucky straight rye balancing grassy spice with butterscotch, citrus and tea.
 Tags: [[American whiskey]]; [[Rye whiskey]]; [[Kentucky]]; [[Rabbit Hole]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: butterscotch; rye spice; dark chocolate
 Flavour_taste: citrus; black tea; oak; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: honey; apple; berries; oak
 ABV: 47.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=111453&fid=3231&url=https://www.masterofmalt.com/whiskies/rabbit-hole/rabbit-hole-boxergrail-kentucky-straight-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=111453
+Buy_url: https://www.masterofmalt.com/whiskies/rabbit-hole/rabbit-hole-boxergrail-kentucky-straight-rye-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rabbit-hole/rabbit-hole-boxergrail-kentucky-straight-rye-whiskey.jpg
 
 Rabbit Hole’s Boxergrail is a Kentucky straight rye named for Louisville’s boxing heritage. Its rye and malted barley mash is matured in toasted and charred American white oak barrels; the whiskey is bottled without chill filtration.

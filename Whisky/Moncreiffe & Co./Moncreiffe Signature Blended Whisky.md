@@ -1,6 +1,8 @@
 Title: Moncreiffe Signature Blended Whisky
 Summary: A sweet, fruit-led blend with a buttery nose, a jammy palate and a nutty finish.
 Tags: [[Scotch]], [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel; stone fruit; dried fruit
 Flavour_taste: stone fruit; toffee; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: toffee; almond; stone fruit
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=90110&fid=3231&url=https://www.masterofmalt.com/whiskies/moncreiffe-and-co/moncreiffe-signature-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=90110
+Buy_url: https://www.masterofmalt.com/whiskies/moncreiffe-and-co/moncreiffe-signature-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/moncreiffe-and-co/moncreiffe-signature-whisky.jpg
 
 Moncreiffe Signature is a blended [Scotch]({tag}scotch) bottled at 46% ABV in a 70cl bottle, with no age statement. Published tasting notes point to a whisky that keeps its sweetness from nose to finish, while the fruit shifts from apricot to cherry.

@@ -11,8 +11,9 @@ Region: Virginia
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106852&fid=3231&url=https://www.masterofmalt.com/whiskies/belmont-farm/belmont-farm-kopper-kettle-virginia-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=106852
+Buy_url: https://www.masterofmalt.com/whiskies/belmont-farm/belmont-farm-kopper-kettle-virginia-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/belmont-farm/belmont-farm-kopper-kettle-virginia-whiskey.jpg
+Style: Grain whiskey
 
 Belmont Farm’s Kopper Kettle Virginia Whiskey is made from corn, wheat and barley. The distillery says the spirit spends two months with charred Virginia white oak and apple wood before four years in oak barrels.
 

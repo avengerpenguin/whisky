@@ -1,12 +1,14 @@
 Title: Thy 9 Year Old 2016 Cask 67 – The Auld & The Bold
 Summary: A Danish single malt bottled by Berry Bros. & Rudd, with fruit, caramel and gentle smoke.
 Tags: [[Single malt]]; [[Danish whisky]]
+Country: Denmark
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: dried fruit; orange
 Flavour_taste: vanilla; caramel; peat smoke
 Flavour_finish: caramel; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146935&fid=3231&url=https://www.masterofmalt.com/whiskies/thy/thy-9-year-old-2016-cask-67-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146935
+Buy_url: https://www.masterofmalt.com/whiskies/thy/thy-9-year-old-2016-cask-67-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/thy/thy-9-year-old-2016-cask-67-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky.jpg
 
 Thy distilled this Danish single malt in 2016 from peated Odyssey barley. Bottled at nine years old by Berry Bros. & Rudd for its Odyssey collection, cask 67 spent time in an ex-bourbon barrel before a short finish in an ex-oloroso hogshead. It comes in a 70cl bottle at 54.5% ABV.

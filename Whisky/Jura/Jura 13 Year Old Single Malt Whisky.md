@@ -1,6 +1,8 @@
 Title: Jura 13 Year Old Single Malt Whisky
 Summary: A fruit-led Jura single malt with citrus, apricot, hazelnut and vanilla notes.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: citrus; hazelnut; vanilla; stone fruit
 Flavour_taste: lemon; vanilla; oak
@@ -10,7 +12,7 @@ Age: 13 years
 ABV: 40%
 Bottle_size: 100cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147163&fid=3231&url=https://www.masterofmalt.com/whiskies/jura/jura-13-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147163
+Buy_url: https://www.masterofmalt.com/whiskies/jura/jura-13-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jura/jura-13-year-old-whisky.jpg
 
 Jura’s 13-year-old single malt was originally released for travel retail. Matured in ex-bourbon casks, this one-litre bottling offers a fruit-and-nut profile rather than a heavily smoky one.

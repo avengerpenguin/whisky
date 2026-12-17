@@ -1,6 +1,8 @@
 Title: Pittyvaich 35 Year Old 1990 – Whiskyland Chapter Thirty
 Summary: A mature, sherried Pittyvaich with dried fruit, tobacco and a gently drying finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Pittyvaich]]; [[Decadent Drinks]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sherried; sweet
 Flavour_nose: dried fruit; stone fruit; orange
 Flavour_taste: dried fruit; honey; oak
@@ -11,7 +13,7 @@ Age: 35 years
 Distilled: 1990
 Bottler: Decadent Drinks
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145577&fid=3231&url=https://www.masterofmalt.com/whiskies/pittyvaich/pittyvaich-35-year-old-1990-whiskyland-chapter-thirty-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145577
+Buy_url: https://www.masterofmalt.com/whiskies/pittyvaich/pittyvaich-35-year-old-1990-whiskyland-chapter-thirty-decadent-drinks-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pittyvaich/pittyvaich-35-year-old-1990-whiskyland-chapter-thirty-decadent-drinks-whisky.jpg
 
 Decadent Drinks’ Whiskyland Chapter Thirty is a 1990 Pittyvaich from a single first-fill sherry hogshead. Bottled after 35 years at 44.3% ABV, it offers a mature, fruit-led take on the closed Speyside distillery.

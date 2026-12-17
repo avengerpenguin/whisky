@@ -1,12 +1,14 @@
 Title: Three Ships 12 Year Old Single Malt Whisky
 Summary: A South African single malt with fruit, gentle smoke and a sweet, nutty finish.
 Tags: [[Single malt]]; [[South African whisky]]
+Country: South Africa
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: stone fruit; vanilla; peat smoke
 Flavour_taste: peat smoke; vanilla; honey; stone fruit
 Flavour_finish: apple; coffee; walnut; liquorice
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=104806&fid=3231&url=https://www.masterofmalt.com/whiskies/james-sedgwick-distillery/three-ships-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=104806
+Buy_url: https://www.masterofmalt.com/whiskies/james-sedgwick-distillery/three-ships-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/james-sedgwick-distillery/three-ships-12-year-old-whisky.jpg
 
 Three Ships 12 Year Old is a South African single malt from the James Sedgwick Distillery in Wellington. Part of the Master Distiller’s Private Collection, it was matured in American oak casks and bottled at 46.3% ABV.

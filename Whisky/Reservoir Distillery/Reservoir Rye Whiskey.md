@@ -1,12 +1,14 @@
 Title: Reservoir Rye Whiskey
 Summary: A Virginia rye with a sweet, spiced nose, a peppery palate and a dry finish.
 Tags: [[American whiskey]]; [[Rye whiskey]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet
 Flavour_nose: honey; caramel; orange; rye spice
 Flavour_taste: dark chocolate; black pepper
 Flavour_finish: caramel
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=69631&fid=3231&url=https://www.masterofmalt.com/whiskies/reservoir-distillery/reservoir-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=69631
+Buy_url: https://www.masterofmalt.com/whiskies/reservoir-distillery/reservoir-rye-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/reservoir-distillery/reservoir-rye-whiskey.jpg
 
 Reservoir Rye is made in Virginia from a mash bill of 100% locally sourced rye. This 70cl bottling is presented at 50% ABV.

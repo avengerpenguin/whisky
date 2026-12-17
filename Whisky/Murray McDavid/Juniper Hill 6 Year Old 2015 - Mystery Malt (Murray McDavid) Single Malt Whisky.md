@@ -1,12 +1,14 @@
 Title: Juniper Hill 6 Year Old 2015 - Mystery Malt (Murray McDavid) Single Malt Whisky
 Summary: A fruity Highland mystery malt with apple, honey and malt, followed by a dry, nutty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; honey; toffee
 Flavour_taste: malt
 Flavour_finish: oak; dried fruit; almond
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124102&fid=3231&url=https://www.masterofmalt.com/whiskies/murray-mcdavid/juniper-hill-6-year-old-2015-mystery-malt-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124102
+Buy_url: https://www.masterofmalt.com/whiskies/murray-mcdavid/juniper-hill-6-year-old-2015-mystery-malt-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/murray-mcdavid/juniper-hill-6-year-old-2015-mystery-malt-murray-mcdavid-whisky.jpg
 
 Murray McDavid’s Mystery Malt series keeps the source distillery under wraps. This six-year-old Highland single malt was distilled in 2015 and bottled in 2022 at 46% ABV. The bottler describes its casks as first-fill Barolo wine casks.

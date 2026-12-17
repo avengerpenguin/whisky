@@ -1,6 +1,8 @@
 Title: Whisky Works King of Trees 10 Year Old Blended Malt Whisky
 Summary: A Highland blended malt with orchard fruit, gentle sweetness and a bright, spicy finish.
 Tags: [[Scotch]], [[Blended malt]], [[Highland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: pear; banana; vanilla; oak; apple
 Flavour_taste: apple; cinnamon; vanilla; lemon
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 46.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88071&fid=3231&url=https://www.masterofmalt.com/whiskies/whisky-works/whisky-works-king-of-trees-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88071
+Buy_url: https://www.masterofmalt.com/whiskies/whisky-works/whisky-works-king-of-trees-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/whisky-works/whisky-works-king-of-trees-10-year-old-whisky.jpg
 
 King of Trees is a 10-year-old Highland blended malt from The Whisky Works. After initial maturation in first-fill bourbon barrels and refill American white oak, a portion was finished in a native Scottish oak cask. The release comprises 2,157 bottles, with no added colour or chill filtration.

@@ -1,12 +1,14 @@
 Title: Jura 13 Year Old 2012 (cask 386652) - James Eadie Single Malt Whisky
 Summary: A cask-strength Jura with an Oloroso finish, bringing together fruit, almond and sweet toffee notes.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; orange; almond
 Flavour_taste: toffee; orange; caramel
 Flavour_finish: berries
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144294&fid=3231&url=https://www.masterofmalt.com/whiskies/jura/jura-13-year-old-2012-cask-386652-james-eadie-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144294
+Buy_url: https://www.masterofmalt.com/whiskies/jura/jura-13-year-old-2012-cask-386652-james-eadie-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jura/jura-13-year-old-2012-cask-386652-james-eadie-whisky.jpg
 ABV: 53.7%
 Bottle_size: 70cl

@@ -1,6 +1,8 @@
 Title: Bonnington Single Malt - Muscat Cask Single Malt Whisky
 Summary: A fruity Lowland single malt with caramel, dates and a toasty oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; dried fruit; citrus
 Flavour_taste: caramel; dried fruit; oak
@@ -8,7 +10,7 @@ Flavour_finish: toffee; oak
 ABV: 47%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145407&fid=3231&url=https://www.masterofmalt.com/whiskies/bonnington/bonnington-single-malt-muscat-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145407
+Buy_url: https://www.masterofmalt.com/whiskies/bonnington/bonnington-single-malt-muscat-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bonnington/bonnington-single-malt-muscat-whisky.jpg
 
 Bonnington’s Muscat Cask is a Lowland single malt from Leith, matured in Muscat wine casks. Its profile moves from fresh fruit to darker, richer sweetness, with oak bringing a tannic edge.

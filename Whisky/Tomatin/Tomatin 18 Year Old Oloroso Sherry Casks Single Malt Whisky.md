@@ -1,6 +1,8 @@
 Title: Tomatin 18 Year Old Oloroso Sherry Casks Single Malt Whisky
 Summary: A Highland single malt with orchard fruit, honey and chocolate, finished in Oloroso sherry butts.
 Tags: [[Scotch]]; [[Single malt]]; [[Tomatin]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: apple; orange; dried fruit; cinnamon
 Flavour_taste: honey; citrus; dried fruit; dark chocolate
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2623&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-18-year-old-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2623
+Buy_url: https://www.masterofmalt.com/whiskies/tomatin/tomatin-18-year-old-sherry-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/tomatin-18-year-old-sherry-cask-whisky.jpg
 
 Tomatin’s 18-year-old Highland single malt is matured in traditional oak casks and first-fill Oloroso sherry butts. It pairs fruit and sweetness with a drying, spicy finish.

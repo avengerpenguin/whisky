@@ -1,6 +1,8 @@
 Title: Nikka Pure Malt Red Blended Malt Whisky
 Summary: A soft, fruit-led Nikka blended malt with vanilla, gentle spice and a mellow malty finish.
 Tags: [[Japanese]]; [[Blended malt]]
+Country: Japan
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; pear; vanilla
 Flavour_taste: caramel; vanilla; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: malt
 Abv: 43%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=3280&fid=3231&url=https://www.masterofmalt.com/whiskies/nikka-pure-malt-red-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=3280
+Buy_url: https://www.masterofmalt.com/whiskies/nikka-pure-malt-red-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/nikka-pure-malt-red-whisky.jpg
 
 Nikka Pure Malt Red brings together malt whiskies from Yoichi and Miyagikyo. This 50cl bottling leans towards a soft, fruity style, with sweetness and spice rather than a forceful finish.

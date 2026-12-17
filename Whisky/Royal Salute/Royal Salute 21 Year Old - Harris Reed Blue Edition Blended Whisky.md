@@ -1,6 +1,8 @@
 Title: Royal Salute 21 Year Old - Harris Reed Blue Edition Blended Whisky
 Summary: A 21-year-old blended Scotch with orchard fruit, creamy vanilla and a warmly spiced finish.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; berries; hazelnut; cinnamon; oak
 Flavour_taste: pear; vanilla; almond; dried fruit; ginger; clove
@@ -9,7 +11,7 @@ Age: 21 years
 Abv: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142742&fid=3231&url=https://www.masterofmalt.com/whiskies/royal-salute/royal-salute-21-year-old-harris-reed-blue-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142742
+Buy_url: https://www.masterofmalt.com/whiskies/royal-salute/royal-salute-21-year-old-harris-reed-blue-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/royal-salute/royal-salute-21-year-old-harris-reed-blue-edition-whisky.jpg
 
 Royal Salute’s Harris Reed collaboration brings a blue feather-crown design to this 21-year-old blended Scotch. The blend includes sherry-matured Braeval and American oak-matured Glenburgie.

@@ -1,6 +1,8 @@
 Title: Caol Ila 12 Year Old Single Malt Scotch Whisky
 Summary: [Lemon peel]({tag}lemon) leads the nose, [sea salt]({tag}sea salt) cuts through the sweetness, and [peat smoke]({tag}peat smoke) lingers longest.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Caol Ila]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: lemon; peat smoke; almond
 Flavour_taste: vanilla; peat smoke; sea salt
@@ -10,7 +12,7 @@ ABV: 43%
 Bottle_size: 70cl
 GTIN: 5000281016283
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1915&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1915
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila-12-year-old-whisky.jpg
 
 This is the standard 12-year-old distillery bottling from [Caol Ila]({tag}caol ila), an Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) bottled at 43% ABV. The nose is brighter than the finish, where the whisky’s smoky character comes through most clearly.

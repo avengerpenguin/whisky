@@ -1,6 +1,8 @@
 Title: Kingsbarns Doocot Single Malt Whisky
 Summary: A fruity Lowland single malt with banana, pineapple and a bright citrus finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: banana; stone fruit
 Flavour_taste: pineapple; berries
@@ -10,7 +12,7 @@ Region: Lowland
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124579&fid=3231&url=https://www.masterofmalt.com/whiskies/kingsbarns/kingsbarns-doocot-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124579
+Buy_url: https://www.masterofmalt.com/whiskies/kingsbarns/kingsbarns-doocot-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kingsbarns/kingsbarns-doocot-whisky.jpg
 
 Kingsbarns Doocot is a Lowland single malt matured in ex-bourbon casks and STR ex-Portuguese red wine barriques. Bottled at 46% ABV, it is non-chill filtered and naturally coloured.

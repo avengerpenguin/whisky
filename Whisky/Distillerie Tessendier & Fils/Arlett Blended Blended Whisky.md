@@ -1,12 +1,14 @@
 Title: Arlett Blended Whisky
 Summary: A French blended whisky with vanilla, candied orange and a gently spiced finish.
 Tags: [[French whisky]]; [[Blended whisky]]
+Country: France
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; oak; caramel
 Flavour_taste: orange; honey
 Flavour_finish: oak; orange; vanilla; nutmeg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=139395&fid=3231&url=https://www.masterofmalt.com/whiskies/distillerie-tessendier-and-fils/arlett-blended-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139395
+Buy_url: https://www.masterofmalt.com/whiskies/distillerie-tessendier-and-fils/arlett-blended-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/distillerie-tessendier-and-fils/arlett-blended-whisky.jpg
 
 Arlett Blended is a French whisky from Distillerie Tessendier, bottled at 40% ABV in a 70cl bottle. Its profile moves from fresh vanilla and toasted wood to a rounded, orange-led palate.

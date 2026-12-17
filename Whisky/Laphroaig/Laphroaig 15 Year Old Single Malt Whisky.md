@@ -1,12 +1,14 @@
 Title: Laphroaig 15 Year Old Single Malt Whisky
 Summary: A coastal Islay single malt balancing peat smoke and sea salt with citrus, vanilla and warming spice.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Laphroaig]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; fruity; sweet
 Flavour_nose: orange; vanilla; clove; peat smoke
 Flavour_taste: peat smoke; sea salt; black pepper; cinnamon; stone fruit; citrus; vanilla
 Flavour_finish: peat smoke; sea salt; citrus; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146654&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146654
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-15-year-old-whisky.jpg
 
 Laphroaig’s returning 15-year-old is an Islay single malt matured in American oak bourbon barrels. This 70cl bottling is at 46% ABV and is non-chill filtered. Its smoky coastal character is joined by fruit and sweetness rather than hidden by them.

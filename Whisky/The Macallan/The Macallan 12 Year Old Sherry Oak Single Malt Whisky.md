@@ -1,12 +1,14 @@
 Title: The Macallan 12 Year Old Sherry Oak Single Malt Whisky
 Summary: A sherried Speyside single malt with dried fruit, citrus and warming spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; citrus; ginger; nutmeg; sherry
 Flavour_taste: dried fruit; citrus; ginger; cinnamon; vanilla
 Flavour_finish: oak; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2536&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-sherry-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2536
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-sherry-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-12-year-old-sherry-oak-whisky.jpg
 
 The Macallan Sherry Oak 12 Year Old is a Speyside single malt matured for at least 12 years, predominantly in sherry-seasoned European oak casks. This 70cl bottling is 40% ABV.

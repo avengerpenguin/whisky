@@ -1,6 +1,8 @@
 Title: Remus 6 Year Old Highest Rye Bourbon Whiskey
 Summary: A high-rye Indiana bourbon balancing candied fruit and caramel with warming spice and a leathery finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; vanilla; cinnamon
 Flavour_taste: orange; stone fruit; caramel; dried fruit
@@ -10,7 +12,7 @@ ABV: 54.5%
 Bottle_size: 70cl
 Distillery: Ross & Squibb
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136509&fid=3231&url=https://www.masterofmalt.com/whiskies/ross-and-squibb/remus-6-year-old-highest-rye-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=136509
+Buy_url: https://www.masterofmalt.com/whiskies/ross-and-squibb/remus-6-year-old-highest-rye-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ross-and-squibb/remus-6-year-old-highest-rye-bourbon-whiskey.jpg
 
 Remus Highest Rye is a six-year-old straight bourbon from Ross & Squibb in Lawrenceburg, Indiana. Its mash bill combines 51% corn, 39% rye and 10% malted rye; this 70cl bottling is 54.5% ABV.

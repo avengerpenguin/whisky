@@ -1,6 +1,8 @@
 Title: Loch Lomond 28 Year Old 1996 - Mission Gold (Murray McDavid) Grain Whisky
 Summary: A Sauternes-finished single grain Scotch with floral honey, candied fruit and a creamy, gently spiced finish.
 Tags: [[Scotch]]; [[Single grain]]; [[Loch Lomond]]; [[Murray McDavid]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; stone fruit; citrus
 Flavour_taste: lemon; dried fruit
@@ -13,7 +15,7 @@ Bottled: 2025
 Abv: 51.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141401&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-28-year-old-1996-mission-gold-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141401
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-28-year-old-1996-mission-gold-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-28-year-old-1996-mission-gold-murray-mcdavid-whisky.jpg
 
 Murray McDavid’s Mission Gold release is a 28-year-old Highland single grain distilled at Loch Lomond from malted barley. It spent its final five years in first-fill Sauternes wine casks, following time in bourbon barrels.

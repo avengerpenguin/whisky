@@ -8,8 +8,10 @@ Flavour_finish: coffee; almond; pear
 ABV: 58%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148965&fid=3231&url=https://www.masterofmalt.com/whiskies/broken-bones/broken-bones-cask-strength-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148965
+Buy_url: https://www.masterofmalt.com/whiskies/broken-bones/broken-bones-cask-strength-peated-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/broken-bones/broken-bones-cask-strength-peated-whisky.jpg
+Country: Slovenia
+Style: Single malt whisky
 
 Broken Bones makes this peated single malt in Ljubljana, using peat-smoked barley. The producer describes maturation in Slovenian oak and American oak casks previously used for smoky Scotch whisky. This single-cask release is bottled at cask strength, without chill filtration or added colour.
 

@@ -1,6 +1,8 @@
 Title: Tamnavulin 10 Year Old 2015, Cask 301041 – Lady of the Glen
 Summary: A single-cask Speyside malt with apple, citrus and gentle spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; orange
 Flavour_taste: apple; orange; cinnamon; nutmeg
@@ -11,7 +13,7 @@ Age: 10 years
 ABV: 55.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145673&fid=3231&url=https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-10-year-old-2015-cask-301041-lady-of-the-glen-hannah-whisky-merchants-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145673
+Buy_url: https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-10-year-old-2015-cask-301041-lady-of-the-glen-hannah-whisky-merchants-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamnavulin/tamnavulin-10-year-old-2015-cask-301041-lady-of-the-glen-hannah-whisky-merchants-whisky.jpg
 
 Distilled in 2015 and bottled in 2026, this Tamnavulin spent its full maturation in refill hogshead 301041. Hannah Whisky Merchants bottled 290 bottles for its Lady of the Glen range.

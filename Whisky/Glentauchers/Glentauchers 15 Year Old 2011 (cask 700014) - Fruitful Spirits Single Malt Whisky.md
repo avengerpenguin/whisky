@@ -1,6 +1,8 @@
 Title: Glentauchers 15 Year Old 2011 (cask 700014) - Fruitful Spirits Single Malt Whisky
 Summary: A sherry-finished Speyside single malt with dried fruit, toffee and walnut notes.
 Tags: [[Scotch]]; [[Single malt]]; [[Glentauchers]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; walnut; toffee
 Flavour_taste: dried fruit; berries; toffee; dark chocolate; oak
@@ -14,7 +16,7 @@ Cask: 700014
 ABV: 50.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147410&fid=3231&url=https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-15-year-old-2011-cask-700014-fruitful-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147410
+Buy_url: https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-15-year-old-2011-cask-700014-fruitful-spirits-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glentauchers/glentauchers-15-year-old-2011-cask-700014-fruitful-spirits-whisky.jpg
 
 Fruitful Spirits bottled this 2011 Glentauchers after a finish in an oloroso sherry quarter cask. The release yielded 178 bottles, without added colouring or chill filtration.

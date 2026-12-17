@@ -1,6 +1,8 @@
 Title: Smokehead Rum Rebel Single Malt Whisky
 Summary: A rum-cask-finished Islay single malt with peat smoke, tropical fruit and a salty edge.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: peat smoke; pineapple; mango
 Flavour_taste: peat smoke; sea salt; banana; pineapple
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; orange; vanilla; cinnamon
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=102764&fid=3231&url=https://www.masterofmalt.com/whiskies/smokehead/smokehead-rum-rebel-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=102764
+Buy_url: https://www.masterofmalt.com/whiskies/smokehead/smokehead-rum-rebel-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/smokehead/smokehead-rum-rebel-whisky.jpg
 
 Smokehead Rum Rebel is an Islay single malt finished in Caribbean rum casks. The distillery is undisclosed, and the whisky carries no age statement.

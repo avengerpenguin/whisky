@@ -1,12 +1,14 @@
 Title: Maker's Mark Wood Finishing Series London Edition Bourbon Whiskey
 Summary: A stave-finished Kentucky bourbon with a sweet, fruity profile and a bright, spicy finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; orange; caramel; oak
 Flavour_taste: citrus; caramel; oak
 Flavour_finish: vanilla; citrus
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142322&fid=3231&url=https://www.masterofmalt.com/whiskies/makers-mark/makers-mark-wood-finishing-series-london-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142322
+Buy_url: https://www.masterofmalt.com/whiskies/makers-mark/makers-mark-wood-finishing-series-london-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/makers-mark/makers-mark-wood-finishing-series-london-edition-whisky.jpg
 
 Maker’s Mark’s London Edition is a limited-release bourbon finished with a combination of wood staves selected with chef Douglas McMaster and bartender Ryan Chetiyawardana.

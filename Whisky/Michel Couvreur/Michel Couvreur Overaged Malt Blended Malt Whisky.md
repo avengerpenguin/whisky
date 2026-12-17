@@ -1,6 +1,8 @@
 Title: Michel Couvreur Overaged Malt Blended Malt Whisky
 Summary: A Burgundian-matured blended malt with sherry richness, dried fruit and a trace of smoke.
 Tags: [[French whisky]]; [[Blended malt]]
+Country: France
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity
 Flavour_nose: sherry; almond; dried fruit
 Flavour_taste: dried fruit; oak; wood smoke
@@ -8,7 +10,7 @@ Flavour_finish: sherry; cocoa
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=36092&fid=3231&url=https://www.masterofmalt.com/whiskies/michel-coureur/michel-couvreur-overaged-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=36092
+Buy_url: https://www.masterofmalt.com/whiskies/michel-coureur/michel-couvreur-overaged-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/michel-coureur/michel-couvreur-overaged-malt-whisky.jpg
 
 Michel Couvreur Overaged brings together malt whiskies distilled in Scotland and matured in sherry oak in Burgundy. It is bottled at 43% ABV.

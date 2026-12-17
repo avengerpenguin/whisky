@@ -1,6 +1,8 @@
 Title: Single Malt Irish Whiskey 8 Year Old Batch 2 (That Boutique-y Whisky Company)
 Summary: A fruity Irish single malt with apple, apricot and honey, followed by a buttery, gently spiced finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; stone fruit; honey; caramel
 Flavour_taste: apple; stone fruit; honey; caramel; black pepper
@@ -11,7 +13,7 @@ Batch: 2
 ABV: 45.7%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=74245&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/single-malt-irish-whiskey-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=74245
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/single-malt-irish-whiskey-that-boutiquey-whisky-company-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/single-malt-irish-whiskey-that-boutiquey-whisky-company-whiskey.jpg
 
 That Boutique-y Whisky Company bottled this eight-year-old Irish single malt in a batch of 876 bottles. Its illustrated label plays with the image of a spirit safe; the distillery is not named.

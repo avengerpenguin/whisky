@@ -1,12 +1,14 @@
 Title: Black Bull 18 Year Old Nick Faldo Edition (Duncan Taylor) Blended Whisky
 Summary: An 18-year-old blended Scotch with dried fruit, apple-pie spice and a creamy vanilla finish.
 Tags: [[Scotch]]; [[Blended whisky]]; [[Black Bull]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: dried fruit; apple; vanilla
 Flavour_taste: apple; cinnamon; clove; caramel; vanilla
 Flavour_finish: vanilla; oak; toffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128378&fid=3231&url=https://www.masterofmalt.com/whiskies/black-bull/black-bull-18-year-old-nick-faldo-edition-duncan-taylor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128378
+Buy_url: https://www.masterofmalt.com/whiskies/black-bull/black-bull-18-year-old-nick-faldo-edition-duncan-taylor-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/black-bull/black-bull-18-year-old-nick-faldo-edition-duncan-taylor-whisky.jpg
 
 Duncan Taylor’s limited Nick Faldo Edition is an 18-year-old blended Scotch, bottled at 50% ABV in a 70cl bottle. Its age also marks the year Faldo turned professional.

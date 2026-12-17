@@ -1,6 +1,8 @@
 Title: Glen Moray 2014 Peated Tequila Finish - Warehouse 1 Scotch Whisky
 Summary: A lightly peated Speyside single malt with floral chocolate aromas, roasted fruit and a lingering smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: dark chocolate; peat smoke; pear; vanilla; lemon
 Flavour_taste: banana; hazelnut; citrus; dried fruit
@@ -12,7 +14,7 @@ Vintage: 2014
 Abv: 58.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142302&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-2014-peated-tequila-finish-warehouse-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142302
+Buy_url: https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-2014-peated-tequila-finish-warehouse-1-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-moray/glen-moray-2014-peated-tequila-finish-warehouse-1-whisky.jpg
 
 Glen Moray’s peated Warehouse 1 release was distilled in 2014, matured initially in bourbon casks and finished in tequila casks. It is bottled at cask strength without chill filtration.

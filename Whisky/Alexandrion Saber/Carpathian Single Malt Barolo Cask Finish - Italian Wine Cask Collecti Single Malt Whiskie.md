@@ -8,8 +8,10 @@ Flavour_finish: oak; cinnamon; nutmeg
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135906&fid=3231&url=https://www.masterofmalt.com/whiskies/alexandrion-saber/carpathian-single-malt-barolo-cask-finish-italian-wine-cask-collection-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135906
+Buy_url: https://www.masterofmalt.com/whiskies/alexandrion-saber/carpathian-single-malt-barolo-cask-finish-italian-wine-cask-collection-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/alexandrion-saber/carpathian-single-malt-barolo-cask-finish-italian-wine-cask-collection-whisky.jpg
+Country: Romania
+Style: Single malt whisky
 
 Carpathian’s Barolo Cask Finish is a Romanian single malt from the Italian Wine Cask Collection. It spends more than three years in American oak bourbon casks, followed by over a year in Barolo wine barrels.
 

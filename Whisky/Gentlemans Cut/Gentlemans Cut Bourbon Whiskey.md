@@ -1,6 +1,8 @@
 Title: Gentleman's Cut Bourbon Whiskey
 Summary: A Kentucky straight bourbon with a sweet, grain-led character and a warming spiced finish.
 Tags: [[Bourbon]], [[American Whiskey]], [[Kentucky]], [[Game Changer Distillery]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet
 Flavour_nose: honey; cinnamon; oak
 Flavour_taste: caramel; vanilla; butterscotch; rye spice; oak
@@ -8,7 +10,7 @@ Flavour_finish: nutmeg; vanilla; oak
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138137&fid=3231&url=https://www.masterofmalt.com/whiskies/gentlemans-cut/gentlemans-cut-bourbon/?&countryCodeShort=GB&currencyCode=GBP&sku=138137
+Buy_url: https://www.masterofmalt.com/whiskies/gentlemans-cut/gentlemans-cut-bourbon/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/gentlemans-cut/gentlemans-cut-bourbon.jpg
 
 Gentleman’s Cut is a Kentucky straight [bourbon]({tag}bourbon) created with Stephen Curry and distilled at [Game Changer Distillery]({tag}game changer distillery) in Boone County. The producer describes the whiskey as aged five to seven years in charred new white oak barrels. Its mash bill is 75% corn, 21% rye and 4% malted barley.

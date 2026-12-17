@@ -1,6 +1,8 @@
 Title: Undisclosed Islay 18 Year Old 2007 (Cask 10009) - Berry Bros. & Rudd
 Summary: A smoky Islay single malt with dried fruit, nutty richness and an Oloroso sherry finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; fruity; sweet; coastal
 Flavour_nose: peat smoke; dried fruit; cinnamon; hazelnut; leather
 Flavour_taste: peat smoke; sherry; dried fruit; toffee; liquorice
@@ -12,7 +14,7 @@ Bottled: 2025
 ABV: 55.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142325&fid=3231&url=https://www.masterofmalt.com/whiskies/berry-bros-and-rudd/undisclosed-islay-2007-cask-10009-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142325
+Buy_url: https://www.masterofmalt.com/whiskies/berry-bros-and-rudd/undisclosed-islay-2007-cask-10009-berry-bros-and-rudd-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/berry-bros-and-rudd/undisclosed-islay-2007-cask-10009-berry-bros-and-rudd-whisky.jpg
 
 Berry Bros. & Rudd bottled this 18-year-old single malt from an undisclosed Islay distillery. Distilled in 2007 and finished in Oloroso sherry wood, cask 10009 yielded 667 bottles at 55.5% ABV.

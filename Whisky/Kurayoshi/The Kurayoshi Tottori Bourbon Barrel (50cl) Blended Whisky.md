@@ -1,6 +1,8 @@
 Title: The Kurayoshi Tottori Bourbon Barrel (50cl) Blended Whisky
 Summary: A Tottori blend with fruit and light smoke on the nose, followed by malty, vanilla sweetness.
 Tags: [[Japanese]]; [[Blended whisky]]
+Country: Japan
+Style: Blended whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: stone fruit; lemon
 Flavour_taste: malt; vanilla; caramel
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; oak
 ABV: 43%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=78133&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-tottori-bourbon-barrel-50cl-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=78133
+Buy_url: https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-tottori-bourbon-barrel-50cl-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kurayoshi/the-kurayoshi-tottori-bourbon-barrel-50cl-whisky.jpg
 
 The Tottori Bourbon Barrel is a malt-and-grain blend from Matsui Shuzo, presented here in a 50cl bottle. Bourbon casks are part of its story, while the flavour profile balances sweetness with a little smoke.

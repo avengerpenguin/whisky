@@ -1,6 +1,8 @@
 Title: McGibbon's 12 Year Old Platinum Ribbon Blended Whisky
 Summary: A sweet, gently spiced blended Scotch with vanilla, salted caramel and cooked fruit.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; nutmeg; cinnamon
 Flavour_taste: caramel; oak; vanilla; ginger
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=117496&fid=3231&url=https://www.masterofmalt.com/whiskies/douglas-laing/mcgibbons-12-year-old-platinum-ribbon-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=117496
+Buy_url: https://www.masterofmalt.com/whiskies/douglas-laing/mcgibbons-12-year-old-platinum-ribbon-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/douglas-laing/mcgibbons-12-year-old-platinum-ribbon-whisky.jpg
 
 McGibbon’s Platinum Ribbon is a 12-year-old blended Scotch whisky bottled at 40% ABV. Its reported character brings together creamy sweetness, nuts and gentle spice.

@@ -1,6 +1,8 @@
 Title: Wemyss Malts 25 Year Old - A Quarter Passed Blended Malt Whisky
 Summary: A 25-year-old blended malt with vanilla, coconut and bright fruit, followed by warming spice.
 Tags: [[Scotch]]; [[Blended malt]]; [[Wemyss Malts]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; coconut; lemon
 Flavour_taste: stone fruit; lemon; vanilla; toffee
@@ -9,7 +11,7 @@ Age: 25 years
 ABV: 53.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132135&fid=3231&url=https://www.masterofmalt.com/whiskies/wemyss-malts/wemyss-malts-25-year-old-a-quarter-passed-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132135
+Buy_url: https://www.masterofmalt.com/whiskies/wemyss-malts/wemyss-malts-25-year-old-a-quarter-passed-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wemyss-malts/wemyss-malts-25-year-old-a-quarter-passed-whisky.jpg
 
 Wemyss Malts brings together Scotch malt whiskies matured in American oak ex-bourbon barrels for A Quarter Passed. This 25-year-old blended malt is bottled at cask strength, without chill filtration.

@@ -1,6 +1,8 @@
 Title: Dalmore 15 Year Old Single Malt Whisky
 Summary: A Highland single malt with orange, warming spice and a dark chocolate finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: orange; cinnamon; nutmeg; sherry
 Flavour_taste: orange; vanilla; ginger; apple; dark chocolate
@@ -9,7 +11,7 @@ Age: 15 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1948&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmore/dalmore-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1948
+Buy_url: https://www.masterofmalt.com/whiskies/dalmore/dalmore-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalmore/dalmore-15-year-old-whisky.jpg
 
 The Dalmore 15 is a Highland single malt finished in a selection of sherry casks, including Apostoles, Amoroso and Matusalem Oloroso. Its American white oak ex-bourbon barrels provide the foundation.

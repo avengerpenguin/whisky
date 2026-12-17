@@ -1,6 +1,8 @@
 Title: Glen Scotia 25 Year Old Single Malt Whisky
 Summary: A Campbeltown single malt balancing coastal notes with apple, orange, vanilla and ginger.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: oak; vanilla
 Flavour_taste: apple; orange; vanilla; caramel
@@ -9,7 +11,7 @@ Age: 25 years
 Abv: 48.8%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=62261&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62261
+Buy_url: https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-25-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-25-year-old-whisky.jpg
 
 Glen Scotia’s 25-year-old Campbeltown single malt is matured in American oak barrels and married in first-fill bourbon casks. It is bottled at 48.8% ABV without added colour or chill filtration.

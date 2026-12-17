@@ -1,6 +1,8 @@
 Title: Starward Fortis Single Malt Whisky
 Summary: A full-bodied Australian single malt with berry fruit, vanilla and baking spice.
 Tags: [[Australian whisky]]; [[Single malt]]
+Country: Australia
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; vanilla; oak
 Flavour_taste: dried fruit; berries; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit; berries; vanilla
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=107541&fid=3231&url=https://www.masterofmalt.com/whiskies/starward/starward-fortis-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=107541
+Buy_url: https://www.masterofmalt.com/whiskies/starward/starward-fortis-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/starward/starward-fortis-whisky.jpg
 
 Starward Fortis is a Melbourne single malt matured in American oak barrels that previously held Australian red wine. Bottled at 50% ABV, it combines dark fruit with sweetness and spice.

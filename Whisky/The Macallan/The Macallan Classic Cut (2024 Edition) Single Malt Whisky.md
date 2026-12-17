@@ -1,6 +1,8 @@
 Title: The Macallan Classic Cut (2024 Edition) Single Malt Whisky
 Summary: A high-strength Speyside single malt with vanilla, green apple and citrus, and a long, sweet finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; citrus; oak
 Flavour_taste: vanilla; apple
@@ -10,7 +12,7 @@ Region: Speyside
 ABV: 52.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136520&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-classic-cut-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136520
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-classic-cut-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-classic-cut-whisky.jpg
 
 The 2024 Classic Cut is the eighth release in The Macallan’s annual series. This single malt was matured in sherry-seasoned European and American oak and ex-bourbon casks, then bottled at 52.4% ABV.

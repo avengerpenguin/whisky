@@ -1,6 +1,8 @@
 Title: Connemara Peated Single Malt Whiskey
 Summary: An Irish single malt that balances peat smoke with honeyed malt and a touch of vanilla.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; smoky
 Flavour_nose: peat smoke; honey; oak
 Flavour_taste: honey; malt; peat smoke; vanilla; oak
@@ -9,7 +11,7 @@ Distillery: Cooley
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2692&fid=3231&url=https://www.masterofmalt.com/whiskies/connemara/connemara-peated-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2692
+Buy_url: https://www.masterofmalt.com/whiskies/connemara/connemara-peated-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/connemara/connemara-peated-whiskey.jpg
 
 Connemara Peated is an Irish single malt from Cooley Distillery. Its smoky character sits alongside a sweeter, malty profile rather than standing alone.

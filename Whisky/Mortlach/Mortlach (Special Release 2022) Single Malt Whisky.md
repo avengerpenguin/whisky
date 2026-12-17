@@ -1,6 +1,8 @@
 Title: Mortlach (Special Release 2022) Single Malt Whisky
 Summary: A rich, fruity Mortlach with savoury aromas, ginger spice and a long, drying finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; apple; cinnamon
 Flavour_taste: ginger; black pepper; liquorice; coffee
@@ -8,7 +10,7 @@ Flavour_finish: black pepper; dried fruit; clove
 ABV: 57.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=120256&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-special-release-2022-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=120256
+Buy_url: https://www.masterofmalt.com/whiskies/mortlach/mortlach-special-release-2022-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-special-release-2022-whisky.jpg
 
 Mortlach’s 2022 Special Release, *The Lure of the Blood Moon*, is a cask-strength Speyside single malt with no age statement. It was finished in a combination of virgin oak, tawny Port and red Muscat wine casks.

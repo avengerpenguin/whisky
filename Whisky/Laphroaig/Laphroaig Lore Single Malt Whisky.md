@@ -1,6 +1,8 @@
 Title: Laphroaig Lore Single Malt Whisky
 Summary: A smoky Islay single malt with coastal aromas, bitter chocolate and a lingering sweet finish.
 Tags: [[Scotch]], [[Single malt]], [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; vanilla
 Flavour_taste: peat smoke; dark chocolate
@@ -8,7 +10,7 @@ Flavour_finish: caramel
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=51609&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=51609
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-lore-whisky.jpg
 
 Laphroaig Lore is an Islay single malt bottled at 48% ABV. It brings together whisky matured in several cask types, including ex-bourbon barrels, sherry casks and quarter casks.

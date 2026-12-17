@@ -1,6 +1,8 @@
 Title: Bimber Spirit of the Underground (cask 444) - Liverpool Street Single Malt Whisky
 Summary: A rich London single malt with fruit, caramel and ginger, drawn from a single Pedro Ximénez sherry cask.
 Tags: [[English whisky]]; [[Single malt]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; caramel; orange; almond
 Flavour_taste: caramel; berries; ginger; dark chocolate
@@ -8,7 +10,7 @@ Flavour_finish: apple; caramel; dark chocolate
 ABV: 58.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=140563&fid=3231&url=https://www.masterofmalt.com/whiskies/bimber/bimber-spirit-of-the-underground-cask-444-liverpool-street-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=140563
+Buy_url: https://www.masterofmalt.com/whiskies/bimber/bimber-spirit-of-the-underground-cask-444-liverpool-street-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bimber/bimber-spirit-of-the-underground-cask-444-liverpool-street-whisky.jpg
 
 Bimber’s Liverpool Street release celebrates the London Underground station as part of its Spirit of the Underground series. This English single malt was matured in Pedro Ximénez sherry cask 444 and bottled in March 2025, without added colour or chill filtration. The cask yielded 298 bottles.

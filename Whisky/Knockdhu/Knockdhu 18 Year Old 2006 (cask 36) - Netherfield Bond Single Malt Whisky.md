@@ -1,6 +1,8 @@
 Title: Knockdhu 18 Year Old 2006 (Cask 36) - Netherfield Bond
 Summary: A lightly peated, Oloroso-finished single malt with orchard fruit, honey and a smoky, chocolate-edged finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; sherried
 Flavour_nose: vanilla; apple; dried fruit; peat smoke
 Flavour_taste: honey; lemon; peat smoke; oak
@@ -11,7 +13,7 @@ Age: 18 years
 ABV: 55.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148318&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-18-year-old-2006-cask-36-netherfield-bond-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148318
+Buy_url: https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-18-year-old-2006-cask-36-netherfield-bond-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/knockdhu/knockdhu-18-year-old-2006-cask-36-netherfield-bond-whisky.jpg
 
 Netherfield Bond’s single-cask Knockdhu was distilled in 2006 and bottled at cask strength after an Oloroso cask finish. Its lightly peated character sits alongside sweet fruit and spice.

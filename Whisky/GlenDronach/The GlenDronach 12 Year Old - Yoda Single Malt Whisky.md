@@ -1,6 +1,8 @@
 Title: The GlenDronach 12 Year Old - Yoda Single Malt Whisky
 Summary: A Danish-market GlenDronach with dried fruit, orange and almond notes, leading to a dry, oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: almond; orange; dried fruit
 Flavour_taste: almond; orange; dried fruit; berries
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124618&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-12-year-old-yoda-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124618
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-12-year-old-yoda-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-12-year-old-yoda-whisky.jpg
 
 The Yoda nickname comes from the green packaging of this GlenDronach bottling, selected for Danish whisky retailers. Matured in Oloroso sherry casks, it is distinct from the distillery’s standard 12-year-old release.

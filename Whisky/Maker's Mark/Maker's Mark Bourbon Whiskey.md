@@ -1,6 +1,7 @@
 Title: Maker's Mark Bourbon Whiskey
 Summary: A wheated Kentucky bourbon with vanilla, fruit and oak, followed by a gently spiced finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; oak; honey; citrus
 Flavour_taste: vanilla; oak; butterscotch
@@ -11,7 +12,7 @@ Region: Kentucky
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2671&fid=3231&url=https://www.masterofmalt.com/whiskies/makers-mark-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2671
+Buy_url: https://www.masterofmalt.com/whiskies/makers-mark-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/makers-mark-whiskey.jpg
 
 Maker’s Mark is a Kentucky straight bourbon made with soft red winter wheat in place of rye. This classic bottling comes at 45% ABV, with a sweet, fruity character and a creamy finish.

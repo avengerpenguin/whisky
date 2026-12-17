@@ -1,6 +1,8 @@
 Title: Helsinki Distilling Company 6 Year Old - Batch 3 (That Boutique-y Whisky Company)
 Summary: A Finnish rye whisky with dark fruit, chocolate and herbal spice, bottled for the Cinema Series.
 Tags: [[Finnish whisky]]; [[Rye whisky]]; [[Helsinki Distilling Company]]; [[That Boutique-y Whisky Company]]
+Country: Finland
+Style: Rye whisky
 Discovery_tags: fruity; sherried
 Flavour_nose: dried fruit; berries; dark chocolate
 Flavour_taste: dried fruit; berries; malt; cocoa; liquorice
@@ -11,7 +13,7 @@ Age: 6 years
 ABV: 51.3%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125281&fid=3231&url=https://www.masterofmalt.com/whiskies/helsinki-distilling-company/helsinki-distilling-company-6-year-old-batch-3-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125281
+Buy_url: https://www.masterofmalt.com/whiskies/helsinki-distilling-company/helsinki-distilling-company-6-year-old-batch-3-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/helsinki-distilling-company/helsinki-distilling-company-6-year-old-batch-3-that-boutiquey-whisky-company-whisky.jpg
 
 This six-year-old Finnish rye was bottled as Batch 3 of That Boutique-y Whisky Company’s Cinema Series. Made from 70% malted rye and 30% malted barley, it was matured in an ex-Oloroso cask. The batch yielded 572 bottles.

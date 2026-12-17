@@ -1,6 +1,8 @@
 Title: Profound Richness 10 Year Old Single Malt Whisky
 Summary: A rich Highland single malt with cooked fruit, leather and a sweet, fruity finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; leather; malt
 Flavour_taste: oak; pear; stone fruit; leather
@@ -10,7 +12,7 @@ Region: Highland
 ABV: 42.8%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=122308&fid=3231&url=https://www.masterofmalt.com/whiskies/profound-richness/profound-richness-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122308
+Buy_url: https://www.masterofmalt.com/whiskies/profound-richness/profound-richness-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/profound-richness/profound-richness-10-year-old-whisky.jpg
 
 Profound Richness is a 10-year-old Highland single malt assembled from casks of whisky from the same, unnamed distillery. Its style leans towards sweetness and substantial fruit, with a savoury edge.

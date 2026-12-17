@@ -1,6 +1,8 @@
 Title: Bernheim Original Wheat Whiskey
 Summary: A seven-year-old Kentucky wheat whiskey with gentle sweetness, fruit and a toasty oak finish.
 Tags: [[American whiskey]], [[Wheat whiskey]]
+Country: United States
+Style: Wheat whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; honey
 Flavour_taste: toffee; berries
@@ -9,7 +11,7 @@ Age: 7 years
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2655&fid=3231&url=https://www.masterofmalt.com/whiskies/bernheim-original-kentucky-straight-wheat-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2655
+Buy_url: https://www.masterofmalt.com/whiskies/bernheim-original-kentucky-straight-wheat-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bernheim-original-kentucky-straight-wheat-whiskey.jpg
 
 Bernheim Original is Heaven Hill’s Kentucky straight wheat whiskey, made at the Bernheim Distillery. Its mash bill puts wheat first, supported by corn and malted barley. This seven-year-old bottling comes at 45% ABV.

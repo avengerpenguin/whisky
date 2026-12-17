@@ -12,7 +12,7 @@ stubs:
 all: $$(ALL)
 
 
-Specs/%.json: $$(subst $$(space),\$$(space),Stubs/$$*.md) generation/make_spec.py FLAVOUR_VOCABULARY.md
+Specs/%.json: $$(subst $$(space),\$$(space),Stubs/$$*.md) generation/make_spec.py generation/buy_urls.py FLAVOUR_VOCABULARY.md
 	@mkdir -p "$$(dirname "$@")"
 	python3 -m generation.make_spec < "$<" > "$@.tmp"
 	mv "$@.tmp" "$@"

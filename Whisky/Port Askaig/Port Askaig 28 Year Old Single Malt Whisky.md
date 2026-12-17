@@ -1,6 +1,8 @@
 Title: Port Askaig 28 Year Old Single Malt Whisky
 Summary: A mature Islay single malt with smoky, coastal character, fresh herbs and fruit.
 Tags: [[Scotch]], [[Single malt]], [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal
 Flavour_nose: mint; almond; pineapple
 Flavour_taste: sea salt; oak; orange; coconut
@@ -10,7 +12,7 @@ ABV: 45.8%
 Bottle_size: 70cl
 Bottler: Elixir Distillers
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88194&fid=3231&url=https://www.masterofmalt.com/whiskies/port-askaig/port-askaig-28-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88194
+Buy_url: https://www.masterofmalt.com/whiskies/port-askaig/port-askaig-28-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/port-askaig/port-askaig-28-year-old-whisky.jpg
 
 Port Askaig 28 Year Old is an independently bottled Islay single malt from an undisclosed distillery. Bottled by Elixir Distillers, it comes from a selection of refill American oak hogsheads.

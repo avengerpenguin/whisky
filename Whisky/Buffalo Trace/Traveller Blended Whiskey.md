@@ -1,6 +1,8 @@
 Title: Traveller Blended Whiskey
 Summary: A sweet, gently spiced blended whiskey with vanilla, toasted oak and a dry, leathery finish.
 Tags: [[American whiskey]]; [[Blended whiskey]]
+Country: United States
+Style: Blended whiskey
 Discovery_tags: sweet
 Flavour_nose: vanilla; caramel; oak; leather
 Flavour_taste: butterscotch; honey; cinnamon; oak
@@ -8,7 +10,7 @@ Flavour_finish: rye spice; leather; oak
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136910&fid=3231&url=https://www.masterofmalt.com/whiskies/buffalo-trace/traveller-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=136910
+Buy_url: https://www.masterofmalt.com/whiskies/buffalo-trace/traveller-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/buffalo-trace/traveller-whiskey.jpg
 
 Traveller Blend No. 40 is a collaboration between musician Chris Stapleton and Buffalo Trace master distiller Harlen Wheatley. Selected from more than 50 blends, it brings together whiskeys from Sazerac’s portfolio; the individual components are not disclosed.

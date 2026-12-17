@@ -1,6 +1,8 @@
 Title: Colonel EH Taylor Small Batch Bourbon Whiskey
 Summary: A Kentucky straight bourbon with caramel sweetness, gentle spice and a creamy finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel; apple; clove; butterscotch
 Flavour_taste: caramel; butterscotch; liquorice; rye spice; cinnamon
@@ -10,7 +12,7 @@ Region: Kentucky
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=27381&fid=3231&url=https://www.masterofmalt.com/whiskies/colonel-eh-taylor/colonel-eh-taylor-small-batch-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=27381
+Buy_url: https://www.masterofmalt.com/whiskies/colonel-eh-taylor/colonel-eh-taylor-small-batch-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/colonel-eh-taylor/colonel-eh-taylor-small-batch-whiskey.jpg
 
 Colonel EH Taylor Small Batch is a Kentucky straight bourbon made at Buffalo Trace and bottled at 50% ABV. It is named for Edmund Haynes Taylor Jr., whose warehouses are still used to mature the whiskey.

@@ -1,12 +1,14 @@
 Title: Glenlossie 14 Year Old 2008 Sauternes Finish - Benchmark (Murray McDavid)
 Summary: A fruity, honeyed Glenlossie with citrus and spice, followed by a warm, sweet oak finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; malt; pineapple; pear
 Flavour_taste: citrus; pineapple; apple; toffee; oak
 Flavour_finish: oak; caramel
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133841&fid=3231&url=https://www.masterofmalt.com/whiskies/glenlossie/glenlossie-14-year-old-2008-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133841
+Buy_url: https://www.masterofmalt.com/whiskies/glenlossie/glenlossie-14-year-old-2008-benchmark-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenlossie/glenlossie-14-year-old-2008-benchmark-murray-mcdavid-whisky.jpg
 
 Murray McDavid bottled this 2008 Glenlossie for its Benchmark range at 14 years old and 50% ABV. It matured in bourbon hogsheads before spending nearly four years in first-fill Sauternes wine barriques. The release comprised 1,429 bottles.

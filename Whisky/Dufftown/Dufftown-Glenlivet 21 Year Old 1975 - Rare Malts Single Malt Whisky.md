@@ -1,6 +1,8 @@
 Title: Dufftown-Glenlivet 21 Year Old 1975 - Rare Malts Single Malt Whisky
 Summary: A cask-strength Speyside malt with honeyed fruit, rich confectionery sweetness and a gently smoky finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: honey; banana
 Flavour_taste: toffee; caramel; vanilla; malt
@@ -13,7 +15,7 @@ Bottled: 1997
 ABV: 54.8%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2505&fid=3231&url=https://www.masterofmalt.com/whiskies/dufftown/dufftown-glenlivet-21-year-old-1975-rare-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2505
+Buy_url: https://www.masterofmalt.com/whiskies/dufftown/dufftown-glenlivet-21-year-old-1975-rare-malts-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dufftown/dufftown-glenlivet-21-year-old-1975-rare-malts-whisky.jpg
 
 Dufftown distilled this single malt in 1975, and it was bottled at natural cask strength for the Rare Malts Selection in 1997.

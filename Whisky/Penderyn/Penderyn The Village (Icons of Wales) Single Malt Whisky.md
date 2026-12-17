@@ -1,6 +1,8 @@
 Title: Penderyn The Village (Icons of Wales) Single Malt Whisky
 Summary: An Amarone cask-finished Welsh single malt with berries, honey and a warming, gently tannic finish.
 Tags: [[Welsh whisky]], [[Single malt]]
+Country: Wales
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; malt; oak; vanilla; cocoa
 Flavour_taste: berries; stone fruit; honey
@@ -8,7 +10,7 @@ Flavour_finish: oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145423&fid=3231&url=https://www.masterofmalt.com/whiskies/penderyn/penderyn-the-village-icons-of-wales-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145423
+Buy_url: https://www.masterofmalt.com/whiskies/penderyn/penderyn-the-village-icons-of-wales-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/penderyn/penderyn-the-village-icons-of-wales-whisky.jpg
 
 Penderyn’s 14th Icons of Wales release celebrates the centenary of Portmeirion. This Welsh single malt is finished in Amarone casks and bottled at 46% ABV.

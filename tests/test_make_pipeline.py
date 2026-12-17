@@ -13,6 +13,7 @@ class TestMakePipeline:
         shutil.copy(root / "FLAVOUR_VOCABULARY.md", tmp_path)
         (tmp_path / "generation").mkdir()
         shutil.copy(root / "generation" / "make_spec.py", tmp_path / "generation")
+        shutil.copy(root / "generation" / "buy_urls.py", tmp_path / "generation")
         (tmp_path / "generation" / "generator.py").write_text(
             'import json, sys\nprint("Article: " + json.load(sys.stdin)["prompt"])\n'
         )
@@ -53,6 +54,7 @@ class TestMakePipeline:
             shutil.copy(root / vocabulary.name, vocabulary)
             (work / "generation").mkdir()
             shutil.copy(root / "generation" / "make_spec.py", work / "generation")
+            shutil.copy(root / "generation" / "buy_urls.py", work / "generation")
             stub = work / "Stubs" / "Brand Name" / "Whisky Title.md"
             stub.parent.mkdir(parents=True)
             stub.write_text("Title: First\n")

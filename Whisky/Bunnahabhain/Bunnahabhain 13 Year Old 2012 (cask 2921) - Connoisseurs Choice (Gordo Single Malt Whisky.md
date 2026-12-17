@@ -1,12 +1,14 @@
 Title: Bunnahabhain 13 Year Old 2012 Cask 2921 - Connoisseurs Choice
 Summary: A sherry-cask Bunnahabhain with fruit and spice, bottled by Gordon & MacPhail.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sherried
 Flavour_nose: berries; cinnamon; orange; dried fruit
 Flavour_taste: apple; dried fruit; caramel; orange
 Flavour_finish: clove; citrus; dried fruit; dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149338&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-13-year-old-2012-cask-2921-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149338
+Buy_url: https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-13-year-old-2012-cask-2921-connoisseurs-choice-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-13-year-old-2012-cask-2921-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail selected this Bunnahabhain for its Connoisseurs Choice range. Distilled in 2012, it spent 13 years in first-fill sherry hogshead 2921 before bottling at 58.4% ABV.

@@ -1,6 +1,8 @@
 Title: Blended Malt #2 - Batch 2 (That Boutique-y Whisky Company) Blended Malt Whisky
 Summary: A spicy blended malt Scotch with apple, caramel and charred oak, followed by a chocolate-tinged finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; cinnamon; caramel; oak
 Flavour_taste: malt; clove; oak
@@ -8,7 +10,7 @@ Flavour_finish: dark chocolate; caramel
 ABV: 43.1%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=43633&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/blended-malt-2-batch-2-that-boutiquey-whisky-company/?&countryCodeShort=GB&currencyCode=GBP&sku=43633
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/blended-malt-2-batch-2-that-boutiquey-whisky-company/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/blended-malt-2-batch-2-that-boutiquey-whisky-company.jpg
 
 That Boutique-y Whisky Company’s second batch of Blended Malt #2 brings together Scotch single malts in a release of 415 bottles.

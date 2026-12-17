@@ -1,6 +1,8 @@
 Title: Benrinnes 17 Year Old - Badly Drawn Dogs Single Malt Whisky
 Summary: A nutty Speyside single malt with lemon and vanilla on the nose, honeyed dried fruit on the palate and a mellow oak finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Benrinnes]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: lemon; malt; vanilla; honey
 Flavour_taste: hazelnut; walnut; dried fruit; honey
@@ -11,7 +13,7 @@ Age: 17 years
 ABV: 45%
 Bottle_size: 35cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141843&fid=3231&url=https://www.masterofmalt.com/whiskies/benrinnes/benrinnes-17-year-old-badly-drawn-dogs-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141843
+Buy_url: https://www.masterofmalt.com/whiskies/benrinnes/benrinnes-17-year-old-badly-drawn-dogs-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benrinnes/benrinnes-17-year-old-badly-drawn-dogs-whisky.jpg
 
 This Benrinnes single malt spent 17 years in a refill hogshead before being bottled for the Badly Drawn Dogs range. Its 35cl bottle features an Entlebucher Mountain Dog named Annie.

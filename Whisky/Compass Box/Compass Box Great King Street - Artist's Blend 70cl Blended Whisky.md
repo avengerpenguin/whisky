@@ -1,12 +1,14 @@
 Title: Compass Box Great King Street - Artist's Blend 70cl Blended Whisky
 Summary: A creamy blended Scotch with apple, vanilla and gentle spice.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; vanilla; citrus
 Flavour_taste: apple; vanilla; lemon; dried fruit
 Flavour_finish: vanilla; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=33051&fid=3231&url=https://www.masterofmalt.com/whiskies/compass-box/compass-box-great-king-street-artists-blend-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=33051
+Buy_url: https://www.masterofmalt.com/whiskies/compass-box/compass-box-great-king-street-artists-blend-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/compass-box/compass-box-great-king-street-artists-blend-whisky.jpg
 
 Compass Box Artist’s Blend combines malt and grain Scotch whiskies. This 70cl bottling is at 43% ABV, with natural colour and no chill filtration.

@@ -6,8 +6,10 @@ Flavour_nose: malt; vanilla
 Flavour_taste: caramel; honey; toffee; apple; liquorice; clove
 Flavour_finish: oak; coffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145624&fid=3231&url=https://www.masterofmalt.com/whiskies/broken-bones/broken-bones-twis-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145624
+Buy_url: https://www.masterofmalt.com/whiskies/broken-bones/broken-bones-twis-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/broken-bones/broken-bones-twis-single-malt-whisky.jpg
+Country: Slovenia
+Style: Single malt whisky
 
 Broken Bones Twis is a Slovenian single malt, double-distilled in pot stills and matured in Slovenian and American oak barrels. It is bottled at 46% ABV, without chill filtration or added colouring.
 

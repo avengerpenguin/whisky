@@ -1,12 +1,14 @@
 Title: St. Kilian 5 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A German single malt with cherry, gentle wood smoke and a dry, menthol-tinged finish.
 Tags: [[Single malt]]; [[German whisky]]
+Country: Germany
+Style: Single malt whisky
 Discovery_tags: fruity; smoky
 Flavour_nose: dried fruit; oak; wood smoke
 Flavour_taste: malt
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127338&fid=3231&url=https://www.masterofmalt.com/whiskies/st-kilian/st-kilian-5-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127338
+Buy_url: https://www.masterofmalt.com/whiskies/st-kilian/st-kilian-5-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/st-kilian/st-kilian-5-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s World of Smoke bottling of St. Kilian is a five-year-old German single malt. The malt was kilned with beechwood smoke, and the whisky matured in a former cherry wine cask. Batch 1 was bottled at 53.1% ABV in a 50cl bottle.

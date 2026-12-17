@@ -1,6 +1,8 @@
 Title: Micil Madeira Island Single Pot Still Irish Whiskey
 Summary: A fruity, gently smoky Irish single pot still whiskey with citrus, spice and a Madeira cask finish.
 Tags: [[Irish]], [[Single pot still]]
+Country: Ireland
+Style: Single pot still whiskey
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: orange; apple; cinnamon; clove; peat smoke
 Flavour_taste: caramel; citrus; stone fruit
@@ -8,7 +10,7 @@ Flavour_finish: orange; stone fruit; ginger; peat smoke
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136507&fid=3231&url=https://www.masterofmalt.com/whiskies/micil/micil-madeira-island-single-pot-still-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=136507
+Buy_url: https://www.masterofmalt.com/whiskies/micil/micil-madeira-island-single-pot-still-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/micil/micil-madeira-island-single-pot-still-whiskey.jpg
 
 Micil Madeira Island is a single pot still Irish whiskey finished in Madeira wine casks, with ex-peated quarter casks also contributing to its character. It balances bright fruit and sweet spice with a gentle smoky note.

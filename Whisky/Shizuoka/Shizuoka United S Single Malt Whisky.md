@@ -1,6 +1,8 @@
 Title: Shizuoka United S Single Malt Whisky 2023 Summer
 Summary: A fruity Japanese single malt with sweet vanilla, bright citrus and a smoky finish.
 Tags: [[Japanese]]; [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: banana; lemon; apple
 Flavour_taste: stone fruit; toffee; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: citrus
 ABV: 50.5%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143573&fid=3231&url=https://www.masterofmalt.com/whiskies/shizuoka/shizuoka-united-s-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143573
+Buy_url: https://www.masterofmalt.com/whiskies/shizuoka/shizuoka-united-s-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/shizuoka/shizuoka-united-s-whisky.jpg
 
 Shizuoka’s 2023 Summer edition brings together whisky made using its steam-heated K still and wood-fired W still. Matured primarily in first-fill bourbon barrels, it is bottled at 50.5% ABV.

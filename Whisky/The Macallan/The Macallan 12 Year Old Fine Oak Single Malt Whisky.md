@@ -1,6 +1,8 @@
 Title: The Macallan 12 Year Old Fine Oak Single Malt Whisky
 Summary: A Speyside single malt with vanilla and fruit on the nose, a softly spiced palate and a lingering dried-fruit finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: vanilla; stone fruit; toffee
 Flavour_taste: dried fruit; orange; malt; oak
@@ -11,7 +13,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=36368&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-fine-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=36368
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-fine-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-12-year-old-fine-oak-whisky.jpg
 
 The Macallan Fine Oak 12 Year Old brings together whisky matured in sherry-seasoned European and American oak casks and ex-bourbon American oak casks. It is a gently fruity, sweet style, with spice and oak adding structure.

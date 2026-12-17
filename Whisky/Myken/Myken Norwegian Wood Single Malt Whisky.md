@@ -1,6 +1,8 @@
 Title: Myken Norwegian Wood Single Malt Whisky
 Summary: A rich Norwegian single malt with dried fruit, warming spice and a caramel-led finish.
 Tags: [[Norwegian]], [[Single malt]]
+Country: Norway
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; dried fruit; cinnamon; nutmeg; dark chocolate
 Flavour_taste: cinnamon; nutmeg; clove; vanilla
@@ -9,7 +11,7 @@ ABV: 61.5%
 Age: 3 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149784&fid=3231&url=https://www.masterofmalt.com/whiskies/myken/myken-norwegian-wood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149784
+Buy_url: https://www.masterofmalt.com/whiskies/myken/myken-norwegian-wood-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/myken/myken-norwegian-wood-whisky.jpg
 
 Myken Norwegian Wood is a limited-release single malt made with Norwegian malted barley and matured in Norwegian oak. Bottled at 61.5% ABV, it pairs fruity sweetness with a pronounced spicy character.

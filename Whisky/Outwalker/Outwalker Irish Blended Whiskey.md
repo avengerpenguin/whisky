@@ -1,6 +1,8 @@
 Title: Outwalker Irish Blended Whiskey
 Summary: A sweet, fruit-forward blend with a creamy nose, a spicier palate and a dry, woody finish.
 Tags: [[Irish]], [[Blended whiskey]], [[Great Northern Distillery]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: butterscotch; vanilla; stone fruit; cinnamon
 Flavour_taste: vanilla; malt; toffee; rye spice
@@ -10,7 +12,7 @@ Bottle_size: 70 cl
 Age: No age statement
 EAN: 5070002522706
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132917&fid=3231&url=https://www.masterofmalt.com/whiskies/outwalker/outwalker-irish-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=132917
+Buy_url: https://www.masterofmalt.com/whiskies/outwalker/outwalker-irish-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/outwalker/outwalker-irish-whiskey.jpg
 
 Outwalker is a no-age-statement [Irish]({tag}irish) blend created by Jillian Vose from whiskeys sourced from [Great Northern Distillery]({tag}great northern distillery). It combines [single malt]({tag}single malt) matured in white Burgundy casks, pot still whiskey matured in ex-Oloroso [sherry]({tag}sherry) casks, and two grain whiskeys: one matured in virgin American [oak]({tag}oak), the other in former rye whiskey casks.

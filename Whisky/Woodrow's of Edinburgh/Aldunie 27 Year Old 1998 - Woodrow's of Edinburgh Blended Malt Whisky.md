@@ -1,12 +1,14 @@
 Title: Aldunie 27 Year Old 1998 - Woodrow's of Edinburgh Blended Malt Whisky
 Summary: A 27-year-old blended malt with orchard fruit, buttery pastry and a gently gingery finish.
 Tags: [[Scotch]], [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; almond; banana
 Flavour_taste: pear; stone fruit; honey; vanilla
 Flavour_finish: apple; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147782&fid=3231&url=https://www.masterofmalt.com/whiskies/woodrows-of-edinburh/aldunie-27-year-old-1998-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147782
+Buy_url: https://www.masterofmalt.com/whiskies/woodrows-of-edinburh/aldunie-27-year-old-1998-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/woodrows-of-edinburh/aldunie-27-year-old-1998-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s of Edinburgh bottled this 1998 blended malt after 27 years in refill barrel 20370. The release yielded 163 bottles at 51.8% ABV.

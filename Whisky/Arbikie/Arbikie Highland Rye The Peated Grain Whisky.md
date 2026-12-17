@@ -1,6 +1,7 @@
 Title: Arbikie Highland Rye The Peated Grain Whisky
 Summary: A Highland single grain rye whisky with peat smoke, black tea and salted caramel.
 Tags: [[Scotch]]; [[Single grain]]; [[Rye whisky]]
+Country: Scotland
 Discovery_tags: smoky; sweet
 Flavour_nose: peat smoke; black tea; caramel; orange
 Flavour_taste: peat smoke; black tea; caramel; dark chocolate; rye spice
@@ -8,8 +9,9 @@ Flavour_finish: peat smoke; oak
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144634&fid=3231&url=https://www.masterofmalt.com/whiskies/arbikie/arbikie-highland-rye-the-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144634
+Buy_url: https://www.masterofmalt.com/whiskies/arbikie/arbikie-highland-rye-the-peated-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arbikie/arbikie-highland-rye-the-peated-whisky.jpg
+Style: Single grain whisky
 
 Arbikie’s The Peated is a Highland single grain Scotch made with rye, malted barley and wheat. It begins in new charred American oak before a finish in casks that previously held peated Islay whisky.
 

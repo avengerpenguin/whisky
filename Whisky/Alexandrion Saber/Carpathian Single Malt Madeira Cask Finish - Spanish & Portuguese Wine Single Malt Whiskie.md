@@ -1,6 +1,7 @@
 Title: Carpathian Single Malt Madeira Cask Finish
 Summary: A Romanian single malt with honeyed fruit, berries and a sweet Madeira-cask finish.
 Tags: [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; honey; dried fruit
 Flavour_taste: honey; dried fruit; berries
@@ -9,7 +10,7 @@ ABV: 46%
 Size: 70cl
 Country: Romania
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135900&fid=3231&url=https://www.masterofmalt.com/whiskies/alexandrion-saber/carpathian-single-malt-madeira-cask-finish-spanish-and-portuguese-wine-cask-collection-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135900
+Buy_url: https://www.masterofmalt.com/whiskies/alexandrion-saber/carpathian-single-malt-madeira-cask-finish-spanish-and-portuguese-wine-cask-collection-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/alexandrion-saber/carpathian-single-malt-madeira-cask-finish-spanish-and-portuguese-wine-cask-collection-whisky.jpg
 
 Carpathian Madeira Cask Finish is a Romanian single malt from the Spanish & Portuguese Wine Cask Collection. It was initially matured in first-fill bourbon casks before a finish in Portuguese Madeira casks.

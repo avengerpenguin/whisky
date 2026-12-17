@@ -1,6 +1,8 @@
 Title: Invergordon 34 Year Old 1991 Cask 21871 – The Sovereign (Hunter Laing)
 Summary: A 34-year-old single grain Scotch with notes of vanilla, toffee, dried fruit and oak.
 Tags: [[Scotch]]; [[Single grain]]; [[Invergordon]]; [[Hunter Laing]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; oak; toffee
 Flavour_taste: vanilla; toffee; dried fruit
@@ -10,7 +12,7 @@ Vintage: 1991
 ABV: 56.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144024&fid=3231&url=https://www.masterofmalt.com/whiskies/invergordon/invergordon-34-year-old-1991-cask-21871-the-sovereign-hunter-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144024
+Buy_url: https://www.masterofmalt.com/whiskies/invergordon/invergordon-34-year-old-1991-cask-21871-the-sovereign-hunter-laing-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/invergordon/invergordon-34-year-old-1991-cask-21871-the-sovereign-hunter-laing-whisky.jpg
 
 Hunter Laing bottled this Invergordon single grain for The Sovereign range. Distilled in 1991, it spent 34 years in refill barrel 21871 and was bottled at cask strength.

@@ -1,6 +1,8 @@
 Title: CRN57° 12 Year Old Blended Malt Scotch Whisky
 Summary: A fruit-led blended malt with marmalade, baking spice and a spicy oak finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; orange; cinnamon; walnut; malt; honey
 Flavour_taste: apple; berries; orange; clove
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143935&fid=3231&url=https://www.masterofmalt.com/whiskies/gordon-and-macphail/crn57-12-year-old-blended-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143935
+Buy_url: https://www.masterofmalt.com/whiskies/gordon-and-macphail/crn57-12-year-old-blended-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/gordon-and-macphail/crn57-12-year-old-blended-malt-whisky.jpg
 
 The Cairn’s CRN57° 12 Year Old is a blended malt created as a glimpse of the character intended for the distillery’s future single malt. It combines orchard fruit and citrus with a warming thread of spice.

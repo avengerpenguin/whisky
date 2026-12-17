@@ -1,6 +1,8 @@
 Title: Longrow Red 10 Year Old - Refill Malbec Cask Finish Single Malt Whisky
 Summary: A fruity, smoky Campbeltown single malt finished in refill Malbec casks.
 Tags: [[Scotch]]; [[Single malt]]; [[Longrow]]; [[Campbeltown]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; smoky; sweet
 Flavour_nose: berries; vanilla; leather
 Flavour_taste: berries; apple; peat smoke
@@ -10,7 +12,7 @@ Age: 10 years
 ABV: 52.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106465&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/longrow-red-10-year-old-refill-malbec-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106465
+Buy_url: https://www.masterofmalt.com/whiskies/springbank/longrow-red-10-year-old-refill-malbec-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/longrow-red-10-year-old-refill-malbec-cask-finish-whisky.jpg
 
 Longrow Red 10 Year Old is Springbank’s peated Campbeltown single malt, matured for seven years in bourbon barrels and finished for three years in refill South African Malbec barriques. It was bottled at 52.5% ABV.

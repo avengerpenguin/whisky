@@ -1,6 +1,8 @@
 Title: Glenmorangie 16 Year Old The Vindima Single Malt Whisky
 Summary: A sweet, fruity Highland single malt with orange, dried fruit and a wine-led finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; honey; cocoa; vanilla; almond
 Flavour_taste: orange; dried fruit; vanilla; cinnamon; clove
@@ -8,7 +10,7 @@ Flavour_finish: ginger; dried fruit
 ABV: 43%
 Size: 100cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138668&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-16-year-old-the-vindima-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138668
+Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-16-year-old-the-vindima-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-16-year-old-the-vindima-whisky.jpg
 
 Glenmorangie’s 16-year-old Vindima takes its name from Madeira’s grape harvest. It combines whisky aged in bourbon casks with whisky finished in Malmsey Madeira casks. This one-litre bottling is 43% ABV.

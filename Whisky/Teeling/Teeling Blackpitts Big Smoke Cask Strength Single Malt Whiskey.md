@@ -1,6 +1,8 @@
 Title: Teeling Blackpitts Big Smoke Cask Strength Single Malt Whiskey
 Summary: A cask-strength Irish single malt with earthy smoke, orchard fruit and a savoury finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: smoky; fruity; sweet
 Flavour_nose: peat smoke; apple; toffee
 Flavour_taste: peat smoke; apple; pear; oak
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke
 ABV: 56.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124720&fid=3231&url=https://www.masterofmalt.com/whiskies/teeling/teeling-blackpitts-big-smoke-cask-strength-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=124720
+Buy_url: https://www.masterofmalt.com/whiskies/teeling/teeling-blackpitts-big-smoke-cask-strength-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/teeling/teeling-blackpitts-big-smoke-cask-strength-whiskey.jpg
 
 Teeling’s Big Smoke is a Dublin-distilled, peated Irish single malt, matured exclusively in ex-bourbon casks. It is bottled at cask strength without chill filtration.

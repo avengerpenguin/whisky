@@ -1,6 +1,8 @@
 Title: Rock Island Sherry Edition Blended Malt Whisky
 Summary: A sherry-finished island blended malt balancing dried-fruit sweetness with peat, sea salt and warming spice.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
 Flavour_nose: dried fruit; almond; peat smoke
 Flavour_taste: sea salt; peat smoke; ginger; berries; almond
@@ -9,7 +11,7 @@ Bottler: Douglas Laing
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=102318&fid=3231&url=https://www.masterofmalt.com/whiskies/rock-island/rock-island-sherry-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=102318
+Buy_url: https://www.masterofmalt.com/whiskies/rock-island/rock-island-sherry-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rock-island/rock-island-sherry-edition-whisky.jpg
 
 Douglas Laing’s limited-edition blended malt brings together whiskies from Islay, Arran, Jura and Orkney. Its final maturation took place in Spanish sherry butts, and it was bottled without added colouring or chill filtration.

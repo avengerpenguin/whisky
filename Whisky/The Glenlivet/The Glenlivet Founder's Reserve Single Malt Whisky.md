@@ -1,6 +1,8 @@
 Title: The Glenlivet Founder's Reserve Single Malt Whisky
 Summary: A sweet, fruity Speyside single malt with orange, pear and toffee notes.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; pear; toffee; cinnamon
 Flavour_taste: orange; pear; apple; toffee
@@ -8,7 +10,7 @@ Flavour_finish: toffee; oak
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=41224&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glenlivet/glenlivet-founders-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=41224
+Buy_url: https://www.masterofmalt.com/whiskies/the-glenlivet/glenlivet-founders-reserve-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glenlivet/glenlivet-founders-reserve-whisky.jpg
 
 The Glenlivet Founder’s Reserve is a Speyside single malt made in tribute to founder George Smith. Matured in traditional oak and first-fill American oak casks, it leans towards fruit and confectionery sweetness.

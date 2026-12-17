@@ -1,6 +1,8 @@
 Title: Copeland Merchants’ Quay 5 Year Old Single Grain Whiskey
 Summary: A sweet, fruit-led Irish single grain with a dry sherry note on the finish.
 Tags: [[Irish]]; [[Single grain]]
+Country: Ireland
+Style: Single grain whiskey
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: apple; stone fruit; almond; honey
 Flavour_taste: orange; dried fruit; vanilla; oak
@@ -9,7 +11,7 @@ Age: 5 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144296&fid=3231&url=https://www.masterofmalt.com/whiskies/copeland/copeland-merchants-quay-5-year-old-single-grain-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=144296
+Buy_url: https://www.masterofmalt.com/whiskies/copeland/copeland-merchants-quay-5-year-old-single-grain-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/copeland/copeland-merchants-quay-5-year-old-single-grain-whiskey.jpg
 
 Copeland’s five-year-old Irish single grain is matured in American bourbon barrels and finished in Moscatel wine and Pedro Ximénez sherry casks. It is bottled at natural colour and without chill filtration.

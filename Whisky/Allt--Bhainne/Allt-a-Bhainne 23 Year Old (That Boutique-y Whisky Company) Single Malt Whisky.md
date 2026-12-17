@@ -1,6 +1,8 @@
 Title: Allt-a-Bhainne 23 Year Old Batch 9 (That Boutique-y Whisky Company)
 Summary: A fruity Speyside single malt with baked apple, vanilla and citrus, followed by a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Allt-a-Bhainne]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; vanilla; lemon
 Flavour_taste: apple; orange; cinnamon; oak
@@ -11,7 +13,7 @@ Age: 23 years
 ABV: 49.5%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=84530&fid=3231&url=https://www.masterofmalt.com/whiskies/allt-a-bhainne/allt-a-bhainne-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=84530
+Buy_url: https://www.masterofmalt.com/whiskies/allt-a-bhainne/allt-a-bhainne-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/allt-a-bhainne/allt-a-bhainne-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s ninth batch of Allt-a-Bhainne is a 23-year-old single malt drawn from a single butt. The release comprises 430 bottles.

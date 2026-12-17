@@ -1,6 +1,8 @@
 Title: Tullibardine 500 Sherry Cask Finish Single Malt Whisky
 Summary: A Highland single malt with toffee apple aromas, a spiced fruity palate and a sweet, nutty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: toffee; apple
 Flavour_taste: cinnamon; honey; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit; butterscotch; almond
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=22168&fid=3231&url=https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-500-sherry-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=22168
+Buy_url: https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-500-sherry-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tullibardine/tullibardine-500-sherry-cask-finish-whisky.jpg
 
 Tullibardine 500 is a Highland single malt matured in first-fill ex-bourbon barrels, then finished in 500-litre Oloroso sherry butts. The result brings fruit and sweetness together with a warming spice character.

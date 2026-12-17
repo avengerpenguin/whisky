@@ -1,6 +1,8 @@
 Title: Ardbeg Ardcore Single Malt Whisky
 Summary: A smoky Islay single malt with roasted malt, citrus and dark chocolate, released for Ardbeg Day 2022.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet
 Flavour_nose: peat smoke; citrus
 Flavour_taste: peat smoke; dark chocolate; malt; citrus; vanilla
@@ -10,7 +12,7 @@ Region: Islay
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=117917&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-ardcore-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=117917
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-ardcore-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-ardcore-whisky.jpg
 
 Ardbeg Ardcore is a limited-edition Islay single malt made with heavily roasted black malt. This is the 46% release created for Ardbeg Day 2022, rather than the higher-strength Committee edition.

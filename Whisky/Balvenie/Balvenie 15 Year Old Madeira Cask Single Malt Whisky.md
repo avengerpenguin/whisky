@@ -1,6 +1,8 @@
 Title: Balvenie 15 Year Old Madeira Cask Single Malt Whisky
 Summary: A fruity Speyside single malt with notes of peach, orange and honey, finished in Madeira wine casks.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; stone fruit; honey
 Flavour_taste: stone fruit; orange; cinnamon; honey
@@ -9,7 +11,7 @@ Age: 15 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124411&fid=3231&url=https://www.masterofmalt.com/whiskies/balvenie/balvenie-15-year-old-madeira-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124411
+Buy_url: https://www.masterofmalt.com/whiskies/balvenie/balvenie-15-year-old-madeira-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balvenie/balvenie-15-year-old-madeira-cask-whisky.jpg
 
 Balvenie’s 15-year-old Speyside single malt is finished in Madeira wine casks. Its reported profile leans towards fruit and sweetness, with a gentle spicy edge.

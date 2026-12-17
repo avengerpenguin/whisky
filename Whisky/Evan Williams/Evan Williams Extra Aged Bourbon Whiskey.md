@@ -1,6 +1,8 @@
 Title: Evan Williams Extra Aged Bourbon Whiskey
 Summary: A Kentucky bourbon with a sweet, malty nose, creamy vanilla and a spicy, drying finish.
 Tags: [[Bourbon]]; [[American whiskey]]; [[Kentucky]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet
 Flavour_nose: vanilla; malt; caramel; apple
 Flavour_taste: vanilla; oak; orange
@@ -8,7 +10,7 @@ Flavour_finish: cinnamon
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141246&fid=3231&url=https://www.masterofmalt.com/whiskies/evan-williams/evan-williams-extra-aged-40-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=141246
+Buy_url: https://www.masterofmalt.com/whiskies/evan-williams/evan-williams-extra-aged-40-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/evan-williams/evan-williams-extra-aged-40-whiskey.jpg
 
 Evan Williams Extra Aged is a Kentucky straight bourbon made at Heaven Hill. This 70cl bottling comes at 40% ABV.

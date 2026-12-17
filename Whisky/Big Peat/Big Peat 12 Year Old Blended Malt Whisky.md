@@ -1,6 +1,8 @@
 Title: Big Peat 12 Year Old Blended Malt Whisky
 Summary: An Islay blended malt with coastal salt, substantial peat smoke and a touch of sweetness.
 Tags: [[Scotch]], [[Blended malt]], [[Islay]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; sea salt; malt; liquorice
 Flavour_taste: peat smoke; oak; orange
@@ -10,7 +12,7 @@ ABV: 46%
 Bottle_size: 70cl
 Bottler: Douglas Laing
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=103310&fid=3231&url=https://www.masterofmalt.com/whiskies/big-peat/big-peat-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=103310
+Buy_url: https://www.masterofmalt.com/whiskies/big-peat/big-peat-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/big-peat/big-peat-12-year-old-whisky.jpg
 
 Douglas Laing’s Big Peat 12 Year Old brings together malt whiskies from Islay. Bottled without added colouring or chill filtration, it pairs a coastal character with persistent smoke and a little sweetness.

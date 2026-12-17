@@ -1,12 +1,14 @@
 Title: Laphroaig 10 Year Old Original Cask Strength - 2000s (57.3%)
 Summary: A red-stripe Laphroaig with assertive peat, medicinal character and a coastal edge, softened by a little vanilla sweetness.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; iodine; vanilla
 Flavour_taste: peat smoke; iodine; sea salt; vanilla; malt
 Flavour_finish: peat smoke; iodine; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127737&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-57-3-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127737
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-57-3-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-10-year-old-cask-strength-57-3-whisky.jpg
 
 This 70cl red-stripe bottling of Laphroaig’s 10-year-old single malt dates from the 2000s and was bottled at 57.3% ABV. Published tasting notes describe a forceful, medicinal whisky with maritime and sweet accents.

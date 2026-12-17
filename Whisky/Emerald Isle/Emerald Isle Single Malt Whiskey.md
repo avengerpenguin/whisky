@@ -1,6 +1,8 @@
 Title: Emerald Isle Single Malt Whiskey
 Summary: A creamy Irish single malt with floral honey, vanilla and a fruity finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; citrus; black pepper
 Flavour_taste: vanilla; citrus; oak
@@ -8,7 +10,7 @@ Flavour_finish: apple; orange; oak
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=100076&fid=3231&url=https://www.masterofmalt.com/whiskies/emerald-isle/emerald-isle-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=100076
+Buy_url: https://www.masterofmalt.com/whiskies/emerald-isle/emerald-isle-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/emerald-isle/emerald-isle-whiskey.jpg
 
 Emerald Isle is an Irish single malt bottled by Aceo. The distillery is undisclosed.

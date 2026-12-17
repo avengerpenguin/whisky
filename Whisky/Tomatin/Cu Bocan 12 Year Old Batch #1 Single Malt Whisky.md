@@ -1,6 +1,8 @@
 Title: Cù Bòcan 12 Year Old Batch #1 Single Malt Whisky
 Summary: A lightly peated Highland single malt with tropical fruit, gentle smoke and a Caribbean rum cask finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: mango; ginger; peat smoke
 Flavour_taste: pineapple; caramel; ginger; peat smoke
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126841&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/cu-bocan-12-year-old-batch-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126841
+Buy_url: https://www.masterofmalt.com/whiskies/tomatin/cu-bocan-12-year-old-batch-1-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/cu-bocan-12-year-old-batch-1-whisky.jpg
 
 Cù Bòcan 12 Year Old Batch #1 is a lightly peated Highland single malt distilled at Tomatin and finished in Caribbean rum casks. It is bottled at 46% ABV, with natural colour and without chill filtration.

@@ -1,12 +1,14 @@
 Title: Rebel 100 Kentucky Straight Bourbon Whiskey
 Summary: A 100-proof wheated Kentucky bourbon with sweet, spicy and lightly oaky notes.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet
 Flavour_nose: honey; caramel; cocoa; oak
 Flavour_taste: caramel; vanilla; black pepper; toffee; citrus; oak
 Flavour_finish: cinnamon; vanilla
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=115630&fid=3231&url=https://www.masterofmalt.com/whiskies/rebel-yell/rebel-100-kentucky-straight-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=115630
+Buy_url: https://www.masterofmalt.com/whiskies/rebel-yell/rebel-100-kentucky-straight-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rebel-yell/rebel-100-kentucky-straight-bourbon-whiskey.jpg
 
 Rebel 100 is a wheated Kentucky straight bourbon, bottled at 50% ABV. This 70cl release pairs confectionery sweetness with spice and a warming finish.

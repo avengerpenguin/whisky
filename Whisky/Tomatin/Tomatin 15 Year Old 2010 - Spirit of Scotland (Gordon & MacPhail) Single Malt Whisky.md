@@ -1,6 +1,8 @@
 Title: Tomatin 15 Year Old 2010 - Spirit of Scotland (Gordon & MacPhail) Single Malt Whisky
 Summary: A cask-strength Highland single malt with orchard fruit, vanilla and gentle oak.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; vanilla; honey; oak
 Flavour_taste: malt; vanilla; oak
@@ -11,7 +13,7 @@ Age: 15 years
 ABV: 58.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149335&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-15-year-old-2010-spirit-of-scotland-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149335
+Buy_url: https://www.masterofmalt.com/whiskies/tomatin/tomatin-15-year-old-2010-spirit-of-scotland-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/tomatin-15-year-old-2010-spirit-of-scotland-gordon-and-macphail-whisky.jpg
 
 Distilled in 2010, this Tomatin spent 15 years in a refill bourbon cask before Gordon & MacPhail bottled it for the Spirit of Scotland series. Cask 4450 was released at 58.6% ABV.

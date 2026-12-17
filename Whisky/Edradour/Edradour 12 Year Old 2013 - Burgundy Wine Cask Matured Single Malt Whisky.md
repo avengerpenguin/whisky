@@ -1,12 +1,14 @@
 Title: Edradour 12 Year Old 2013 - Burgundy Wine Cask Matured Single Malt Whisky
 Summary: A fruit-led Highland single malt with berry sweetness, chocolate and a warming, oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; vanilla; dark chocolate; oak
 Flavour_taste: berries; malt; cocoa; oak
 Flavour_finish: berries; oak; vanilla; dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146656&fid=3231&url=https://www.masterofmalt.com/whiskies/edradour/edradour-12-year-old-2013-burgundy-wine-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146656
+Buy_url: https://www.masterofmalt.com/whiskies/edradour/edradour-12-year-old-2013-burgundy-wine-cask-matured-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/edradour/edradour-12-year-old-2013-burgundy-wine-cask-matured-whisky.jpg
 
 Edradour’s 2013 vintage spent 12 years in first-fill Burgundy wine casks before being bottled in 2026. This small-batch Highland single malt comes in a 70cl bottle at 46% ABV.

@@ -1,6 +1,8 @@
 Title: Tomatin 15 Year Old 2009, Cask 1438 – Connoisseurs Choice
 Summary: A fruit-led, cask-strength Tomatin with citrus, vanilla and a gently oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: lemon; orange; vanilla; stone fruit; mango
 Flavour_taste: citrus; vanilla; pineapple; oak
@@ -11,7 +13,7 @@ Age: 15 years
 ABV: 52.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149324&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-15-year-old-2009-cask-1438-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149324
+Buy_url: https://www.masterofmalt.com/whiskies/tomatin/tomatin-15-year-old-2009-cask-1438-connoisseurs-choice-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/tomatin-15-year-old-2009-cask-1438-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this Highland single malt for its Connoisseurs Choice range. Distilled in 2009, it matured for 15 years in refill bourbon barrel 1438, yielding 207 bottles at cask strength.

@@ -9,7 +9,7 @@ Flavour_nose: vanilla; mint
 Flavour_taste: toffee; oak
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/buffalo-trace/buffalo-trace-whiskey/
+Buy_url: https://www.masterofmalt.com/whiskies/buffalo-trace/buffalo-trace-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/buffalo-trace/buffalo-trace-whiskey.jpg
 
 Buffalo Trace is a Kentucky straight bourbon whiskey, matured for many years in new charred oak barrels, where [vanilla]({tag}vanilla) and [toffee]({tag}toffee) meet a rounded, oak-led character.

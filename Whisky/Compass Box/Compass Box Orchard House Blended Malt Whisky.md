@@ -1,6 +1,8 @@
 Title: Compass Box Orchard House Blended Malt Whisky
 Summary: A fruit-forward blended malt Scotch whisky with orchard fruit, gentle sweetness and a touch of smoke.
 Tags: [[Scotch]]; [[Blended malt]]; [[Compass Box]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; pear; citrus
 Flavour_taste: apple; malt; honey; ginger; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; citrus; oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=112434&fid=3231&url=https://www.masterofmalt.com/whiskies/compass-box/compass-box-orchard-house-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112434
+Buy_url: https://www.masterofmalt.com/whiskies/compass-box/compass-box-orchard-house-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/compass-box/compass-box-orchard-house-whisky.jpg
 
 Compass Box Orchard House is a blended malt Scotch whisky bottled at 46% ABV, with natural colour and no chill filtration. Its emphasis is on fresh fruit rather than heavy oak.

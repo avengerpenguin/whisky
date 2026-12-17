@@ -1,6 +1,8 @@
 Title: The Dalmore Cigar Malt Reserve
 Summary: A rich Highland single malt with sweet fruit and toffee, followed by orange, chocolate and spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: caramel; vanilla; cinnamon; berries
 Flavour_taste: toffee; banana; vanilla; sherry
@@ -8,7 +10,7 @@ Flavour_finish: orange; dark chocolate; clove; cinnamon
 ABV: 44%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=12727&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmore-cigar-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=12727
+Buy_url: https://www.masterofmalt.com/whiskies/dalmore-cigar-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalmore-cigar-malt-whisky.jpg
 
 The Dalmore Cigar Malt Reserve is a Highland single malt made with cigar pairing in mind, though it can be enjoyed on its own. It combines whisky matured in American white oak ex-bourbon barrels with spirit finessed in Cabernet Sauvignon barriques and Matusalem Oloroso sherry casks.

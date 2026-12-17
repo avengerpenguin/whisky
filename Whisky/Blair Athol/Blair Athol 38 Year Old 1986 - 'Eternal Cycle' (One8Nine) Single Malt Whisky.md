@@ -1,6 +1,8 @@
 Title: Blair Athol 38 Year Old 1986 - 'Eternal Cycle' (One8Nine) Single Malt Whisky
 Summary: A richly fruited Blair Athol with dark cocoa, oak and a long chocolate-and-orange finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sherried; sweet
 Flavour_nose: berries; dried fruit; oak; almond
 Flavour_taste: berries; cocoa; black pepper; orange
@@ -12,7 +14,7 @@ Vintage: 1986
 Abv: 51.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141792&fid=3231&url=https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-38-year-old-1986-eternal-cycle-one8nine-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141792
+Buy_url: https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-38-year-old-1986-eternal-cycle-one8nine-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/blair-athol/blair-athol-38-year-old-1986-eternal-cycle-one8nine-whisky.jpg
 
 One8Nine’s Eternal Cycle is a 1986 Blair Athol single malt, bottled after 38 years in a single sherry cask. The release comprises 122 bottles at 51.5% ABV.

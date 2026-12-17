@@ -1,12 +1,14 @@
 Title: Glentauchers 14 Year Old 2010 - Spirit of Scotland (Gordon & MacPhail)
 Summary: A cask-strength Glentauchers with orchard fruit, citrus and darker sherry-cask notes.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Glentauchers]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; sherried
 Flavour_nose: citrus; apple; oak; cocoa
 Flavour_taste: pear; vanilla; citrus; dried fruit; dark chocolate
 Flavour_finish: citrus; sherry; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144880&fid=3231&url=https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-14-year-old-2010-spirit-of-scotland-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144880
+Buy_url: https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-14-year-old-2010-spirit-of-scotland-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glentauchers/glentauchers-14-year-old-2010-spirit-of-scotland-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this 2010 Glentauchers from refill sherry butt #900601 for its Spirit of Scotland range. The 14-year-old single malt comes at 64.4% ABV, in a 70cl bottle.

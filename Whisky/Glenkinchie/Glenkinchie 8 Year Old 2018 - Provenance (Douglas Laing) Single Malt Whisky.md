@@ -1,12 +1,14 @@
 Title: Glenkinchie 8 Year Old 2018 - Provenance (Douglas Laing) Single Malt Whisky
 Summary: A floral Lowland single malt with creamy pear and toffee, followed by a fresh, gently oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: malt
 Flavour_taste: pear; toffee
 Flavour_finish: lemon; apple; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148080&fid=3231&url=https://www.masterofmalt.com/whiskies/glenkinchie/glenkinchie-8-year-old-2018-provenance-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148080
+Buy_url: https://www.masterofmalt.com/whiskies/glenkinchie/glenkinchie-8-year-old-2018-provenance-douglas-laing-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenkinchie/glenkinchie-8-year-old-2018-provenance-douglas-laing-whisky.jpg
 
 Douglas Laing bottled this eight-year-old Glenkinchie for its Provenance range. Distilled in 2018, the Lowland single malt matured in a refill hogshead and was bottled at 46% ABV.

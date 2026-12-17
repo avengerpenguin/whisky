@@ -1,6 +1,8 @@
 Title: Williamson 13 Year Old Islay Blended Malt - Living Souls
 Summary: A coastal Islay blended malt with citrus, peat smoke and a gently sweet finish.
 Tags: [[Scotch]]; [[Blended malt]]; [[Islay]]; [[Living Souls]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: almond; lemon; iodine; vanilla
 Flavour_taste: peat smoke; citrus; sea salt; liquorice
@@ -10,7 +12,7 @@ Age: 13 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142168&fid=3231&url=https://www.masterofmalt.com/whiskies/williamson/williamson-13-year-old-islay-blended-malt-living-souls-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142168
+Buy_url: https://www.masterofmalt.com/whiskies/williamson/williamson-13-year-old-islay-blended-malt-living-souls-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/williamson/williamson-13-year-old-islay-blended-malt-living-souls-whisky.jpg
 
 Living Souls’ Williamson is a teaspooned Islay blended malt, matured in refill bourbon casks for 13 years. It is bottled at 46% ABV, without chill filtration or added colouring.

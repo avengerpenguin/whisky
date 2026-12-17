@@ -1,12 +1,14 @@
 Title: Caol Ila 12 Year Old 2011 Baltersan 1584 – Old Particular
 Summary: An independently bottled Islay single malt with bright fruit, sweet malt and a dry, smoky finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Caol Ila]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; fruity; sweet
 Flavour_nose: lemon; apple; vanilla; peat smoke
 Flavour_taste: peat smoke; malt; lemon; pear; vanilla; black pepper; sea salt; oak
 Flavour_finish: peat smoke; lemon; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148284&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-12-year-old-2011-baltersan-1584-old-particular-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148284
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-12-year-old-2011-baltersan-1584-old-particular-douglas-laing-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-12-year-old-2011-baltersan-1584-old-particular-douglas-laing-whisky.jpg
 
 Douglas Laing bottled this 12-year-old Caol Ila for Baltersan 1584 in its Old Particular range. Distilled in 2011, the Islay single malt comes in a 70cl bottle at 48.4% ABV.

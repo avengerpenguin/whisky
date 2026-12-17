@@ -1,6 +1,8 @@
 Title: Barrell Foundation Bourbon Whiskey
 Summary: A 100-proof bourbon blend with honeyed fruit, dark chocolate and a sweetly spiced finish.
 Tags: [[Bourbon]], [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; berries; stone fruit; cocoa; citrus
 Flavour_taste: dark chocolate; cinnamon; lemon
@@ -8,7 +10,7 @@ Flavour_finish: cinnamon; toffee; vanilla
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146061&fid=3231&url=https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-foundation-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=146061
+Buy_url: https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-foundation-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/barrell-craft-spirits/barrell-foundation-bourbon-whiskey.jpg
 
 Barrell Foundation brings together bourbons from Kentucky, Indiana, Tennessee and Maryland. Blended and bottled by Barrell Craft Spirits in Kentucky, it contains components aged from five to nine years and is bottled at 50% ABV.

@@ -1,6 +1,8 @@
 Title: Ardbeg Supernova - Advance Committee Release Single Malt Whisky
 Summary: A powerful Islay single malt with tarry peat smoke, citrus and a long, salty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal
 Flavour_nose: peat smoke; citrus; malt
 Flavour_taste: peat smoke; apple; lemon
@@ -10,7 +12,7 @@ Region: Islay
 ABV: 58.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=10988&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-supernova-advance-committee-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=10988
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-supernova-advance-committee-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-supernova-advance-committee-release-whisky.jpg
 
 Ardbeg’s original Supernova was released to its Committee before the wider Stellar release. This 58.9% ABV single malt puts intense peat alongside fruit and a savoury, salty edge.

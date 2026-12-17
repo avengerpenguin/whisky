@@ -1,6 +1,8 @@
 Title: Green River Rye Whiskey
 Summary: A Kentucky straight rye with bright fruit and mint, a vanilla sweetness and a gently oaky, spicy finish.
 Tags: [[American whiskey]]; [[Rye whiskey]]; [[Green River]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; orange; mint; cinnamon
 Flavour_taste: orange; mint; vanilla; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: rye spice; oak; black pepper
 Distillery: Green River Distilling Co.
 ABV: 47.5%
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138135&fid=3231&url=https://www.masterofmalt.com/whiskies/green-river/green-river-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=138135
+Buy_url: https://www.masterofmalt.com/whiskies/green-river/green-river-rye-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/green-river/green-river-rye-whiskey.jpg
 
 Green River’s Kentucky straight rye is distilled in Owensboro from a mash bill of 95% rye and 5% malted barley. Bottled at 47.5% ABV, it balances fresh fruit and herbal notes with warming spice.

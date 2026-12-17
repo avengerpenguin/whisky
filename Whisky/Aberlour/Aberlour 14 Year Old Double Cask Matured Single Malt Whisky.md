@@ -1,6 +1,8 @@
 Title: Aberlour 14 Year Old Double Cask Matured Single Malt Whisky
 Summary: A sweet, fruit-led Speyside single malt with vanilla, caramel and a lingering honeyed finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Aberlour]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: vanilla; stone fruit; toffee; clove
 Flavour_taste: caramel; berries; coffee; mint
@@ -9,7 +11,7 @@ Age: 14 years
 Abv: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105864&fid=3231&url=https://www.masterofmalt.com/whiskies/aberlour/aberlour-14-year-old-double-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105864
+Buy_url: https://www.masterofmalt.com/whiskies/aberlour/aberlour-14-year-old-double-cask-matured-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aberlour/aberlour-14-year-old-double-cask-matured-whisky.jpg
 
 Aberlour’s 14-year-old Speyside single malt is matured in American oak and sherry casks. Bottled at 40% ABV, it combines a rounded sweetness with dark fruit and gentle spice.

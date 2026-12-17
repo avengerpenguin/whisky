@@ -1,12 +1,14 @@
 Title: Monsieur Balthazar Tronçais Whisky
 Summary: A French whisky with oak, vanilla and cereal notes, followed by a drying, spicy finish.
 Tags: [[French whisky]]
+Country: France
+Style: Multigrain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; vanilla; cinnamon; nutmeg
 Flavour_taste: almond; honey; vanilla; citrus
 Flavour_finish: oak; vanilla; coconut
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121842&fid=3231&url=https://www.masterofmalt.com/whiskies/monsieur-balthazar/troncais-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121842
+Buy_url: https://www.masterofmalt.com/whiskies/monsieur-balthazar/troncais-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/monsieur-balthazar/troncais-whisky.jpg
 
 Monsieur Balthazar’s Tronçais is a French whisky made with corn, malted barley and rye. Matured in new Tronçais oak casks, it is bottled at 45% ABV.

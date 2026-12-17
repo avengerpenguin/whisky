@@ -1,6 +1,8 @@
 Title: Laphroaig 18 Year Old Single Malt Whisky
 Summary: An Islay single malt pairing fruit and sweetness with medicinal smoke and a long, savoury finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: vanilla; apple; leather; iodine; lemon
 Flavour_taste: orange; honey; ginger; iodine; lemon; sea salt
@@ -11,7 +13,7 @@ Bottle_size: 70cl
 Distillery: Laphroaig
 Region: Islay
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135424&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135424
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-18-year-old-whisky.jpg
 
 Laphroaig’s 18-year-old returned in 2024, matured in ex-bourbon American oak barrels. Its fruit and sweetness sit alongside the distillery’s familiar medicinal and smoky character.

@@ -1,12 +1,14 @@
 Title: Uncharted Whisky Single Malt 8 Year Old 2017 Single Malt Whisky
 Summary: A fruit-led Aultmore single malt, independently bottled by Uncharted Whisky, with lemon cake sweetness and a gentle malty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: pear; pineapple; lemon
 Flavour_taste: lemon; vanilla; caramel; oak
 Flavour_finish: pear; vanilla; oak; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143842&fid=3231&url=https://www.masterofmalt.com/whiskies/uncharted-whisky/uncharted-whisky-single-malt-8-year-old-2017-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143842
+Buy_url: https://www.masterofmalt.com/whiskies/uncharted-whisky/uncharted-whisky-single-malt-8-year-old-2017-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/uncharted-whisky/uncharted-whisky-single-malt-8-year-old-2017-whisky.jpg
 
 Uncharted Whisky’s first Blue Collection batch brings together three ex-bourbon barrels from Aultmore. Distilled in 2017 and bottled in 2025 at eight years old, this 70cl single malt is presented at 46% ABV, without added colouring or chill filtration.

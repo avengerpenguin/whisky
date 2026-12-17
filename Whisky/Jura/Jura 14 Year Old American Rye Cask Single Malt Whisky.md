@@ -1,6 +1,8 @@
 Title: Jura 14 Year Old American Rye Cask Single Malt Whisky
 Summary: A fruity, gently spiced Jura single malt, finished in American rye casks.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: citrus; vanilla; mint
 Flavour_taste: apple; caramel; vanilla; cinnamon
@@ -9,7 +11,7 @@ Age: 14 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116070&fid=3231&url=https://www.masterofmalt.com/whiskies/jura/jura-14-year-old-american-rye-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116070
+Buy_url: https://www.masterofmalt.com/whiskies/jura/jura-14-year-old-american-rye-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jura/jura-14-year-old-american-rye-cask-whisky.jpg
 
 Jura 14 Year Old is an island single malt initially matured in American white oak ex-bourbon casks, then finished in American rye casks. It pairs fruit and sweetness with a restrained spiciness.

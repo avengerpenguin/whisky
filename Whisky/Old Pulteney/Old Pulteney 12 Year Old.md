@@ -11,7 +11,7 @@ Flavour_taste: citrus; honey; vanilla; toffee; sea salt
 Flavour_finish: sea salt; oak; vanilla
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pulteney/old-pulteney-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-12-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-12-year-old-whisky/
 
 Old Pulteney 12 Year Old is a poised Highland malt in which bright fruit, creamy sweetness and a coastal savouriness stay in balance.
 

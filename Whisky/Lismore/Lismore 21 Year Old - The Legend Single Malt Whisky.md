@@ -1,12 +1,14 @@
 Title: Lismore 21 Year Old - The Legend Single Malt Whisky
 Summary: A sweet, fruity Speyside single malt with citrus, chocolate and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: citrus
 Flavour_taste: citrus; mint; coconut
 Flavour_finish: sherry; honey; toffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=57802&fid=3231&url=https://www.masterofmalt.com/whiskies/lismore/lismore-21-year-old-the-legend-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=57802
+Buy_url: https://www.masterofmalt.com/whiskies/lismore/lismore-21-year-old-the-legend-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lismore/lismore-21-year-old-the-legend-whisky.jpg
 
 Lismore’s The Legend is a 21-year-old Speyside single malt from an undisclosed distillery, bottled at 43% ABV. Its profile balances confectionery sweetness with fruit and a touch of spice.

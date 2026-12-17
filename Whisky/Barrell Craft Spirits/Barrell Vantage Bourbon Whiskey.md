@@ -1,12 +1,14 @@
 Title: Barrell Vantage Bourbon Whiskey
 Summary: A blend of straight bourbons with a creamy, spicy profile shaped by three types of oak finishing cask.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: cocoa; coconut; pineapple; nutmeg
 Flavour_taste: coffee; oak; cinnamon; honey
 Flavour_finish: stone fruit; ginger; cinnamon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135963&fid=3231&url=https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-vantage-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=135963
+Buy_url: https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-vantage-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/barrell-craft-spirits/barrell-vantage-bourbon-whiskey.jpg
 
 Barrell Vantage is a blend of straight bourbons, with its component whiskeys finished separately in virgin mizunara, French and toasted American oak casks before blending.

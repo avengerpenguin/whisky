@@ -1,6 +1,8 @@
 Title: Ardnoch Blended Malt 5 Year Old (Thompson Bros.)
 Summary: A five-year-old blended malt balancing creamy coconut, tropical fruit and earthy peat smoke.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: coconut; apple
 Flavour_taste: peat smoke
@@ -9,7 +11,7 @@ Age: 5 years
 ABV: 52.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149713&fid=3231&url=https://www.masterofmalt.com/whiskies/thompson-bros/ardnoch-blended-malt-5-year-old-thompson-bros-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149713
+Buy_url: https://www.masterofmalt.com/whiskies/thompson-bros/ardnoch-blended-malt-5-year-old-thompson-bros-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/thompson-bros/ardnoch-blended-malt-5-year-old-thompson-bros-whisky.jpg
 
 Thompson Bros. brings together malt whiskies from Ardnamurchan and Dornoch in this five-year-old Scotch. Bottled at 52.1% ABV, the release is naturally coloured and non-chill filtered.

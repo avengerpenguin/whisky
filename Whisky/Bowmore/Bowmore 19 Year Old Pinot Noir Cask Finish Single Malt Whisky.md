@@ -1,6 +1,8 @@
 Title: Bowmore 19 Year Old Pinot Noir Cask Finish Single Malt Whisky
 Summary: An Islay single malt balancing green apple and honey with gentle smoke and a wine-cask finish.
 Tags: [[Scotch]], [[Single malt]], [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: apple; orange; lemon; honey; wood smoke
 Flavour_taste: apple; honey; citrus; black pepper; dark chocolate
@@ -9,7 +11,7 @@ Age: 19 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142548&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-19-year-old-pinot-noir-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142548
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-19-year-old-pinot-noir-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-19-year-old-pinot-noir-cask-finish-whisky.jpg
 
 Bowmore’s 19-year-old travel-retail release was matured in American oak ex-bourbon casks, then finished in Pinot Noir wine barriques from Burgundy. Its fruit and sweetness sit alongside a restrained smoky character.

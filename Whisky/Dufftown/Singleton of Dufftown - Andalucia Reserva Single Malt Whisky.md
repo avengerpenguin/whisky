@@ -1,12 +1,14 @@
 Title: Singleton of Dufftown - Andalucia Reserva Single Malt Whisky
 Summary: A fruity Speyside single malt with honeyed notes and a Moscatel wine-cask finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; stone fruit; vanilla
 Flavour_taste: honey; caramel; orange
 Flavour_finish: liquorice; orange
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147171&fid=3231&url=https://www.masterofmalt.com/whiskies/dufftown/singleton-of-dufftown-andalucia-reserva-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147171
+Buy_url: https://www.masterofmalt.com/whiskies/dufftown/singleton-of-dufftown-andalucia-reserva-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dufftown/singleton-of-dufftown-andalucia-reserva-whisky.jpg
 
 The Singleton Andalucia Reserva is a Dufftown single malt finished in Moscatel wine casks. This 70cl bottling is bottled at 40% ABV.

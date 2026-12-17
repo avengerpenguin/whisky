@@ -1,12 +1,14 @@
 Title: Glencadam PX Sherry Cask Finish Single Malt Whisky
 Summary: A sweet, fruit-led Highland single malt with dried fruit, chocolate and a lingering coffee finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; dark chocolate; cinnamon
 Flavour_taste: dried fruit; clove; toffee
 Flavour_finish: toffee; ginger; coffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127687&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-px-sherry-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127687
+Buy_url: https://www.masterofmalt.com/whiskies/glencadam/glencadam-px-sherry-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-px-sherry-cask-finish-whisky.jpg
 
 Glencadam Reserva PX is a Highland single malt matured in American oak ex-bourbon casks, then finished in Pedro Ximénez sherry butts. It is bottled at 46% ABV, without chill filtration or added colouring.

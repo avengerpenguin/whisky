@@ -11,7 +11,7 @@ Flavour_taste: pear; orange; honey; vanilla; oak
 Flavour_finish: oak; honey
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/hibiki/hibiki-japanese-harmony-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/hibiki/hibiki-japanese-harmony-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/hibiki/hibiki-japanese-harmony-whisky/
 
 Hibiki Japanese Harmony is a blended Japanese whisky from Suntory. Floral [lemon]({tag}lemon), orchard fruit, [honey]({tag}honey), [vanilla]({tag}vanilla) and fragrant [oak]({tag}oak) give it a graceful, approachable character.
 

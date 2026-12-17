@@ -1,6 +1,8 @@
 Title: WhistlePig 15 Year Old Rye Whiskey
 Summary: A 15-year-old rye finished in Vermont estate oak, with sweet, nutty and spicy notes.
 Tags: [[WhistlePig]]; [[Rye whiskey]]
+Country: United States
+Style: Straight rye whiskey
 Discovery_tags: sweet
 Flavour_nose: caramel; vanilla; oak; rye spice; hazelnut
 Flavour_taste: butterscotch; toffee; dark chocolate; oak; leather
@@ -9,7 +11,7 @@ Age: 15 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=55723&fid=3231&url=https://www.masterofmalt.com/whiskies/whistlepig/whistlepig-15-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=55723
+Buy_url: https://www.masterofmalt.com/whiskies/whistlepig/whistlepig-15-year-old-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/whistlepig/whistlepig-15-year-old-whiskey.jpg
 
 WhistlePig’s 15-year-old rye is finished in oak from its Vermont estate and bottled at 46% ABV. Its character balances confectionery sweetness with spice and an assertive oak presence.

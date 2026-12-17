@@ -1,12 +1,14 @@
 Title: Yamazaki 10 Year Old Single Malt Whisky
 Summary: A discontinued Japanese single malt with a fruity, malty nose, a spiced palate and a dry, honeyed finish.
 Tags: [[Japanese]]; [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; caramel; vanilla; citrus
 Flavour_taste: citrus; oak
 Flavour_finish: honey; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2711&fid=3231&url=https://www.masterofmalt.com/whiskies/yamazaki-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2711
+Buy_url: https://www.masterofmalt.com/whiskies/yamazaki-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yamazaki-10-year-old-whisky.jpg
 
 Yamazaki 10 Year Old is a discontinued single malt from Suntory’s Yamazaki distillery. This 70cl bottling is at 40% ABV.

@@ -10,7 +10,7 @@ Flavour_nose: pear; apple; vanilla; oak
 Flavour_taste: malt; black pepper; oak; peat smoke
 Flavour_finish: peat smoke; oak; black pepper
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/johnnie-walker-green-label-15-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/johnnie-walker-green-label-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/johnnie-walker-green-label-15-year-old-whisky.jpg
 
 Johnnie Walker Green Label 15 Year Old is a blended malt Scotch whisky made from single malts aged for at least 15 years. It brings together orchard fruit, [oak]({tag}oak), pepper and a rich [peat smoke]({tag}peat smoke) finish.

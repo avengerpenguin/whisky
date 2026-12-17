@@ -1,12 +1,14 @@
 Title: Glencadam 18 Year Old Single Malt Whisky
 Summary: A fruity Highland single malt with creamy malt, orchard fruit and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: malt; pineapple
 Flavour_taste: malt; apple; pear
 Flavour_finish: nutmeg; berries; ginger; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=52657&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=52657
+Buy_url: https://www.masterofmalt.com/whiskies/glencadam/glencadam-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-18-year-old-whisky.jpg
 
 Glencadam 18 Year Old is a Highland single malt bottled at 46% ABV, without chill filtration or added colouring.

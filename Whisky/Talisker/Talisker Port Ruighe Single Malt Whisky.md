@@ -1,6 +1,8 @@
 Title: Talisker Port Ruighe Single Malt Whisky
 Summary: A port-finished Skye single malt balancing dark fruit and sweetness with coastal smoke and pepper.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: wood smoke; stone fruit; sea salt
 Flavour_taste: berries; black pepper; peat smoke; sea salt
@@ -10,7 +12,7 @@ Region: Isle of Skye
 ABV: 45.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=23253&fid=3231&url=https://www.masterofmalt.com/whiskies/talisker/talisker-port-ruighe-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=23253
+Buy_url: https://www.masterofmalt.com/whiskies/talisker/talisker-port-ruighe-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/talisker/talisker-port-ruighe-whisky.jpg
 
 Talisker Port Ruighe is a no-age-statement single malt from Skye, finished in port wine casks. The fruit and sweetness sit alongside the distillery’s smoky, maritime character.

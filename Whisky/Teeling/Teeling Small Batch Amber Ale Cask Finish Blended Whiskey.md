@@ -1,6 +1,8 @@
 Title: Teeling Small Batch Amber Ale Cask Finish Blended Whiskey
 Summary: An Irish blend finished in DOT Brew Amber Ale casks, with orchard fruit, spice and a sweet, malty finish.
 Tags: [[Irish]]; [[Blended whiskey]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; lemon; almond
 Flavour_taste: apple; orange; cinnamon; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: toffee; almond; malt
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=114610&fid=3231&url=https://www.masterofmalt.com/whiskies/teeling/teeling-small-batch-amber-ale-cask-finish-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=114610
+Buy_url: https://www.masterofmalt.com/whiskies/teeling/teeling-small-batch-amber-ale-cask-finish-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/teeling/teeling-small-batch-amber-ale-cask-finish-whiskey.jpg
 
 Teeling’s Small Batch collaboration with Dublin’s DOT Brew finishes the Irish blend in casks seasoned with Amber Ale. It is bottled at 46% ABV.

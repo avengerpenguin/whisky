@@ -1,6 +1,8 @@
 Title: Kilchoman Maury Cask Matured Single Malt Whisky
 Summary: An Islay single malt with dried fruit, dark chocolate and earthy peat smoke, matured entirely in ex-Maury wine casks.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: dried fruit; caramel; orange; peat smoke
 Flavour_taste: peat smoke; dark chocolate; dried fruit; black pepper
@@ -10,7 +12,7 @@ Region: Islay
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145739&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-maury-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145739
+Buy_url: https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-maury-cask-matured-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-maury-cask-matured-whisky.jpg
 
 Kilchoman’s limited-edition Maury Cask Matured is an Islay single malt that spent its full maturation in casks previously used for Maury fortified wine. The result brings a rich fruit character alongside the distillery’s peat smoke.

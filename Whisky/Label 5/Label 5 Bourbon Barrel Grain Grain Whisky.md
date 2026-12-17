@@ -1,6 +1,8 @@
 Title: Label 5 Bourbon Barrel Grain Whisky
 Summary: A light single grain Scotch with vanilla, toffee and gentle oak character.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; toffee
 Flavour_taste: vanilla; oak; toffee; hazelnut; coconut
@@ -8,7 +10,7 @@ Flavour_finish: oak; toffee
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135658&fid=3231&url=https://www.masterofmalt.com/whiskies/label-5/label-5-bourbon-barrel-grain-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135658
+Buy_url: https://www.masterofmalt.com/whiskies/label-5/label-5-bourbon-barrel-grain-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/label-5/label-5-bourbon-barrel-grain-whisky.jpg
 
 Label 5 Bourbon Barrel is a single grain Scotch whisky matured exclusively in first-fill ex-bourbon casks. Its light, sweet character makes it a candidate for sipping over ice or mixing in a highball.

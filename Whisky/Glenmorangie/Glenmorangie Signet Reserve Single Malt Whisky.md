@@ -1,6 +1,8 @@
 Title: Glenmorangie Signet Reserve Single Malt Whisky
 Summary: A rich Highland single malt with chocolate, coffee and fruit, finished in Pedro Ximénez sherry casks.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dark chocolate; coffee; orange; dried fruit
 Flavour_taste: cocoa; coffee; toffee; berries; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: cocoa; coffee; toffee; oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136222&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-signet-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136222
+Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-signet-reserve-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-signet-reserve-whisky.jpg
 
 Glenmorangie Signet Reserve takes selected parcels of matured Signet and gives them a further 12 months in Pedro Ximénez sherry casks. The result is a dessert-like Highland single malt with a roasted character and a fruity edge.

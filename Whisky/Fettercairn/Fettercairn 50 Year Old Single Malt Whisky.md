@@ -1,12 +1,14 @@
 Title: Fettercairn 50 Year Old Single Malt Whisky
 Summary: A long-aged Highland single malt with dark fruit, tropical brightness and warming spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pineapple; apple; citrus; coconut
 Flavour_taste: berries; ginger; nutmeg; coffee; caramel
 Flavour_finish: ginger; nutmeg; berries
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=78294&fid=3231&url=https://www.masterofmalt.com/whiskies/fettercairn/fettercairn-50-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=78294
+Buy_url: https://www.masterofmalt.com/whiskies/fettercairn/fettercairn-50-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/fettercairn/fettercairn-50-year-old-whisky.jpg
 Distillery: Fettercairn
 Region: Highland

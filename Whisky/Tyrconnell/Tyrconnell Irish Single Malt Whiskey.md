@@ -1,6 +1,8 @@
 Title: Tyrconnell Irish Single Malt Whiskey
 Summary: A fruity Irish single malt with honeyed cereal, vanilla and a gently spiced oak finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; orange; apple; vanilla
 Flavour_taste: vanilla; malt; lemon
@@ -8,7 +10,7 @@ Flavour_finish: nutmeg; oak; vanilla
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=76505&fid=3231&url=https://www.masterofmalt.com/whiskies/tyrconnell/tyrconnell-irish-whiskey-43/?&countryCodeShort=GB&currencyCode=GBP&sku=76505
+Buy_url: https://www.masterofmalt.com/whiskies/tyrconnell/tyrconnell-irish-whiskey-43/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tyrconnell/tyrconnell-irish-whiskey-43.jpg
 
 Tyrconnell’s signature Irish single malt is double-distilled and bottled here at 43% ABV. Its fruit and sweetness make an approachable pairing, with a drier, spiced edge to the finish.

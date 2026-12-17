@@ -1,6 +1,8 @@
 Title: Clynelish 12 Year Old Cask Strength (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A waxy Highland single malt with banana, vanilla and a softly salty, creamy character.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: banana; vanilla
 Flavour_taste: sea salt; vanilla; orange; coconut
@@ -11,7 +13,7 @@ Bottle_size: 70cl
 Distillery: Clynelish
 Bottler: That Boutique-y Whisky Company
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146958&fid=3231&url=https://www.masterofmalt.com/whiskies/clynelish/clynelish-12-year-old-cask-strength-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146958
+Buy_url: https://www.masterofmalt.com/whiskies/clynelish/clynelish-12-year-old-cask-strength-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/clynelish/clynelish-12-year-old-cask-strength-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company selected this 12-year-old Clynelish from a parcel of decharred and recharred hogsheads. Bottled at a natural cask strength of 54% ABV, it brings the distillery’s waxy character together with creamy fruit and a maritime touch.

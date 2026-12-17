@@ -1,12 +1,14 @@
 Title: Wilderness Trail Small Batch Bourbon (70cl)
 Summary: A wheated Kentucky bourbon with a sweet, toasty character and a fruity, oak-spiced finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; vanilla; cinnamon
 Flavour_taste: caramel; toffee; vanilla
 Flavour_finish: oak; stone fruit; butterscotch; toffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128878&fid=3231&url=https://www.masterofmalt.com/whiskies/wilderness-trail/wilderness-trail-small-batch-bourbon-70cl-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=128878
+Buy_url: https://www.masterofmalt.com/whiskies/wilderness-trail/wilderness-trail-small-batch-bourbon-70cl-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wilderness-trail/wilderness-trail-small-batch-bourbon-70cl-whiskey.jpg
 
 Wilderness Trail’s small-batch wheated bourbon is a Kentucky straight bourbon bottled in bond at 50% ABV. Its mash bill combines corn, wheat and malted barley.

@@ -1,6 +1,7 @@
 Title: Masthouse Single Malt (Double Pot Distilled) Whisky
 Summary: A fruity English single malt with apple, cereal and vanilla notes, a creamy palate and a custard-like finish.
 Tags: [[English Whisky]], [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; malt; vanilla; lemon
 Flavour_taste: citrus
@@ -10,7 +11,7 @@ Country: England
 ABV: 45%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105307&fid=3231&url=https://www.masterofmalt.com/whiskies/copper-rivet-distilery/masthouse-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105307
+Buy_url: https://www.masterofmalt.com/whiskies/copper-rivet-distilery/masthouse-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/copper-rivet-distilery/masthouse-single-malt-whisky.jpg
 
 Copper Rivet’s double-pot-distilled single malt is made in Chatham, Kent, from Kentish malted barley. It is matured in ex-bourbon and virgin American white oak barrels.

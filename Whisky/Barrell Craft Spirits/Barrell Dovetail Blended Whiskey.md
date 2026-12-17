@@ -1,12 +1,14 @@
 Title: Barrell Dovetail Blended Whiskey
 Summary: A cask-strength American whiskey with a fruity, leathery nose and a darker, spiced palate.
 Tags: [[American whiskey]]; [[Blended whiskey]]
+Country: United States
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: citrus; stone fruit; leather
 Flavour_taste: cocoa; nutmeg; black pepper
 Flavour_finish: honey; hazelnut; mint; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135961&fid=3231&url=https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-dovetail-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=135961
+Buy_url: https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-dovetail-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/barrell-craft-spirits/barrell-dovetail-whiskey.jpg
 
 Barrell Dovetail is a cask-strength whiskey blended by Barrell Craft Spirits. Its finishing casks include Dunn Vineyards Cabernet barrels, Port pipes and blackstrap molasses rum casks. Strength varies between releases.

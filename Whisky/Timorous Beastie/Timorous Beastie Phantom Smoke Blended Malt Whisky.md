@@ -1,6 +1,8 @@
 Title: Timorous Beastie Phantom Smoke Blended Malt Whisky
 Summary: A Highland blended malt balancing peat smoke and charred oak with fruit and sweetness.
 Tags: [[Scotch]]; [[Blended malt]]; [[Highland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: peat smoke; oak; stone fruit; honey
 Flavour_taste: peat smoke; honey; vanilla; stone fruit
@@ -8,7 +10,7 @@ Flavour_finish: wood smoke; vanilla; stone fruit
 ABV: 54.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143906&fid=3231&url=https://www.masterofmalt.com/whiskies/timorous-beastie/timorous-beastie-phantom-smoke-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143906
+Buy_url: https://www.masterofmalt.com/whiskies/timorous-beastie/timorous-beastie-phantom-smoke-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/timorous-beastie/timorous-beastie-phantom-smoke-whisky.jpg
 
 Douglas Laing’s Phantom Smoke combines peated Highland malt with classic Timorous Beastie whisky finished in heavily charred Crocodile Casks. The limited release is bottled without added colouring or chill filtration.

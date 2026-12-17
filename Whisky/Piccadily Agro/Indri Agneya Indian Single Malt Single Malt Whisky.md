@@ -1,6 +1,8 @@
 Title: Indri Agneya Indian Single Malt Whisky
 Summary: A lightly peated Indian single malt with orchard and tropical fruit, chocolate and a smoky finish.
 Tags: [[Indian whisky]]; [[Single malt]]
+Country: India
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; sherried
 Flavour_nose: apple; stone fruit; dark chocolate; vanilla; peat smoke
 Flavour_taste: mango; banana; toffee; oak; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; liquorice
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143332&fid=3231&url=https://www.masterofmalt.com/whiskies/piccadily-agro/indri-agneya-indian-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143332
+Buy_url: https://www.masterofmalt.com/whiskies/piccadily-agro/indri-agneya-indian-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/piccadily-agro/indri-agneya-indian-single-malt-whisky.jpg
 
 Indri Agneya is a lightly peated single malt made by Piccadily Distillery in Haryana, India. Matured in ex-bourbon and Pedro Ximénez sherry casks, it is bottled without chill filtration or added colour.

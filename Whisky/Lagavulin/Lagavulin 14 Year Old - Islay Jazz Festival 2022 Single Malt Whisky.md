@@ -1,6 +1,8 @@
 Title: Lagavulin 14 Year Old - Islay Jazz Festival 2022 Single Malt Whisky
 Summary: A cask-strength Islay single malt that balances peat smoke and coastal notes with rich fruit sweetness.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Lagavulin]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: peat smoke; dried fruit; vanilla; sea salt
 Flavour_taste: peat smoke; dried fruit; apple; orange
@@ -10,7 +12,7 @@ Age: 14 years
 ABV: 55.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124422&fid=3231&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-14-year-old-islay-jazz-festival-2022-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124422
+Buy_url: https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-14-year-old-islay-jazz-festival-2022-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lagavulin/lagavulin-14-year-old-islay-jazz-festival-2022-whisky.jpg
 
 Lagavulin’s 2022 Jazz Festival distillery exclusive spent time in refill American oak before a five-year finish in brandy casks. Bottled at cask strength, the 14-year-old release was limited to 3,000 bottles.

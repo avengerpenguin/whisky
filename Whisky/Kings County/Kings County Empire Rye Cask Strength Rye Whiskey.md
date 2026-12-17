@@ -1,6 +1,8 @@
 Title: Kings County Empire Rye Cask Strength Rye Whiskey
 Summary: A cask-strength Brooklyn rye with vanilla, fruit and baking spice over a peppery oak finish.
 Tags: [[American whiskey]]; [[Rye whiskey]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; vanilla; almond
 Flavour_taste: cinnamon; berries; ginger; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: nutmeg; oak
 ABV: 60.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138293&fid=3231&url=https://www.masterofmalt.com/whiskies/kings-county/kings-county-empire-rye-cask-strength-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=138293
+Buy_url: https://www.masterofmalt.com/whiskies/kings-county/kings-county-empire-rye-cask-strength-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kings-county/kings-county-empire-rye-cask-strength-whiskey.jpg
 
 Kings County’s cask-strength Empire Rye is pot-distilled in Brooklyn from 80% New York-grown Danko rye and 20% English malted barley.

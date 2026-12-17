@@ -1,12 +1,14 @@
 Title: Springbank 12 Year Old 1989 - Rum Wood Single Malt Whisky
 Summary: A Campbeltown single malt balancing tropical fruit and sweetness with smoke and a salty edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: banana; citrus; peat smoke
 Flavour_taste: coconut; citrus; banana; toffee
 Flavour_finish: banana; citrus; sea salt; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=108814&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/springbank-12-year-old-1989-rum-wood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=108814
+Buy_url: https://www.masterofmalt.com/whiskies/springbank/springbank-12-year-old-1989-rum-wood-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/springbank-12-year-old-1989-rum-wood-whisky.jpg
 
 Springbank distilled this 12-year-old single malt in 1989 and bottled it in 2002. Drawn from casks that previously held rum, the 70cl release is bottled at 54.6% ABV.

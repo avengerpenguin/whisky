@@ -1,6 +1,8 @@
 Title: Aberlour Casg Annamh Batch 10 Single Malt Whisky
 Summary: A sweet, fruit-led Speyside single malt with sherried richness and warming spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; coffee; honey; malt; orange; ginger
 Flavour_taste: stone fruit; cinnamon; berries; liquorice
@@ -8,7 +10,7 @@ Flavour_finish: apple
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136251&fid=3231&url=https://www.masterofmalt.com/whiskies/aberlour/aberlour-casg-annamh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136251
+Buy_url: https://www.masterofmalt.com/whiskies/aberlour/aberlour-casg-annamh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aberlour/aberlour-casg-annamh-batch-10-whisky.jpg
 
 Aberlour’s Casg Annamh Batch 10 is a Speyside single malt bottled at 48% ABV. The release combines whisky from European oak sherry casks and two types of American oak cask.

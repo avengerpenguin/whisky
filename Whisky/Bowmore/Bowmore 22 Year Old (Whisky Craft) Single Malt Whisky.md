@@ -1,6 +1,8 @@
 Title: Bowmore 22 Year Old (Whisky Craft) Single Malt Whisky
 Summary: A cask-strength Islay single malt balancing tropical fruit and creamy sweetness with coastal peat smoke.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; pear; stone fruit
 Flavour_taste: peat smoke; mango; pineapple; oak
@@ -11,7 +13,7 @@ Age: 22 years
 Abv: 52.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147353&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-22-year-old-whisky-craft-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147353
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-22-year-old-whisky-craft-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-22-year-old-whisky-craft-whisky.jpg
 
 Whisky Craft’s Season Four bottling draws on a single refill barrel of Bowmore. It was bottled at cask strength, with an outturn of 263 bottles.

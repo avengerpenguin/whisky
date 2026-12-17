@@ -1,12 +1,14 @@
 Title: Ledaig 13 Year Old 2009 Double Cask Matured Single Malt Whisky
 Summary: A smoky, fruity Ledaig with red berries, coastal salt and a long finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal; sweet
 Flavour_nose: berries; peat smoke; clove
 Flavour_taste: peat smoke; berries; stone fruit; vanilla; nutmeg; sea salt
 Flavour_finish: peat smoke; berries
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132991&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-13-year-old-2009-double-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132991
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/ledaig-13-year-old-2009-double-cask-matured-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-13-year-old-2009-double-cask-matured-whisky.jpg
 
 This 2009 Ledaig is a 13-year-old single malt from Tobermory distillery on Mull. Matured in red wine and oloroso sherry casks, it was bottled at 53.8% ABV.

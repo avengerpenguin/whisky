@@ -1,6 +1,8 @@
 Title: Rosebank 32 Year Old (bottled 2023) - Release Three Single Malt Whisky
 Summary: A mature Lowland single malt with fruit, gentle spice and a honeyed finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pineapple; ginger; lemon; dried fruit; vanilla
 Flavour_taste: malt; butterscotch; stone fruit; cinnamon; oak
@@ -9,7 +11,7 @@ Age: 32 years
 ABV: 47.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136411&fid=3231&url=https://www.masterofmalt.com/whiskies/rosebank/rosebank-32-year-old-bottled-2023-release-three-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136411
+Buy_url: https://www.masterofmalt.com/whiskies/rosebank/rosebank-32-year-old-bottled-2023-release-three-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rosebank/rosebank-32-year-old-bottled-2023-release-three-whisky.jpg
 
 Rosebank’s third and final Legacy release comes from stocks laid down before the distillery closed in 1993. This 32-year-old Lowland single malt balances fruit and sweetness with a gently drying oak character.

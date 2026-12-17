@@ -1,6 +1,8 @@
 Title: Craigellachie 10 Year Old Batch 15 (That Boutique-y Whisky Company)
 Summary: A sherry-influenced Speyside single malt with dark fruit, chocolate and a nutty, oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; berries; cocoa; vanilla
 Flavour_taste: dried fruit; dark chocolate
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 49.1%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129029&fid=3231&url=https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-10-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129029
+Buy_url: https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-10-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/craigellachie/craigellachie-10-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s 15th Craigellachie batch is a 10-year-old Speyside single malt. It spent time in both oloroso and Pedro Ximénez sherry casks.

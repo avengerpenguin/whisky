@@ -1,6 +1,8 @@
 Title: Irish Single Malt #2 15 Year Old (That Boutique-y Whisky Company)
 Summary: A fruity Irish single malt with orchard fruit, vanilla and a gently spiced finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; banana; honey; vanilla
 Flavour_taste: pear; honey; caramel; vanilla
@@ -10,7 +12,7 @@ Age: 15 years
 ABV: 50.2%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=84549&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/irish-single-malt-2-15-year-old-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=84549
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/irish-single-malt-2-15-year-old-that-boutiquey-whisky-company-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/irish-single-malt-2-15-year-old-that-boutiquey-whisky-company-whiskey.jpg
 
 That Boutique-y Whisky Company bottled this 15-year-old Irish single malt as batch 6, a release of 1,900 bottles. The distillery is undisclosed.

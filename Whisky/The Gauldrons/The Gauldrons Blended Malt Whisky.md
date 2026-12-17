@@ -1,6 +1,8 @@
 Title: The Gauldrons Blended Malt Whisky
 Summary: A Campbeltown blended malt balancing cereal sweetness and coastal salt with smoke and spice.
 Tags: [[Scotch]]; [[Blended malt]]; [[Campbeltown]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; coastal
 Flavour_nose: malt; honey; iodine; peat smoke
 Flavour_taste: sea salt; caramel; malt; oak; peat smoke
@@ -10,7 +12,7 @@ Region: Campbeltown
 ABV: 46.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=68608&fid=3231&url=https://www.masterofmalt.com/whiskies/the-gauldrons/the-gauldrons-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=68608
+Buy_url: https://www.masterofmalt.com/whiskies/the-gauldrons/the-gauldrons-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-gauldrons/the-gauldrons-whisky.jpg
 
 The Gauldrons is Douglas Laing’s small-batch blend of Campbeltown malt whiskies. It is bottled without added colouring or chill filtration.

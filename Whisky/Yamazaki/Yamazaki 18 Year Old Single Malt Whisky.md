@@ -1,6 +1,8 @@
 Title: Yamazaki 18 Year Old Single Malt Whisky
 Summary: A rich Japanese single malt with dried fruit, berry jam and dark chocolate, followed by a long, spicy finish.
 Tags: [[Japanese]]; [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; stone fruit; coffee; oak; sherry
 Flavour_taste: berries; dark chocolate; honey; black pepper
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2712&fid=3231&url=https://www.masterofmalt.com/whiskies/yamazaki-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2712
+Buy_url: https://www.masterofmalt.com/whiskies/yamazaki-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yamazaki-18-year-old-whisky.jpg
 
 Yamazaki 18 is a Japanese single malt from Suntory’s Yamazaki distillery. Matured mainly in sherry oak casks, it brings together fruit, chocolate and spice in a rich, layered style.

@@ -1,6 +1,8 @@
 Title: Yoichi 10 Year Old Single Malt Whisky
 Summary: A fruity, gently smoky Japanese single malt from Yoichi, with a dry, peaty finish.
 Tags: [[Japanese]], [[Single malt]], [[Yoichi]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: fruity; smoky; sweet
 Flavour_nose: stone fruit; peat smoke
 Flavour_taste: dried fruit; vanilla; peat smoke
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=3350&fid=3231&url=https://www.masterofmalt.com/whiskies/yoichi-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=3350
+Buy_url: https://www.masterofmalt.com/whiskies/yoichi-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yoichi-10-year-old-whisky.jpg
 
 This 10-year-old [Japanese]({tag}japanese) [single malt]({tag}single malt) comes from Nikka’s [Yoichi]({tag}yoichi) distillery in Hokkaido. Its appeal lies in the contrast between ripe fruit and a savoury, peaty character.

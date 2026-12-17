@@ -1,6 +1,8 @@
 Title: Chief's Son 5 Year Old Batch 1 - That Boutique-y Whisky Company
 Summary: An Australian single malt with malty sweetness, stewed fruit and a gentle smoky edge.
 Tags: [[Australian whisky]]; [[Single malt]]
+Country: Australia
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: malt; wood smoke; toffee; apple; liquorice
 Flavour_taste: toffee; mint; stone fruit; oak; peat smoke; clove
@@ -11,7 +13,7 @@ Age: 5 years
 ABV: 52.1%
 Size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116113&fid=3231&url=https://www.masterofmalt.com/whiskies/chiefs-son/chiefs-son-5-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116113
+Buy_url: https://www.masterofmalt.com/whiskies/chiefs-son/chiefs-son-5-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chiefs-son/chiefs-son-5-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 Chief’s Son Batch 1 was bottled for That Boutique-y Whisky Company’s Return to Oz collection. This five-year-old single malt matured in an Australian Apera cask, with 462 bottles released.

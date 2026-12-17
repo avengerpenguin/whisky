@@ -1,6 +1,8 @@
 Title: ‘As We Get It’ Highland Single Malt (Ian Macleod) – 60.6%
 Summary: A cask-strength Highland bottling with a sweet orchard-fruit nose, a spicier palate and a peppery finish.
 Tags: [[Scotch]], [[Single malt]], [[Highland]], [[Ian Macleod]], [[Cask strength]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; pear; stone fruit
 Flavour_taste: oak; toffee
@@ -10,7 +12,7 @@ Region: Highland
 ABV: 60.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132659&fid=3231&url=https://www.masterofmalt.com/whiskies/ian-macleod/as-we-get-it-highland-single-malt-ian-macleod-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132659
+Buy_url: https://www.masterofmalt.com/whiskies/ian-macleod/as-we-get-it-highland-single-malt-ian-macleod-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ian-macleod/as-we-get-it-highland-single-malt-ian-macleod-whisky.jpg
 
 Ian Macleod is the bottler, not the distiller, of this Highland [single malt]({tag}single malt) [Scotch]({tag}scotch). The source distillery is undisclosed. Strength varies across the range; this is the 70cl release at 60.6% ABV, bottled at cask strength without chill filtration or added colouring.

@@ -1,6 +1,8 @@
 Title: Laphroaig 35 Year Old Strong Characters - Chapter 2 Dugald Johnston Single Malt Whisky
 Summary: A 35-year-old Islay single malt bringing fruit and pastry together with peat smoke and warming spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: apple
 Flavour_taste: peat smoke; dried fruit
@@ -9,7 +11,7 @@ Age: 35 years
 ABV: 43.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148574&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-35-year-old-strong-characters-chapter-2-dugald-johnston-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148574
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-35-year-old-strong-characters-chapter-2-dugald-johnston-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-35-year-old-strong-characters-chapter-2-dugald-johnston-whisky.jpg
 
 The second chapter of Laphroaig’s Strong Characters series honours Dugald Johnston. This Islay single malt spent 35 years in American white oak ex-bourbon casks.

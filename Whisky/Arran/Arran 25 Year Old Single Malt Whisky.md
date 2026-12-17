@@ -1,6 +1,8 @@
 Title: Arran 25 Year Old Single Malt Whisky
 Summary: A mature Arran single malt with dried fruit, oak and spice, followed by a creamy, chocolate-and-walnut finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: oak; nutmeg; dried fruit
 Flavour_taste: almond; cinnamon; orange; honey; stone fruit
@@ -9,7 +11,7 @@ Age: 25 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105626&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/arran-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105626
+Buy_url: https://www.masterofmalt.com/whiskies/arran/arran-25-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/arran-25-year-old-whisky.jpg
 
 Arran’s 25 Year Old is an island single malt matured in a combination of ex-sherry and bourbon casks. It is bottled without chill filtration or added colouring.

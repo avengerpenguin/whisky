@@ -1,12 +1,14 @@
 Title: Glen Spey 14 Year Old 2007 PX Finish - Benchmark (Murray McDavid) Single Malt Whisky
 Summary: A PX-finished Speyside single malt with coffee, caramel, dark fruit and a gently spiced finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: coffee; caramel; malt; almond
 Flavour_taste: berries; cocoa; oak; malt; caramel
 Flavour_finish: cinnamon; cocoa; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126098&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-14-year-old-2007-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126098
+Buy_url: https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-14-year-old-2007-benchmark-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-spey/glen-spey-14-year-old-2007-benchmark-murray-mcdavid-whisky.jpg
 
 Murray McDavid bottled this Glen Spey single malt for its Benchmark range. Distilled in 2007 and bottled in 2023 at 14 years old, it spent its final three years in a first-fill Pedro Ximénez sherry hogshead after maturation in a bourbon hogshead. Cask 806169 yielded 181 bottles at 50.1% ABV.

@@ -1,6 +1,8 @@
 Title: Smokehead 15 Year Old Islay Single Malt Whisky
 Summary: A smoky Islay single malt with citrus, vanilla and a coastal finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; lemon; leather
 Flavour_taste: peat smoke; citrus; vanilla; oak
@@ -9,7 +11,7 @@ Age: 15 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141672&fid=3231&url=https://www.masterofmalt.com/whiskies/smokehead/smokehead-15-year-old-islay-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141672
+Buy_url: https://www.masterofmalt.com/whiskies/smokehead/smokehead-15-year-old-islay-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/smokehead/smokehead-15-year-old-islay-single-malt-whisky.jpg
 
 Smokehead 15 Year Old is an Islay single malt bottled at 43% ABV. Its smoky character is balanced by citrus and vanilla, with a salty edge that carries into the finish.

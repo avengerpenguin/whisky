@@ -1,6 +1,8 @@
 Title: The Epicurean 12 Year Old Blended Malt Whisky
 Summary: A Lowland blended malt with citrus, peach and sweet barley notes, followed by a grassy, gently sweet finish.
 Tags: [[Scotch]]; [[Blended malt]]; [[Lowland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; malt; citrus
 Flavour_taste: citrus; stone fruit; pear
@@ -10,7 +12,7 @@ Age: 12 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=103311&fid=3231&url=https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=103311
+Buy_url: https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-epicurean/the-epicurean-12-year-old-whisky.jpg
 
 Douglas Laing’s 12-year-old Epicurean brings together single malts from Scotland’s Lowlands. This blended malt is bottled at 46% ABV.

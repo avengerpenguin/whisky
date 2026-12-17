@@ -1,6 +1,8 @@
 Title: Reference Series II Blended Malt Whisky
 Summary: A blended malt Scotch with honeyed fruit, sherried richness and a cocoa-and-oak finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: honey; orange; pineapple; oak
 Flavour_taste: sherry; malt; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: oak; cocoa
 ABV: 47.5%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=30551&fid=3231&url=https://www.masterofmalt.com/whiskies/reference-series/reference-series-ii-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=30551
+Buy_url: https://www.masterofmalt.com/whiskies/reference-series/reference-series-ii-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/reference-series/reference-series-ii-whisky.jpg
 
 Reference Series II is the middle control whisky in a trio designed for comparing blends with different proportions of older malt. It combines blended malts with single malts; it is not itself a single malt.

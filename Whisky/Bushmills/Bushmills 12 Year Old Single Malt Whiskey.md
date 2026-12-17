@@ -1,6 +1,8 @@
 Title: Bushmills 12 Year Old Single Malt Whiskey
 Summary: A fruit-led Irish single malt with honeyed sweetness, nutty malt and a gently spiced finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; apple; honey; caramel
 Flavour_taste: apple; honey; caramel; dried fruit; malt
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144366&fid=3231&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-12-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=144366
+Buy_url: https://www.masterofmalt.com/whiskies/bushmills/bushmills-12-year-old-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bushmills/bushmills-12-year-old-whiskey.jpg
 
 Bushmills 12 Year Old is a triple-distilled Irish single malt matured in bourbon barrels and Oloroso sherry butts, then finished in Marsala wine casks. It combines orchard fruit with a richer, nutty sweetness.

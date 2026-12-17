@@ -1,6 +1,8 @@
 Title: Benriach 31 Year Old - Shades Of Smoke Single Malt Whisky
 Summary: A mature Speyside single malt balancing gentle smoke with citrus, honey and chocolate.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Benriach]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: citrus; honey; dark chocolate
 Flavour_taste: cocoa; orange; caramel; honey
@@ -9,7 +11,7 @@ Age: 31 years
 ABV: 48.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145303&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-31-year-old-shades-of-smoke-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145303
+Buy_url: https://www.masterofmalt.com/whiskies/benriach/benriach-31-year-old-shades-of-smoke-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-31-year-old-shades-of-smoke-whisky.jpg
 
 Benriach’s first Shades of Smoke release is a 31-year-old Speyside single malt made from whisky laid down in 1994. Its profile places fruit and sweetness alongside a gentle, juniper-like smokiness.

@@ -1,12 +1,14 @@
 Title: Loch Lomond 25 Year Old Single Malt Whisky
 Summary: A Highland single malt with pear, caramel and cinnamon, finishing dry with a trace of wood smoke.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: oak; coconut; pear
 Flavour_taste: caramel; stone fruit; pear; citrus; cinnamon
 Flavour_finish: wood smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134827&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134827
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-25-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-25-year-old-whisky.jpg
 ABV: 46%
 Age: 25 years

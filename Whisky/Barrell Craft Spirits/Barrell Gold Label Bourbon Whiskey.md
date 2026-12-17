@@ -1,6 +1,8 @@
 Title: Barrell Gold Label Bourbon Whiskey
 Summary: An 18-year-old, cask-strength bourbon with tropical fruit, mature oak and a creamy, gently herbal finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: citrus; mango; pineapple; coconut
 Flavour_taste: oak; vanilla; clove; mint; walnut
@@ -8,7 +10,7 @@ Flavour_finish: vanilla
 ABV: 51.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141678&fid=3231&url=https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-gold-label-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=141678
+Buy_url: https://www.masterofmalt.com/whiskies/barrell-craft-spirits/barrell-gold-label-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/barrell-craft-spirits/barrell-gold-label-bourbon-whiskey.jpg
 
 Barrell’s second Gold Label Bourbon brings together straight bourbons distilled and aged in Indiana, Kentucky and Tennessee. Matured for 18 years and bottled at cask strength, the blend includes a component given secondary maturation in toasted virgin American oak.

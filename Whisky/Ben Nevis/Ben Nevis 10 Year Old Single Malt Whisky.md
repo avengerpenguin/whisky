@@ -1,12 +1,14 @@
 Title: Ben Nevis 10 Year Old Single Malt Whisky
 Summary: A Highland single malt with orange and honey on the nose, a malty, chocolate-rich palate and a sweet finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: orange; honey; vanilla
 Flavour_taste: malt; dark chocolate; toffee; peat smoke
 Flavour_finish: toffee; caramel; coffee; dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=60301&fid=3231&url=https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=60301
+Buy_url: https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ben-nevis/ben-nevis-10-year-old-whisky.jpg
 
 Ben Nevis 10 Year Old is a Highland single malt bottled at 46% ABV. Its rich fruit and cereal character is balanced by a darker, gently smoky side.

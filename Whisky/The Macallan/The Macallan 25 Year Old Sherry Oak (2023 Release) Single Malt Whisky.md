@@ -1,6 +1,8 @@
 Title: The Macallan 25 Year Old Sherry Oak (2023 Release)
 Summary: Dried orange and raisins lead into toasted almond and candied ginger, with dark chocolate and oak lingering on the finish.
 Tags: [[The Macallan]], [[Scotch]], [[Single malt]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sherried; fruity; sweet
 Flavour_nose: orange; dried fruit; oak; ginger
 Flavour_taste: dried fruit; almond; stone fruit; ginger
@@ -9,7 +11,7 @@ Age: 25 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129065&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-25-year-old-sherry-oak-2023-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129065
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-25-year-old-sherry-oak-2023-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-25-year-old-sherry-oak-2023-release-whisky.jpg
 
 The 2023 release from [The Macallan]({tag}the macallan) is a 25-year-old [Speyside]({tag}speyside) [single malt]({tag}single malt) [Scotch]({tag}scotch), bottled at 43% ABV. It matured exclusively in [sherry]({tag}sherry)-seasoned [oak]({tag}oak) casks from Jerez. The tasting notes below draw on published producer and specialist retailer descriptions.

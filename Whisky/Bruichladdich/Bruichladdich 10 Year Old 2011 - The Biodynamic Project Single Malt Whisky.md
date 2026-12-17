@@ -1,6 +1,8 @@
 Title: Bruichladdich 10 Year Old 2011 - The Biodynamic Project Single Malt Whisky
 Summary: A fruity Islay single malt made with biodynamically grown barley, showing creamy sweetness and a gently coastal finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]; [[Bruichladdich]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: stone fruit; vanilla; orange; apple
 Flavour_taste: stone fruit; pear; vanilla; caramel; cocoa; oak
@@ -12,7 +14,7 @@ Distilled: 2011
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142934&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-10-year-old-2011-the-biodynamic-project-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142934
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-10-year-old-2011-the-biodynamic-project-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/bruichladdich-10-year-old-2011-the-biodynamic-project-whisky.jpg
 
 Bruichladdich distilled this Islay single malt in 2011 from biodynamically grown Westminster barley from Yatesbury House Farm in England. It spent 10 years in first-fill ex-American oak casks and was bottled without chill filtration or added colouring.

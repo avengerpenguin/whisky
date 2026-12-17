@@ -1,6 +1,8 @@
 Title: Laphroaig 12 Year Old Single Malt Whisky
 Summary: A smoky, coastal Islay single malt with apple and honey on the nose and a savoury, medicinal finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]; [[Laphroaig]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; fruity; sweet
 Flavour_nose: peat smoke; apple; honey; vanilla; sea salt
 Flavour_taste: wood smoke; sea salt; stone fruit; liquorice; berries
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=150009&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=150009
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-12-year-old-whisky.jpg
 
 Laphroaig’s 12-year-old single malt was created for travel retail and matured in American oak ex-bourbon barrels. Bottled at 46% ABV, it is neither chill-filtered nor artificially coloured.

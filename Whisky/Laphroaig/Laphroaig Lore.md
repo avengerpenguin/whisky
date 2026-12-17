@@ -11,7 +11,7 @@ Flavour_taste: peat smoke; sea salt; dark chocolate; sherry; black pepper
 Flavour_finish: peat smoke; honey; oak; sea salt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-lore-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-lore-whisky/
 
 Laphroaig Lore combines older and younger Islay single malts for a layered take on the distillery's smoky, maritime style.
 

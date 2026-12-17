@@ -1,12 +1,14 @@
 Title: Bowmore 18 Year Old - Fèis Ìle 2023 Single Malt Whisky
 Summary: A sherried Islay single malt with dried fruit, gentle smoke and a savoury finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
 Flavour_nose: dried fruit; caramel; peat smoke
 Flavour_taste: dried fruit; berries; peat smoke; sea salt; ginger
 Flavour_finish: caramel; sea salt; peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137161&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-18-year-old-feis-ile-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137161
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-18-year-old-feis-ile-2023-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-18-year-old-feis-ile-2023-whisky.jpg
 
 Bowmore’s 2023 Fèis Ìle release is an 18-year-old Islay single malt bottled at 52.8% ABV. It brings together whisky matured in Oloroso sherry casks, including a portion finished in Pedro Ximénez casks.

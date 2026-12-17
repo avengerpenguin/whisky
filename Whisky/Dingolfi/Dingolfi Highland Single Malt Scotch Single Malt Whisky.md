@@ -1,6 +1,8 @@
 Title: Dingolfi Highland Single Malt Scotch Whisky
 Summary: A nutty Highland single malt with orchard fruit, vanilla and a cocoa-and-coffee finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; honey; pear
 Flavour_taste: apple; oak
@@ -8,7 +10,7 @@ Flavour_finish: cocoa; hazelnut; coffee
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148595&fid=3231&url=https://www.masterofmalt.com/whiskies/dingolfi/dingolfi-highland-single-malt-scotch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148595
+Buy_url: https://www.masterofmalt.com/whiskies/dingolfi/dingolfi-highland-single-malt-scotch-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dingolfi/dingolfi-highland-single-malt-scotch-whisky.jpg
 
 Dingolfi Spirits’ Highland single malt is matured in selected ex-bourbon oak casks and bottled at 46% ABV without chill filtration.

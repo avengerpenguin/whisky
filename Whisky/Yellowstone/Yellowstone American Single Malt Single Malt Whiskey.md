@@ -1,6 +1,8 @@
 Title: Yellowstone American Single Malt Whiskey
 Summary: An American single malt with honeyed cereal, orchard fruit and a spiced oak finish.
 Tags: [[American whiskey]], [[Single malt]]
+Country: United States
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; honey; stone fruit
 Flavour_taste: pear; honey; stone fruit; dried fruit; malt
@@ -8,7 +10,7 @@ Flavour_finish: oak; cinnamon; walnut; nutmeg
 ABV: 54%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135260&fid=3231&url=https://www.masterofmalt.com/whiskies/yellowstone/yellowstone-american-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=135260
+Buy_url: https://www.masterofmalt.com/whiskies/yellowstone/yellowstone-american-single-malt-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yellowstone/yellowstone-american-single-malt-whiskey.jpg
 
 Yellowstone’s American single malt is made from malted barley and bottled at 54% ABV. Its profile brings together cereal sweetness and fruit before a spiced, nutty finish.

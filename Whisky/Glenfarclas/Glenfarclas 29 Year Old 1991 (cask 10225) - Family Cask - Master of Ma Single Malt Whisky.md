@@ -1,12 +1,14 @@
 Title: Glenfarclas 29 Year Old 1991, Cask 10225 – Family Cask Master of Malt Exclusive
 Summary: A single-cask Glenfarclas with dried fruit and coffee on the nose, a leathery, spicy palate and a minty oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sherried; fruity
 Flavour_nose: dried fruit; dark chocolate; oak; coffee; citrus
 Flavour_taste: malt; cocoa; leather; citrus; ginger; nutmeg
 Flavour_finish: butterscotch; mint; black pepper; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=110983&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-29-year-old-1991-cask-10225-family-cask-master-of-malt-exclusive-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=110983
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-29-year-old-1991-cask-10225-family-cask-master-of-malt-exclusive-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas/glenfarclas-29-year-old-1991-cask-10225-family-cask-master-of-malt-exclusive-whisky.jpg
 
 Glenfarclas distilled this Speyside single malt in 1991 and bottled it in 2021 for Master of Malt. The 29-year-old whisky matured in refill Oloroso sherry hogshead 10225, yielding 213 bottles at 55% ABV.

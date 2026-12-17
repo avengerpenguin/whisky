@@ -1,6 +1,8 @@
 Title: Kilkerran Work In Progress (5th Release) - Sherry Wood Single Malt Whisky
 Summary: A Campbeltown single malt balancing fruit and sweetness with peat smoke and a salty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: orange; honey; peat smoke
 Flavour_taste: dried fruit; toffee; sea salt; peat smoke
@@ -10,7 +12,7 @@ Region: Campbeltown
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=22356&fid=3231&url=https://www.masterofmalt.com/whiskies/glengyle/kilkerran-work-in-progress-5th-release-sherry-wood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=22356
+Buy_url: https://www.masterofmalt.com/whiskies/glengyle/kilkerran-work-in-progress-5th-release-sherry-wood-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glengyle/kilkerran-work-in-progress-5th-release-sherry-wood-whisky.jpg
 
 Kilkerran’s fifth Work in Progress release appeared in separate Bourbon Wood and Sherry Wood editions. This is the Sherry Wood bottling, a single malt from Glengyle distillery.

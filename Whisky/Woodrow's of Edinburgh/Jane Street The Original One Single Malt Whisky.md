@@ -1,6 +1,8 @@
 Title: Jane Street The Original One Single Malt Whisky
 Summary: A creamy, fruit-led single malt Scotch with honey, citrus and a gentle malty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; honey; lemon; oak
 Flavour_taste: malt; citrus; oak
@@ -8,7 +10,7 @@ Flavour_finish: malt
 ABV: 48.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144610&fid=3231&url=https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/jane-street-the-original-one-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144610
+Buy_url: https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/jane-street-the-original-one-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/woodrows-of-edinburgh/jane-street-the-original-one-whisky.jpg
 
 The Original One is a single malt Scotch bottled by Woodrow’s of Edinburgh for its Jane Street collection. Its profile leans towards gentle fruit and sweetness rather than assertive wood.

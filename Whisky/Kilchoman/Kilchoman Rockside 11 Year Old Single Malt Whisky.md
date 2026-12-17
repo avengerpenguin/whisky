@@ -1,6 +1,8 @@
 Title: Kilchoman Rockside 11 Year Old Single Malt Whisky
 Summary: A lightly peated Islay single malt balancing citrus and tropical fruit with soft sweetness and coastal smoke.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]; [[Kilchoman]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: orange; lemon; honey; pineapple; peat smoke
 Flavour_taste: citrus; pineapple; toffee; apple; caramel; peat smoke
@@ -9,7 +11,7 @@ Age: 11 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147153&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-rockside-11-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147153
+Buy_url: https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-rockside-11-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-rockside-11-year-old-whisky.jpg
 
 Kilchoman’s Rockside 11 is made from barley grown at the distillery’s Islay farm. Matured in a combination of ex-bourbon and ex-sherry casks, it is a lighter-peated expression in the core range.

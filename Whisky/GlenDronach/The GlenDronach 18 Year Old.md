@@ -10,7 +10,7 @@ Flavour_nose: toffee; dried fruit; walnut; orange
 Flavour_taste: dried fruit; walnut; orange; dark chocolate; cinnamon
 Flavour_finish: walnut; dark chocolate; oak; cinnamon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-18-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-18-year-old-whisky.jpg
 
 The GlenDronach 18 Year Old is a Highland single malt matured in Oloroso sherry casks, combining [dried fruit]({tag}dried fruit), [walnut]({tag}walnut), orange and dark chocolate notes.

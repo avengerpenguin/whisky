@@ -1,12 +1,14 @@
 Title: Glencadam Riserva di Amarone Single Malt Whisky
 Summary: A fruity Highland single malt with cherry, almond and spice, followed by a chocolate and coffee finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: almond; dried fruit
 Flavour_taste: berries; ginger; liquorice; orange; cocoa; oak
 Flavour_finish: berries; coffee; dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137273&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-amarone-wine-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137273
+Buy_url: https://www.masterofmalt.com/whiskies/glencadam/glencadam-amarone-wine-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-amarone-wine-cask-finish-whisky.jpg
 ABV: 46%
 Bottle_size: 70cl

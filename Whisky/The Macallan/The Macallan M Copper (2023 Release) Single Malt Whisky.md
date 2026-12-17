@@ -1,6 +1,8 @@
 Title: The Macallan M Copper (2023 Release) Single Malt Whisky
 Summary: A fruit-led Speyside single malt with confectionery sweetness, malty depth and a toasted oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: banana; pear; stone fruit; malt; vanilla; lemon
 Flavour_taste: pear; banana; malt; oak
@@ -8,7 +10,7 @@ Flavour_finish: oak
 ABV: 42%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132198&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-m-copper-2023-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132198
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-m-copper-2023-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-m-copper-2023-release-whisky.jpg
 
 The Macallan’s 2023 M Copper celebrates the distillery’s small spirit stills, with a copper-coloured Lalique crystal decanter to match. This naturally coloured single malt is bottled at 42% ABV.

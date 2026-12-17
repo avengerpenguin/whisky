@@ -1,6 +1,8 @@
 Title: Benriach Malting Season (Second Edition) Single Malt Whisky
 Summary: A sweet, malty Speyside single malt with vanilla, citrus and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; vanilla; orange; almond
 Flavour_taste: malt; vanilla; caramel; citrus
@@ -10,7 +12,7 @@ Region: Speyside
 ABV: 48.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124226&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-malting-season-second-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124226
+Buy_url: https://www.masterofmalt.com/whiskies/benriach/benriach-malting-season-second-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-malting-season-second-edition-whisky.jpg
 
 Benriach’s second Malting Season edition celebrates its traditional floor maltings. Made with Concerto barley malted at the distillery, it was matured in first-fill bourbon casks and bottled in 2022.

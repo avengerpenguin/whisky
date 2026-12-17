@@ -1,6 +1,8 @@
 Title: Dad's Hat 6 Year Old (That Boutique-y Whisky Company) Rye Whiskey
 Summary: A cask-strength Pennsylvania rye with dried fruit, warm spice and a cocoa-rich finish.
 Tags: [[American whiskey]]; [[Rye whiskey]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: fruity; sweet
 Flavour_nose: dried fruit; stone fruit; rye spice
 Flavour_taste: berries; clove; cinnamon; oak
@@ -11,7 +13,7 @@ Bottle_size: 50cl
 Bottler: That Boutique-y Whisky Company
 Batch: 1
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=120805&fid=3231&url=https://www.masterofmalt.com/whiskies/dads-hat/dads-hat-6-year-old-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=120805
+Buy_url: https://www.masterofmalt.com/whiskies/dads-hat/dads-hat-6-year-old-that-boutiquey-whisky-company-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dads-hat/dads-hat-6-year-old-that-boutiquey-whisky-company-whiskey.jpg
 
 That Boutique-y Whisky Company's first batch of Dad's Hat rye comes from Pennsylvania and was bottled at natural cask strength. The release yielded 289 bottles.

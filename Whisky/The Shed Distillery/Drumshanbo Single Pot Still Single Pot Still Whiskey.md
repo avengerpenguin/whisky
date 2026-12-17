@@ -1,6 +1,7 @@
 Title: Drumshanbo Single Pot Still Irish Whiskey
 Summary: A creamy Irish single pot still whiskey with vanilla, dried fruit and warming spice.
 Tags: [[Irish]], [[Single pot still]]
+Style: Single pot still whiskey
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: vanilla; dried fruit
 Flavour_taste: sherry; oak; citrus; caramel
@@ -10,7 +11,7 @@ Country: Ireland
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=104461&fid=3231&url=https://www.masterofmalt.com/whiskies/the-shed-distillery/drumshanbo-single-pot-still-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=104461
+Buy_url: https://www.masterofmalt.com/whiskies/the-shed-distillery/drumshanbo-single-pot-still-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-shed-distillery/drumshanbo-single-pot-still-whiskey.jpg
 
 Drumshanbo’s single pot still whiskey is triple distilled at The Shed Distillery in County Leitrim from malted and unmalted Irish barley and Irish Barra oats. It matures in Kentucky bourbon and Oloroso sherry casks and is bottled without added colour or chill filtration.

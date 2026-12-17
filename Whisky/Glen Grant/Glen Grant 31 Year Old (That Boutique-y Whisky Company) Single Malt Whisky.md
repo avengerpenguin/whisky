@@ -1,6 +1,8 @@
 Title: Glen Grant 31 Year Old Batch 2 (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A mature Glen Grant with dried and tropical fruit, creamy butterscotch and a lingering oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; dried fruit; stone fruit; vanilla; oak
 Flavour_taste: butterscotch; pineapple; mango; oak
@@ -12,7 +14,7 @@ Abv: 44.4%
 Bottle_size: 50cl
 Batch: 2
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129037&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-grant/glen-grant-31-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129037
+Buy_url: https://www.masterofmalt.com/whiskies/glen-grant/glen-grant-31-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-grant/glen-grant-31-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s second Glen Grant batch was laid down in October 1991 and matured in a single refill ex-bourbon hogshead. The 31-year-old single malt was bottled at 44.4% ABV, with 264 bottles released.

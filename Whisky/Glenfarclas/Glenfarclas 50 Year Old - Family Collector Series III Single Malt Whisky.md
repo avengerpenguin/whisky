@@ -1,6 +1,8 @@
 Title: Glenfarclas 50 Year Old - Family Collector Series III Single Malt Whisky
 Summary: A 50-year-old Glenfarclas with sherry, toffee and dried fruit, bottled for the Family Collector Series.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: sherry; caramel; butterscotch; dried fruit
 Flavour_taste: toffee; dark chocolate; dried fruit
@@ -9,7 +11,7 @@ Age: 50 years
 ABV: 41.1%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=51685&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-50-year-old-family-collector-series-iii-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=51685
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-50-year-old-family-collector-series-iii-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas/glenfarclas-50-year-old-family-collector-series-iii-whisky.jpg
 
 The third release in Glenfarclas’ Family Collector Series is a 50-year-old Speyside single malt matured in former Oloroso sherry casks. It was bottled at 41.1% ABV, with 937 bottles released.

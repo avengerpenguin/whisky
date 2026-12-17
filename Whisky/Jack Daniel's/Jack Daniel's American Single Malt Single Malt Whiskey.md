@@ -1,6 +1,7 @@
 Title: Jack Daniel's American Single Malt Whiskey
 Summary: A Tennessee single malt with dark fruit, chocolate and a subtle Oloroso sherry finish.
 Tags: [[American whiskey]], [[Single malt]]
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: oak; cocoa; dried fruit; toffee
 Flavour_taste: dark chocolate; berries; dried fruit; vanilla
@@ -11,7 +12,7 @@ Region: Tennessee
 ABV: 45%
 Bottle_size: 100cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132710&fid=3231&url=https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-american-single-malt-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=132710
+Buy_url: https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-american-single-malt-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jack-daniels/jack-daniels-american-single-malt-whiskey.jpg
 
 Jack Daniel's American Single Malt is made from 100% malted barley in Lynchburg, Tennessee. Charcoal mellowed before ageing, it matures in new charred American white oak barrels and is finished in Oloroso sherry casks.

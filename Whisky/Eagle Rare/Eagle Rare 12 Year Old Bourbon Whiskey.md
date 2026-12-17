@@ -1,6 +1,8 @@
 Title: Eagle Rare 12 Year Old Bourbon Whiskey
 Summary: A 12-year-old Kentucky bourbon balancing toasted oak and almond with vanilla, caramel and a warming finish.
 Tags: [[Bourbon]]; [[American Whiskey]]; [[Eagle Rare]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; almond; caramel; cocoa; orange
 Flavour_taste: vanilla; oak; toffee; caramel
@@ -10,7 +12,7 @@ Age: 12 years
 ABV: 47.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145056&fid=3231&url=https://www.masterofmalt.com/whiskies/eagle-rare/eagle-rare-12-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=145056
+Buy_url: https://www.masterofmalt.com/whiskies/eagle-rare/eagle-rare-12-year-old-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/eagle-rare/eagle-rare-12-year-old-whiskey.jpg
 
 Eagle Rare 12 Year Old is a Kentucky straight bourbon from Buffalo Trace, made with the distillery’s Mash Bill #1 and aged for at least 12 years. This 70cl bottling comes in at 47.5% ABV.

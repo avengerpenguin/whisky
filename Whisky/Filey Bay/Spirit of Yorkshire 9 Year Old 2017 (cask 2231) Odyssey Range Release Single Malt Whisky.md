@@ -1,6 +1,8 @@
 Title: Spirit of Yorkshire 9 Year Old 2017 Cask 2231 – The Auld & The Bold
 Summary: A fruit-forward English single malt with notes of apricot, pineapple, ginger and honey.
 Tags: [[Single malt]], [[English whisky]], [[Spirit of Yorkshire]], [[Berry Bros. & Rudd]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; berries; orange; pineapple; honey
 Flavour_taste: stone fruit; ginger; malt
@@ -13,7 +15,7 @@ Cask: 2231
 ABV: 57.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146932&fid=3231&url=https://www.masterofmalt.com/whiskies/filey-bay/spirit-of-yorkshire-9-year-old-2017-cask-2231-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146932
+Buy_url: https://www.masterofmalt.com/whiskies/filey-bay/spirit-of-yorkshire-9-year-old-2017-cask-2231-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/filey-bay/spirit-of-yorkshire-9-year-old-2017-cask-2231-odyssey-range-release-the-auld-and-the-bold-berry-bros-and-rudd-whisky.jpg
 
 Distilled in 2017 and bottled by Berry Bros. & Rudd for its Odyssey collection, this nine-year-old English single malt spent much of its maturation in an ex-Moscatel cask. Cask 2231 yielded 318 bottles at 57.1% ABV.

@@ -1,12 +1,14 @@
 Title: Laphroaig 10 Year Old Original Cask Strength - 2000s (55.7%) Single Malt Whisky
 Summary: A cask-strength Islay single malt with peaty smoke, orchard fruit and a medicinal, coastal edge.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]; [[Laphroaig]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal
 Flavour_nose: peat smoke; apple; pear; vanilla
 Flavour_taste: peat smoke; iodine; sea salt; vanilla
 Flavour_finish: peat smoke; apple
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2456&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-2000s-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2456
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-2000s-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-10-year-old-cask-strength-2000s-whisky.jpg
 
 This 2000s bottling of Laphroaig’s 10-year-old Original Cask Strength is an Islay single malt at 55.7% ABV, presented here in a 70cl bottle. Reviews describe a smoky, medicinal whisky with touches of fruit and sweetness.

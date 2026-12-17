@@ -1,6 +1,8 @@
 Title: Teaninich 13 Year Old 2012 - Whiskyheroes (Brave New Spirits) Single Malt Whisky
 Summary: A Highland single malt with orchard fruit, nuts and a dry, spicy finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sherried
 Flavour_nose: caramel; oak
 Flavour_taste: vanilla
@@ -12,7 +14,7 @@ Vintage: 2012
 Abv: 51.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145140&fid=3231&url=https://www.masterofmalt.com/whiskies/teaninich/teaninich-13-year-old-2012-whiskyheroes-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145140
+Buy_url: https://www.masterofmalt.com/whiskies/teaninich/teaninich-13-year-old-2012-whiskyheroes-brave-new-spirits-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/teaninich/teaninich-13-year-old-2012-whiskyheroes-brave-new-spirits-whisky.jpg
 
 Brave New Spirits bottled this 2012 Teaninich as Captain Shug and the Second Sight for its Whiskyheroes series. The 13-year-old Highland single malt was finished in a first-fill amontillado sherry hogshead, with 349 bottles released.

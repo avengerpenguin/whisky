@@ -1,12 +1,14 @@
 Title: First Wind 15 Year Old 2007 - Wemyss Malts (Mannochmore) Single Malt Whisky
 Summary: A fresh, fruity single-cask Mannochmore with apple, citrus and vanilla, followed by pepper and stone fruit.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Mannochmore]]; [[Wemyss Malts]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; citrus; vanilla
 Flavour_taste: vanilla; citrus; black pepper; stone fruit
 Flavour_finish: citrus
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127348&fid=3231&url=https://www.masterofmalt.com/whiskies/mannochmore/first-wind-15-year-old-2007-wemyss-malts-mannachmore-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127348
+Buy_url: https://www.masterofmalt.com/whiskies/mannochmore/first-wind-15-year-old-2007-wemyss-malts-mannachmore-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mannochmore/first-wind-15-year-old-2007-wemyss-malts-mannachmore-whisky.jpg
 
 First Wind is a 2007 Mannochmore single malt bottled by Wemyss Malts after 15 years in a single hogshead. The cask yielded 314 bottles at 46% ABV.

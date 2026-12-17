@@ -1,6 +1,8 @@
 Title: The Kurayoshi Sherry Cask Blended Malt Whisky
 Summary: A blended malt from Matsui Shuzo, with fruity, nutty and chocolate notes alongside a bright citrus edge.
-Tags: [[Japanese]], [[Blended malt]]
+Country: Japan
+Style: Blended malt whisky
+Tags: [[Japanese]]; [[Blended malt]]
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: walnut; cocoa; berries; citrus
 Flavour_taste: dried fruit; honey; ginger; citrus
@@ -8,7 +10,7 @@ Flavour_finish: pear; berries
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=75289&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=75289
+Buy_url: https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-sherry-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kurayoshi/the-kurayoshi-sherry-cask-whisky.jpg
 
 Matsui Shuzo’s Kurayoshi Sherry Cask is a blended malt combining whisky from Scotland and Japan. This 70cl bottling is presented at 43% ABV.

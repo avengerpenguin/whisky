@@ -1,6 +1,8 @@
 Title: Griffo Stout Barreled Blended Whiskey
 Summary: A Californian whiskey with roasted malt, chocolate and coffee notes, finished in stout beer barrels.
 Tags: [[American whiskey]]; [[Blended whiskey]]; [[Griffo]]
+Country: United States
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; coffee; orange
 Flavour_taste: dark chocolate; black pepper; walnut; caramel; ginger
@@ -8,7 +10,7 @@ Flavour_finish: coffee; oak; cocoa
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=77091&fid=3231&url=https://www.masterofmalt.com/whiskies/griffo/griffo-stout-barreled-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=77091
+Buy_url: https://www.masterofmalt.com/whiskies/griffo/griffo-stout-barreled-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/griffo/griffo-stout-barreled-whiskey.jpg
 
 Griffo’s Stout Barreled Whiskey begins with a corn-based mash that includes roasted malt. It is aged in new American oak, then finished in used stout barrels from Lagunitas Brewery.

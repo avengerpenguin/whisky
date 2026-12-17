@@ -1,6 +1,8 @@
 Title: West Cork Black Cask Blended Whiskey
 Summary: A sweet, gently smoky blend with a little warmth on the palate and a trace of barrel char on the finish.
 Tags: [[Irish]], [[Blended whiskey]], [[West Cork Distillers]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: malt; vanilla; caramel
 Flavour_taste: malt; vanilla; cinnamon
@@ -9,7 +11,7 @@ ABV: 40%
 Bottle_size: 700 ml
 SKU: 104648
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=104648&fid=3231&url=https://www.masterofmalt.com/whiskies/west-cork-distillers/west-cork-black-cask-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=104648
+Buy_url: https://www.masterofmalt.com/whiskies/west-cork-distillers/west-cork-black-cask-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/west-cork-distillers/west-cork-black-cask-whiskey.jpg
 
 [West Cork Distillers]({tag}west cork distillers) makes Black Cask from 66% grain whiskey and 34% malt whiskey. This [Irish]({tag}irish) blend spends three years in first-fill bourbon casks, then another year in heavily charred bourbon casks. The char is a thread through the tasting notes rather than the main event.

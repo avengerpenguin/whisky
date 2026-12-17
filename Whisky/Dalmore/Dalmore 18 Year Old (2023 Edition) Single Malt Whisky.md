@@ -1,6 +1,8 @@
 Title: Dalmore 18 Year Old (2023 Edition) Single Malt Whisky
 Summary: A rich Highland single malt with dark chocolate, fruit and spice, followed by a lingering citrus and oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: vanilla; dark chocolate; orange; cinnamon; dried fruit
 Flavour_taste: dark chocolate; citrus; coffee; nutmeg; liquorice; sea salt
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126228&fid=3231&url=https://www.masterofmalt.com/whiskies/dalmore/dalmore-18-year-old-2023-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126228
+Buy_url: https://www.masterofmalt.com/whiskies/dalmore/dalmore-18-year-old-2023-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalmore/dalmore-18-year-old-2023-edition-whisky.jpg
 
 The 2023 edition of Dalmore 18 is a Highland single malt matured in American white oak bourbon barrels and Matusalem Oloroso sherry casks.

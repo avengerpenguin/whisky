@@ -1,6 +1,8 @@
 Title: Old Perth Pedro Ximénez Limited Edition 2.0 Blended Malt Whisky
 Summary: A cask-strength blended malt with dried fruit, toffee and warming spice from full maturation in Pedro Ximénez sherry casks.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; ginger; cinnamon; dark chocolate
 Flavour_taste: toffee; cinnamon; clove; nutmeg
@@ -9,7 +11,7 @@ ABV: 54.3%
 Bottle_size: 70cl
 Bottler: Morrison Scotch Whisky Distillers
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146438&fid=3231&url=https://www.masterofmalt.com/whiskies/old-perth/old-perth-pedro-ximenez-limited-edition-2-0-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146438
+Buy_url: https://www.masterofmalt.com/whiskies/old-perth/old-perth-pedro-ximenez-limited-edition-2-0-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/old-perth/old-perth-pedro-ximenez-limited-edition-2-0-whisky.jpg
 
 Old Perth’s second Pedro Ximénez limited edition brings together five Speyside malt distillates, fully matured in first-fill PX sherry butts and hogsheads. It is bottled at cask strength, without chill filtration or added colour.

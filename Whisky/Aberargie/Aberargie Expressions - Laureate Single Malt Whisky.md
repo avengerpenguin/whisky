@@ -1,6 +1,8 @@
 Title: Aberargie Expressions – Laureate Single Malt Whisky
 Summary: Candied peel and dried fruit on the nose, crisp orchard fruit on the palate, and a long, honeyed finish.
 Tags: [[Aberargie]], [[Scotch]], [[Single malt]], [[Lowland]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; sherried
 Flavour_nose: orange; dried fruit
 Flavour_taste: apple; pear; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: honey; oak
 ABV: 48.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147605&fid=3231&url=https://www.masterofmalt.com/whiskies/aberargie/aberargie-expressions-laureate-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147605
+Buy_url: https://www.masterofmalt.com/whiskies/aberargie/aberargie-expressions-laureate-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aberargie/aberargie-expressions-laureate-whisky.jpg
 
 For this Expressions release, [Aberargie]({tag}aberargie) distilled its [Lowland]({tag}lowland) [single malt]({tag}single malt) [Scotch]({tag}scotch) entirely from Laureate barley. It was matured in 68% first-fill [sherry]({tag}sherry) casks and 32% first-fill bourbon casks, then bottled at 48.2% ABV.

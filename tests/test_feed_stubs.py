@@ -1,8 +1,16 @@
 import io
 import tempfile
 from pathlib import Path
+from xml.sax.saxutils import escape
 
 from generation.feed_stubs import import_feed, organize_existing
+
+
+PRODUCT_URL = "https://www.masterofmalt.com/whiskies/isle-of-skye/isle-of-skye-8-year-old-whisky/"
+LEGACY_LINK = (
+    f"https://go.adt253.net/t/t?as=2061609749&url={PRODUCT_URL}?"
+    "&countryCodeShort=GB&currencyCode=GBP&sku=1697"
+)
 
 
 def feed(items):
@@ -14,14 +22,15 @@ def feed(items):
 
 def item(sku="1697", title="Isle Of Skye 8 Year Old Blended Whisky", size="150cl",
          category="Food &gt; Liquor &amp; Spirits &gt; Whisky", brand="Ian Macleod",
-         product_type="Whiskies"):
+         product_type="Whiskies", link=LEGACY_LINK):
+    link_xml = f"<link>{escape(link)}</link>" if link else ""
     return f"""<item><g:id>{sku}</g:id><title>{title}</title>
     <g:google_product_category>{category}</g:google_product_category>
     <g:product_type>{product_type}</g:product_type>
     <g:size>{size}</g:size><g:gtin>5010852000030</g:gtin>
     <g:brand>{brand}</g:brand><description>Retailer copy</description>
     <g:image_link>https://example.com/image.jpg</g:image_link>
-    <link>https://example.com/buy?a=1&amp;b=2</link></item>"""
+    {link_xml}</item>"""
 
 
 class TestFeedStubs:
@@ -34,11 +43,28 @@ class TestFeedStubs:
             assert "Feed_size: 150cl" in text
             assert "Retailer copy" not in text
             assert "Buy_retailer: Master of Malt" in text
-            assert "Buy_url: https://example.com/buy?a=1&b=2" in text
+            assert f"Buy_url: {PRODUCT_URL}\n" in text
+            assert "go.adt253.net" not in text
             assert "Image_url: https://example.com/image.jpg" in text
             path.write_text("editorial work")
             assert import_feed(feed(item()), tmp) == (0, 1)
             assert path.read_text() == "editorial work"
+
+    def test_direct_feed_links_are_preserved(self, tmp_path):
+        url = f"{PRODUCT_URL}?countryCodeShort=GB&sku=1697"
+        assert import_feed(feed(item(link=url)), tmp_path) == (1, 0)
+        stub = next(tmp_path.rglob("*.md"))
+        assert f"Buy_url: {url}\n" in stub.read_text()
+
+    def test_invalid_feed_links_are_omitted(self, tmp_path):
+        bad_links = [
+            "https://example.com/product/",
+            LEGACY_LINK.replace("www.masterofmalt.com", "www.masterofmalt.com.example.com"),
+            LEGACY_LINK + f"&url={PRODUCT_URL}",
+        ]
+        products = "".join(item(title=f"Whisky {i}", link=url) for i, url in enumerate(bad_links))
+        assert import_feed(feed(products), tmp_path) == (len(bad_links), 0)
+        assert all("Buy_url:" not in p.read_text() for p in tmp_path.rglob("*.md"))
 
     def test_rejects_non_bottles_and_bad_ids(self):
         products = [item(title="Whisky Gift Set"), item(title="Whisky 3 x 5cl"),
@@ -57,8 +83,7 @@ class TestFeedStubs:
             assert [p.name for p in (Path(tmp) / "Ian Macleod").iterdir()] == ["Same Whisky.md"]
 
     def test_missing_links_are_omitted(self):
-        product = item().replace('<g:image_link>https://example.com/image.jpg</g:image_link>', '')
-        product = product.replace('<link>https://example.com/buy?a=1&amp;b=2</link>', '')
+        product = item(link="").replace('<g:image_link>https://example.com/image.jpg</g:image_link>', '')
         with tempfile.TemporaryDirectory() as tmp:
             import_feed(feed(product), tmp)
             text = (Path(tmp) / "Ian Macleod" / "Isle Of Skye 8 Year Old Blended Whisky.md").read_text()

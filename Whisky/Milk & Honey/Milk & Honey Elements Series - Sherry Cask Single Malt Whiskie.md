@@ -1,6 +1,7 @@
 Title: Milk & Honey Elements Series Sherry Cask Single Malt Whisky
 Summary: An Israeli single malt with red fruit, gentle sherry sweetness and a dark chocolate finish.
 Tags: [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: berries; caramel; lemon; oak
 Flavour_taste: dried fruit; honey; sherry; dark chocolate; oak
@@ -10,7 +11,7 @@ Country: Israel
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106295&fid=3231&url=https://www.masterofmalt.com/whiskies/milk-and-honey/milk-honey-elements-series-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106295
+Buy_url: https://www.masterofmalt.com/whiskies/milk-and-honey/milk-honey-elements-series-sherry-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/milk-and-honey/milk-honey-elements-series-sherry-cask-whisky.jpg
 
 Milk & Honey’s Elements Sherry Cask is a single malt from Tel Aviv, made with whisky matured in ex-bourbon casks and kosher Oloroso and Pedro Ximénez sherry casks. Its fruit-led character is complemented by chocolate and gentle wood.

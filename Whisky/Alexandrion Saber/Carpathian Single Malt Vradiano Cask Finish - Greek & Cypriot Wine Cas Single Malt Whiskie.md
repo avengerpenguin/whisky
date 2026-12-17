@@ -8,8 +8,10 @@ Flavour_finish: vanilla; cinnamon
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137074&fid=3231&url=https://www.masterofmalt.com/whiskies/alexandrion-saber/carpathian-single-malt-vradiano-cask-finish-greek-and-cypriot-wine-cask-collection-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137074
+Buy_url: https://www.masterofmalt.com/whiskies/alexandrion-saber/carpathian-single-malt-vradiano-cask-finish-greek-and-cypriot-wine-cask-collection-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/alexandrion-saber/carpathian-single-malt-vradiano-cask-finish-greek-and-cypriot-wine-cask-collection-whisky.jpg
+Country: Romania
+Style: Single malt whisky
 
 Carpathian Vradiano is a Romanian [single malt]({tag}single malt) from [Alexandrion Saber 1789]({tag}alexandrion saber 1789). It spent three years in first-fill ex-Kentucky bourbon barrels before a finish in 200-litre casks that had held Greek Vradiano wine.
 

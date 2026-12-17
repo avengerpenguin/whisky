@@ -1,12 +1,14 @@
 Title: Loch Lomond Grainstorm Peated Grain Whisky
 Summary: A peated single grain Scotch balancing fruit and vanilla with a dry, smoky finish.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: berries; vanilla; clove; peat smoke
 Flavour_taste: apple; citrus; liquorice
 Flavour_finish: malt; peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=107079&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-grainstorm-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=107079
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-grainstorm-peated-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-grainstorm-peated-whisky.jpg
 
 Loch Lomond makes this single grain Scotch from heavily peated malted barley, distilled in a continuous still. It matures in first-fill and refill bourbon casks and is bottled at 46% ABV in a 70cl bottle.

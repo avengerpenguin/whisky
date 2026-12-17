@@ -1,12 +1,14 @@
 Title: Macallan 24 Year Old – Forgotten Gems (47.7%)
 Summary: A fruit-led independent bottling of Macallan, with old oak, leather and a drying, lightly smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; smoky
 Flavour_nose: oak; leather; dried fruit; orange
 Flavour_taste: berries; stone fruit; orange; walnut; liquorice
 Flavour_finish: oak; wood smoke; malt; dried fruit; stone fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134941&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/macallan-24-year-old-forgotten-gems-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134941
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/macallan-24-year-old-forgotten-gems-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/macallan-24-year-old-forgotten-gems-whisky.jpg
 
 This 24-year-old single malt was distilled at The Macallan and independently bottled for Forgotten Gems. The 70cl release is bottled at 47.7% ABV, with 28 bottles produced.

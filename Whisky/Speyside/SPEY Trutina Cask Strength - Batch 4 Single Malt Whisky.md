@@ -1,6 +1,8 @@
 Title: SPEY Trutina Cask Strength - Batch 4 Single Malt Whisky
 Summary: A fruity, sweet Speyside single malt with vanilla, orchard fruit and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; cinnamon; vanilla; orange
 Flavour_taste: vanilla; honey; berries
@@ -8,7 +10,7 @@ Flavour_finish: clove; toffee
 ABV: 59.4%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=118123&fid=3231&url=https://www.masterofmalt.com/whiskies/speyside/spey-trutina-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=118123
+Buy_url: https://www.masterofmalt.com/whiskies/speyside/spey-trutina-cask-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/speyside/spey-trutina-cask-strength-whisky.jpg
 
 SPEY Trutina Cask Strength Batch 4 is a Speyside Distillery single malt matured in bourbon casks and bottled at 59.4% ABV.

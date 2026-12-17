@@ -1,6 +1,8 @@
 Title: The Glendronach 14 Year Old - Boynsmill House Edition Single Malt Whisky
 Summary: A fruity, nutty Highland single malt with toffee, dried fruit and a cocoa-rich finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: toffee; berries; stone fruit; hazelnut; dried fruit
 Flavour_taste: malt; dried fruit; caramel
@@ -9,7 +11,7 @@ Age: 14 years
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148147&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-14-year-old-boynsmill-house-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148147
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-14-year-old-boynsmill-house-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-14-year-old-boynsmill-house-edition-whisky.jpg
 
 The Glendronach created this limited 14-year-old Highland single malt to mark its bicentenary. It brings together whisky matured in Oloroso and Pedro Ximénez sherry casks with a small selection of casks previously used for claret wine.

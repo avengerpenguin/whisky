@@ -1,6 +1,8 @@
 Title: Chichibu Paris Edition 2023 - Le Bon Marché Edition Single Malt Whisky
 Summary: A fruity Japanese single malt with fresh herbs, gentle peat and a lingering sweet finish.
 Tags: [[Japanese]]; [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: fruity; smoky; sweet
 Flavour_nose: apple; pear; vanilla; mint
 Flavour_taste: peat smoke; lemon; pear
@@ -9,7 +11,7 @@ Distillery: Chichibu
 ABV: 49.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144533&fid=3231&url=https://www.masterofmalt.com/whiskies/chichibu/chichibu-paris-edition-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144533
+Buy_url: https://www.masterofmalt.com/whiskies/chichibu/chichibu-paris-edition-2023-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chichibu/chichibu-paris-edition-2023-whisky.jpg
 
 Chichibu’s 2023 Paris Edition is a Japanese single malt released with five Parisian department-store labels. This bottle carries the Le Bon Marché design and is bottled at 49.5% ABV.

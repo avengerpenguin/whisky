@@ -8,8 +8,10 @@ Flavour_finish: rye spice
 ABV: 45%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=97681&fid=3231&url=https://www.masterofmalt.com/whiskies/burnt-ends/burnt-ends-blended-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=97681
+Buy_url: https://www.masterofmalt.com/whiskies/burnt-ends/burnt-ends-blended-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/burnt-ends/burnt-ends-blended-whiskey.jpg
+Country: Multinational
+Style: Blended whiskey
 
 Burnt Ends combines Tennessee rye whiskey with peated single malt Scotch finished in sherry casks. The result is a barbecue-inspired blend with a savoury, smoky character rather than a conventional Scotch whisky.
 

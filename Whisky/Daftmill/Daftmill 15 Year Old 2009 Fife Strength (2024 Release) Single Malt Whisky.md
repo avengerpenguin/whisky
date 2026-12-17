@@ -1,6 +1,8 @@
 Title: Daftmill 15 Year Old 2009 Fife Strength (2024 Release) Single Malt Whisky
 Summary: A fruity, malt-sweet Lowland single malt with vanilla richness and a subtle sherry accent.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: pear; apple; vanilla; citrus
 Flavour_taste: malt; vanilla; citrus
@@ -9,7 +11,7 @@ ABV: 56.3%
 Age: 15 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138360&fid=3231&url=https://www.masterofmalt.com/whiskies/daftmill/daftmill-15-year-old-2009-fife-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138360
+Buy_url: https://www.masterofmalt.com/whiskies/daftmill/daftmill-15-year-old-2009-fife-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/daftmill/daftmill-15-year-old-2009-fife-strength-whisky.jpg
 
 Daftmill’s 2024 Fife Strength release is a 15-year-old Lowland single malt distilled in 2009 and bottled at 56.3% ABV. Its casks were predominantly first-fill bourbon barrels, with a Pedro Ximénez cask also contributing to the batch.

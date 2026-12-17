@@ -1,6 +1,8 @@
 Title: Lagavulin 16 Year Old Single Malt Whisky
 Summary: A richly smoky Islay single malt with maritime salinity, malty sweetness and a long, peaty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet; sherried
 Flavour_nose: peat smoke; iodine; sherry; vanilla
 Flavour_taste: peat smoke; malt; sherry; oak; sea salt
@@ -9,7 +11,7 @@ Age: 16 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2444&fid=3231&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2444
+Buy_url: https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-16-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lagavulin/lagavulin-16-year-old-whisky.jpg
 
 Lagavulin 16 is an Islay single malt matured for at least 16 years in oak casks. Its powerful smoke is balanced by sweetness and a distinctly maritime character.

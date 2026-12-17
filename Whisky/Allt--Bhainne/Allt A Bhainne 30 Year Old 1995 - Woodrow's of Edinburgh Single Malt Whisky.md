@@ -1,12 +1,14 @@
 Title: Allt A Bhainne 30 Year Old 1995 - Woodrow's of Edinburgh Single Malt Whisky
 Summary: A mature Speyside single malt with orchard fruit, creamy sweetness and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; honey; lemon; oak
 Flavour_taste: apple; malt; vanilla; lemon; oak
 Flavour_finish: citrus; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146549&fid=3231&url=https://www.masterofmalt.com/whiskies/allt-a-bhainne/allt-a-bhainne-30-year-old-1995-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146549
+Buy_url: https://www.masterofmalt.com/whiskies/allt-a-bhainne/allt-a-bhainne-30-year-old-1995-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/allt-a-bhainne/allt-a-bhainne-30-year-old-1995-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s of Edinburgh bottled this Allt-a-Bhainne single malt from refill hogshead 125315. Distilled in 1995 and bottled in 2026, the 30-year-old release yielded 206 bottles at 51.5% ABV.

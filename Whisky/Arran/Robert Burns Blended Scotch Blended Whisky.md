@@ -1,6 +1,8 @@
 Title: Robert Burns Blended Scotch Whisky
 Summary: A light, fruity blended Scotch with sweet pastry notes, a dry palate and a trace of peat smoke.
 Tags: [[Scotch]]; [[Blended Scotch]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: berries; almond; oak; toffee; apple; pear; vanilla
 Flavour_taste: apple; liquorice; peat smoke; malt
@@ -8,7 +10,7 @@ Flavour_finish: vanilla
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1745&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/robert-burns-blended-scotch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1745
+Buy_url: https://www.masterofmalt.com/whiskies/arran/robert-burns-blended-scotch-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/robert-burns-blended-scotch-whisky.jpg
 
 Robert Burns Blend is a blended Scotch from Isle of Arran Distillers, made with a proportion of Arran Single Malt. Named for Scotland’s national poet, it balances fruity sweetness with a drier edge.

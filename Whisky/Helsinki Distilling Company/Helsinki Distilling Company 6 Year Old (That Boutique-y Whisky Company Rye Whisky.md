@@ -1,6 +1,8 @@
 Title: Helsinki Distilling Company 6 Year Old Rye Whisky — That Boutique-y Whisky Company, Batch 2
 Summary: A six-year-old Finnish rye with a roasty nose, a sweet, fruity palate and a peppery finish.
 Tags: [[Helsinki Distilling Company]], [[Finnish whisky]], [[Rye whisky]], [[That Boutique-y Whisky Company]]
+Country: Finland
+Style: Rye whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: honey; dark chocolate; coffee
 Flavour_taste: liquorice; dried fruit; vanilla; caramel; cocoa; wood smoke
@@ -8,7 +10,8 @@ Flavour_finish: caramel; rye spice
 ABV: 58.9%
 Age: 6 years
 Size: 50cl
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=111822&fid=3231&url=https://www.masterofmalt.com/whiskies/helskini-distilling-company/helsinki-distilling-company-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=111822
+Buy_retailer: Master of Malt
+Buy_url: https://www.masterofmalt.com/whiskies/helskini-distilling-company/helsinki-distilling-company-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/helskini-distilling-company/helsinki-distilling-company-that-boutiquey-whisky-company-whisky.jpg
 
 This is the second batch of [Helsinki Distilling Company]({tag}helsinki distilling company) [rye whisky]({tag}rye whisky) from That Boutique-y Whisky Company. Made with 70% malted rye and 30% malted barley, it spent all six years in a new American oak cask with a level-three char.

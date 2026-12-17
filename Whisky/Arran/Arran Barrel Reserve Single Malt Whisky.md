@@ -1,12 +1,14 @@
 Title: Arran Barrel Reserve Single Malt Whisky
 Summary: A fresh Arran single malt with orchard fruit, vanilla and gentle spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: lemon; apple; malt
 Flavour_taste: vanilla; cinnamon; apple; malt
 Flavour_finish: oak; vanilla; caramel; apple
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=95288&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/arran-barrel-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=95288
+Buy_url: https://www.masterofmalt.com/whiskies/arran/arran-barrel-reserve-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/arran-barrel-reserve-whisky.jpg
 
 Arran Barrel Reserve is a no-age-statement single malt from Lochranza Distillery on the Isle of Arran. Matured exclusively in bourbon barrels, this 70cl bottling is presented at 43% ABV.

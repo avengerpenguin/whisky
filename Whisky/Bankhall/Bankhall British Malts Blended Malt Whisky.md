@@ -8,8 +8,10 @@ Flavour_finish: vanilla; stone fruit; cocoa
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132541&fid=3231&url=https://www.masterofmalt.com/whiskies/bankhall/bankhall-british-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132541
+Buy_url: https://www.masterofmalt.com/whiskies/bankhall/bankhall-british-malts-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bankhall/bankhall-british-malts-whisky.jpg
+Country: Multinational
+Style: Blended malt whisky
 
 Bankhall British Malts brings together single malts from Bankhall, Aber Falls and Bonnington, spanning England, Wales and Scotland. It is bottled at 46% ABV.
 

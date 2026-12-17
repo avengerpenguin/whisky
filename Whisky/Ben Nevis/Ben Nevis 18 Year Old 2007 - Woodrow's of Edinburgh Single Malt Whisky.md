@@ -1,12 +1,14 @@
 Title: Ben Nevis 18 Year Old 2007 - Woodrow's of Edinburgh Single Malt Whisky
 Summary: An independently bottled Highland single malt with fruity, malty and savoury notes.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sherried
 Flavour_nose: dried fruit; orange; walnut
 Flavour_taste: malt; orange; berries; cocoa
 Flavour_finish: sherry; oak; nutmeg; clove
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146546&fid=3231&url=https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-18-year-old-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146546
+Buy_url: https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-18-year-old-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ben-nevis/ben-nevis-18-year-old-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s of Edinburgh bottled this 18-year-old Ben Nevis from cask 9044. Distilled in 2007 and bottled in 2026, it comes from a refill hogshead, with an outturn of 339 bottles at 48.9% ABV.

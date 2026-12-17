@@ -1,6 +1,8 @@
 Title: anCnoc Rutter Single Malt Whisky
 Summary: A peated Highland single malt balancing smoke with pineapple, green apple and soft sweetness.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; sweet
 Flavour_nose: peat smoke; pineapple; pear; vanilla
 Flavour_taste: peat smoke; apple; honey; vanilla; toffee; leather
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; vanilla; leather
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=32114&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/ancnoc-rutter-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=32114
+Buy_url: https://www.masterofmalt.com/whiskies/knockdhu/ancnoc-rutter-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/knockdhu/ancnoc-rutter-whisky.jpg
 
 anCnoc Rutter is a peated Highland single malt from Knockdhu distillery. Named after a spade used to separate peat blocks, it is bottled at 46% ABV and carries a stated phenol level of 11 ppm.

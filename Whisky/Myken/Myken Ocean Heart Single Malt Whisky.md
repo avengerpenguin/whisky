@@ -1,12 +1,14 @@
 Title: Myken Ocean Heart Single Malt Whisky
 Summary: A fruity, coastal Norwegian single malt with a creamy palate and a gently spiced finish.
 Tags: [[Single malt]], [[Norwegian whisky]], [[Myken]]
+Country: Norway
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; coastal
 Flavour_nose: apple; citrus; almond
 Flavour_taste: pear; honey; berries
 Flavour_finish: citrus; cocoa
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149782&fid=3231&url=https://www.masterofmalt.com/whiskies/myken/myken-ocean-heart-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149782
+Buy_url: https://www.masterofmalt.com/whiskies/myken/myken-ocean-heart-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/myken/myken-ocean-heart-whisky.jpg
 
 Myken Ocean Heart is an unpeated single malt from the Norwegian island distillery. This 70cl edition is bottled at 47% ABV, without added colour or chill filtration.

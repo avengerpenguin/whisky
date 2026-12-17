@@ -1,6 +1,8 @@
 Title: The Macallan The Archival Series - Folio 7 Single Malt Whisky
 Summary: A fruit-led Macallan with baked orchard fruit, vanilla and milk chocolate, followed by a long, creamy finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; apple; pear; vanilla; cinnamon; ginger; oak
 Flavour_taste: dried fruit; orange; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132477&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-the-archival-series-folio-7-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132477
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-the-archival-series-folio-7-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-the-archival-series-folio-7-whisky.jpg
 
 The seventh release in The Macallan’s Archival Series celebrates “The Boffins Baffled”, a 1986 advertising campaign. This single malt was matured in sherry-seasoned casks and comes in a book-shaped tin with a commemorative booklet.

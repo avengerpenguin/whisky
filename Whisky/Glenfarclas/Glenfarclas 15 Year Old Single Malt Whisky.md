@@ -1,6 +1,8 @@
 Title: Glenfarclas 15 Year Old Single Malt Whisky
 Summary: A rich Speyside single malt with sherried fruit, gentle spice and a smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity
 Flavour_nose: sherry; dried fruit; butterscotch; honey
 Flavour_taste: sherry; malt; cinnamon; ginger; walnut
@@ -10,7 +12,7 @@ Age: 15 years
 Abv: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2073&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2073
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas/glenfarclas-15-year-old-whisky.jpg
 
 Glenfarclas 15 Year Old is a Speyside single malt bottled at 46% ABV. Its rich, sweet profile combines sherried fruit with spice and a gentle smoky edge.

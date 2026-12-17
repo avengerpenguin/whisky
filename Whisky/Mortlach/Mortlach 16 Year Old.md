@@ -11,7 +11,7 @@ Flavour_taste: sherry; dried fruit; honey; leather
 Flavour_finish: sherry; oak; nutmeg; honey
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-16-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-16-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/mortlach/mortlach-16-year-old-whisky/
 
 Mortlach 16 Year Old is a dense, sherry-matured Speyside malt whose richness is tempered by savoury leather and dry spice.
 

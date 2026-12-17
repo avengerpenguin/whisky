@@ -1,6 +1,8 @@
 Title: Kilchoman Batch Strength Single Malt Whisky
 Summary: A powerful Islay single malt combining peat smoke, fruit and toffee sweetness.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: peat smoke; berries; iodine
 Flavour_taste: peat smoke; toffee; vanilla; lemon
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; honey
 ABV: 57%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134468&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-batch-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134468
+Buy_url: https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-batch-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-batch-strength-whisky.jpg
 
 Kilchoman Batch Strength is an Islay single malt matured in re-charred red wine casks, oloroso sherry butts and bourbon barrels. It is bottled at 57% ABV after a little water is added.

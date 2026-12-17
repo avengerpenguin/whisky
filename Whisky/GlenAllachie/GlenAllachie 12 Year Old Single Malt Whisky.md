@@ -1,12 +1,14 @@
 Title: GlenAllachie 12 Year Old Single Malt Whisky
 Summary: A full-bodied Speyside single malt with honeyed fruit, chocolate and warming spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dark chocolate; honey; cinnamon; dried fruit; banana
 Flavour_taste: almond; butterscotch; nutmeg; ginger; vanilla
 Flavour_finish: cocoa; butterscotch
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134061&fid=3231&url=https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134061
+Buy_url: https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenallachie/glenallachie-12-year-old-whisky.jpg
 
 GlenAllachie’s flagship 12-year-old is an unpeated Speyside single malt, bottled at 46% ABV without chill filtration or added colour. This is the 70cl bottling.

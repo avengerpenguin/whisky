@@ -1,6 +1,8 @@
 Title: Rosebank 1981 (bottled 1997) - Flora and Fauna Cask Strength Single Malt Whisky
 Summary: A cask-strength Lowland single malt with grassy, fruity aromas, a creamy palate and a warm vanilla-and-caramel finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Rosebank]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; berries
 Flavour_taste: vanilla; lemon
@@ -9,7 +11,7 @@ Age: 16 years
 ABV: 63.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148563&fid=3231&url=https://www.masterofmalt.com/whiskies/rosebank/rosebank-1981-bottled-1997-flora-and-fauna-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148563
+Buy_url: https://www.masterofmalt.com/whiskies/rosebank/rosebank-1981-bottled-1997-flora-and-fauna-cask-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rosebank/rosebank-1981-bottled-1997-flora-and-fauna-cask-strength-whisky.jpg
 
 This Rosebank was distilled in 1981 and bottled in 1997 for the Flora and Fauna Cask Strength series. At 63.9% ABV, it is a distinct release from the better-known 12-year-old Flora and Fauna bottling.

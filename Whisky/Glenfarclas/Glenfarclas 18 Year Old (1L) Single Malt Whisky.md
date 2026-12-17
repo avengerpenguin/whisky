@@ -1,6 +1,8 @@
 Title: Glenfarclas 18 Year Old (1L) Single Malt Whisky
 Summary: A fruity Speyside single malt with honey and citrus on the nose, a richer toffee and dried-fruit palate, and a spicy oak finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Glenfarclas]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; lemon; vanilla
 Flavour_taste: toffee; dried fruit; almond; orange
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 43%
 Bottle_size: 1L
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=48327&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=48327
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas/glenfarclas-18-year-old-whisky.jpg
 
 Glenfarclas 18 Year Old is a Speyside single malt originally released for travel retail in a one-litre bottle. Its fresh, sweet nose gives way to a fuller, fruit-led palate.

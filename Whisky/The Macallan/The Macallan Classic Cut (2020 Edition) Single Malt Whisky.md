@@ -1,6 +1,8 @@
 Title: The Macallan Classic Cut (2020 Edition) Single Malt Whisky
 Summary: A 55% Speyside single malt with orange, honey, vanilla and ginger, followed by a citrus and herbal finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; dried fruit; honey; vanilla
 Flavour_taste: ginger; vanilla; oak; orange; honey
@@ -10,7 +12,7 @@ Region: Speyside
 ABV: 55%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105679&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-classic-cut-2020-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105679
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-classic-cut-2020-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-classic-cut-2020-edition-whisky.jpg
 
 The fourth release in The Macallan’s annual Classic Cut series combines whisky from sherry-seasoned European oak casks and ex-bourbon American oak casks. Bottled at 55% ABV, the 2020 edition pairs a sweet, fruity character with warming spice and fresh herbs.

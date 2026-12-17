@@ -1,6 +1,8 @@
 Title: Octomore 10 Year Old - 2024 Release Single Malt Whisky
 Summary: A ten-year-old Islay single malt balancing dried fruit and honeyed sweetness with peat smoke and charred oak.
 Tags: [[Scotch]], [[Single malt]], [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: dried fruit; butterscotch; caramel; peat smoke
 Flavour_taste: stone fruit; vanilla; honey; oak
@@ -8,7 +10,7 @@ Flavour_finish: coffee; oak; peat smoke
 ABV: 52.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147329&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/octomore-10-year-old-2024-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147329
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/octomore-10-year-old-2024-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/octomore-10-year-old-2024-release-whisky.jpg
 
 Bruichladdich’s 2024 Octomore 10 Year Old is part of its Series 15 range. The whisky combines spirit matured in bourbon, Pineau des Charentes, Pedro Ximénez sherry and red wine casks, married for the final six months before bottling.

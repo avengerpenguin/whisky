@@ -1,6 +1,8 @@
 Title: Auchentoshan 18 Year Old Single Malt Whisky
 Summary: A triple-distilled Lowland single malt with sweet barley, citrus and a gently floral finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: almond; vanilla; oak
 Flavour_taste: malt; orange; vanilla
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1748&fid=3231&url=https://www.masterofmalt.com/whiskies/auchentoshan-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1748
+Buy_url: https://www.masterofmalt.com/whiskies/auchentoshan-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/auchentoshan-18-year-old-whisky.jpg
 
 Auchentoshan 18 Year Old is a triple-distilled Lowland Scotch. Its profile balances sweet cereal and citrus with a nutty, gently woody character.

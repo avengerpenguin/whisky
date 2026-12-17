@@ -1,6 +1,8 @@
 Title: Tamdhu Year Of The Ox 2021 Single Malt Whisky
 Summary: A cask-strength Speyside single malt with berry and vanilla aromas, a rich sherried palate and a citrus-edged finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sherried; fruity
 Flavour_nose: vanilla; oak; berries
 Flavour_taste: sherry; oak; dried fruit; citrus; malt
@@ -8,7 +10,7 @@ Flavour_finish: citrus; liquorice; ginger
 ABV: 58%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144961&fid=3231&url=https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-year-of-the-ox-2021-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144961
+Buy_url: https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-year-of-the-ox-2021-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamdhu/tamdhu-year-of-the-ox-2021-whisky.jpg
 
 Tamdhu’s 2021 Year of the Ox is a sherry-cask-matured Speyside single malt, bottled at 58% ABV. Its reported profile pairs a rich palate with fruit and a brighter citrus edge.

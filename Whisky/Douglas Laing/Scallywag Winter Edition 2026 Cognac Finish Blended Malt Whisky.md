@@ -1,6 +1,8 @@
 Title: Scallywag Winter Edition 2026 Cognac Finish Blended Malt Whisky
 Summary: A cask-strength Speyside blended malt with a Cognac cask finish and notes of dark fruit, chocolate and warming spice.
 Tags: [[Scotch]]; [[Blended malt]]; [[Speyside]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; malt; dried fruit; orange; vanilla
 Flavour_taste: dried fruit; stone fruit; dark chocolate; orange
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit; cocoa; ginger; cinnamon
 ABV: 54.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149671&fid=3231&url=https://www.masterofmalt.com/whiskies/douglas-laing/scallywag-winter-edition-2026-cognac-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149671
+Buy_url: https://www.masterofmalt.com/whiskies/douglas-laing/scallywag-winter-edition-2026-cognac-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/douglas-laing/scallywag-winter-edition-2026-cognac-finish-whisky.jpg
 
 Douglas Laing’s 2026 Scallywag Winter Edition is a Speyside blended malt finished in Cognac casks. It is bottled at cask strength, without added colour or chill-filtration.

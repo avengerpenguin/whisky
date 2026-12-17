@@ -1,6 +1,8 @@
 Title: Ardbeg 17 Year Old Single Malt Whisky
 Summary: The original Ardbeg 17 Year Old pairs gentle peat with malt, vanilla and a coastal edge.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; malt; vanilla
 Flavour_taste: malt; cocoa; sea salt; lemon; black pepper
@@ -9,7 +11,7 @@ Age: 17 years
 ABV: 40%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2934&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-17-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2934
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-17-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-17-year-old-whisky.jpg
 
 The original Ardbeg 17 was introduced after the Islay distillery reopened in 1997 and retired in 2004. This is the earlier bottling, rather than the later Committee release made to recreate its character.

@@ -1,6 +1,8 @@
 Title: Fruitful Spirits Blended Whisky 21 Year Old (Cask 27)
 Summary: A 21-year-old blended Scotch with dried fruit, dark chocolate and a gently peppery finish.
 Tags: [[Scotch]], [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: fruity; sherried
 Flavour_nose: dried fruit; mint
 Flavour_taste: dried fruit; dark chocolate; apple
@@ -9,7 +11,7 @@ Age: 21 years
 ABV: 45.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134109&fid=3231&url=https://www.masterofmalt.com/whiskies/fruitful-spirits/blended-whisky-21-year-old-cask-27-fruitful-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134109
+Buy_url: https://www.masterofmalt.com/whiskies/fruitful-spirits/blended-whisky-21-year-old-cask-27-fruitful-spirits-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/fruitful-spirits/blended-whisky-21-year-old-cask-27-fruitful-spirits-whisky.jpg
 
 Fruitful Spirits’ 21-year-old blended Scotch was married in a sherry butt and bottled from cask 27 at 45.4% ABV, without chill-filtration.

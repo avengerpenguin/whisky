@@ -6,8 +6,10 @@ Flavour_nose: caramel
 Flavour_taste: stone fruit; sea salt
 Flavour_finish: orange
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142256&fid=3231&url=https://www.masterofmalt.com/whiskies/adelphi/the-cargill-5-year-old-adelphi-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142256
+Buy_url: https://www.masterofmalt.com/whiskies/adelphi/the-cargill-5-year-old-adelphi-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/adelphi/the-cargill-5-year-old-adelphi-whisky.jpg
+Country: Multinational
+Style: Blended malt whisky
 
 Adelphi’s The Cargill brings together single malts from Ardnamurchan in Scotland and Cardrona in New Zealand. The five-year-old blend is bottled at 57.4% ABV in a 70cl bottle.
 

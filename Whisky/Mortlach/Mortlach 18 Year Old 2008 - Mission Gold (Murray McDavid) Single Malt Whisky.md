@@ -1,12 +1,14 @@
 Title: Mortlach 18 Year Old 2008 - Mission Gold (Murray McDavid) Single Malt Whisky
 Summary: A rich Speyside single malt with orchard fruit, toffee and a buttery, gently oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: apple; dried fruit
 Flavour_taste: malt; toffee; stone fruit
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148994&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-18-year-old-2008-mission-gold-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148994
+Buy_url: https://www.masterofmalt.com/whiskies/mortlach/mortlach-18-year-old-2008-mission-gold-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-18-year-old-2008-mission-gold-murray-mcdavid-whisky.jpg
 
 Murray McDavid bottled this 18-year-old Mortlach for its Mission Gold range at 54.3% ABV. It spent its final four years in a Pedro Ximénez sherry barrique after initial maturation in an ex-bourbon hogshead.

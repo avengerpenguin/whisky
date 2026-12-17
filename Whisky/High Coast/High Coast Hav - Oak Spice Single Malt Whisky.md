@@ -1,6 +1,8 @@
 Title: High Coast Hav - Oak Spice Single Malt Whisky
 Summary: A Swedish single malt with spicy oak, fruit and a light thread of peat smoke.
 Tags: [[Swedish]]; [[Single malt]]
+Country: Sweden
+Style: Single malt whisky
 Discovery_tags: smoky; fruity
 Flavour_nose: clove; nutmeg; malt; peat smoke
 Flavour_taste: oak; cinnamon; vanilla; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: oak; clove; vanilla
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=89740&fid=3231&url=https://www.masterofmalt.com/whiskies/high-coast-distillery/high-coast-hav-oak-spice-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=89740
+Buy_url: https://www.masterofmalt.com/whiskies/high-coast-distillery/high-coast-hav-oak-spice-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/high-coast-distillery/high-coast-hav-oak-spice-whisky.jpg
 
 High Coast Hav is a lightly peated Swedish single malt from the distillery’s Origins series. “Hav” means sea, but its character centres on fruit and oak spice rather than heavy smoke.

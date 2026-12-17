@@ -1,6 +1,8 @@
 Title: Dalwhinnie Distillers Edition 2022 Single Malt Whisky
 Summary: A fruity, honeyed Highland single malt with warming spice and a gently drying finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Dalwhinnie]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: mango; pineapple; honey; black pepper
 Flavour_taste: honey; coconut; nutmeg; stone fruit
@@ -8,7 +10,7 @@ Flavour_finish: malt; vanilla; oak
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125038&fid=3231&url=https://www.masterofmalt.com/whiskies/dalwhinnie/dalwhinnie-distillers-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125038
+Buy_url: https://www.masterofmalt.com/whiskies/dalwhinnie/dalwhinnie-distillers-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dalwhinnie/dalwhinnie-distillers-edition-whisky.jpg
 
 Dalwhinnie’s 2022 Distillers Edition is a Highland single malt, initially matured in refill American and European oak before a second maturation in Oloroso-seasoned, re-charred American oak casks.

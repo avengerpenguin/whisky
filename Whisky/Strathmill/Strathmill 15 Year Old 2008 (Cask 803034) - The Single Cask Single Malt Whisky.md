@@ -1,6 +1,8 @@
 Title: Strathmill 15 Year Old 2008 (Cask 803034) - The Single Cask Single Malt Whisky
 Summary: A fruity Speyside single malt with sweet malt, oak and rye-inspired spice.
 Tags: [[Scotch]], [[Single malt]], [[Strathmill]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: lemon; apple; vanilla; oak; malt
 Flavour_taste: stone fruit; toffee; cinnamon; rye spice
@@ -11,7 +13,7 @@ Age: 15 years
 ABV: 51.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144080&fid=3231&url=https://www.masterofmalt.com/whiskies/strathmill/strathmill-15-year-old-2008-cask-803034-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144080
+Buy_url: https://www.masterofmalt.com/whiskies/strathmill/strathmill-15-year-old-2008-cask-803034-the-single-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/strathmill/strathmill-15-year-old-2008-cask-803034-the-single-cask-whisky.jpg
 
 Distilled at Strathmill in 2008, this Speyside single malt was bottled by The Single Cask at 15 years old. Cask 803034 was a first-fill Catoctin Creek rye whiskey quarter cask, yielding 130 bottles at 51.1% ABV.

@@ -1,6 +1,8 @@
 Title: Ben Nevis 26 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A waxy, fruit-led Ben Nevis with tropical fruit, citrus and a gently spicy finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Ben Nevis]]; [[That Boutique-y Whisky Company]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity
 Flavour_nose: mango; apple; pear
 Flavour_taste: mango; citrus; apple; pear
@@ -11,7 +13,7 @@ Age: 26 years
 ABV: 47.8%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128927&fid=3231&url=https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-26-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128927
+Buy_url: https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-26-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ben-nevis/ben-nevis-26-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company bottled this Highland single malt as Batch 17 in its End of the World series. Distilled in 1996, it spent 26 years in a single butt.

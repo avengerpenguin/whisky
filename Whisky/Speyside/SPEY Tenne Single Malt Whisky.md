@@ -1,6 +1,8 @@
 Title: SPEY Tenné Single Malt Whisky
 Summary: A light, fruity Speyside single malt finished in tawny Port casks, with berry sweetness and a gently drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries
 Flavour_taste: berries
@@ -10,7 +12,7 @@ Region: Speyside
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=34725&fid=3231&url=https://www.masterofmalt.com/whiskies/speyside/spey-tenne-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=34725
+Buy_url: https://www.masterofmalt.com/whiskies/speyside/spey-tenne-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/speyside/spey-tenne-whisky.jpg
 
 SPEY Tenné is a single malt from Speyside Distillery. It matures initially in bourbon casks before a six-month finish in tawny Port casks.

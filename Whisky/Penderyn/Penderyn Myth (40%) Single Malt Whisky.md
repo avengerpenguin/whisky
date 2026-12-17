@@ -1,12 +1,14 @@
 Title: Penderyn Myth (40%) Single Malt Whisky
 Summary: A light Welsh single malt with bright orchard fruit, gentle sweetness and a fresh finish.
 Tags: [[Welsh whisky]]; [[Single malt]]
+Country: Wales
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: citrus; apple; pear; vanilla
 Flavour_taste: citrus; pear; vanilla; almond; ginger
 Flavour_finish: malt; honey
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129071&fid=3231&url=https://www.masterofmalt.com/whiskies/penderyn/penderyn-myth-40-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129071
+Buy_url: https://www.masterofmalt.com/whiskies/penderyn/penderyn-myth-40-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/penderyn/penderyn-myth-40-whisky.jpg
 
 Penderyn Myth is a Welsh single malt from the Dragon range, bottled at 40% ABV. This 70cl release was matured in ex-bourbon and rejuvenated oak casks.

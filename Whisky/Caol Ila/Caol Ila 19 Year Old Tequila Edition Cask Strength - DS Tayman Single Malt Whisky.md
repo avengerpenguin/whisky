@@ -1,6 +1,8 @@
 Title: Caol Ila 19 Year Old Tequila Edition Cask Strength - DS Tayman Single Malt Whisky
 Summary: A tequila-cask-finished Islay single malt with tropical fruit, gentle smoke and a fresh agave note.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]; [[Caol Ila]]; [[DS Tayman]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: pineapple; peat smoke
 Flavour_taste: pineapple; peat smoke
@@ -11,7 +13,7 @@ Age: 19 years
 ABV: 50.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148094&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-19-year-old-tequila-edition-cask-strength-ds-tayman-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148094
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-19-year-old-tequila-edition-cask-strength-ds-tayman-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-19-year-old-tequila-edition-cask-strength-ds-tayman-whisky.jpg
 
 DS Tayman’s 19-year-old Caol Ila is finished in tequila casks and bottled at cask strength. It is non-chill filtered, with no added colour.

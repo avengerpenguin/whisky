@@ -1,6 +1,7 @@
 import asyncio
 import json
 import os
+import re
 import sys
 import traceback
 from contextlib import AsyncExitStack
@@ -12,6 +13,9 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.runnables import Runnable, RunnableLambda
 from langchain_openai import ChatOpenAI
 from langgraph.prebuilt.tool_node import ToolCallRequest
+from buyer_metadata import buyer_problems
+
+from .buy_urls import buy_url_problem
 from .schema import GenerationSpec
 
 MODEL = ChatOpenAI(
@@ -25,6 +29,35 @@ MODEL = ChatOpenAI(
         timeout=900,
         max_tokens=64000,
     )
+
+
+METADATA_LINE = re.compile(r"^([A-Za-z][\w-]*):\s*(.*)$")
+WIKILINK = re.compile(r"\[\[([^\]]+)\]\]")
+
+
+def buyer_metadata_problem(review):
+    """Check frontmatter consistency, not the factual accuracy of the research."""
+    metadata = {}
+    for line in review.lstrip("\ufeff").splitlines():
+        match = METADATA_LINE.fullmatch(line)
+        if not match:
+            break
+        field, value = match.groups()
+        field = field.casefold()
+        if field in {"country", "style", "tags", "buy_url"}:
+            if field in metadata:
+                name = "Buy_url" if field == "buy_url" else field.title()
+                return f"duplicate {name} metadata"
+            metadata[field] = value.strip()
+
+    if buy_url := metadata.get("buy_url"):
+        if problem := buy_url_problem(buy_url):
+            return problem
+
+    return next(buyer_problems(
+        metadata.get("country"), metadata.get("style"),
+        WIKILINK.findall(metadata.get("tags", "")), generated=True,
+    ), None)
 
 
 async def run_with_progress(runner, prompt):
@@ -121,6 +154,10 @@ async def main():
             runner = MODEL | StrOutputParser()
 
         result = await run_with_progress(runner, spec.prompt)
+        result = result.lstrip("\ufeff \t\r\n")
+        if not result.startswith("NEEDS_REVIEW:"):
+            if problem := buyer_metadata_problem(result):
+                result = f"NEEDS_REVIEW: {problem}"
         print(result)
 
 if __name__ == '__main__':

@@ -1,6 +1,8 @@
 Title: The Whistler Imperial Stout Cask Finish Irish Whiskey
 Summary: An Irish whiskey blend finished in imperial stout casks, with notes of cocoa, coffee and caramel.
 Tags: [[Irish]], [[Blended whiskey]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; coffee; cocoa; dark chocolate
 Flavour_taste: cocoa; coffee; caramel; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: coffee
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128103&fid=3231&url=https://www.masterofmalt.com/whiskies/boann/the-whistler-imperial-stout-cask-finish-irish-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=128103
+Buy_url: https://www.masterofmalt.com/whiskies/boann/the-whistler-imperial-stout-cask-finish-irish-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/boann/the-whistler-imperial-stout-cask-finish-irish-whiskey.jpg
 
 The Whistler Imperial Stout Cask Finish is an Irish malt and grain whiskey blend associated with Boann Distillery. It is finished in casks previously used for Boyne Brewhouse Imperial Stout and bottled at 43% ABV.

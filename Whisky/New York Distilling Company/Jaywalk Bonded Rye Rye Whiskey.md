@@ -1,6 +1,8 @@
 Title: Jaywalk Bonded Rye Whiskey
 Summary: A New York bottled-in-bond rye with warming spice, ripe fruit and a butterscotch finish.
 Tags: [[American whiskey]], [[Rye whiskey]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: rye spice; oak; vanilla; berries
 Flavour_taste: cinnamon; clove; stone fruit; mango; cocoa
@@ -8,7 +10,7 @@ Flavour_finish: butterscotch; mango; oak
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146594&fid=3231&url=https://www.masterofmalt.com/whiskies/new-york-distilling-company/jaywalk-bonded-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=146594
+Buy_url: https://www.masterofmalt.com/whiskies/new-york-distilling-company/jaywalk-bonded-rye-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/new-york-distilling-company/jaywalk-bonded-rye-whiskey.jpg
 
 Jaywalk Bonded is a New York Distilling Company rye made with Horton Heirloom and Field Race ryes. This 70cl bottling spent seven years maturing and is bottled in bond at 50% ABV.

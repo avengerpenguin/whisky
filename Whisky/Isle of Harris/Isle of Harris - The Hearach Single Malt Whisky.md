@@ -1,6 +1,8 @@
 Title: Isle of Harris - The Hearach Single Malt Whisky
 Summary: A lightly peated island single malt with apple, toasted malt and a gently smoky finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: apple; ginger; vanilla; honey; peat smoke
 Flavour_taste: apple; malt; peat smoke
@@ -9,7 +11,7 @@ Distillery: Isle of Harris
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128937&fid=3231&url=https://www.masterofmalt.com/whiskies/isle-of-harris/isle-of-harris-the-hearach-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128937
+Buy_url: https://www.masterofmalt.com/whiskies/isle-of-harris/isle-of-harris-the-hearach-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/isle-of-harris/isle-of-harris-the-hearach-whisky.jpg
 
 The Hearach is Isle of Harris Distillery’s inaugural single malt. Its recipe brings together spirit matured in ex-bourbon casks and oloroso and fino sherry butts. Bottled at 46% ABV, it is non-chill filtered and has no artificial colouring. Batches may vary.

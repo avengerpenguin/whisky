@@ -1,6 +1,7 @@
 Title: The English Chapter 18 18th Anniversary Release Single Malt Whisky
 Summary: An English single malt with orchard fruit, toffee and cinnamon, plus a subtle smoky edge.
 Tags: [[Single malt]]; [[English whisky]]
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: caramel; cinnamon; berries; apple; vanilla; citrus; oak
 Flavour_taste: apple; pear; toffee; vanilla; cinnamon; black pepper; oak
@@ -10,7 +11,7 @@ Country: England
 Abv: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141661&fid=3231&url=https://www.masterofmalt.com/whiskies/the-english-distillery/the-english-chapter-18-18th-anniversary-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141661
+Buy_url: https://www.masterofmalt.com/whiskies/the-english-distillery/the-english-chapter-18-18th-anniversary-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-english-distillery/the-english-chapter-18-18th-anniversary-release-whisky.jpg
 
 Chapter 18 marks The English Distillery’s 18th anniversary and revives its earlier Chapter series. The single malt brings together whisky aged between 10 and 18 years in bourbon, Pedro Ximénez sherry and virgin oak casks. Most of the whisky is unpeated, with a little peated spirit in the mix; the chapter number is not an 18-year age statement.

@@ -1,6 +1,8 @@
 Title: The Irishman 12 Year Old (2022 Release) Single Malt Whiskey
 Summary: A triple-distilled Irish single malt with creamy sweetness, orchard and stone fruit, and a gently spiced finish.
 Tags: [[Irish]], [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: toffee; almond; vanilla; apple; pear
 Flavour_taste: stone fruit; walnut; coffee; vanilla; black pepper
@@ -9,7 +11,7 @@ Age: 12 years
 Abv: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=118893&fid=3231&url=https://www.masterofmalt.com/whiskies/walsh/the-irishman-12-year-old-2022-release-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=118893
+Buy_url: https://www.masterofmalt.com/whiskies/walsh/the-irishman-12-year-old-2022-release-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/walsh/the-irishman-12-year-old-2022-release-whiskey.jpg
 
 The 2022 release of The Irishman 12 Year Old is a triple-distilled Irish single malt, matured in first-fill bourbon barrels. It was bottled at 43% ABV, with 6,000 bottles released.

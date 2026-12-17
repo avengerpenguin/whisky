@@ -1,6 +1,8 @@
 Title: Glen Garioch 27 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A mature Highland single malt with tropical fruit, old oak and a savoury, leathery edge.
 Tags: [[Scotch]]; [[Single malt]]; [[Glen Garioch]]; [[That Boutique-y Whisky Company]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: malt; oak; banana; mango
 Flavour_taste: oak; banana; leather; mango; dried fruit; dark chocolate; honey
@@ -12,7 +14,7 @@ Age: 27 years
 ABV: 45.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143250&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-garioch/glen-garioch-27-year-old-that-boutique-y-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143250
+Buy_url: https://www.masterofmalt.com/whiskies/glen-garioch/glen-garioch-27-year-old-that-boutique-y-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-garioch/glen-garioch-27-year-old-that-boutique-y-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company bottled this Highland single malt after 27 years in a single refill sherry butt. Distilled in 1998, it is presented at 45.8% ABV.

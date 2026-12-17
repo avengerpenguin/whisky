@@ -1,6 +1,8 @@
 Title: The Epicurean Peated Edition
 Summary: A Lowland blended malt with gentle peat, green apple and honeyed cereal, finishing on lemon and vanilla.
 Tags: [[Scotch]]; [[Blended malt]]; [[Lowland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: smoky; sweet; fruity
 Flavour_nose: peat smoke; apple
 Flavour_taste: honey; malt; peat smoke; oak
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; lemon; vanilla
 ABV: 50.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146078&fid=3231&url=https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146078
+Buy_url: https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-peated-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-epicurean/the-epicurean-peated-whisky.jpg
 
 Douglas Laing’s Peated Edition brings a smoky accent to its Lowland blended malt. Bottled at 50.5% ABV, it pairs fresh fruit and cereal notes with a restrained earthy character.

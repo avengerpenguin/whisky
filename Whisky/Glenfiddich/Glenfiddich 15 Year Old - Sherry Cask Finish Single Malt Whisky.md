@@ -1,6 +1,8 @@
 Title: Glenfiddich 15 Year Old - Sherry Cask Finish Single Malt Whisky
 Summary: A sherry-finished Speyside single malt with apple, dried fruit, butterscotch and warming spice.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: apple; butterscotch; dried fruit; nutmeg
 Flavour_taste: dried fruit; cinnamon; oak
@@ -9,7 +11,7 @@ Age: 15 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149613&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-15-year-old-sherry-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149613
+Buy_url: https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-15-year-old-sherry-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfiddich/glenfiddich-15-year-old-sherry-cask-finish-whisky.jpg
 
 Glenfiddich’s 15 Year Old Sherry Cask Finish is a Speyside single malt from its travel-retail Voyage Collection. The sherry finish adds a darker fruit and spice dimension to its orchard-fruit character.

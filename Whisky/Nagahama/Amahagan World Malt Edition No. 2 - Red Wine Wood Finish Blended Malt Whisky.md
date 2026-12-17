@@ -1,6 +1,8 @@
 Title: Amahagan World Malt Edition No. 2 - Red Wine Wood Finish Blended Malt Whisky
 Summary: A fruity, malt-led world blend from Nagahama, finished in red wine casks.
-Tags: [[Japanese]], [[Blended malt]]
+Country: Japan
+Style: Blended malt whisky
+Tags: [[Japanese]]; [[Blended malt]]
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; berries; dried fruit; toffee
 Flavour_taste: berries; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: orange; cinnamon; dark chocolate
 ABV: 47%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126676&fid=3231&url=https://www.masterofmalt.com/whiskies/nagahama/amahagan-world-malt-edition-no-2-red-wine-wood-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126676
+Buy_url: https://www.masterofmalt.com/whiskies/nagahama/amahagan-world-malt-edition-no-2-red-wine-wood-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/nagahama/amahagan-world-malt-edition-no-2-red-wine-wood-finish-whisky.jpg
 
 Nagahama’s second Amahagan World Malt combines whisky from Japan and overseas, with a finish in red wine casks. It is bottled at 47% ABV without chill filtration or added colour.

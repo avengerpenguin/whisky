@@ -1,12 +1,14 @@
 Title: The Golden Union: Release No.1 - A Field in England Blended Whisky
 Summary: An English blended malt with bright citrus, tropical fruit and creamy sweetness.
 Tags: [[English whisky]]; [[Blended malt]]
+Country: England
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: toffee; lemon; pineapple
 Flavour_taste: lemon; mango; ginger; vanilla
 Flavour_finish: lemon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142137&fid=3231&url=https://www.masterofmalt.com/whiskies/the-london-distillery-company/the-golden-union-release-no-1-a-field-in-england-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142137
+Buy_url: https://www.masterofmalt.com/whiskies/the-london-distillery-company/the-golden-union-release-no-1-a-field-in-england-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-london-distillery-company/the-golden-union-release-no-1-a-field-in-england-whisky.jpg
 ABV: 50%
 Bottle_size: 70cl

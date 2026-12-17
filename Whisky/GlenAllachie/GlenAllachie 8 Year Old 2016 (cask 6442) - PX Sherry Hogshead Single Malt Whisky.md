@@ -1,12 +1,14 @@
 Title: GlenAllachie 8 Year Old 2016 (Cask 6442) - PX Sherry Hogshead
 Summary: A single-cask Speyside malt with fruit, chocolate and spice, bottled for the Independent Whisky Bars of Scotland.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: orange; berries; caramel; honey
 Flavour_taste: citrus; dark chocolate; liquorice; ginger; cinnamon
 Flavour_finish: coffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147618&fid=3231&url=https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-8-year-old-2016-cask-6442-px-sherry-hogshead-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147618
+Buy_url: https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-8-year-old-2016-cask-6442-px-sherry-hogshead-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenallachie/glenallachie-8-year-old-2016-cask-6442-px-sherry-hogshead-whisky.jpg
 
 Distilled in 2016, this GlenAllachie spent eight years in a Pedro Ximénez sherry hogshead before bottling for the Independent Whisky Bars of Scotland. Cask 6442 yielded 349 bottles at 61.8% ABV.

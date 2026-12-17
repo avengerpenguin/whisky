@@ -1,6 +1,8 @@
 Title: Sazerac Straight Rye Whiskey
 Summary: A Kentucky straight rye with sweet spice, orange and a liquorice-tinged finish.
 Tags: [[American whiskey]]; [[Rye whiskey]]; [[Kentucky]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: clove; vanilla; ginger; orange; black pepper
 Flavour_taste: orange; toffee
@@ -9,7 +11,7 @@ ABV: 45%
 Bottle_size: 70cl
 Distillery: Buffalo Trace
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2851&fid=3231&url=https://www.masterofmalt.com/whiskies/sazerac/sazerac-straight-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2851
+Buy_url: https://www.masterofmalt.com/whiskies/sazerac/sazerac-straight-rye-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/sazerac/sazerac-straight-rye-whiskey.jpg
 
 Sazerac Straight Rye is a Kentucky whiskey with a name tied to New Orleans and its famous cocktail. This 70cl bottling is presented at 45% ABV.

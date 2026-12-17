@@ -1,6 +1,8 @@
 Title: Berry Bros. & Rudd Irish Reserve Single Malt - The Classic Range
 Summary: An Irish single malt with creamy vanilla, orchard fruit and a fresh citrus lift.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; apple; citrus
 Flavour_taste: vanilla; apple; pear; malt; citrus
@@ -10,7 +12,7 @@ Bottler: Berry Bros. & Rudd
 ABV: 44.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126844&fid=3231&url=https://www.masterofmalt.com/whiskies/berry-bros-and-rudd/berry-bros-and-rudd-irish-reserve-single-malt-the-classic-range-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=126844
+Buy_url: https://www.masterofmalt.com/whiskies/berry-bros-and-rudd/berry-bros-and-rudd-irish-reserve-single-malt-the-classic-range-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/berry-bros-and-rudd/berry-bros-and-rudd-irish-reserve-single-malt-the-classic-range-whiskey.jpg
 
 Berry Bros. & Rudd selected this Irish single malt for its Classic Range. Distilled and matured at Great Northern Distillery in Dundalk, it balances a creamy character with fresh fruit and zest.

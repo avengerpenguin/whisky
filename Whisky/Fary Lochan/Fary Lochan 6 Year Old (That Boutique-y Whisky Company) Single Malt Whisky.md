@@ -1,6 +1,7 @@
 Title: Fary Lochan 6 Year Old Batch 1 (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A Danish single malt with dark fruit, chocolate and a charred-wood edge.
 Tags: [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dark chocolate; hazelnut; dried fruit; coffee; liquorice
 Flavour_taste: dark chocolate; berries; liquorice
@@ -12,7 +13,7 @@ Age: 6 years
 ABV: 60.2%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=111818&fid=3231&url=https://www.masterofmalt.com/whiskies/fary-lochan/fary-lochan-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=111818
+Buy_url: https://www.masterofmalt.com/whiskies/fary-lochan/fary-lochan-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/fary-lochan/fary-lochan-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s first Fary Lochan batch is a six-year-old Danish single malt, matured in an ex-Pedro Ximénez sherry cask and bottled at 60.2% ABV. Despite the distillery’s association with nettle-smoked malt, the bottler says this release was not made with it.

@@ -10,7 +10,7 @@ Flavour_nose: citrus; vanilla; malt; sea salt
 Flavour_taste: citrus; vanilla; malt; black pepper
 Flavour_finish: oak; black pepper; sea salt; vanilla
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/tobermory/tobermory-12-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/tobermory-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/tobermory-12-year-old-whisky.jpg
 
 Tobermory 12 Year Old is an unpeated Isle of Mull single malt matured in American oak, balancing [citrus]({tag}citrus), creamy vanilla and a subtle [sea salt]({tag}sea salt) character.

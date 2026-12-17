@@ -9,6 +9,9 @@ from invoke.exceptions import Exit
 
 import voltaire
 
+from buyer_metadata import buyer_problems
+from generation.buy_urls import buy_url_problem as _buy_url_problem
+
 namespace = voltaire.site()
 
 CONTENT_DIR = Path(__file__).parent / "Whisky"
@@ -20,11 +23,11 @@ REQUIRED_METADATA = (
     "Summary",
     "Tags",
     "Discovery_tags",
+    "Country",
+    "Style",
 )
 STAGE_METADATA = ("Flavour_nose", "Flavour_taste", "Flavour_finish")
 OVERVIEW_HEADING = "flavour profile"
-# Optional when editorial rights or approved affiliate tracking are unavailable.
-URL_METADATA = ("Image_url", "Buy_url")
 REQUIRED_SECTIONS = ("Nose", "Taste", "Finish")
 
 METADATA_LINE = re.compile(r"^([A-Za-z][\w-]*):\s*(.*)$")
@@ -60,16 +63,20 @@ def _split_review(text):
 
 def _review_problems(path):
     metadata, body = _split_review(path.read_text(encoding="utf-8"))
-    problems = []
+    problems = list(buyer_problems(metadata.get("country"), metadata.get("style"),
+                                   WIKILINK.findall(metadata.get("tags", ""))))
 
     for field in REQUIRED_METADATA:
         if not metadata.get(field.lower()):
             problems.append(f"missing or empty frontmatter: {field}")
 
-    for field in URL_METADATA:
-        value = metadata.get(field.lower())
-        if value and not value.startswith(("https://", "http://")):
-            problems.append(f"{field} is not an http(s) URL")
+    # Optional when image rights or a verified direct purchase link are unavailable.
+    image_url = metadata.get("image_url")
+    if image_url and not image_url.startswith(("https://", "http://")):
+        problems.append("Image_url is not an http(s) URL")
+    if buy_url := metadata.get("buy_url"):
+        if problem := _buy_url_problem(buy_url):
+            problems.append(problem)
 
     headings = {heading.casefold() for heading in HEADING.findall(body)}
     if metadata.get("tasting_format", "").casefold() == "overview":
@@ -90,8 +97,7 @@ def _review_problems(path):
             if section.casefold() not in headings:
                 problems.append(f"missing section: ## {section}")
 
-    # The page template renders the purchase button and affiliate disclosure from
-    # Buy_url/Buy_retailer, so review bodies must not duplicate it.
+    # The page template renders the purchase section from Buy_url/Buy_retailer.
     if "where to buy" in headings:
         problems.append("do not author ## Where to buy; it is rendered from Buy_url")
 

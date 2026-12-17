@@ -1,12 +1,14 @@
 Title: BenRiach 25 Year Old - Pre 2015 Single Malt Whisky
 Summary: A mature Speyside single malt with orchard fruit, honey and a warming, spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; apple; vanilla; oak
 Flavour_taste: apple; orange; honey; ginger; malt
 Flavour_finish: caramel; honey; liquorice; cinnamon; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1818&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-25-year-old-pre-2015-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1818
+Buy_url: https://www.masterofmalt.com/whiskies/benriach/benriach-25-year-old-pre-2015-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-25-year-old-pre-2015-whisky.jpg
 
 This earlier BenRiach 25 Year Old is a Speyside single malt bottled at 50% ABV. It offers a fruit-led profile alongside sweetness and a drier, oak-spiced finish.

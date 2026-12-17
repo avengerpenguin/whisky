@@ -1,6 +1,8 @@
 Title: Caol Ila 16 Year Old 2008 Oloroso Finish – The Octave (Duncan Taylor), Cask 4045046
 Summary: Duncan Taylor’s 16-year-old Oloroso finish balances a fragrant nose and a sweet palate with a savoury, ashy finish.
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Duncan Taylor]], [[Single cask]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity
 Flavour_nose: orange; peat smoke; sherry; vanilla
 Flavour_taste: honey; caramel; citrus; peat smoke; black pepper
@@ -10,7 +12,7 @@ ABV: 55.5%
 Bottle_size: 70cl
 Cask_number: 4045046
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148581&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-16-year-old-oloroso-finish-the-octave-duncan-taylor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148581
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-16-year-old-oloroso-finish-the-octave-duncan-taylor-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-16-year-old-oloroso-finish-the-octave-duncan-taylor-whisky.jpg
 
 Distilled at [Caol Ila]({tag}caol ila) in 2008, this Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) spent its final six months in an Oloroso [sherry]({tag}sherry) octave. Duncan Taylor bottled cask 4045046 at 16 years old, yielding 93 bottles at 55.5% ABV.

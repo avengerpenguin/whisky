@@ -1,6 +1,8 @@
 Title: GlenAllachie 13 Year Old - The Smooth Operator Single Malt Whisky
 Summary: An Unkiltered bottling of GlenAllachie with a sweet, fruity profile and an Oloroso hogshead finish.
 Tags: [[Scotch]]; [[Single malt]]; [[GlenAllachie]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: toffee; dried fruit; orange
 Flavour_taste: dried fruit; apple; honey; malt; sherry
@@ -10,7 +12,7 @@ Age: 13 years
 Bottle_size: 70cl
 Bottler: Unkiltered Spirits
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144821&fid=3231&url=https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-13-year-old-the-smooth-operator-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144821
+Buy_url: https://www.masterofmalt.com/whiskies/glenallachie/glenallachie-13-year-old-the-smooth-operator-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenallachie/glenallachie-13-year-old-the-smooth-operator-whisky.jpg
 
 Unkiltered’s tenth release is a 13-year-old GlenAllachie single malt that spent its final three years in an Oloroso hogshead. It is bottled at 51% ABV, with natural colour and without chill filtration.

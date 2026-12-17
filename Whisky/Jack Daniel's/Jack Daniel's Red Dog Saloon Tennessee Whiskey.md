@@ -1,6 +1,8 @@
 Title: Jack Daniel's Red Dog Saloon Tennessee Whiskey
 Summary: A limited-edition Tennessee whiskey with a sweet, spicy profile, bottled to mark the 125th anniversary of the Red Dog Saloon.
 Tags: [[American whiskey]]; [[Tennessee whiskey]]
+Country: United States
+Style: Tennessee whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel; cinnamon; stone fruit
 Flavour_taste: caramel; apple; clove; black pepper
@@ -10,7 +12,7 @@ Region: Tennessee
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=67824&fid=3231&url=https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-red-dog-saloon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=67824
+Buy_url: https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-red-dog-saloon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jack-daniels/jack-daniels-red-dog-saloon-whiskey.jpg
 
 Jack Daniel's Red Dog Saloon is a limited edition commemorating the 125th anniversary of Jack Daniel's Lynchburg saloon. Distilled in Lynchburg, this 70cl bottling comes at 43% ABV.

@@ -1,6 +1,8 @@
 Title: Finlaggan Cask Strength Single Malt Whisky
 Summary: A powerful Islay single malt with smoky, savoury aromas and a warming, ashy finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; leather
 Flavour_taste: peat smoke; iodine; lemon
@@ -10,7 +12,7 @@ Region: Islay
 ABV: 58%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=3297&fid=3231&url=https://www.masterofmalt.com/whiskies/finlaggan-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=3297
+Buy_url: https://www.masterofmalt.com/whiskies/finlaggan-cask-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/finlaggan-cask-strength-whisky.jpg
 
 Finlaggan Cask Strength is an Islay single malt bottled by The Vintage Malt Whisky Company. Its distillery is undisclosed, but its smoky character is unmistakable.

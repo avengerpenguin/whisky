@@ -1,6 +1,8 @@
 Title: The Sassenach Blended Scotch Whisky
 Summary: A sweet, fruity blended Scotch with orange, honey and warming spice.
 Tags: [[Scotch]]; [[Blended Scotch]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; stone fruit; caramel; cinnamon
 Flavour_taste: honey; vanilla; almond; dried fruit; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: citrus; nutmeg; toffee
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105832&fid=3231&url=https://www.masterofmalt.com/whiskies/the-sassenach/the-sassenach-blended-scotch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105832
+Buy_url: https://www.masterofmalt.com/whiskies/the-sassenach/the-sassenach-blended-scotch-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-sassenach/the-sassenach-blended-scotch-whisky.jpg
 
 The Sassenach is a blended Scotch whisky launched by actor Sam Heughan. It combines malt and grain whiskies and is finished in Madeira casks. This 70cl bottling is presented at 46% ABV.

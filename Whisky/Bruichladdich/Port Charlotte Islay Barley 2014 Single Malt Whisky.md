@@ -1,6 +1,8 @@
 Title: Port Charlotte Islay Barley 2014 Single Malt Whisky
 Summary: A heavily peated Islay single malt balancing coastal smoke with citrus, stone fruit and malty sweetness.
 Tags: [[Scotch]], [[Single malt]], [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; sweet; coastal
 Flavour_nose: peat smoke; malt; vanilla; honey; lemon; sea salt
 Flavour_taste: citrus; stone fruit; peat smoke; oak
@@ -10,7 +12,7 @@ Age: 7 years
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125415&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/port-charlotte-islay-barley-2014-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125415
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/port-charlotte-islay-barley-2014-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/port-charlotte-islay-barley-2014-whisky.jpg
 
 Made at Bruichladdich from Islay-grown barley, this seven-year-old Port Charlotte was distilled in 2014 and bottled at 50% ABV. Its cask mix comprises 84% first-fill bourbon, 8% second-fill virgin oak and 8% second-fill Bordeaux wine casks.

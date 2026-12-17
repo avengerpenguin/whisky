@@ -1,6 +1,8 @@
 Title: Ardbeg 10 Year Old 2000 (cask 1217) - Lord Robertson of Port Ellen Single Malt Whisky
 Summary: A single-cask Ardbeg with sweet vanilla and toffee, a smoky citrus palate and a long cocoa-tinged finish.
 Tags: [[Scotch]], [[Single malt]], [[Ardbeg]], [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: vanilla; toffee; apple
 Flavour_taste: peat smoke; citrus; almond
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 53%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132633&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-10-year-old-2000-cask-1217-lord-robertson-of-port-ellen-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132633
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-10-year-old-2000-cask-1217-lord-robertson-of-port-ellen-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-10-year-old-2000-cask-1217-lord-robertson-of-port-ellen-whisky.jpg
 
 Ardbeg distilled this single malt in 2000 and bottled cask 1217 in 2010. The 202-bottle release was associated with Lord Robertson of Port Ellen and the charity Erskine.

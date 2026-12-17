@@ -1,6 +1,8 @@
 Title: North British 17 Year Old - Living Souls Grain Whisky
 Summary: A red-wine-cask-matured single grain Scotch with caramel, fruit and gentle spice.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel
 Flavour_taste: toffee; dried fruit; cinnamon
@@ -12,7 +14,7 @@ ABV: 48%
 Bottle_size: 70cl
 Cask: Red wine hogsheads
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146797&fid=3231&url=https://www.masterofmalt.com/whiskies/north-british/north-british-17-year-old-living-souls-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146797
+Buy_url: https://www.masterofmalt.com/whiskies/north-british/north-british-17-year-old-living-souls-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/north-british/north-british-17-year-old-living-souls-whisky.jpg
 
 Living Souls bottled this 17-year-old single grain from North British after maturation in red wine hogsheads.

@@ -25,10 +25,9 @@
   {{ super() }}
   {% if page.buy_url %}
   <p>
-    <a href="{{ page.buy_url }}" role="button" rel="sponsored nofollow noopener" target="_blank">
-      Buy from {{ page.buy_retailer or "retailer" }}
+    <a href="{{ page.buy_url }}" role="button" rel="noopener" target="_blank">
+      Buy from {{ page.buy_retailer or "Master of Malt" }}
     </a>
-    <small>Affiliate link: we may earn a commission at no extra cost to you.</small>
   </p>
   {% endif %}
 {% endblock %}

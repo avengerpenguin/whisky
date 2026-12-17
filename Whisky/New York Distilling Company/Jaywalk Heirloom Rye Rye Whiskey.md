@@ -1,6 +1,8 @@
 Title: Jaywalk Heirloom Rye Rye Whiskey
 Summary: A single-barrel New York rye with a malty, fruity nose and a long, warming finish.
 Tags: [[American whiskey]]; [[Rye whiskey]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; cocoa; nutmeg; apple
 Flavour_taste: vanilla; leather
@@ -8,7 +10,7 @@ Flavour_finish: rye spice
 ABV: 57.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134684&fid=3231&url=https://www.masterofmalt.com/whiskies/new-york-distilling-company/jaywalk-heirloom-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=134684
+Buy_url: https://www.masterofmalt.com/whiskies/new-york-distilling-company/jaywalk-heirloom-rye-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/new-york-distilling-company/jaywalk-heirloom-rye-whiskey.jpg
 
 New York Distilling Company makes this cask-strength rye with a mash bill of 75% Horton heirloom rye, 13% New York corn and 12% malted barley. Each bottle comes from a single barrel, so flavour and strength can vary between releases.

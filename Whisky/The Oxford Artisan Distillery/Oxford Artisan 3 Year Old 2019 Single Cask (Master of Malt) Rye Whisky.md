@@ -1,12 +1,14 @@
 Title: Oxford Artisan 3 Year Old 2019 Single Cask (Master of Malt) Rye Whisky
 Summary: An English single-cask rye with notes of green apple, buttery toffee and honey.
 Tags: [[English whisky]]; [[Rye whisky]]; [[The Oxford Artisan Distillery]]; [[Single cask]]
+Country: England
+Style: Rye whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; rye spice; stone fruit
 Flavour_taste: toffee
 Flavour_finish: honey; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127823&fid=3231&url=https://www.masterofmalt.com/whiskies/the-oxford-artisan-distillery/oxford-artisan-3-year-old-2019-single-cask-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127823
+Buy_url: https://www.masterofmalt.com/whiskies/the-oxford-artisan-distillery/oxford-artisan-3-year-old-2019-single-cask-master-of-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-oxford-artisan-distillery/oxford-artisan-3-year-old-2019-single-cask-master-of-malt-whisky.jpg
 
 This [English rye whisky]({tag}english whisky) was distilled at [The Oxford Artisan Distillery]({tag}the oxford artisan distillery) in 2019 and bottled by Master of Malt in 2023. It spent three years in a new American oak barrel, yielding 419 bottles at 50% ABV.

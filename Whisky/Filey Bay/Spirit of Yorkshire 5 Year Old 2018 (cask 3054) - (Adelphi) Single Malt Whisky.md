@@ -1,12 +1,14 @@
 Title: Spirit of Yorkshire 5 Year Old 2018 (Cask 3054) – Adelphi
 Summary: A fruity English single malt from a Moscatel cask, independently bottled by Adelphi.
 Tags: [[English whisky]]; [[Single malt]]; [[Spirit of Yorkshire]]; [[Adelphi]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; pear; berries
 Flavour_taste: liquorice; orange; honey; ginger
 Flavour_finish: citrus
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132862&fid=3231&url=https://www.masterofmalt.com/whiskies/filey-bay/spirit-of-yorkshire-5-year-old-2018-cask-3054-adelphi-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132862
+Buy_url: https://www.masterofmalt.com/whiskies/filey-bay/spirit-of-yorkshire-5-year-old-2018-cask-3054-adelphi-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/filey-bay/spirit-of-yorkshire-5-year-old-2018-cask-3054-adelphi-whisky.jpg
 
 Adelphi selected this single cask from Spirit of Yorkshire for its 30th anniversary releases. Distilled in 2018, the five-year-old English single malt matured in a first-fill Moscatel hogshead and was bottled in 2023 at 48% ABV. Cask 3054 yielded 330 bottles.

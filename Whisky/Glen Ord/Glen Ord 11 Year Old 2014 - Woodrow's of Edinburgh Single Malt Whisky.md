@@ -1,12 +1,14 @@
 Title: Glen Ord 11 Year Old 2014 - Woodrow's of Edinburgh Single Malt Whisky
 Summary: A cask-strength Highland single malt with orchard fruit, soft vanilla and a sweet, gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; lemon
 Flavour_taste: pear; stone fruit; honey; vanilla; almond
 Flavour_finish: butterscotch
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149435&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-ord/glen-ord-11-year-old-2014-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149435
+Buy_url: https://www.masterofmalt.com/whiskies/glen-ord/glen-ord-11-year-old-2014-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-ord/glen-ord-11-year-old-2014-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow's of Edinburgh bottled this Glen Ord single malt from refill hogshead 400301. Distilled in 2014 and bottled in 2026 at 11 years old, it yielded 238 bottles at 59% ABV.

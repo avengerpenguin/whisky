@@ -1,12 +1,14 @@
 Title: Glen Elgin 11 Year Old - Wormtub Single Cask Single Malt Whisky
 Summary: A sherry-matured Glen Elgin with fruit, malt and spice, bottled at cask strength for the Wormtub Single Cask range.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: berries; orange; malt; oak
 Flavour_taste: apple; vanilla; caramel; clove; ginger; malt
 Flavour_finish: dried fruit; toffee; malt; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145388&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-elgin/glen-elgin-11-year-old-wormtub-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145388
+Buy_url: https://www.masterofmalt.com/whiskies/glen-elgin/glen-elgin-11-year-old-wormtub-single-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-elgin/glen-elgin-11-year-old-wormtub-single-cask-whisky.jpg
 Age: 11
 ABV: 59.4%

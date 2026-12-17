@@ -1,6 +1,8 @@
 Title: Spirit of Hven Seven Stars No.6:2 Alcor Single Malt Whisky
 Summary: A Swedish single malt with dark, fruity aromas, a smoky chocolate palate and a lingering finish.
 Tags: [[Single malt]]; [[Swedish whisky]]
+Country: Sweden
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: dried fruit; dark chocolate; coffee; leather; liquorice
 Flavour_taste: cocoa; peat smoke; liquorice; oak
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; berries; coffee
 ABV: 45%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=82145&fid=3231&url=https://www.masterofmalt.com/whiskies/spirit-of-hven/spirit-of-hven-seven-stars-no-6-2-alcor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82145
+Buy_url: https://www.masterofmalt.com/whiskies/spirit-of-hven/spirit-of-hven-seven-stars-no-6-2-alcor-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/spirit-of-hven/spirit-of-hven-seven-stars-no-6-2-alcor-whisky.jpg
 
 Alcor is the second part of the sixth release in Spirit of Hven’s Seven Stars series. This Swedish single malt brings together whisky from seven casks, including former wine, Oloroso sherry and vodka casks.

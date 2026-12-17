@@ -1,6 +1,8 @@
 Title: Port Ellen 1980 (Bottled 1997) – Connoisseurs Choice
 Summary: A 1980-vintage Port Ellen bottled by Gordon & MacPhail, with peat smoke, citrus and honey in its reported flavour profile.
 Tags: [[Scotch]]; [[Single malt]]; [[Port Ellen]]; [[Gordon & MacPhail]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; coastal
 Flavour_nose: peat smoke; honey; vanilla; lemon
 Flavour_taste: peat smoke; citrus; honey; butterscotch
@@ -12,7 +14,7 @@ Bottled: 1997
 Abv: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=65323&fid=3231&url=https://www.masterofmalt.com/whiskies/port-ellen-1980-bottled-1997-connoisseurs-choice-gordon-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=65323
+Buy_url: https://www.masterofmalt.com/whiskies/port-ellen-1980-bottled-1997-connoisseurs-choice-gordon-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/port-ellen-1980-bottled-1997-connoisseurs-choice-gordon-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this Islay single malt in 1997 for its Connoisseurs Choice range. Distilled at Port Ellen in 1980, it is presented at 40% ABV.

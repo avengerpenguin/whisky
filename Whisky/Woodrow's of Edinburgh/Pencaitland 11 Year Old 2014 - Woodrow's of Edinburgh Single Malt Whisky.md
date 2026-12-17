@@ -1,6 +1,8 @@
 Title: Pencaitland 11 Year Old 2014 - Woodrow's of Edinburgh Single Malt Whisky
 Summary: A cask-strength Lowland single malt with a fruity, spiced profile and a rich sherry-cask finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: cinnamon; clove; berries; caramel
 Flavour_taste: berries; apple; caramel; dark chocolate; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit; sherry; dark chocolate
 ABV: 58.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147777&fid=3231&url=https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/pencaitland-11-year-old-2014-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147777
+Buy_url: https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/pencaitland-11-year-old-2014-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/woodrows-of-edinburgh/pencaitland-11-year-old-2014-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s bottled this 2014 single malt from an undisclosed Lowland distillery near Pencaitland. After time in a refill hogshead, it was transferred to oloroso and Pedro Ximénez sherry bloodtubs. The 11-year-old release yielded 273 bottles at cask strength.

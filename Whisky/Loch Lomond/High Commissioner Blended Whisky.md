@@ -1,6 +1,8 @@
 Title: High Commissioner Blended Whisky
 Summary: A blended Scotch with soft fruit, caramel and a light touch of peat.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: malt; pear; caramel; peat smoke
 Flavour_taste: pear; stone fruit; caramel
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; oak
 ABV: 40%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=5810&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/high-commissioner-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=5810
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/high-commissioner-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/high-commissioner-whisky.jpg
 
 High Commissioner is a blend of malt and grain Scotch whiskies from the Loch Lomond Group. Matured in American oak, it offers a gently fruity style with sweetness and a restrained smoky note.

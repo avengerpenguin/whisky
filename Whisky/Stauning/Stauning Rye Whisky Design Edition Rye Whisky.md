@@ -1,6 +1,7 @@
 Title: Stauning Rye Whisky Design Edition
 Summary: A Danish rye whisky with baked-bread character, dark berries, vanilla and a fruity, caramel finish.
 Tags: [[Danish whisky]]; [[Rye whisky]]; [[Stauning]]
+Style: Rye whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; oak
 Flavour_taste: berries; vanilla; cocoa; citrus; oak
@@ -10,7 +11,7 @@ Distillery: Stauning
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129966&fid=3231&url=https://www.masterofmalt.com/whiskies/stauning/stauning-rye-whisky-design-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129966
+Buy_url: https://www.masterofmalt.com/whiskies/stauning/stauning-rye-whisky-design-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/stauning/stauning-rye-whisky-design-edition-whisky.jpg
 
 Stauning’s Design Edition puts its Danish rye whisky in a bottle ready to decorate, with a sheet of stickers and a gold pen. Made from floor-malted rye and barley, the whisky is distilled in direct-fired pot stills and matured in virgin American oak.

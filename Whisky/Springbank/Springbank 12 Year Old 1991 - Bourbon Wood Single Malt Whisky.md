@@ -1,12 +1,14 @@
 Title: Springbank 12 Year Old 1991 - Bourbon Wood Single Malt Whisky
 Summary: A cask-strength Campbeltown single malt with citrus, cereal and a lightly smoky edge.
 Tags: [[Scotch]]; [[Single malt]]; [[Springbank]]; [[Campbeltown]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; smoky; coastal
 Flavour_nose: lemon; malt; apple
 Flavour_taste: lemon; peat smoke; oak
 Flavour_finish: citrus; honey; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2589&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/springbank-12-year-old-1991-bourbon-wood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2589
+Buy_url: https://www.masterofmalt.com/whiskies/springbank/springbank-12-year-old-1991-bourbon-wood-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/springbank-12-year-old-1991-bourbon-wood-whisky.jpg
 
 Distilled in 1991 and bottled in 2004, this 12-year-old Springbank spent its maturation in bourbon casks. The 70cl release is bottled at 58.5% ABV.

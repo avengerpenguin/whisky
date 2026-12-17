@@ -1,6 +1,8 @@
 Title: Benromach Contrasts: Virgin Oak 2013 (bottled 2024) Single Malt Whisky
 Summary: A 10-year-old Speyside single malt with banana, citrus, butterscotch and gentle smoke.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Benromach]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: banana; lemon; vanilla
 Flavour_taste: orange; butterscotch; vanilla; peat smoke
@@ -12,7 +14,7 @@ Bottled: 2024
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135301&fid=3231&url=https://www.masterofmalt.com/whiskies/benromach/benromach-contrasts-virgin-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135301
+Buy_url: https://www.masterofmalt.com/whiskies/benromach/benromach-contrasts-virgin-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benromach/benromach-contrasts-virgin-oak-whisky.jpg
 
 Benromach’s Contrasts: Virgin Oak was distilled in 2013 and matured for 10 years in virgin American oak casks before bottling in 2024. Its lightly peated spirit brings a subtle smoky note to a sweet, citrus-led profile.

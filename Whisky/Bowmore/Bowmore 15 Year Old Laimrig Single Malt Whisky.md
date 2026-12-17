@@ -1,12 +1,14 @@
 Title: Bowmore 15 Year Old Laimrig Single Malt Whisky
 Summary: A rich Islay single malt balancing dried fruit and chocolate with peat smoke and a coastal edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
 Flavour_nose: sherry; dried fruit; cocoa; peat smoke; sea salt
 Flavour_taste: dried fruit; sherry; peat smoke; sea salt; liquorice
 Flavour_finish: dried fruit; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=34495&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-laimrig-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=34495
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-laimrig-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-laimrig-15-year-old-whisky.jpg
 
 Bowmore Laimrig is a 15-year-old Islay single malt. This 70cl release is bottled at 54.1% ABV, with a profile that brings together dark fruit, smoke and a savoury coastal note.

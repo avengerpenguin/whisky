@@ -1,6 +1,8 @@
 Title: Knockdhu 10 Year Old - Wormtub Single Cask Single Malt Whisky
 Summary: A robust single cask Knockdhu with ripe fruit, malty sweetness and a savoury edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: malt; citrus; stone fruit; hazelnut
 Flavour_taste: malt; toffee; orange; honey; almond; caramel
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 58.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145401&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-10-year-old-wormtub-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145401
+Buy_url: https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-10-year-old-wormtub-single-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/knockdhu/knockdhu-10-year-old-wormtub-single-cask-whisky.jpg
 
 Wormtub’s single cask bottling brings together Knockdhu spirit and a Pedro Ximénez sherry hogshead. Bottled at cask strength, the release yielded 324 bottles.

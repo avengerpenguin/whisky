@@ -1,12 +1,14 @@
 Title: Edradour 10 Year Old (20cl) Single Malt Whisky
 Summary: A rich Highland single malt with dried fruit, almond sweetness and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; almond; sherry
 Flavour_taste: dried fruit; apple; toffee
 Flavour_finish: oak; nutmeg; banana
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144441&fid=3231&url=https://www.masterofmalt.com/whiskies/edradour/edradour-10-year-old-20cl-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144441
+Buy_url: https://www.masterofmalt.com/whiskies/edradour/edradour-10-year-old-20cl-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/edradour/edradour-10-year-old-20cl-whisky.jpg
 
 Edradour’s 10-year-old Highland single malt comes here in a 20cl bottle at 40% ABV. Its character leans towards fruitcake richness and nutty sweetness, with a warming, spiced finish.

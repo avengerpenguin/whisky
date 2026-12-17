@@ -1,6 +1,8 @@
 Title: Caol Ila 12 Year Old – Fèis Ìle 2016
 Summary: The 2016 festival bottling balances earthy [peat smoke]({tag}peat smoke) and [sea salt]({tag}sea salt) with a sweeter [vanilla]({tag}vanilla) palate and a dry, smoky finish.
 Tags: [[Caol Ila]], [[Islay]], [[Scotch]], [[Single malt]], [[Fèis Ìle]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; sea salt; iodine; citrus; honey
 Flavour_taste: peat smoke; vanilla; dark chocolate; sea salt
@@ -10,7 +12,7 @@ Bottle_size: 70cl
 Age: 12 years
 EAN: 5000281045337
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=90010&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-12-year-old-feis-ile-2016-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=90010
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-12-year-old-feis-ile-2016-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-12-year-old-feis-ile-2016-whisky.jpg
 
 This is [Caol Ila]({tag}caol ila)’s 12-year-old [single malt]({tag}single malt) [Scotch]({tag}scotch) bottled for Fèis Ìle 2016, not the standard 12-year-old. The festival edition was bottled at 56.2% ABV in a run of 1,500 bottles, using whisky matured in refill American oak hogsheads and European oak sherry butts.

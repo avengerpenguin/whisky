@@ -9,8 +9,10 @@ Age: 10 years
 ABV: 43.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=115564&fid=3231&url=https://www.masterofmalt.com/whiskies/gonzalez-byass/nomad-outland-whisky-reserve-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=115564
+Buy_url: https://www.masterofmalt.com/whiskies/gonzalez-byass/nomad-outland-whisky-reserve-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/gonzalez-byass/nomad-outland-whisky-reserve-10-year-old-whisky.jpg
+Country: Spain
+Style: Blended whisky
 
 Nomad Reserve 10 begins as a blend of Scottish malt and grain whiskies. After six years in Scotland, it spends two years in Pedro Ximénez casks and another two in Oloroso Matusalem casks in Jerez.
 

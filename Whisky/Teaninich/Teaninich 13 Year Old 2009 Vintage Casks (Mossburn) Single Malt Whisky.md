@@ -1,12 +1,14 @@
 Title: Teaninich 13 Year Old 2009 Vintage Casks (Mossburn) Single Malt Whisky
 Summary: A red wine-finished Highland single malt with berry sweetness, cereal notes and a touch of citrus.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; malt; citrus; oak
 Flavour_taste: berries; malt; vanilla
 Flavour_finish: malt; honey; orange
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126909&fid=3231&url=https://www.masterofmalt.com/whiskies/teaninich/teaninich-13-year-old-2009-vintage-casks-mossburn-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126909
+Buy_url: https://www.masterofmalt.com/whiskies/teaninich/teaninich-13-year-old-2009-vintage-casks-mossburn-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/teaninich/teaninich-13-year-old-2009-vintage-casks-mossburn-whisky.jpg
 
 Mossburn’s Vintage Casks No. 32 is a 13-year-old Teaninich distilled in 2009 and finished in red wine hogsheads. This Highland single malt is bottled at 56.2% ABV in a 70cl bottle.

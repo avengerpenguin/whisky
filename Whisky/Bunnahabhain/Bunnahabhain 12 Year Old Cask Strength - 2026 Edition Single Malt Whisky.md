@@ -1,6 +1,8 @@
 Title: Bunnahabhain 12 Year Old Cask Strength - 2026 Edition Single Malt Whisky
 Summary: An unpeated Islay single malt with rich fruit, creamy vanilla and a coastal finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity; coastal
 Flavour_nose: dried fruit; vanilla; cinnamon; clove; berries
 Flavour_taste: stone fruit; dried fruit; vanilla; coconut; cinnamon
@@ -11,7 +13,7 @@ Age: 12 years
 ABV: 55.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148547&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-12-year-old-cask-strength-2026-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148547
+Buy_url: https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-12-year-old-cask-strength-2026-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-12-year-old-cask-strength-2026-edition-whisky.jpg
 
 Bunnahabhain’s 2026 cask-strength edition is an unpeated Islay single malt matured for 12 years in equal parts first-fill Oloroso sherry and bourbon casks. It is bottled without chill filtration or added colour.

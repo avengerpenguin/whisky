@@ -1,6 +1,8 @@
 Title: Bankhall Distiller's Cut Single Malt Whisky
 Summary: A full-bodied English single malt with creamy fruit, vanilla and a sweet, gently spiced finish.
 Tags: [[Single malt]], [[English whisky]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; malt; orange; oak
 Flavour_taste: berries; dried fruit; vanilla; orange; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: honey; caramel
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132542&fid=3231&url=https://www.masterofmalt.com/whiskies/bankhall/bankhall-distillers-cut-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132542
+Buy_url: https://www.masterofmalt.com/whiskies/bankhall/bankhall-distillers-cut-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bankhall/bankhall-distillers-cut-whisky.jpg
 
 Bankhall Distiller's Cut is a British single malt bottled at 46% ABV without chill filtration. Its profile leans towards ripe fruit and creamy sweetness, with a touch of spice.

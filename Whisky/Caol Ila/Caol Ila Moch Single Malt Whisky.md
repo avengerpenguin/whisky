@@ -1,6 +1,8 @@
 Title: Caol Ila Moch Single Malt Whisky
 Summary: A soft, bright Islay whisky that starts sweet and ends dry, with a savoury edge in between.
 Tags: [[Caol Ila]], [[Islay]], [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: lemon; apple; sea salt; peat smoke
 Flavour_taste: lemon; sea salt; peat smoke
@@ -8,7 +10,8 @@ Flavour_finish: peat smoke
 ABV: 43%
 Bottle_size: 70cl
 Age: No age statement
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=14373&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila-moch-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=14373
+Buy_retailer: Master of Malt
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila-moch-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila-moch-single-malt-whisky.jpg
 
 Moch means “dawn” in Gaelic. It’s a [single malt]({tag}single malt) [Scotch]({tag}scotch) from [Caol Ila]({tag}caol ila) on [Islay]({tag}islay), bottled without an age statement.

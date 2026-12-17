@@ -1,6 +1,8 @@
 Title: Puni 4 Year Old Oloroso Cask Finish (Darkness) Blended Malt Whisky
 Summary: An Italian blended malt with red fruit, chocolate and citrus notes, finished in an oloroso sherry octave.
 Tags: [[Italian whisky]]; [[Blended malt]]; [[Puni]]; [[Darkness]]
+Country: Italy
+Style: Blended malt whisky
 Discovery_tags: fruity; sherried; sweet
 Flavour_nose: berries; dried fruit; vanilla
 Flavour_taste: orange; dark chocolate; malt; vanilla
@@ -9,7 +11,7 @@ Age: 4 years
 ABV: 53.8%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133876&fid=3231&url=https://www.masterofmalt.com/whiskies/puni/puni-4-year-old-oloroso-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133876
+Buy_url: https://www.masterofmalt.com/whiskies/puni/puni-4-year-old-oloroso-cask-finish-darkness-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/puni/puni-4-year-old-oloroso-cask-finish-darkness-whisky.jpg
 
 Darkness gives this four-year-old Italian blended malt an oloroso sherry octave finish. Published tasting notes suggest a fruity, malty whisky with chocolate and a toasted finish.

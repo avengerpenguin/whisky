@@ -1,6 +1,8 @@
 Title: Glenfiddich 31 Year Old - Grand Château Single Malt Whisky
 Summary: A Bordeaux wine-cask-finished Speyside single malt with dark fruit, caramelised apple and oak spice.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Glenfiddich]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; berries
 Flavour_taste: apple; oak; cinnamon
@@ -9,7 +11,7 @@ Age: 31 years
 ABV: 47.6%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136430&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-grand-chateau-31-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136430
+Buy_url: https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-grand-chateau-31-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfiddich/glenfiddich-grand-chateau-31-year-old-whisky.jpg
 
 Glenfiddich Grand Château is a 31-year-old Speyside single malt, matured in American and European oak and finished for nine years in Bordeaux red wine casks.

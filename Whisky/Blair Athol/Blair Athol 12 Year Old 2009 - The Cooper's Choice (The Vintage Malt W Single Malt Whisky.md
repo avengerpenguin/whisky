@@ -1,12 +1,14 @@
 Title: Blair Athol 12 Year Old 2009 – The Cooper’s Choice Madeira Cask
 Summary: A wine-finished Highland single malt with dried fruit, malt and gentle oak.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: dried fruit; oak
 Flavour_taste: malt
 Flavour_finish: dried fruit; malt; honey; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=122704&fid=3231&url=https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-12-year-old-2009-the-coopers-choice-the-vintage-malt-whisky-co-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122704
+Buy_url: https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-12-year-old-2009-the-coopers-choice-the-vintage-malt-whisky-co-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/blair-athol/blair-athol-12-year-old-2009-the-coopers-choice-the-vintage-malt-whisky-co-whisky.jpg
 
 This 2009 Blair Athol was bottled for The Cooper’s Choice from Madeira cask 307301. At 12 years old and 50% ABV, it offers a sweet, fruit-led take on Highland single malt.

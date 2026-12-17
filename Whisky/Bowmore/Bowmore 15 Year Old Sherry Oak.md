@@ -11,7 +11,7 @@ Flavour_taste: toffee; honey; liquorice; peat smoke
 Flavour_finish: cinnamon; peat smoke
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-15-year-old-sherry-oak-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-15-year-old-sherry-oak-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-15-year-old-sherry-oak-whisky/
 
 Bowmore 15 Year Old Sherry Oak is an Islay single malt matured in Oloroso sherry and ex-bourbon casks before an Oloroso-sherry-seasoned-cask finish. It brings tropical fruit and [sea salt]({tag}sea salt) together with [toffee]({tag}toffee), [liquorice]({tag}liquorice) and restrained [peat smoke]({tag}peat smoke).
 

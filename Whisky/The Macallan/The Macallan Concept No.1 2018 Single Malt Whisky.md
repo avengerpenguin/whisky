@@ -1,6 +1,8 @@
 Title: The Macallan Concept No.1 2018 Single Malt Whisky
 Summary: A travel-retail single malt with sweet spice, citrus and a drying oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: butterscotch; almond; ginger; cinnamon; dried fruit; citrus
 Flavour_taste: orange; lemon; ginger; oak; toffee
@@ -8,7 +10,7 @@ Flavour_finish: oak; citrus; ginger
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=87762&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-concept-no-1-2018-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=87762
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-concept-no-1-2018-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-concept-no-1-2018-whisky.jpg
 
 The first release in The Macallan’s Concept series was created for travel retail. Its whiskies spent equal periods in sherry-seasoned oak and then ex-bourbon casks.

@@ -1,12 +1,14 @@
 Title: The Macallan 12 Year Old Double Cask Single Malt Whisky
 Summary: A Speyside single malt with creamy sweetness, orange and dried fruit, followed by a gently oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: butterscotch; dried fruit; orange; vanilla
 Flavour_taste: honey; orange; toffee; dried fruit; cinnamon
 Flavour_finish: oak; vanilla; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=55069&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-double-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=55069
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-double-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-12-year-old-double-cask-whisky.jpg
 Age: 12 years
 ABV: 40%

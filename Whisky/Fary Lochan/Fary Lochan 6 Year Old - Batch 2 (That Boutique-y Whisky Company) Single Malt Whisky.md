@@ -1,6 +1,8 @@
 Title: Fary Lochan 6 Year Old - Batch 2 (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A Danish single malt with nettle-smoked malt, rum-cask maturation and a sweet, herbal character.
 Tags: [[Single malt]]; [[Danish whisky]]
+Country: Denmark
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: toffee; malt; dried fruit; orange
 Flavour_taste: stone fruit; black pepper; oak
@@ -11,7 +13,7 @@ Age: 6 years
 ABV: 48.9%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127010&fid=3231&url=https://www.masterofmalt.com/whiskies/fary-lochan/fary-lochan-6-year-old-batch-2-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127010
+Buy_url: https://www.masterofmalt.com/whiskies/fary-lochan/fary-lochan-6-year-old-batch-2-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/fary-lochan/fary-lochan-6-year-old-batch-2-that-boutiquey-whisky-company-whisky.jpg
 
 Fary Lochan’s second batch for That Boutique-y Whisky Company is a six-year-old Danish single malt matured in an ex-rum cask. Its malt was smoked with fresh nettles rather than relying on peat for its distinctive character.

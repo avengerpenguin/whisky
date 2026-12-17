@@ -1,12 +1,14 @@
 Title: Benrinnes 1979 (bottled 2023) Cask 62 Exceptional Casks – Berry Bros. & Rudd
 Summary: A fruity Speyside single malt with honeyed pineapple, orchard fruit and old oak, followed by dried fruit and lemon.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; pineapple; stone fruit; leather
 Flavour_taste: stone fruit; apple; oak
 Flavour_finish: dried fruit; lemon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133974&fid=3231&url=https://www.masterofmalt.com/whiskies/benrinnes/benrinnes-1979-bottled-2023-cask-62-exceptional-casks-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133974
+Buy_url: https://www.masterofmalt.com/whiskies/benrinnes/benrinnes-1979-bottled-2023-cask-62-exceptional-casks-berry-bros-and-rudd-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benrinnes/benrinnes-1979-bottled-2023-cask-62-exceptional-casks-berry-bros-and-rudd-whisky.jpg
 
 Berry Bros. & Rudd bottled this Benrinnes single malt from cask 62 for its Exceptional Casks collection. Distilled in 1979 and bottled in 2023, it comes in a 70cl bottle at 42.1% ABV.

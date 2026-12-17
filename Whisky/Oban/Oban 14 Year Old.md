@@ -10,7 +10,7 @@ Flavour_taste: apple; orange; malt; sea salt; dark chocolate
 Flavour_finish: black pepper; oak; dark chocolate; sea salt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/oban-14-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/oban-14-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/oban-14-year-old-whisky/
 
 Oban 14 Year Old is a signature Highland malt with a rich, almost oily feel, combining orchard fruit, orange peel and maritime savour.
 

@@ -1,6 +1,8 @@
 Title: Caol Ila 12 Year Old 2010 - Hepburn's Choice
 Summary: An independent Islay bottling with a briny, smoky nose, fresh fruit on the palate and a gently sweet finish.
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Hepburn's Choice]], [[Single cask]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; fruity; coastal; sweet
 Flavour_nose: sea salt; dried fruit; peat smoke
 Flavour_taste: apple; peat smoke
@@ -12,7 +14,7 @@ ABV: 46%
 Bottle_size: 70cl
 Bottler: Hunter Laing
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142905&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-12-year-old-2010-hepburns-choice-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142905
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-12-year-old-2010-hepburns-choice-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-12-year-old-2010-hepburns-choice-whisky.jpg
 
 Distilled at [Caol Ila]({tag}caol ila) in 2010, this [single malt]({tag}single malt) [Scotch]({tag}scotch) is a separate release from the distillery’s standard 12-year-old. Hunter Laing bottled it in 2023 for Hepburn’s Choice, drawing 717 bottles from a single [sherry]({tag}sherry) butt.

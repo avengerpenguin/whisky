@@ -1,6 +1,8 @@
 Title: Inchmoan 12 Year Old Single Malt Whisky
 Summary: A peated Highland single malt with smoky spice, orchard fruit and a citrus-tinged finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity
 Flavour_nose: peat smoke; vanilla; black pepper; mint
 Flavour_taste: peat smoke; coffee; clove; apple; pear; cinnamon; toffee
@@ -10,7 +12,7 @@ Age: 12 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=62523&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/inchmoan-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62523
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/inchmoan-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/inchmoan-12-year-old-whisky.jpg
 
 Inchmoan 12 is Loch Lomond’s peated Highland single malt, combining whisky made in straight-neck and traditional swan-neck stills. It is matured in American oak casks and bottled without chill filtration.

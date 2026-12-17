@@ -1,12 +1,14 @@
 Title: Loch Lomond Inchfad 9 Year Old 2016 Cask 1811 - Infrequent Flyers
 Summary: A peated Highland single malt with sweet fruit, toasted oak and a smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: iodine; peat smoke; vanilla; oak
 Flavour_taste: oak; dried fruit; nutmeg; malt
 Flavour_finish: vanilla; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145883&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-inchfad-9-year-old-2016-cask-1811-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145883
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-inchfad-9-year-old-2016-cask-1811-infrequent-flyers-alistair-walker-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-inchfad-9-year-old-2016-cask-1811-infrequent-flyers-alistair-walker-whisky.jpg
 
 Loch Lomond distilled this peated Inchfad in 2016. Alistair Walker bottled cask 1811 for Infrequent Flyers after a virgin oak finish. The nine-year-old whisky comes in a 70cl bottle at 58.4% ABV, with 272 bottles released.

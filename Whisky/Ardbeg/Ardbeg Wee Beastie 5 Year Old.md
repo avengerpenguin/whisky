@@ -10,7 +10,7 @@ Flavour_nose: peat smoke; lemon; sea salt; vanilla; black pepper
 Flavour_taste: peat smoke; liquorice; dark chocolate; black pepper; malt
 Flavour_finish: peat smoke; black pepper; oak; liquorice
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-wee-beastie-5-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-wee-beastie-5-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-wee-beastie-5-year-old-whisky.jpg
 
 Ardbeg Wee Beastie 5 Year Old is a young [[Islay]] single malt with vivid [peat smoke]({tag}peat smoke), [lemon]({tag}lemon), [sea salt]({tag}sea salt) and a punchy [black pepper]({tag}black pepper) edge.

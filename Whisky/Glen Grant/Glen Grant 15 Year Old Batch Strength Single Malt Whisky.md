@@ -1,12 +1,14 @@
 Title: Glen Grant 15 Year Old Batch Strength Single Malt Whisky
 Summary: A fruit-forward Speyside single malt with citrus, vanilla and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: lemon; apple; oak
 Flavour_taste: vanilla; honey; stone fruit; malt
 Flavour_finish: apple; malt; honey; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=118955&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-grant/glen-grant-15-year-old-batch-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=118955
+Buy_url: https://www.masterofmalt.com/whiskies/glen-grant/glen-grant-15-year-old-batch-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-grant/glen-grant-15-year-old-batch-strength-whisky.jpg
 
 Glen Grant 15 Year Old Batch Strength is a Speyside single malt bottled at 50% ABV. This is the 70cl release.

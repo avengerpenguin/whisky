@@ -1,12 +1,14 @@
 Title: Ardbeg Traigh Bhan 19 Year Old - Batch 5 Single Malt Whisky
 Summary: A smoky, fruit-led Islay single malt with tropical aromas and a long, toffee-tinged finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; sweet
 Flavour_nose: mango; peat smoke; citrus
 Flavour_taste: peat smoke; citrus; clove
 Flavour_finish: toffee; peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129751&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-traigh-bhan-19-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129751
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-traigh-bhan-19-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-traigh-bhan-19-year-old-batch-5-whisky.jpg
 
 Ardbeg’s fifth Traigh Bhan batch is a 19-year-old Islay single malt, bottled at 46.2% ABV in a 70cl bottle. Its profile brings tropical fruit into the company of smoke and savoury spice.

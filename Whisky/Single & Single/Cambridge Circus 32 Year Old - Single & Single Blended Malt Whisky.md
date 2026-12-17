@@ -1,6 +1,8 @@
 Title: Cambridge Circus 32 Year Old - Single & Single Blended Malt Whisky
 Summary: A 32-year-old blended malt Scotch with fruit, honey, spice and a subtle smoky finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: orange; cocoa; cinnamon; honey; peat smoke
 Flavour_taste: orange; honey; vanilla; dark chocolate; dried fruit; oak
@@ -9,7 +11,7 @@ Age: 32 years
 ABV: 47.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105337&fid=3231&url=https://www.masterofmalt.com/whiskies/single-and-single/cambridge-circus-32-year-old-single-and-single-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105337
+Buy_url: https://www.masterofmalt.com/whiskies/single-and-single/cambridge-circus-32-year-old-single-and-single-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/single-and-single/cambridge-circus-32-year-old-single-and-single-whisky.jpg
 
 Single & Single’s Cambridge Circus brings together malt whiskies from six Scottish distilleries. This 32-year-old blended malt is bottled at 47.3% ABV.

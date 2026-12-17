@@ -1,6 +1,8 @@
 Title: Lot 40 Dark Oak Rye Whisky
 Summary: A Canadian rye with orchard fruit, vanilla and oak on the nose, followed by caramel and assertive spice.
 Tags: [[Canadian whisky]]; [[Rye whisky]]
+Country: Canada
+Style: Rye whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; pear; vanilla; oak; cinnamon
 Flavour_taste: rye spice; caramel; oak; clove; mint
@@ -8,7 +10,7 @@ Flavour_finish: honey; caramel; oak; clove
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=119885&fid=3231&url=https://www.masterofmalt.com/whiskies/lot-40/lot-40-dark-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=119885
+Buy_url: https://www.masterofmalt.com/whiskies/lot-40/lot-40-dark-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lot-40/lot-40-dark-oak-whisky.jpg
 
 Lot 40 Dark Oak is a Canadian whisky made from 100% rye. It is matured in new American oak, then finished in a second, heavily charred new oak barrel.

@@ -1,6 +1,8 @@
 Title: The Glendronach - Ode to the Embers Single Malt Whisky
 Summary: A Highland single malt combining gentle peat smoke with sherried fruit, nuts and confectionery.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity
 Flavour_nose: peat smoke; cinnamon; toffee; apple; walnut; orange
 Flavour_taste: dried fruit; honey; walnut; berries; peat smoke; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: liquorice; cocoa; berries; ginger
 ABV: 48.4%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137758&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-ode-to-the-embers-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=137758
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-ode-to-the-embers-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-ode-to-the-embers-whisky.jpg
 
 The Glendronach’s Ode to the Embers brings peat smoke into its sherry-cask style. Oloroso casks lead the maturation, joined by Pedro Ximénez casks.

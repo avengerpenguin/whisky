@@ -1,6 +1,7 @@
 Title: Millstone 10 Year Old American Oak Single Malt Whisky
 Summary: A Dutch single malt with a sweet, creamy nose, a spicy palate and a drying oak finish.
 Tags: [[Single malt]]; [[Dutch whisky]]
+Style: Single malt whisky
 Discovery_tags: sweet
 Flavour_nose: vanilla; coconut
 Flavour_taste: black pepper; nutmeg; cinnamon
@@ -11,7 +12,7 @@ Age: 10 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=32663&fid=3231&url=https://www.masterofmalt.com/whiskies/zuidam/millstone-10-year-old-american-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=32663
+Buy_url: https://www.masterofmalt.com/whiskies/zuidam/millstone-10-year-old-american-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/zuidam/millstone-10-year-old-american-oak-whisky.jpg
 
 Millstone’s 10 Year Old American Oak is a Dutch single malt from Zuidam, matured in American oak and bottled at 43% ABV. Its creamy aromas give way to a more assertively spiced, dry palate.

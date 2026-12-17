@@ -1,6 +1,8 @@
 Title: Glenmorangie 12 Year Old Barrel Select Release - Palo Cortado Finish Single Malt Whisky
 Summary: A Highland single malt with sweet vanilla and toffee, fruity richness and a nutty, spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: toffee; vanilla; honey; cinnamon
 Flavour_taste: caramel; stone fruit; orange; ginger; clove
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126567&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-12-year-old-barrel-select-release-palo-cortado-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126567
+Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-12-year-old-barrel-select-release-palo-cortado-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-12-year-old-barrel-select-release-palo-cortado-finish-whisky.jpg
 
 Glenmorangie’s Palo Cortado Barrel Select is a 12-year-old Highland single malt, initially matured in bourbon casks and finished in Palo Cortado sherry casks. It balances confectionery sweetness with fruit, nuts and warming spice.

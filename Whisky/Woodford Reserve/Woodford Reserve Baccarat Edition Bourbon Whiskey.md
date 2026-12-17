@@ -1,6 +1,8 @@
 Title: Woodford Reserve Baccarat Edition Bourbon Whiskey
 Summary: Kentucky bourbon finished in XO Cognac casks, with a rich profile of fruit, chocolate, vanilla and oak.
 Tags: [[American whiskey]]; [[Bourbon]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; vanilla; clove; orange; caramel
 Flavour_taste: dark chocolate; dried fruit; caramel; oak
@@ -8,7 +10,7 @@ Flavour_finish: caramel; coffee; oak
 ABV: 45.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105371&fid=3231&url=https://www.masterofmalt.com/whiskies/woodford-reserve/woodford-reserve-baccarat-edition-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=105371
+Buy_url: https://www.masterofmalt.com/whiskies/woodford-reserve/woodford-reserve-baccarat-edition-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/woodford-reserve/woodford-reserve-baccarat-edition-whiskey.jpg
 
 Woodford Reserve Baccarat Edition takes Kentucky bourbon through a finishing period in XO Cognac casks. It comes in a Baccarat crystal decanter and is bottled at 45.2% ABV.

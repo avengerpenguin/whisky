@@ -1,6 +1,8 @@
 Title: Gwalarn Pure Malt Blended Malt Whisky
 Summary: A cross-border blended malt with honeyed sweetness, orchard fruit and a lightly smoky, coastal finish.
 Tags: [[French whisky]]; [[Blended malt]]; [[Celtic Whisky Distillerie]]
+Country: France
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: honey; vanilla; oak
 Flavour_taste: apple; vanilla; honey; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: caramel; sea salt; peat smoke; oak
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133441&fid=3231&url=https://www.masterofmalt.com/whiskies/celtic-whisky-distillerie/gwalarn-pure-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133441
+Buy_url: https://www.masterofmalt.com/whiskies/celtic-whisky-distillerie/gwalarn-pure-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/celtic-whisky-distillerie/gwalarn-pure-malt-whisky.jpg
 
 Gwalarn Pure Malt brings together malt whiskies from Scotland and Germany with French malts from Brittany’s Celtic Whisky Distillerie. It is a blended malt rather than a single malt, bottled at 40% ABV.

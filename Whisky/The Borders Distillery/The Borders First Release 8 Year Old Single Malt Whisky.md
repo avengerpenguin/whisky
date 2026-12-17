@@ -1,6 +1,8 @@
 Title: The Borders First Release 8 Year Old Single Malt Whisky
 Summary: A fruity, sweet Borders single malt with honeyed aromas, a caramel-and-berry palate and a nutty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; vanilla; dried fruit; citrus
 Flavour_taste: caramel; berries; ginger; cocoa
@@ -10,7 +12,7 @@ Age: 8 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148611&fid=3231&url=https://www.masterofmalt.com/whiskies/the-borders-distillery/the-borders-first-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148611
+Buy_url: https://www.masterofmalt.com/whiskies/the-borders-distillery/the-borders-first-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-borders-distillery/the-borders-first-release-whisky.jpg
 
 The Borders Distillery’s inaugural single malt spent eight years in the Scottish Borders, with first-fill bourbon barrels followed by a Malmsey Madeira cask finish. It is bottled at 46% ABV without chill filtration.

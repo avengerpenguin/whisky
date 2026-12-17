@@ -1,6 +1,8 @@
 Title: Penderyn Ex Rye Casks Small Batch Single Malt Whisky
 Summary: A Welsh single malt with apple, vanilla and spice, matured in ex-rye casks.
 Tags: [[Welsh whisky]]; [[Single malt]]
+Country: Wales
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; vanilla; honey; cinnamon; caramel
 Flavour_taste: apple; cinnamon; nutmeg; citrus; black pepper; ginger
@@ -8,7 +10,7 @@ Flavour_finish: black pepper
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121300&fid=3231&url=https://www.masterofmalt.com/whiskies/penderyn/penderyn-ex-rye-casks-small-batch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121300
+Buy_url: https://www.masterofmalt.com/whiskies/penderyn/penderyn-ex-rye-casks-small-batch-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/penderyn/penderyn-ex-rye-casks-small-batch-whisky.jpg
 
 Penderyn’s Ex Rye Casks Small Batch is a double-distilled Welsh single malt matured in former Jack Daniel’s rye whiskey casks. The release comprises 2,050 bottles.

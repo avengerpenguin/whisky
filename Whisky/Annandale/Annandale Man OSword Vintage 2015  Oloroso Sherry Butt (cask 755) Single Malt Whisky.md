@@ -1,6 +1,8 @@
 Title: Annandale Man O’Sword Vintage 2015 Oloroso Sherry Butt Cask 755
 Summary: A peated Lowland single malt with orchard fruit, burnt orange and a smoky, creamy finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: peat smoke; leather; apple; orange; cinnamon
 Flavour_taste: peat smoke; toffee; apple; orange; vanilla; pear
@@ -11,7 +13,7 @@ Cask: Oloroso sherry butt 755
 ABV: 59.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135374&fid=3231&url=https://www.masterofmalt.com/whiskies/annandale/annandale-man-o-sword-vintage-2015-oloroso-sherry-butt-cask-755-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135374
+Buy_url: https://www.masterofmalt.com/whiskies/annandale/annandale-man-o-sword-vintage-2015-oloroso-sherry-butt-cask-755-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/annandale/annandale-man-o-sword-vintage-2015-oloroso-sherry-butt-cask-755-whisky.jpg
 
 Annandale’s peated Man O’Sword from cask 755 was distilled in 2015 and matured in an oloroso sherry butt. Its reported character balances sweet fruit with smoke and a savoury, leathery edge.

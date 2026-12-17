@@ -1,12 +1,14 @@
 Title: Tomintoul 18 Year Old - Kedem Port Casks Finish Single Malt Whisky
 Summary: A fruit-led Speyside single malt with cocoa, caramel and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; cocoa; berries
 Flavour_taste: berries; stone fruit; caramel; coffee
 Flavour_finish: stone fruit; cinnamon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133954&fid=3231&url=https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-18-year-old-kedem-port-casks-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133954
+Buy_url: https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-18-year-old-kedem-port-casks-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomintoul/tomintoul-18-year-old-kedem-port-casks-finish-whisky.jpg
 
 Tomintoul’s 18-year-old Speyside single malt was finished in casks previously used for Kedem Port. This limited release was originally intended for the US market and is bottled at 43% ABV.

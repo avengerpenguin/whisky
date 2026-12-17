@@ -1,6 +1,8 @@
 Title: Ledaig 15 Year Old 2009 Tawny Port Cask - Benchmark (Murray McDavid) Single Malt Whisky
 Summary: A peated Mull single malt with coastal smoke, berry fruit and a tawny Port cask finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Ledaig]]; [[Murray McDavid]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal
 Flavour_nose: peat smoke; berries
 Flavour_taste: peat smoke; sea salt; stone fruit; berries
@@ -13,7 +15,7 @@ Bottled: 2024
 Abv: 53.2%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136193&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-15-year-old-2009-tawny-port-cask--benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136193
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/ledaig-15-year-old-2009-tawny-port-cask--benchmark-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-15-year-old-2009-tawny-port-cask--benchmark-murray-mcdavid-whisky.jpg
 
 Murray McDavid bottled this 2009 Ledaig for its Benchmark range. Made at Tobermory distillery on Mull, it matured in bourbon hogsheads before a final two years in first-fill Murça tawny Port casks.

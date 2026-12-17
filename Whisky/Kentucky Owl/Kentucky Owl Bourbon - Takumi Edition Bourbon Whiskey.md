@@ -1,6 +1,8 @@
 Title: Kentucky Owl Bourbon - Takumi Edition Bourbon Whiskey
 Summary: A Kentucky straight bourbon blend with caramel, orchard fruit and cinnamon, created with Japanese blending influence.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel
 Flavour_taste: caramel; cinnamon; apple; pear
@@ -8,7 +10,7 @@ Flavour_finish: cinnamon; caramel; dried fruit; oak
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127145&fid=3231&url=https://www.masterofmalt.com/whiskies/kentucky-owl/kentucky-owl-bourbon-takumi-edition-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=127145
+Buy_url: https://www.masterofmalt.com/whiskies/kentucky-owl/kentucky-owl-bourbon-takumi-edition-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kentucky-owl/kentucky-owl-bourbon-takumi-edition-whiskey.jpg
 
 Kentucky Owl’s Takumi Edition brings together Kentucky straight bourbons in a collaboration between master blenders John Rhea and Yahisa Yusuke. The blend includes bourbons aged four, five, six and 13 years; it is bottled at 50% ABV.

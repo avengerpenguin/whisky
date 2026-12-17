@@ -1,6 +1,8 @@
 Title: Jack Daniel's Single Barrel Tennessee Whiskey
 Summary: A single-barrel Tennessee whiskey with toasted oak, sweet caramel and a citrus-tinged finish.
 Tags: [[Tennessee Whiskey]]; [[American Whiskey]]; [[Single Barrel]]
+Country: United States
+Style: Tennessee whiskey
 Discovery_tags: sweet
 Flavour_nose: oak; caramel; vanilla; toffee
 Flavour_taste: oak; caramel; vanilla; rye spice
@@ -8,7 +10,7 @@ Flavour_finish: citrus
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2665&fid=3231&url=https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-single-barrel-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2665
+Buy_url: https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-single-barrel-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jack-daniels/jack-daniels-single-barrel-whiskey.jpg
 
 Jack Daniel’s Single Barrel is a charcoal-mellowed Tennessee whiskey selected one barrel at a time. Each barrel brings its own variations, so the balance of flavours can differ between bottles.

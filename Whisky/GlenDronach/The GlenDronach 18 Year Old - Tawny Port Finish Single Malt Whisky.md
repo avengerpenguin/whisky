@@ -1,6 +1,8 @@
 Title: The GlenDronach 18 Year Old - Tawny Port Finish Single Malt Whisky
 Summary: A fruit-led Highland single malt, with bright berries, apple and warm oak spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; citrus; cinnamon; nutmeg
 Flavour_taste: berries; apple; stone fruit; black pepper; oak
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=34655&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-18-year-old-tawny-port-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=34655
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-18-year-old-tawny-port-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-18-year-old-tawny-port-cask-finish-whisky.jpg
 
 The GlenDronach 18 Year Old Tawny Port Finish is a Highland single malt initially matured in European oak, then finished in tawny port casks.

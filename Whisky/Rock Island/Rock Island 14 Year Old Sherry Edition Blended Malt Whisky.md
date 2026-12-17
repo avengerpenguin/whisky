@@ -1,6 +1,8 @@
 Title: Rock Island 14 Year Old Sherry Edition Blended Malt Whisky
 Summary: A sherry-matured island blended malt with coastal peat, fruit and savoury spice.
 Tags: [[Scotch]], [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
 Flavour_nose: peat smoke; dried fruit; honey
 Flavour_taste: sea salt; caramel; cinnamon; nutmeg; black pepper
@@ -9,7 +11,7 @@ ABV: 46.8%
 Age: 14 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126177&fid=3231&url=https://www.masterofmalt.com/whiskies/rock-island/rock-island-14-year-old-sherry-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126177
+Buy_url: https://www.masterofmalt.com/whiskies/rock-island/rock-island-14-year-old-sherry-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rock-island/rock-island-14-year-old-sherry-edition-whisky.jpg
 
 Douglas Laing’s Rock Island 14 Year Old Sherry Edition brings together malt whiskies from Orkney, Arran, Jura and Islay. Aged predominantly in sherry casks, it balances maritime character with fruit and spice.

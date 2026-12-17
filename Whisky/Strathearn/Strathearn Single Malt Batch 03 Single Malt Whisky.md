@@ -1,6 +1,8 @@
 Title: Strathearn Single Malt Batch 03 Single Malt Whisky
 Summary: A sherry-influenced Highland single malt with honeyed malt, chocolate and toffee, and an oak-led finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried
 Flavour_nose: sherry; malt; honey
 Flavour_taste: toffee
@@ -10,7 +12,7 @@ Region: Highland
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147311&fid=3231&url=https://www.masterofmalt.com/whiskies/strathearn/strathearn-single-malt-whisky-batch-3-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147311
+Buy_url: https://www.masterofmalt.com/whiskies/strathearn/strathearn-single-malt-whisky-batch-3-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/strathearn/strathearn-single-malt-whisky-batch-3-whisky.jpg
 
 Strathearn’s third single malt batch combines whisky from ex-bourbon, virgin oak and ex-sherry casks, with a greater emphasis on sherry influence than Batch 02. It is bottled at 50% ABV without added colouring or chill filtration.

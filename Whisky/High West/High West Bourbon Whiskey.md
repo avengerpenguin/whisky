@@ -1,12 +1,14 @@
 Title: High West Bourbon Whiskey
 Summary: A blend of straight bourbons with caramel and vanilla aromas, a honeyed palate and a gently spicy finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel; vanilla; apple; cinnamon
 Flavour_taste: honey; vanilla; oak; orange
 Flavour_finish: vanilla; caramel; apple; oak; cinnamon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=22811&fid=3231&url=https://www.masterofmalt.com/whiskies/high-west/high-west-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=22811
+Buy_url: https://www.masterofmalt.com/whiskies/high-west/high-west-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/high-west/high-west-bourbon-whiskey.jpg
 
 High West Bourbon is a blend of straight bourbons, bottled here at 46% ABV in a 70cl format. Its profile balances familiar sweetness with a drier, gently spiced edge.

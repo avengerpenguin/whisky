@@ -1,6 +1,8 @@
 Title: Yamazakura Blended Whisky
 Summary: A blended whisky with floral aromas, orchard fruit, caramel and a vanilla-led finish.
 Tags: [[Japanese]]; [[Blended whisky]]
+Country: Japan
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: oak
 Flavour_taste: caramel; stone fruit
@@ -8,7 +10,7 @@ Flavour_finish: vanilla
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=59159&fid=3231&url=https://www.masterofmalt.com/whiskies/yamazakura/yamazakura-blended-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=59159
+Buy_url: https://www.masterofmalt.com/whiskies/yamazakura/yamazakura-blended-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yamazakura/yamazakura-blended-whisky.jpg
 
 Yamazakura Blended Whisky is brought to market by Sasanokawa Shuzo in Japan. This 70cl bottling is presented at 40% ABV.

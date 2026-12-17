@@ -1,12 +1,14 @@
 Title: KinGlassie 8 Year Old 2017 - Raw Edition Single Malt Whisky
 Summary: A peated Fife single malt balancing bonfire smoke with sweet malt, fruit and spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet
 Flavour_nose: peat smoke; malt; lemon; vanilla
 Flavour_taste: peat smoke; malt; apple; citrus; black pepper
 Flavour_finish: malt; peat smoke; black pepper; liquorice
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=140808&fid=3231&url=https://www.masterofmalt.com/whiskies/inchdairnie/kinglassie-raw-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=140808
+Buy_url: https://www.masterofmalt.com/whiskies/inchdairnie/kinglassie-raw-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/inchdairnie/kinglassie-raw-whisky.jpg
 
 KinGlassie Raw is a limited-edition peated single malt from InchDairnie Distillery in Fife. Distilled in 2017, it spent eight years in American oak ex-bourbon casks and is bottled at 46.3% ABV.

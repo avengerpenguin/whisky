@@ -1,12 +1,14 @@
 Title: Inchgower 17 Year Old 2009, Cask 22604402 – Connoisseurs Choice
 Summary: A cask-strength Inchgower with fruit, toffee and oak, followed by a spicy citrus and cocoa finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Inchgower]]; [[Gordon & MacPhail]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried; coastal
 Flavour_nose: berries; toffee; oak
 Flavour_taste: apple; ginger; orange
 Flavour_finish: citrus; cocoa; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149341&fid=3231&url=https://www.masterofmalt.com/whiskies/inchgower/inchgower-17-year-old-2009-cask-22604402-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149341
+Buy_url: https://www.masterofmalt.com/whiskies/inchgower/inchgower-17-year-old-2009-cask-22604402-connoisseurs-choice-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/inchgower/inchgower-17-year-old-2009-cask-22604402-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this 2009 Inchgower for its Connoisseurs Choice range after 17 years in first-fill sherry hogshead 22604402. The cask yielded 314 bottles at 57.7% ABV; this is the 70cl release.

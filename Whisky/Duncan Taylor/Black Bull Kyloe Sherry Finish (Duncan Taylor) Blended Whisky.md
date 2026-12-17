@@ -1,6 +1,8 @@
 Title: Black Bull Kyloe Sherry Finish (Duncan Taylor) Blended Whisky
 Summary: A sherry-finished blended Scotch with orchard fruit, honey and a warming, sweetly spiced finish.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: sherry; pear; dried fruit; oak
 Flavour_taste: stone fruit; apple; honey; oak; leather
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; caramel
 ABV: 50%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136486&fid=3231&url=https://www.masterofmalt.com/whiskies/duncan-taylor/black-bull-kyloe-sherry-finish-duncan-taylor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136486
+Buy_url: https://www.masterofmalt.com/whiskies/duncan-taylor/black-bull-kyloe-sherry-finish-duncan-taylor-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/duncan-taylor/black-bull-kyloe-sherry-finish-duncan-taylor-whisky.jpg
 
 Duncan Taylor finishes this Black Bull Kyloe blend in Pedro Ximénez and oloroso sherry casks. Bottled at 50% ABV, it pairs rich fruit and sweetness with a drier, spicy edge.

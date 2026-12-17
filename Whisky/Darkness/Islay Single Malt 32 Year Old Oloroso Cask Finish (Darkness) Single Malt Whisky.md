@@ -1,6 +1,8 @@
 Title: Islay Single Malt 32 Year Old Oloroso Cask Finish (Darkness) Single Malt Whisky
 Summary: A mature Islay single malt with maritime peat, dark chocolate and a sweet, smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; coastal
 Flavour_nose: peat smoke; sea salt
 Flavour_taste: peat smoke; dark chocolate
@@ -9,7 +11,7 @@ Age: 32 years
 ABV: 51.1%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133867&fid=3231&url=https://www.masterofmalt.com/whiskies/darkness/islay-single-malt-32-year-old-oloroso-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133867
+Buy_url: https://www.masterofmalt.com/whiskies/darkness/islay-single-malt-32-year-old-oloroso-cask-finish-darkness-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/darkness/islay-single-malt-32-year-old-oloroso-cask-finish-darkness-whisky.jpg
 
 Darkness has bottled this 32-year-old single malt from an undisclosed Islay distillery, finishing it in an Oloroso sherry octave cask. It brings together coastal smoke and savoury depth with a rich thread of sweetness.

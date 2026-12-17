@@ -1,6 +1,8 @@
 Title: Old Orkney 19 Year Old (Fifth Release) (Decadent Drinks) Single Malt Whisky
 Summary: A coastal Orkney single malt with gentle smoke, citrus and a mineral edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: coastal; smoky; fruity
 Flavour_nose: peat smoke; honey; malt; citrus
 Flavour_taste: sea salt; vanilla
@@ -10,7 +12,7 @@ Age: 19 years
 ABV: 52%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143808&fid=3231&url=https://www.masterofmalt.com/whiskies/decadent-drinks/old-orkney-19-year-old-fifth-release-decadent-drink-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143808
+Buy_url: https://www.masterofmalt.com/whiskies/decadent-drinks/old-orkney-19-year-old-fifth-release-decadent-drink-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/decadent-drinks/old-orkney-19-year-old-fifth-release-decadent-drink-whisky.jpg
 
 The fifth Old Orkney release is a 19-year-old single malt bottled by Decadent Drinks. It brings together 2005 and 1999 refill hogsheads, married for several months in a third-fill butt before bottling at 52% ABV.

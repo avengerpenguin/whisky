@@ -1,6 +1,8 @@
 Title: Tamnavulin 34 Year Old 1991 – Whiskyland Chapter Thirty One
 Summary: A richly sherried Tamnavulin with dried fruit, berries and toffee, bottled by Decadent Drinks.
 Tags: [[Scotch]], [[Single malt]], [[Tamnavulin]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: sherry; dried fruit; berries; orange; oak; leather
 Flavour_taste: berries; dried fruit; toffee; oak; leather
@@ -12,7 +14,7 @@ Vintage: 1991
 ABV: 48.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145923&fid=3231&url=https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-34-year-old-1991-whiskyland-chapter-thirty-one-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145923
+Buy_url: https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-34-year-old-1991-whiskyland-chapter-thirty-one-decadent-drinks-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamnavulin/tamnavulin-34-year-old-1991-whiskyland-chapter-thirty-one-decadent-drinks-whisky.jpg
 
 Decadent Drinks’ Whiskyland Chapter Thirty One is a 1991 Tamnavulin single malt matured in a first-fill sherry hogshead. At 34 years old, it brings together generous fruit and a more savoury, mature side.

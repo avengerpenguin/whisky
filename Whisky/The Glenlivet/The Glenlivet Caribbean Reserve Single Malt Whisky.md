@@ -1,6 +1,8 @@
 Title: The Glenlivet Caribbean Reserve Single Malt Whisky
 Summary: A fruity Speyside single malt with a partial Caribbean rum cask finish, bringing together orchard fruit, tropical sweetness and gentle spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; banana; honey
 Flavour_taste: caramel; toffee; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: pineapple
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105646&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glenlivet/the-glenlivet-caribbean-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105646
+Buy_url: https://www.masterofmalt.com/whiskies/the-glenlivet/the-glenlivet-caribbean-reserve-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glenlivet/the-glenlivet-caribbean-reserve-whisky.jpg
 
 The Glenlivet Caribbean Reserve is a Speyside single malt Scotch whisky. A portion is finished in casks that previously held Caribbean rum, adding a tropical-fruit character to its sweet, orchard-fruit profile.

@@ -1,12 +1,14 @@
 Title: Blair Athol 15 Year Old 2011 – The Cooper's Choice The Golden Cut Collection
 Summary: A Madeira-finished Highland single malt with dried fruit, toffee and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: toffee; dried fruit
 Flavour_taste: dried fruit; malt; caramel
 Flavour_finish: caramel; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148016&fid=3231&url=https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-15-year-old-2011-the-coopers-choice-the-golden-cut-collection-the-vintage-malt-whisky-co-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148016
+Buy_url: https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-15-year-old-2011-the-coopers-choice-the-golden-cut-collection-the-vintage-malt-whisky-co-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/blair-athol/blair-athol-15-year-old-2011-the-coopers-choice-the-golden-cut-collection-the-vintage-malt-whisky-co-whisky.jpg
 
 This Blair Athol was distilled in 2011 and bottled at 15 years old for The Cooper’s Choice Golden Cut Collection. It matured in American oak before a Madeira cask finish and was bottled at 50% ABV.

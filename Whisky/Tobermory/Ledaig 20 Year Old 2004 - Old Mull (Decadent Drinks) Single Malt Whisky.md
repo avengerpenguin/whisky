@@ -1,12 +1,14 @@
 Title: Ledaig 20 Year Old Old Mull (Decadent Drinks) Single Malt Whisky
 Summary: A smoky, maritime Ledaig with lemon, brine and a long, dry finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal
 Flavour_nose: peat smoke; lemon
 Flavour_taste: peat smoke; sea salt; lemon
 Flavour_finish: peat smoke; sea salt; lemon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145174&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-20-year-old-2004-old-mull-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145174
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/ledaig-20-year-old-2004-old-mull-decadent-drinks-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-20-year-old-2004-old-mull-decadent-drinks-whisky.jpg
 
 Decadent Drinks’ Old Mull is a 20-year-old Ledaig from Tobermory Distillery, bottled for its Island Hopping series. It matured in a refill hogshead and comes in a 70cl bottle at 53.1% ABV.

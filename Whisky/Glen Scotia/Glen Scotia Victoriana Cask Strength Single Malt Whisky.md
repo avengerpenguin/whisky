@@ -1,12 +1,14 @@
 Title: Glen Scotia Victoriana Cask Strength Single Malt Whisky
 Summary: A robust Campbeltown single malt with toasted oak, dark berries and a chocolate-led finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; citrus; vanilla
 Flavour_taste: berries
 Flavour_finish: dark chocolate; cocoa
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=96294&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-victoriana-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=96294
+Buy_url: https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-victoriana-cask-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-victoriana-cask-strength-whisky.jpg
 
 Glen Scotia Victoriana is a Campbeltown single malt bottled at cask strength: 54.2% ABV in this 70cl release. It is non-chill filtered, with natural colour.

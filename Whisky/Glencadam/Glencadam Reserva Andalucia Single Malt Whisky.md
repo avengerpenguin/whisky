@@ -1,6 +1,8 @@
 Title: Glencadam Reserva Andalucia Single Malt Whisky
 Summary: A fruity, sherry-finished Highland single malt with vanilla, apple and toffee notes.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: vanilla; cinnamon
 Flavour_taste: apple; toffee; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: honey; oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=102409&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-reserva-andalucia-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=102409
+Buy_url: https://www.masterofmalt.com/whiskies/glencadam/glencadam-reserva-andalucia-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-reserva-andalucia-whisky.jpg
 
 Glencadam Reserva Andalucia brings together whisky from sherry butts and bourbon casks before a finish in Oloroso sherry butts from Andalucía. It is bottled at natural colour and without chill filtration.

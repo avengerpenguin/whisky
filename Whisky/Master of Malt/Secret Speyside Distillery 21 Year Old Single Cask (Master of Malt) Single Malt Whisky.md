@@ -1,6 +1,8 @@
 Title: Secret Speyside Distillery 21 Year Old Single Cask (Master of Malt) Single Malt Whisky
 Summary: A 21-year-old Speyside single malt with orchard fruit, confectionery sweetness and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: butterscotch; apple; caramel; berries
 Flavour_taste: vanilla; apple; pear; stone fruit; hazelnut
@@ -8,7 +10,7 @@ Flavour_finish: mint
 ABV: 57%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=120914&fid=3231&url=https://www.masterofmalt.com/whiskies/master-of-malt/secret-speyside-distillery-21-year-old-single-cask-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=120914
+Buy_url: https://www.masterofmalt.com/whiskies/master-of-malt/secret-speyside-distillery-21-year-old-single-cask-master-of-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/master-of-malt/secret-speyside-distillery-21-year-old-single-cask-master-of-malt-whisky.jpg
 
 Master of Malt bottled this single cask from an undisclosed Speyside distillery. Distilled in 1997, it spent 21 years in an oloroso sherry butt, yielding 671 bottles.

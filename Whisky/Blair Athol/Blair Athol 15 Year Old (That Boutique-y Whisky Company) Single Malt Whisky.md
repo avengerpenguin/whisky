@@ -1,12 +1,14 @@
 Title: Blair Athol 15 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A Highland single malt with orchard fruit and honey on the nose, a citrus-and-malt palate and a gently gingery finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; honey; oak
 Flavour_taste: malt; citrus; vanilla
 Flavour_finish: ginger; vanilla; honey; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136931&fid=3231&url=https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-15-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136931
+Buy_url: https://www.masterofmalt.com/whiskies/blair-athol/blair-athol-15-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/blair-athol/blair-athol-15-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 This 15-year-old Blair Athol was bottled by That Boutique-y Whisky Company after a finish in a first-fill ex-bourbon barrel. The Highland single malt is bottled at 45.8% ABV in a 70cl bottle.

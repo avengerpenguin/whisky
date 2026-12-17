@@ -1,6 +1,8 @@
 Title: Charlie Parry's 3 Year Old Bourbon Whiskey
 Summary: A sweet, oak-led bourbon with caramel and vanilla, finished with Welsh water.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet
 Flavour_nose: caramel; vanilla; oak; honey
 Flavour_taste: caramel; vanilla; toffee; butterscotch; honey; oak
@@ -9,7 +11,7 @@ Age: 3 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=110145&fid=3231&url=https://www.masterofmalt.com/whiskies/charlie-parrys/charlie-parrys-3-year-old-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=110145
+Buy_url: https://www.masterofmalt.com/whiskies/charlie-parrys/charlie-parrys-3-year-old-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/charlie-parrys/charlie-parrys-3-year-old-bourbon-whiskey.jpg
 
 Charlie Parry's 3 Year Old is an American bourbon brought to Wales by Mallows Beverages, where Welsh water is added before bottling.

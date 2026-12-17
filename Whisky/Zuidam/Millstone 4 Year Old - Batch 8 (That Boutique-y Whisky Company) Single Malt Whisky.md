@@ -1,6 +1,8 @@
 Title: Millstone 4 Year Old - Batch 8 (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A peated Dutch single malt with fruit, spice and smoke, matured in a Pedro Ximénez sherry hogshead.
 Tags: [[Single malt]]; [[Dutch whisky]]
+Country: Netherlands
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity
 Flavour_nose: wood smoke; liquorice; cinnamon; clove; berries
 Flavour_taste: malt; dried fruit; caramel; ginger; apple
@@ -10,7 +12,7 @@ ABV: 54.1%
 Bottle_size: 50cl
 Bottler: That Boutique-y Whisky Company
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127355&fid=3231&url=https://www.masterofmalt.com/whiskies/zuidam/millstone-4-year-old-batch-8-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=127355
+Buy_url: https://www.masterofmalt.com/whiskies/zuidam/millstone-4-year-old-batch-8-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/zuidam/millstone-4-year-old-batch-8-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s eighth batch of Millstone is a four-year-old Dutch single malt from Zuidam. Matured in a Pedro Ximénez sherry hogshead, it was bottled at 54.1% ABV for the World of Smoke collection.

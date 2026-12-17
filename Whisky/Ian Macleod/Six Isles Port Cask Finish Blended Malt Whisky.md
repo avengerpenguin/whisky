@@ -1,6 +1,8 @@
 Title: Six Isles Port Cask Finish Blended Malt Whisky
 Summary: A Port-finished island blend with a coastal nose, a sweet berry palate and a bitter [cocoa]({tag}cocoa) edge on the finish.
 Tags: [[Scotch]], [[Blended malt]], [[Six Isles]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; orange; dried fruit; leather
 Flavour_taste: vanilla; nutmeg; peat smoke; berries
@@ -9,7 +11,7 @@ ABV: 48%
 Bottle_size: 70cl
 Bottler: Ian Macleod Distillers
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142708&fid=3231&url=https://www.masterofmalt.com/whiskies/six-isles/six-isles-port-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142708
+Buy_url: https://www.masterofmalt.com/whiskies/six-isles/six-isles-port-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/six-isles/six-isles-port-cask-finish-whisky.jpg
 
 Ian Macleod Distillers brings together whiskies from six Scottish islands for this [blended malt]({tag}blended malt) [Scotch]({tag}scotch), finished in Port casks. Published tasting notes point to a sweeter, softer palate than the ashy nose might suggest.

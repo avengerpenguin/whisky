@@ -1,12 +1,14 @@
 Title: Octomore 17.1 5 Year Old Single Malt Whisky
 Summary: A powerful Islay single malt balancing creamy sweetness and pear with earthy peat smoke and coastal salt.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: vanilla; malt; citrus; oak; peat smoke
 Flavour_taste: vanilla; pear; malt; oak; peat smoke; sea salt
 Flavour_finish: peat smoke; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148234&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/octomore-17-1-5-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148234
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/octomore-17-1-5-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/octomore-17-1-5-year-old-whisky.jpg
 
 Bruichladdich’s Octomore 17.1 is a five-year-old Islay single malt matured entirely in first-fill bourbon barrels. Made from Scottish mainland Concerto barley malted to 81.0 ppm, it is bottled at 59.7% ABV.

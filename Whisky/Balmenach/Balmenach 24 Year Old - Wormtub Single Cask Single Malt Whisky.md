@@ -1,6 +1,8 @@
 Title: Balmenach 24 Year Old - Wormtub Single Cask Single Malt Whisky
 Summary: A cask-strength Speyside single malt with fruit, creamy malt and a toffee-rich finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: apple; vanilla; cocoa; dried fruit
 Flavour_taste: malt; orange; toffee; oak; nutmeg
@@ -11,7 +13,7 @@ Age: 24 years
 ABV: 61.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145402&fid=3231&url=https://www.masterofmalt.com/whiskies/balmenach/balmenach-24-year-old-wormtub-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145402
+Buy_url: https://www.masterofmalt.com/whiskies/balmenach/balmenach-24-year-old-wormtub-single-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balmenach/balmenach-24-year-old-wormtub-single-cask-whisky.jpg
 
 This Balmenach single malt spent 24 years in an oloroso sherry butt before Wormtub bottled it at natural cask strength. The single cask yielded 309 bottles.

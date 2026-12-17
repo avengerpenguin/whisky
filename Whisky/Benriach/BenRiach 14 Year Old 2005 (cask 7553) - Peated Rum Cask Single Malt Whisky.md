@@ -1,12 +1,14 @@
 Title: BenRiach 14 Year Old 2005 (cask 7553) - Peated Rum Cask Single Malt Whisky
 Summary: A peated BenRiach single cask with smoky fruit, sweet spice and a coffee-and-oak finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: peat smoke; apple; vanilla; pineapple
 Flavour_taste: wood smoke; pineapple; apple; cocoa
 Flavour_finish: coffee; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=102319&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-14-year-old-2005-cask-7553-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=102319
+Buy_url: https://www.masterofmalt.com/whiskies/benriach/benriach-14-year-old-2005-cask-7553-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-14-year-old-2005-cask-7553-whisky.jpg
 
 Distilled in 2005, this 14-year-old Speyside single malt comes from peated rum cask 7553. Bottled for the UK at 52.6% ABV, it brings together savoury smoke and fruit-led sweetness.

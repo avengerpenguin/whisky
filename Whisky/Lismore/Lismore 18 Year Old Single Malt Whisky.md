@@ -1,6 +1,8 @@
 Title: Lismore 18 Year Old Single Malt Whisky
 Summary: An 18-year-old Speyside single malt with toffee, honeyed nuts and a fruity, butterscotch finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: toffee; butterscotch; vanilla
 Flavour_taste: honey; caramel; oak; malt
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=57800&fid=3231&url=https://www.masterofmalt.com/whiskies/lismore/lismore-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=57800
+Buy_url: https://www.masterofmalt.com/whiskies/lismore/lismore-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lismore/lismore-18-year-old-whisky.jpg
 
 Lismore 18 is a Speyside single malt bottled under the Lismore name; its distillery is undisclosed. The profile leans towards confectionery sweetness and fruit, with a woody edge.

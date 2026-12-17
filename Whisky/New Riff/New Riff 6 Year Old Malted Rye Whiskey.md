@@ -1,12 +1,14 @@
 Title: New Riff 6 Year Old Malted Rye Whiskey
 Summary: A Kentucky malted rye balancing orchard fruit and toasted grain with a clove-led finish.
 Tags: [[American whiskey]]; [[Rye whiskey]]
+Country: United States
+Style: Rye whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; stone fruit; oak; caramel
 Flavour_taste: malt; clove; oak
 Flavour_finish: clove; malt; coffee; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144687&fid=3231&url=https://www.masterofmalt.com/whiskies/new-riff/new-riff-6-year-old-malted-rye-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=144687
+Buy_url: https://www.masterofmalt.com/whiskies/new-riff/new-riff-6-year-old-malted-rye-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/new-riff/new-riff-6-year-old-malted-rye-whiskey.jpg
 
 New Riff makes this Kentucky straight rye whiskey entirely from malted rye. Aged for at least six years, it is bottled in bond at 50% ABV without chill filtration.

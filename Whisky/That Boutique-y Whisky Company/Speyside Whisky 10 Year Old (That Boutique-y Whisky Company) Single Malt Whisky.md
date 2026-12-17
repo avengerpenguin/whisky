@@ -1,6 +1,8 @@
 Title: Speyside Whisky 10 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A fruity Speyside single malt with orchard fruit, honey and gentle spice.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[That Boutique-y Whisky Company]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: apple; pear; dried fruit; orange; honey; vanilla; malt
 Flavour_taste: honey; nutmeg; malt; ginger
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 45.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141898&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/speyside-whisky-10-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141898
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/speyside-whisky-10-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/speyside-whisky-10-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 This [Scotch]({tag}scotch) [single malt]({tag}single malt) was bottled by That Boutique-y Whisky Company from an undisclosed Speyside distillery. It matured in Oloroso sherry casks and is bottled at 45.8% ABV.

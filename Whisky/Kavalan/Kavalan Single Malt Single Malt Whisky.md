@@ -1,6 +1,8 @@
 Title: Kavalan Classic Single Malt Whisky
 Summary: A Taiwanese single malt with a tropical-fruit character, gentle spice and a fragrant finish.
 Tags: [[Single malt]]; [[Taiwan]]
+Country: Taiwan
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: mango; vanilla; honey
 Flavour_taste: mango; malt; oak
@@ -8,7 +10,7 @@ Flavour_finish: citrus; vanilla; pear
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=22445&fid=3231&url=https://www.masterofmalt.com/whiskies/kavalan/kavalan-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=22445
+Buy_url: https://www.masterofmalt.com/whiskies/kavalan/kavalan-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kavalan/kavalan-single-malt-whisky.jpg
 
 Kavalan Classic is a single malt from Yilan, Taiwan. Its profile centres on tropical fruit, with floral aromas and a gently spicy palate.

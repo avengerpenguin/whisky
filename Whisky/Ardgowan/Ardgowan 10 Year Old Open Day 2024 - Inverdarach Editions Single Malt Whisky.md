@@ -1,12 +1,14 @@
 Title: Ardgowan 10 Year Old Open Day 2024 - Inverdarach Editions Single Malt Whisky
 Summary: A sherry-matured Highland single malt with honeyed fruit, dark chocolate and a gently drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: honey; hazelnut; dried fruit
 Flavour_taste: malt; dark chocolate
 Flavour_finish: black tea; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136446&fid=3231&url=https://www.masterofmalt.com/whiskies/ardgowan/ardgowan-10-year-old-open-day-2024-inverdarach-editions-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136446
+Buy_url: https://www.masterofmalt.com/whiskies/ardgowan/ardgowan-10-year-old-open-day-2024-inverdarach-editions-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardgowan/ardgowan-10-year-old-open-day-2024-inverdarach-editions-whisky.jpg
 
 Ardgowan bottled this 10-year-old Highland single malt to celebrate its 2024 open day. Master whisky maker Max McFarlane selected four first-fill sherry hogsheads for the release, bottled at 56% ABV. The whisky was sourced from a Highland distillery rather than distilled at Ardgowan.

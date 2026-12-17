@@ -1,6 +1,8 @@
 Title: Benriach The Smoky Ten Single Malt Whisky
 Summary: A smoky Speyside single malt with honeyed fruit, spice and lingering oak.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: honey; peat smoke; oak; coconut
 Flavour_taste: wood smoke; honey; pear; cinnamon; ginger; stone fruit
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=103338&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-the-smoky-ten-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=103338
+Buy_url: https://www.masterofmalt.com/whiskies/benriach/benriach-the-smoky-ten-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-the-smoky-ten-whisky.jpg
 
 Benriach The Smoky Ten combines peated and unpeated spirit, matured for at least ten years in bourbon barrels, Jamaican rum casks and toasted virgin oak. This 70cl bottling comes at 46% ABV.

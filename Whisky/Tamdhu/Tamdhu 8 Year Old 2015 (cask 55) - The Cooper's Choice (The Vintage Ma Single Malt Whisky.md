@@ -1,12 +1,14 @@
 Title: Tamdhu 8 Year Old 2015 Cask 55 - The Cooper's Choice
 Summary: A Madeira-finished Tamdhu with notes of orange, dried fruit, spice and malt.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: orange; dried fruit; cinnamon; cocoa
 Flavour_taste: apple; pineapple; ginger; malt; hazelnut
 Flavour_finish: cinnamon; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133936&fid=3231&url=https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-8-year-old-2015-cask-55-the-coopers-choice-the-vintage-malt-whisky-co-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133936
+Buy_url: https://www.masterofmalt.com/whiskies/tamdhu/tamdhu-8-year-old-2015-cask-55-the-coopers-choice-the-vintage-malt-whisky-co-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamdhu/tamdhu-8-year-old-2015-cask-55-the-coopers-choice-the-vintage-malt-whisky-co-whisky.jpg
 
 Tamdhu distilled this single malt in 2015, and The Vintage Malt Whisky Company bottled it for The Cooper’s Choice in 2024. Aged for eight years, it was matured in American oak before a Madeira cask finish. Cask 55 yielded 402 bottles at 57.5% ABV.

@@ -1,6 +1,7 @@
 Title: Bimber Peated Cask Batch No.1 Single Malt Whisky
 Summary: A London single malt that pairs peach and vanilla sweetness with a smoky, mineral palate.
 Tags: [[English whisky]]; [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: stone fruit; vanilla; peat smoke
 Flavour_taste: stone fruit; peat smoke; orange; ginger
@@ -11,7 +12,7 @@ ABV: 54.1%
 Bottle_size: 70cl
 Bottled: 2020
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=102693&fid=3231&url=https://www.masterofmalt.com/whiskies/bimber/bimber-peated-cask-batch-no-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=102693
+Buy_url: https://www.masterofmalt.com/whiskies/bimber/bimber-peated-cask-batch-no-1-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bimber/bimber-peated-cask-batch-no-1-whisky.jpg
 
 Bimber’s Peated Cask Batch No.1 is a London single malt initially matured in first-fill ex-bourbon barrels, then finished in quarter casks that previously held heavily peated Islay whisky. The release comprises 1,750 bottles at 54.1% ABV.

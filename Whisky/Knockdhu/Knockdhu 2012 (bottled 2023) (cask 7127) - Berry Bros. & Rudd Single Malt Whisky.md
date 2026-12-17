@@ -1,12 +1,14 @@
 Title: Knockdhu 2012 (bottled 2023), Cask 7127 – Berry Bros. & Rudd
 Summary: A nutty, fruity single-cask Scotch with banana on the nose, a spiced palate and a citrus-and-honey finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: almond; walnut; banana
 Flavour_taste: hazelnut; dried fruit
 Flavour_finish: citrus; honey
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=133979&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-2012-bottled-2023-cask-7127-berry-bros-and-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=133979
+Buy_url: https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-2012-bottled-2023-cask-7127-berry-bros-and-rudd-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/knockdhu/knockdhu-2012-bottled-2023-cask-7127-berry-bros-and-rudd-whisky.jpg
 
 Berry Bros. & Rudd selected this single cask from Knockdhu, distilled in 2012 and bottled in 2023. The hogshead yielded 312 bottles at 58.8% ABV, without added colour or chill filtration.

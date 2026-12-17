@@ -12,31 +12,29 @@ from html import unescape
 from pelican import signals
 from pelican.generators import Generator
 
+from buyer_metadata import buyer_categories
+
 
 CATEGORIES = (
     {
         "slug": "scotch",
         "name": "Scotch whisky",
         "intro": "Whisky reviews from Scotland, covering its distilleries, regions and whisky styles.",
-        "matches": lambda page: _value(page, "country").casefold() == "scotland",
     },
     {
         "slug": "japanese",
         "name": "Japanese whisky",
         "intro": "Whisky reviews from Japan, including blends, single malts and other Japanese styles.",
-        "matches": lambda page: _value(page, "country").casefold() == "japan",
     },
     {
         "slug": "irish",
         "name": "Irish whiskey",
         "intro": "Whiskey reviews from Ireland, including single pot still and other Irish styles.",
-        "matches": lambda page: _value(page, "country").casefold() == "ireland",
     },
     {
         "slug": "single-malt",
         "name": "Single malt whisky",
         "intro": "Single malt whisky reviews from Scotland and beyond, spanning a range of distilleries and regions.",
-        "matches": lambda page: "single malt" in _value(page, "style").casefold(),
     },
 )
 
@@ -72,12 +70,18 @@ def _review_record(page):
 
 def _build_categories(pages):
     categories = []
-    reviews_by_slug = {}
+    reviews_by_slug = {definition["slug"]: [] for definition in CATEGORIES}
+    for page in pages:
+        membership = buyer_categories(_value(page, "country"), _value(page, "style"),
+                                      getattr(page, "tags", None) or ())
+        if membership:
+            review = _review_record(page)
+            for slug in membership:
+                reviews_by_slug[slug].append(review)
+
     for definition in CATEGORIES:
-        reviews = sorted(
-            (_review_record(page) for page in pages if definition["matches"](page)),
-            key=lambda review: review["title"].casefold(),
-        )
+        reviews = reviews_by_slug[definition["slug"]]
+        reviews.sort(key=lambda review: review["title"].casefold())
         category = {
             "slug": definition["slug"],
             "name": definition["name"],
@@ -86,7 +90,6 @@ def _build_categories(pages):
             "count": len(reviews),
         }
         categories.append(category)
-        reviews_by_slug[category["slug"]] = reviews
     return categories, reviews_by_slug
 
 

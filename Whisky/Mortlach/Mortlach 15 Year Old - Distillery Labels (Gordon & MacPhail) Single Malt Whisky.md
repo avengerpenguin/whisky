@@ -1,6 +1,8 @@
 Title: Mortlach 15 Year Old - Distillery Labels (Gordon & MacPhail) Single Malt Whisky
 Summary: A fruity, sherried Mortlach with malty depth, sweet spice and a touch of oak on the finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: malt; sherry; clove
 Flavour_taste: malt; berries; cinnamon; apple; orange
@@ -11,7 +13,7 @@ Age: 15 years
 Abv: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=105248&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-15-year-old-distillery-labels-gordon-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=105248
+Buy_url: https://www.masterofmalt.com/whiskies/mortlach/mortlach-15-year-old-distillery-labels-gordon-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-15-year-old-distillery-labels-gordon-macphail-whisky.jpg
 
 Gordon & MacPhail bottles this 15-year-old Mortlach for its Distillery Labels series. The Speyside single malt pairs a sturdy cereal character with fruit and spice.

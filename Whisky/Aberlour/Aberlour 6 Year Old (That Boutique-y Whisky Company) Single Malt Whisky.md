@@ -1,12 +1,14 @@
 Title: Aberlour 6 Year Old Batch 8 (That Boutique-y Whisky Company)
 Summary: A youthful Speyside single malt with orchard fruit, vanilla and pepper, followed by a fruity, spiced finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; vanilla
 Flavour_taste: black pepper; vanilla; walnut
 Flavour_finish: stone fruit; cinnamon; orange
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=83667&fid=3231&url=https://www.masterofmalt.com/whiskies/aberlour/aberlour-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=83667
+Buy_url: https://www.masterofmalt.com/whiskies/aberlour/aberlour-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aberlour/aberlour-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s eighth batch of Aberlour is a six-year-old single malt, bottled at 49.9% ABV in a 50cl bottle.

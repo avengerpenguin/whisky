@@ -1,6 +1,8 @@
 Title: Ardbeg 25 Year Old - Lord Of The Isles Single Malt Whisky
 Summary: A mature Islay single malt balancing peat smoke and leather with citrus and gentle sweetness.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal
 Flavour_nose: peat smoke; leather; orange
 Flavour_taste: peat smoke; leather; citrus; black pepper
@@ -9,7 +11,7 @@ Age: 25 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=3132&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg-lord-of-the-isles-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=3132
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg-lord-of-the-isles-25-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg-lord-of-the-isles-25-year-old-whisky.jpg
 
 Ardbeg’s Lord of the Isles is a 25-year-old Islay single malt, matured in oak and bottled without chill filtration.

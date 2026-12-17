@@ -1,6 +1,7 @@
 Title: Prakaan Double Cask Single Malt Whisky
 Summary: A Thai single malt with tropical fruit, dried fruit and chocolate, followed by a gently oaky finish.
 Tags: [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; vanilla; citrus; dark chocolate
 Flavour_taste: pineapple; vanilla; toffee; dried fruit
@@ -10,7 +11,7 @@ Country: Thailand
 Abv: 43%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143297&fid=3231&url=https://www.masterofmalt.com/whiskies/prakaan/prakaan-double-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143297
+Buy_url: https://www.masterofmalt.com/whiskies/prakaan/prakaan-double-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/prakaan/prakaan-double-cask-whisky.jpg
 
 Prakaan Double Cask is a Thai single malt from the distillery’s Tribura Series. It brings together whisky matured in ex-bourbon and ex-sherry casks, without an age statement.

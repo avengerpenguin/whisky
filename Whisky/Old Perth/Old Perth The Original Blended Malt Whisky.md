@@ -1,6 +1,8 @@
 Title: Old Perth The Original Blended Malt Whisky
 Summary: A sherry-matured blended malt with sweet malt, dried fruit and warming spice.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: malt; dried fruit; cocoa
 Flavour_taste: dried fruit; honey; clove; berries; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit; berries; ginger
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106306&fid=3231&url=https://www.masterofmalt.com/whiskies/old-perth/old-perth-the-original-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106306
+Buy_url: https://www.masterofmalt.com/whiskies/old-perth/old-perth-the-original-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/old-perth/old-perth-the-original-whisky.jpg
 
 Old Perth The Original is a blended malt Scotch whisky from Morrison Scotch Whisky Distillers. Matured in sherry casks, it is bottled without chill filtration or added colour.

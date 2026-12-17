@@ -1,6 +1,7 @@
 Title: Courage & Conviction Bourbon Cask Single Malt Whiskey
 Summary: A Virginia single malt with vanilla and biscuit aromas, a citrus-and-coconut palate, and a softly spiced finish.
 Tags: [[Single malt]]; [[American whiskey]]
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; apple
 Flavour_taste: orange; coconut; vanilla
@@ -11,7 +12,7 @@ Region: Virginia
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144458&fid=3231&url=https://www.masterofmalt.com/whiskies/virginia-distillery-co/courage-and-conviction-bourbon-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144458
+Buy_url: https://www.masterofmalt.com/whiskies/virginia-distillery-co/courage-and-conviction-bourbon-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/virginia-distillery-co/courage-and-conviction-bourbon-cask-whisky.jpg
 
 Courage & Conviction Bourbon Cask is an American single malt made from malted barley at Virginia Distillery Co. and matured in first-fill Kentucky bourbon casks.

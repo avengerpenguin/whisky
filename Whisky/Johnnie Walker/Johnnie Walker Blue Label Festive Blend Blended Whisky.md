@@ -1,6 +1,8 @@
 Title: Johnnie Walker Blue Label Festive Blend Blended Whisky
 Summary: A limited-edition blended Scotch inspired by Indian festive flavours, with citrus, aromatic spice, honeyed fruit and gentle smoke.
 Tags: [[Scotch]], [[Blended whisky]], [[Johnnie Walker]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: citrus; honey
 Flavour_taste: honey; cinnamon; citrus; cocoa; clove
@@ -8,7 +10,7 @@ Flavour_finish: citrus; caramel
 ABV: 40.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148684&fid=3231&url=https://www.masterofmalt.com/whiskies/johnnie-walker/johnnie-walker-blue-label-festive-blend-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148684
+Buy_url: https://www.masterofmalt.com/whiskies/johnnie-walker/johnnie-walker-blue-label-festive-blend-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/johnnie-walker/johnnie-walker-blue-label-festive-blend-whisky.jpg
 
 [Johnnie Walker]({tag}johnnie walker) Blue Label Festive Blend is a limited-edition blended [Scotch]({tag}scotch), created by master blender Dr Emma Walker with Indian cuisine in mind. It is a distinct blend, rather than simply a festive presentation of the regular Blue Label.

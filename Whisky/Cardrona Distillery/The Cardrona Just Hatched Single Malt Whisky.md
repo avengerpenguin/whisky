@@ -1,6 +1,8 @@
 Title: The Cardrona Just Hatched Single Malt Whisky
 Summary: A cask-strength New Zealand single malt with honey, citrus and a malty finish.
 Tags: [[Single malt]]; [[New Zealand]]
+Country: New Zealand
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: lemon; walnut; vanilla
 Flavour_taste: honey; vanilla; almond; citrus
@@ -9,7 +11,7 @@ ABV: 64.4%
 Age: 3 years
 Size: 35cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=96254&fid=3231&url=https://www.masterofmalt.com/whiskies/cardrona-distillery/the-cardrona-just-hatched-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=96254
+Buy_url: https://www.masterofmalt.com/whiskies/cardrona-distillery/the-cardrona-just-hatched-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cardrona-distillery/the-cardrona-just-hatched-whisky.jpg
 
 Cardrona’s inaugural single malt was bottled at three years old, drawing together whisky matured in ex-bourbon and ex-sherry casks. At 64.4% ABV, it is a substantial cask-strength release.

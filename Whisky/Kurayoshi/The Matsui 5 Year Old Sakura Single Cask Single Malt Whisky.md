@@ -1,6 +1,8 @@
 Title: The Matsui 5 Year Old Sakura Single Cask Single Malt Whisky
 Summary: A Japanese single malt with orchard fruit, citrus and almond, matured in a single sakura cask.
 Tags: [[Japanese]], [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; orange; lemon; mint
 Flavour_taste: orange; almond; honey; malt
@@ -10,7 +12,7 @@ Age: 5 years
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141115&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-matsui-5-year-old-sakura-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141115
+Buy_url: https://www.masterofmalt.com/whiskies/kurayoshi/the-matsui-5-year-old-sakura-single-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kurayoshi/the-matsui-5-year-old-sakura-single-cask-whisky.jpg
 
 The Matsui 5 Year Old Sakura Single Cask is a Japanese single malt from Kurayoshi distillery. It spent five years in a single sakura, or Japanese cherry wood, cask.

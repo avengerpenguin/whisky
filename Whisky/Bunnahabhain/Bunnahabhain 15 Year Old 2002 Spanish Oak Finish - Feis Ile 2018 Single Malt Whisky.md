@@ -1,6 +1,8 @@
 Title: Bunnahabhain 15 Year Old 2002 Spanish Oak Finish - Fèis Ìle 2018 Single Malt Whisky
 Summary: A cask-strength Islay single malt with dried fruit, dark chocolate and a gently oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: dried fruit; berries; oak; toffee
 Flavour_taste: dark chocolate; dried fruit; vanilla; oak
@@ -13,7 +15,7 @@ Bottled: 2018
 ABV: 58.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=81844&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-2002-spanish-oak-finish-feis-ile-2018-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=81844
+Buy_url: https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-2002-spanish-oak-finish-feis-ile-2018-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-2002-spanish-oak-finish-feis-ile-2018-whisky.jpg
 
 Distilled in 2002 for the 2018 Islay festival, this Bunnahabhain spent its early years in refill casks before a finish in Spanish oak Gran Reserva barrels. It was bottled at cask strength.

@@ -1,6 +1,8 @@
 Title: Tomintoul Peated Single Malt Whisky
 Summary: A smoky Speyside single malt with nutty sweetness and a savoury, spiced finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet
 Flavour_nose: wood smoke; ginger; coffee
 Flavour_taste: peat smoke; hazelnut; toffee; liquorice; lemon
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; coffee
 ABV: 40%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2631&fid=3231&url=https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2631
+Buy_url: https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-peated-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomintoul/tomintoul-peated-whisky.jpg
 
 Tomintoul Peated brings smoke to the distillery’s Speyside single malt style. Made with peated malted barley, it balances savoury notes with sweetness and spice.

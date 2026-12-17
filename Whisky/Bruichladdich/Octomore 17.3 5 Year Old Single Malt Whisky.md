@@ -1,6 +1,8 @@
 Title: Octomore 17.3 5 Year Old Single Malt Whisky
 Summary: A powerful Islay single malt, balancing earthy peat smoke and coastal salt with orchard fruit and creamy sweetness.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Bruichladdich]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: peat smoke; apple; lemon; malt; vanilla
 Flavour_taste: caramel; apple; vanilla; coconut; peat smoke; citrus; sea salt
@@ -9,7 +11,7 @@ ABV: 60.9%
 Bottle_size: 70cl
 Age: 5 years
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148236&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/octomore-17-3-5-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148236
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/octomore-17-3-5-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/octomore-17-3-5-year-old-whisky.jpg
 
 Bruichladdich’s Octomore 17.3 is made from Islay-grown Concerto barley from Irene’s Field on Octomore Farm. The malt was peated to 132.1 ppm, and the whisky matured for five years in a combination of first-fill bourbon barrels and second-fill European oak casks that previously held Ribera del Duero, Sauternes, Eiswein and Syrah wines.

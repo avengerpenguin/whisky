@@ -1,6 +1,7 @@
 Title: Ergaster Single Malt Whisky - Nature
 Summary: A fruity French single malt with notes of stone fruit, almond and toasted malt.
 Tags: [[Single malt]]; [[French whisky]]
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: almond; malt
 Flavour_taste: stone fruit; butterscotch; almond; malt
@@ -10,7 +11,7 @@ Country: France
 ABV: 45%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121812&fid=3231&url=https://www.masterofmalt.com/whiskies/ergaster/ergaster-single-malt-whisky-nature-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121812
+Buy_url: https://www.masterofmalt.com/whiskies/ergaster/ergaster-single-malt-whisky-nature-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ergaster/ergaster-single-malt-whisky-nature-whisky.jpg
 
 Ergaster’s Nature is an organic single malt from Picardy, made with barley grown in Hauts-de-France. Its rounded fruit and nut character is balanced by a toasted, malty finish.

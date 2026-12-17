@@ -1,6 +1,8 @@
 Title: Elements of Islay Campfire Blended Whisky
 Summary: A 2025 Islay blended malt with smoky, confectionery notes of ginger, chocolate and candied orange.
 Tags: [[Scotch]]; [[Blended malt]]; [[Islay]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: ginger; orange; lemon; vanilla
 Flavour_taste: ginger; cinnamon; nutmeg; berries; dark chocolate; orange
@@ -8,7 +10,7 @@ Flavour_finish: dark chocolate
 ABV: 54.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142337&fid=3231&url=https://www.masterofmalt.com/whiskies/elements-of-islay/elements-of-islay-campfire-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142337
+Buy_url: https://www.masterofmalt.com/whiskies/elements-of-islay/elements-of-islay-campfire-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/elements-of-islay/elements-of-islay-campfire-whisky.jpg
 
 Elements of Islay Campfire is a 2025 limited-release blended malt made from three Islay single malts. Its components were matured in Pedro Ximénez and oloroso sherry butts, first-fill bourbon barrels, and lightly charred and toasted new oak barrels.

@@ -1,12 +1,14 @@
 Title: Balblair 31 Year Old 1993 Cask 1961 – Connoisseurs Choice
 Summary: A sherry-matured Highland single malt with dried fruit, dark chocolate and a lingering peppery finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Balblair]]; [[Gordon & MacPhail]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: coffee; vanilla; dried fruit; berries; cinnamon; oak
 Flavour_taste: dark chocolate; hazelnut; orange; dried fruit
 Flavour_finish: black pepper
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141033&fid=3231&url=https://www.masterofmalt.com/whiskies/balblair/balblair-31-year-old-1993-cask-1961-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141033
+Buy_url: https://www.masterofmalt.com/whiskies/balblair/balblair-31-year-old-1993-cask-1961-connoisseurs-choice-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balblair/balblair-31-year-old-1993-cask-1961-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this 1993 Balblair for its Connoisseurs Choice range after 31 years in first-fill sherry puncheon 1961. The single cask yielded 549 bottles at 49.5% ABV.

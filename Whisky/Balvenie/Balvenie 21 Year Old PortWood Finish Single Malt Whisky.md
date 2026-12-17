@@ -1,6 +1,8 @@
 Title: Balvenie 21 Year Old PortWood Finish Single Malt Whisky
 Summary: A port-finished Speyside single malt with fruit, honey and a gently drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; dried fruit; honey
 Flavour_taste: berries; honey
@@ -9,7 +11,7 @@ Age: 21 years
 ABV: 40%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1769&fid=3231&url=https://www.masterofmalt.com/whiskies/balvenie/balvenie-21-year-old-port-wood-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1769
+Buy_url: https://www.masterofmalt.com/whiskies/balvenie/balvenie-21-year-old-port-wood-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balvenie/balvenie-21-year-old-port-wood-finish-whisky.jpg
 
 Balvenie’s 21 Year Old PortWood is a Speyside single malt finished in casks that previously held port. The result is a softly fruity whisky with a silky palate and a gentle, drying close.

@@ -1,6 +1,8 @@
 Title: Hibiki 21 Year Old Blended Whisky
 Summary: A Japanese blend with ripe fruit, honeyed oak and a long, fragrant finish.
 Tags: [[Japanese]]; [[Blended whisky]]
+Country: Japan
+Style: Blended whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: berries; banana; caramel; vanilla
 Flavour_taste: honey; dried fruit; oak; caramel
@@ -9,7 +11,7 @@ Age: 21 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=9466&fid=3231&url=https://www.masterofmalt.com/whiskies/hibiki/hibiki-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=9466
+Buy_url: https://www.masterofmalt.com/whiskies/hibiki/hibiki-21-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/hibiki/hibiki-21-year-old-whisky.jpg
 
 Hibiki 21 is a Suntory blend of malt whiskies from Yamazaki and Hakushu with grain whisky from Chita. Its components are aged for at least 21 years.

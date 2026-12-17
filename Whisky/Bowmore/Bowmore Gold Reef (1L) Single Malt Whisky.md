@@ -1,6 +1,8 @@
 Title: Bowmore Gold Reef (1L) Single Malt Whisky
 Summary: An Islay single malt pairing tropical fruit and citrus with gentle peat smoke and a coastal touch.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: vanilla; coconut; citrus; peat smoke
 Flavour_taste: peat smoke; pineapple; mango; sea salt
@@ -8,7 +10,7 @@ Flavour_finish: honey; lemon
 ABV: 43%
 Bottle_size: 1L
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=38428&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-gold-reef-1l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=38428
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-gold-reef-1l-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-gold-reef-1l-whisky.jpg
 
 Bowmore Gold Reef is a no-age-statement Islay single malt originally released for travel retail. Matured predominantly in first-fill ex-bourbon casks, this one-litre bottling is presented at 43% ABV.

@@ -1,6 +1,8 @@
 Title: Stroll & Saunter 13 Year Old - Wemyss Malts (Ardmore) Single Malt Whisky
 Summary: A gently peated Ardmore with floral notes, grassy malt and a soft, earthy finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet
 Flavour_nose: peat smoke
 Flavour_taste: peat smoke; malt; honey
@@ -11,7 +13,7 @@ Age: 13 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=140660&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/stroll-and-saunter-13-year-old-wemyss-malts-ardmore-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=140660
+Buy_url: https://www.masterofmalt.com/whiskies/ardmore/stroll-and-saunter-13-year-old-wemyss-malts-ardmore-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardmore/stroll-and-saunter-13-year-old-wemyss-malts-ardmore-whisky.jpg
 
 Wemyss Malts bottled this Highland single malt from Ardmore after 13 years in a single barrel. Distilled in 2009, it yielded 249 bottles.

@@ -11,7 +11,7 @@ Flavour_taste: honey; orange; vanilla; caramel; cinnamon
 Flavour_finish: vanilla; oak; cinnamon; malt
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/deanston/deanston-virgin-oak-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/deanston/deanston-virgin-oak-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/deanston/deanston-virgin-oak-whisky/
 
 Deanston Virgin Oak is an unpeated Highland single malt that combines honeyed spirit character with a fresh, sweet virgin-oak finish.
 

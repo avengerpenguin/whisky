@@ -1,6 +1,8 @@
 Title: Mossburn 12 Year Old Foursquare Rum Cask Finish - The Cask Collaboration Series
 Summary: A fruity Speyside blended malt finished in Foursquare rum casks, with banana, pineapple and a sweet, spicy finish.
 Tags: [[Scotch]]; [[Blended malt]]; [[Speyside]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: banana; apple; citrus; vanilla
 Flavour_taste: pineapple; dried fruit; clove; black tea
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 57.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=131864&fid=3231&url=https://www.masterofmalt.com/whiskies/mossburn/mossburn-12-year-old-foursquare-rum-cask-finish-the-cask-collaboration-series-mossburn-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=131864
+Buy_url: https://www.masterofmalt.com/whiskies/mossburn/mossburn-12-year-old-foursquare-rum-cask-finish-the-cask-collaboration-series-mossburn-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mossburn/mossburn-12-year-old-foursquare-rum-cask-finish-the-cask-collaboration-series-mossburn-whisky.jpg
 
 Mossburn’s 12-year-old Speyside blended malt brings Scotch whisky together with casks previously used for Foursquare rum. Bottled at 57.7% ABV, it pairs tropical fruit and confectionery notes with a spicy, warming character.

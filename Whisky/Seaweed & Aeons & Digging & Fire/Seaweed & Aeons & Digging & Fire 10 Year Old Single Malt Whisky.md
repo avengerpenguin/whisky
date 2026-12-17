@@ -1,6 +1,8 @@
 Title: Seaweed & Aeons & Digging & Fire 10 Year Old Single Malt Whisky
 Summary: An Islay single malt pairing coastal peat with sherry richness and a sweet, smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; sweet; coastal
 Flavour_nose: peat smoke; sherry; iodine
 Flavour_taste: sherry; caramel; vanilla; peat smoke
@@ -10,7 +12,7 @@ ABV: 40%
 Bottle_size: 70cl
 Region: Islay
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=96766&fid=3231&url=https://www.masterofmalt.com/whiskies/seaweed-and-aeons-and-digging-and-fire/seaweed-and-aeons-and-digging-and-fire-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=96766
+Buy_url: https://www.masterofmalt.com/whiskies/seaweed-and-aeons-and-digging-and-fire/seaweed-and-aeons-and-digging-and-fire-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/seaweed-and-aeons-and-digging-and-fire/seaweed-and-aeons-and-digging-and-fire-10-year-old-whisky.jpg
 
 This 10-year-old single malt comes from an undisclosed Islay distillery. A quarter of the whisky was finished in first-fill oloroso sherry casks.

@@ -1,12 +1,14 @@
 Title: Edradour No.2 8 Year Old Châteauneuf-du-Pape Hogsheads Anniversary Release
 Summary: A wine-cask-matured Highland single malt with rich fruit, creamy malt and a warming, drying finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Edradour]]; [[Signatory]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; stone fruit; cocoa; malt; cinnamon; oak
 Flavour_taste: berries; stone fruit; dark chocolate; malt; nutmeg; oak
 Flavour_finish: berries; cocoa; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149036&fid=3231&url=https://www.masterofmalt.com/whiskies/edradour/edradour-no-2-8-year-old-1st-fill-chateauneuf-du-pape-hogshead-anniversary-release-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149036
+Buy_url: https://www.masterofmalt.com/whiskies/edradour/edradour-no-2-8-year-old-1st-fill-chateauneuf-du-pape-hogshead-anniversary-release-signatory-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/edradour/edradour-no-2-8-year-old-1st-fill-chateauneuf-du-pape-hogshead-anniversary-release-signatory-whisky.jpg
 
 This eight-year-old Edradour No.2 release marks Andrew Symington’s 40 years in the whisky industry. Bottled by Signatory at 57.1% ABV, it was matured in first-fill Châteauneuf-du-Pape red wine hogsheads.

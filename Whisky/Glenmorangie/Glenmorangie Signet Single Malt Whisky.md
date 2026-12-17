@@ -1,12 +1,14 @@
 Title: Glenmorangie Signet Single Malt Whisky
 Summary: A rich Highland single malt with roasted chocolate, coffee and fruit notes.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: cocoa; dried fruit; citrus; butterscotch
 Flavour_taste: dark chocolate; coffee; cinnamon; malt; orange
 Flavour_finish: cocoa; malt; dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2118&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie-signet-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2118
+Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie-signet-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie-signet-whisky.jpg
 
 Glenmorangie Signet is a Highland single malt bottled at 46% ABV in this 70cl edition. It includes spirit made from heavily roasted chocolate malt, with whisky matured in bourbon, sherry and virgin oak casks.

@@ -1,6 +1,8 @@
 Title: Glasgow 1770 - Triple Distilled Single Malt Whisky
 Summary: A light, fruit-led Glasgow single malt with pear, caramel and a lingering vanilla finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; caramel; vanilla
 Flavour_taste: pear; cocoa
@@ -10,7 +12,7 @@ Region: Lowland
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=101325&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glasgow-distillery-co/glasgow-1770-triple-distilled-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=101325
+Buy_url: https://www.masterofmalt.com/whiskies/the-glasgow-distillery-co/glasgow-1770-triple-distilled-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glasgow-distillery-co/glasgow-1770-triple-distilled-whisky.jpg
 
 Glasgow 1770 Triple Distilled is an unpeated Lowland single malt made at Glasgow Distillery. Bottled at 46% ABV without an age statement, it is non-chill filtered and naturally coloured.

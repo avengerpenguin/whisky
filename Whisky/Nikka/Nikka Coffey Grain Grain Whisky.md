@@ -1,6 +1,8 @@
 Title: Nikka Coffey Grain Whisky
 Summary: A mellow Japanese grain whisky with vanilla, fruit and a creamy sweetness.
 Tags: [[Japanese]]; [[Grain whisky]]
+Country: Japan
+Style: Grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; pear; coconut
 Flavour_taste: banana; caramel; citrus; vanilla
@@ -9,7 +11,7 @@ ABV: 45%
 Bottle_size: 70cl
 Distillery: Miyagikyo
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=32316&fid=3231&url=https://www.masterofmalt.com/whiskies/nikka/nikka-coffey-grain-whisky-70cl/?&countryCodeShort=GB&currencyCode=GBP&sku=32316
+Buy_url: https://www.masterofmalt.com/whiskies/nikka/nikka-coffey-grain-whisky-70cl/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/nikka/nikka-coffey-grain-whisky-70cl.jpg
 
 Nikka Coffey Grain is made predominantly from corn and distilled in a Coffey still at Miyagikyo. It is matured in previously used casks originally made from American oak, including refilled, remade and re-charred casks.

@@ -1,12 +1,14 @@
 Title: Old Pulteney Harbour Single Malt Whisky
 Summary: A coastal Highland single malt with vanilla, fruit and toffee, finishing on a mellow briny note.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: vanilla; coconut; citrus; oak
 Flavour_taste: dried fruit; toffee; apple; sea salt
 Flavour_finish: sea salt; toffee; vanilla
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135914&fid=3231&url=https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-harbour-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135914
+Buy_url: https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-harbour-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pulteney/old-pulteney-harbour-whisky.jpg
 
 Old Pulteney Harbour is a Highland single malt from the Pulteney distillery in Wick. Matured in a combination of American oak ex-bourbon casks, it is bottled at 40% ABV. This is the 70cl bottle.

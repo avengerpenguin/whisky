@@ -1,6 +1,8 @@
 Title: James Eadie’s Islay 8 Year Old Single Malt Whisky
 Summary: The Palo Cortado finish brings nutty sweetness, but this Islay bottling still ends dry and briny.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Caol Ila]], [[James Eadie]], [[Independent bottling]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sherried; fruity
 Flavour_nose: peat smoke; citrus; vanilla
 Flavour_taste: peat smoke; citrus; caramel; sherry; dried fruit
@@ -10,7 +12,7 @@ Age: 8 years
 ABV: 48.3%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145489&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/james-eadies-islay-8-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145489
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/james-eadies-islay-8-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/james-eadies-islay-8-year-old-whisky.jpg
 
 James Eadie bottled this eight-year-old [single malt]({tag}single malt) [Scotch]({tag}scotch) from [Caol Ila]({tag}caol ila) at 48.3% ABV, after a finish in Palo Cortado [sherry]({tag}sherry) hogsheads. The published tasting notes point to a whisky that keeps its coastal character even as the cask brings out a sweeter, nuttier side.

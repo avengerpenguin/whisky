@@ -1,6 +1,8 @@
 Title: Singleton of Glen Ord 38 Year Old Single Malt Whisky
 Summary: A richly fruity Highland single malt with baked apple, gentle spice and a long, warming finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; pineapple; citrus; almond; vanilla
 Flavour_taste: apple; cinnamon; pear; malt
@@ -10,7 +12,7 @@ Age: 38 years
 ABV: 49.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=104834&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-ord/the-singleton-of-glen-ord-38-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=104834
+Buy_url: https://www.masterofmalt.com/whiskies/glen-ord/the-singleton-of-glen-ord-38-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-ord/the-singleton-of-glen-ord-38-year-old-whisky.jpg
 
 The first release in The Singleton’s Epicurean Odyssey series, this 38-year-old Glen Ord single malt was matured in refill casks before a lengthy second maturation. It was released in a run of 1,689 bottles.

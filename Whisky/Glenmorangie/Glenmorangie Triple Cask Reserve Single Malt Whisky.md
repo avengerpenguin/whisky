@@ -1,6 +1,8 @@
 Title: Glenmorangie Triple Cask Reserve Single Malt Whisky
 Summary: A fruity Highland single malt with creamy sweetness, orange and gentle spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; orange; vanilla; cinnamon
 Flavour_taste: orange; almond; clove; oak
@@ -10,7 +12,7 @@ Region: Highland
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142560&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-triple-cask-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142560
+Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-triple-cask-reserve-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-triple-cask-reserve-whisky.jpg
 
 Glenmorangie Triple Cask Reserve brings together whisky from bourbon, new charred oak and rye whiskey casks. The result is a Highland single malt that balances fruit and creamy sweetness with a gentle savoury spice.

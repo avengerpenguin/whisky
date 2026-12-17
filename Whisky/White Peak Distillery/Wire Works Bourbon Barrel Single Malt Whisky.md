@@ -1,6 +1,8 @@
 Title: Wire Works Bourbon Barrel Single Malt Whisky
 Summary: A lightly peated English single malt with creamy vanilla, bright lemon and a gently spiced apple finish.
 Tags: [[English whisky]]; [[Single malt]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: vanilla; lemon; stone fruit; ginger
 Flavour_taste: lemon; vanilla; honey; ginger; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: apple; cinnamon; mint; peat smoke
 ABV: 53.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135873&fid=3231&url=https://www.masterofmalt.com/whiskies/white-peak-distillery/wire-works-bourbon-barrel-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135873
+Buy_url: https://www.masterofmalt.com/whiskies/white-peak-distillery/wire-works-bourbon-barrel-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/white-peak-distillery/wire-works-bourbon-barrel-whisky.jpg
 
 White Peak Distillery’s Bourbon Barrel is a lightly peated English single malt, matured exclusively in ex-bourbon barrels from Heaven Hill. It is bottled at 53.4% ABV, with natural colour and without chill filtration.

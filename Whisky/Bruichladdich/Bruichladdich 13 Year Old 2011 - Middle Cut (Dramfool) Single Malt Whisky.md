@@ -1,12 +1,14 @@
 Title: Bruichladdich 13 Year Old 2011 - Middle Cut (Dramfool) Single Malt Whisky
 Summary: A cask-strength Islay single malt with sweet toffee, vanilla and coconut, balanced by citrus and a woody finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: vanilla; toffee; sea salt; coconut
 Flavour_taste: toffee; caramel; coconut; lemon; oak
 Flavour_finish: black tea; coconut
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142370&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-13-year-old-2011-middle-cut-dramfool-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142370
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-13-year-old-2011-middle-cut-dramfool-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/bruichladdich-13-year-old-2011-middle-cut-dramfool-whisky.jpg
 
 Dramfool bottled this Bruichladdich for its Middle Cut range after 13 years in first-fill bourbon barrel #3203. Filled in 2011 and bottled in 2025, the cask yielded 216 bottles at 61% ABV.

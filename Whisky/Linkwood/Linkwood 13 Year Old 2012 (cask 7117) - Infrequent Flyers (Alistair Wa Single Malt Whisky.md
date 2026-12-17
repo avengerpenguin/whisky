@@ -1,12 +1,14 @@
 Title: Linkwood 13 Year Old 2012 Cask 7117 - Infrequent Flyers
 Summary: An oloroso-finished Linkwood with dessert-like fruit, toffee and cocoa notes.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: berries; coconut; dried fruit
 Flavour_taste: toffee; cocoa; dried fruit
 Flavour_finish: dried fruit; almond; dark chocolate
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143997&fid=3231&url=https://www.masterofmalt.com/whiskies/linkwood/linkwood-13-year-old-2012-cask-7117-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143997
+Buy_url: https://www.masterofmalt.com/whiskies/linkwood/linkwood-13-year-old-2012-cask-7117-infrequent-flyers-alistair-walker-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/linkwood/linkwood-13-year-old-2012-cask-7117-infrequent-flyers-alistair-walker-whisky.jpg
 
 Distilled at Linkwood in 2012, this 13-year-old Speyside single malt was finished in oloroso sherry wood and bottled by Alistair Walker for Infrequent Flyers. Cask 7117 yielded 337 bottles at 55.8% ABV.

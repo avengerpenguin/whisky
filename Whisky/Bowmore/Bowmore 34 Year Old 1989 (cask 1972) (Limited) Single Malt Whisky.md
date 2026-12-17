@@ -1,6 +1,8 @@
 Title: Bowmore 34 Year Old 1989 (cask 1972) (Limited) Single Malt Whisky
 Summary: An independently bottled Islay single malt, pairing bonfire smoke and dried fruit with oak and a dark chocolate finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; sweet; sherried
 Flavour_nose: wood smoke; dried fruit; butterscotch; vanilla
 Flavour_taste: oak; citrus; dried fruit
@@ -11,7 +13,7 @@ Age: 34 years
 ABV: 44.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=139378&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-34-year-old-1989-limited-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139378
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-34-year-old-1989-limited-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-34-year-old-1989-limited-whisky.jpg
 
 Bowmore distilled this Islay single malt in 1989, and independent bottler Limited released it from cask 1972 in 2023. It matured in a bourbon hogshead before a ten-month finish in fresh sherry quarter casks. The release yielded 162 bottles.

@@ -1,6 +1,8 @@
 Title: Saints & Sinners & Rebels & Rogues 21 Year Old Blended Whisky
 Summary: A fruity, sweet Irish blend with orchard fruit, honey and warming spice.
 Tags: [[Irish]]; [[Blended whisky]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; pear; cinnamon; honey; hazelnut
 Flavour_taste: dried fruit; orange; stone fruit; ginger; dark chocolate; toffee; malt
@@ -9,7 +11,7 @@ Age: 21 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137890&fid=3231&url=https://www.masterofmalt.com/whiskies/and-whisky/saints-and-sinners-and-rebels-and-rogues-21-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=137890
+Buy_url: https://www.masterofmalt.com/whiskies/and-whisky/saints-and-sinners-and-rebels-and-rogues-21-year-old-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/and-whisky/saints-and-sinners-and-rebels-and-rogues-21-year-old-whiskey.jpg
 
 Saints & Sinners & Rebels & Rogues 21 Year Old is a blended Irish whiskey from the &Whisky range. The blend includes Northern Irish single malt matured in Madeira casks and is bottled at 40% ABV.

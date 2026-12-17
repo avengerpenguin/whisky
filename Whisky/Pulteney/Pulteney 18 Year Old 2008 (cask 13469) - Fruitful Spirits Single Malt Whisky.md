@@ -1,12 +1,14 @@
 Title: Pulteney 18 Year Old 2008 (cask 13469) - Fruitful Spirits Single Malt Whisky
 Summary: A Port-finished Pulteney with red fruit, salted caramel and a cocoa-spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: berries; caramel; pear; sea salt
 Flavour_taste: orange; honey; cocoa; clove; ginger
 Flavour_finish: cocoa; vanilla; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146972&fid=3231&url=https://www.masterofmalt.com/whiskies/pulteney/pulteney-18-year-old-2008-cask-13469-fruitful-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146972
+Buy_url: https://www.masterofmalt.com/whiskies/pulteney/pulteney-18-year-old-2008-cask-13469-fruitful-spirits-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pulteney/pulteney-18-year-old-2008-cask-13469-fruitful-spirits-whisky.jpg
 
 Distilled at Pulteney in 2008, this 18-year-old Highland single malt was independently bottled by Fruitful Spirits at 50.3% ABV. Cask 13469 received a finish in a first-fill Lágrima red Port barrique and yielded 281 bottles.

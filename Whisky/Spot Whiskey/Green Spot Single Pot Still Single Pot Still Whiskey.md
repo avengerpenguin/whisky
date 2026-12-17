@@ -1,6 +1,8 @@
 Title: Green Spot Single Pot Still Irish Whiskey
 Summary: A fruity Irish single pot still whiskey with green apple, soft spice and a creamy vanilla finish.
 Tags: [[Irish]], [[Single pot still]]
+Country: Ireland
+Style: Single pot still whiskey
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; vanilla; mint
 Flavour_taste: apple; clove; oak
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; clove
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=11885&fid=3231&url=https://www.masterofmalt.com/whiskies/spot-whiskey/green-spot-single-pot-still-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=11885
+Buy_url: https://www.masterofmalt.com/whiskies/spot-whiskey/green-spot-single-pot-still-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/spot-whiskey/green-spot-single-pot-still-whiskey.jpg
 
 Green Spot is a single pot still Irish whiskey with no age statement. Its component whiskeys mature in bourbon and sherry casks, bringing together fruit, cereal and spice.

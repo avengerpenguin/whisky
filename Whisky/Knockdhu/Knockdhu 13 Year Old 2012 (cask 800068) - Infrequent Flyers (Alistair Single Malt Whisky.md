@@ -1,12 +1,14 @@
 Title: Knockdhu 13 Year Old 2012 Cask 800068 - Infrequent Flyers
 Summary: A ruby Port-finished Knockdhu with red fruit, malt and gentle oak spice.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; clove; cinnamon; oak
 Flavour_taste: berries; stone fruit; malt; oak
 Flavour_finish: berries; stone fruit; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143996&fid=3231&url=https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-13-year-old-2012-cask-800068-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143996
+Buy_url: https://www.masterofmalt.com/whiskies/knockdhu/knockdhu-13-year-old-2012-cask-800068-infrequent-flyers-alistair-walker-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/knockdhu/knockdhu-13-year-old-2012-cask-800068-infrequent-flyers-alistair-walker-whisky.jpg
 
 Alistair Walker bottled this Knockdhu single malt for the Infrequent Flyers range. Distilled in 2012 and finished in a ruby Port cask, it was bottled at 13 years old and 57% ABV, with 324 bottles released.

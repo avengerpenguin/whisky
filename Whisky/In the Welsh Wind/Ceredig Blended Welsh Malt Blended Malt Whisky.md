@@ -1,6 +1,8 @@
 Title: Ceredig Blended Welsh Malt Whisky
 Summary: A mellow Welsh blended malt with berry and vanilla notes, a creamy palate and a grassy, grain-led finish.
 Tags: [[Welsh whisky]]; [[Blended malt]]
+Country: Wales
+Style: Blended malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; vanilla
 Flavour_taste: oak
@@ -8,7 +10,7 @@ Flavour_finish: malt
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146646&fid=3231&url=https://www.masterofmalt.com/whiskies/in-the-welsh-wind/ceredig-blended-welsh-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146646
+Buy_url: https://www.masterofmalt.com/whiskies/in-the-welsh-wind/ceredig-blended-welsh-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/in-the-welsh-wind/ceredig-blended-welsh-malt-whisky.jpg
 
 Ceredig brings together Welsh malt whiskies with In the Welsh Wind’s own green malt whisky. The blend also includes kilned barley whisky aged in ex-bourbon and port barrels. It is unpeated and non-chill filtered.

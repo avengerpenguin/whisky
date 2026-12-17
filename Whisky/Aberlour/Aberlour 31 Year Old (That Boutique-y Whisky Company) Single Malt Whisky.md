@@ -1,12 +1,14 @@
 Title: Aberlour 31 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A fruit-led, cask-strength Aberlour with orchard fruit, gentle spice and a drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; pear; dried fruit; citrus
 Flavour_taste: apple; cinnamon; oak; liquorice; stone fruit; banana
 Flavour_finish: dried fruit; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116858&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/aberlour-31-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116858
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/aberlour-31-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/aberlour-31-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s tenth batch of Aberlour is a 31-year-old Speyside single malt, distilled in 1990 and matured in a single barrel. It was bottled at cask strength, at 47.9% ABV, in a 50cl bottle.

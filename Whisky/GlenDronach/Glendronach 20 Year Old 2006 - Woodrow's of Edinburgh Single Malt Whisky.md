@@ -1,12 +1,14 @@
 Title: Glendronach 20 Year Old 2006 - Woodrow's of Edinburgh Single Malt Whisky
 Summary: A single-cask GlenDronach with fruity, nutty aromas and a gently spiced finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; almond; coconut; vanilla
 Flavour_taste: malt; citrus; ginger; coffee
 Flavour_finish: oak; vanilla; nutmeg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146545&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/glendronach-20-year-old-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146545
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/glendronach-20-year-old-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/glendronach-20-year-old-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s of Edinburgh bottled this GlenDronach from refill bourbon barrel #2107. Distilled in 2006 and bottled in 2026 at 20 years old, the single cask yielded 205 bottles at 51.9% ABV.

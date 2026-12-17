@@ -1,6 +1,8 @@
 Title: Glenmorangie 18 Year Old The Infinita Single Malt Whisky
 Summary: A fruity Highland single malt with honey, citrus and dried fruit, plus a delicate smoky accent.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; citrus; berries
 Flavour_taste: honey; citrus; dried fruit; wood smoke
@@ -9,7 +11,7 @@ Age: 18 years
 Abv: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135091&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-18-year-old-the-infinita-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135091
+Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-18-year-old-the-infinita-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-18-year-old-the-infinita-whisky.jpg
 
 Glenmorangie The Infinita is an 18-year-old Highland single malt, bottled at 43% ABV. Its profile combines floral and citrus brightness with richer fruit and a subtle hint of smoke.

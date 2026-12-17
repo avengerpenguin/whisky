@@ -1,6 +1,8 @@
 Title: Glenfiddich 29 Year Old - Grand Yozakura Single Malt Whisky
 Summary: A limited-edition Speyside single malt with an ex-Awamori cask finish, balancing creamy sweetness and bright fruit with lasting oak.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: almond; oak; cinnamon
 Flavour_taste: oak; vanilla; toffee; lemon; apple
@@ -9,7 +11,7 @@ Age: 29 years
 ABV: 45.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126218&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-grand-yozakura-29-year-old-whiskies/?&countryCodeShort=GB&currencyCode=GBP&sku=126218
+Buy_url: https://www.masterofmalt.com/whiskies/glenfiddich/glenfiddich-grand-yozakura-29-year-old-whiskies/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfiddich/glenfiddich-grand-yozakura-29-year-old-whiskies.jpg
 
 Glenfiddich Grand Yozakura is a 29-year-old single malt finished in casks that previously held Japanese Awamori, a rice spirit from Okinawa. Its name refers to viewing cherry blossoms at night.

@@ -1,12 +1,14 @@
 Title: Jack Daniel's Old No. 7 Tennessee Whiskey (35cl)
 Summary: A sweet Tennessee whiskey with fruit, vanilla and oak, bottled at 40% ABV.
 Tags: [[American whiskey]]; [[Tennessee whiskey]]; [[Jack Daniel's]]
+Country: United States
+Style: Tennessee whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: dried fruit; oak
 Flavour_taste: banana; caramel; vanilla; dried fruit
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=102099&fid=3231&url=https://www.masterofmalt.com/whiskies/jack-daniels-tennessee-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=102099
+Buy_url: https://www.masterofmalt.com/whiskies/jack-daniels-tennessee-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jack-daniels/jack-daniels-tennessee-whiskey-35cl-whiskey.jpg
 
 Jack Daniel’s Old No. 7 is made in Lynchburg, Tennessee. The whiskey is mellowed through sugar maple charcoal before maturation in new charred American oak barrels. This smaller bottle contains 35cl at 40% ABV.

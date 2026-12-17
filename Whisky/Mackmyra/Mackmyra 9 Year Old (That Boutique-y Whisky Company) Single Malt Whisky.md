@@ -1,6 +1,8 @@
 Title: Mackmyra 9 Year Old Batch 3 (That Boutique-y Whisky Company)
 Summary: A fruity Swedish single malt with pear and banana, tropical sweetness and a spicy, gently drying finish.
 Tags: [[Single malt]]; [[Swedish whisky]]
+Country: Sweden
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: pear; banana
 Flavour_taste: pineapple; coconut; vanilla
@@ -11,7 +13,7 @@ Age: 9 years
 ABV: 46.8%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125283&fid=3231&url=https://www.masterofmalt.com/whiskies/mackmyra/mackmyra-9-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125283
+Buy_url: https://www.masterofmalt.com/whiskies/mackmyra/mackmyra-9-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mackmyra/mackmyra-9-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 This nine-year-old Mackmyra was bottled as Batch 3 of That Boutique-y Whisky Company’s Cinema Series. The Swedish single malt spent time in a cask seasoned with hojicha green tea.

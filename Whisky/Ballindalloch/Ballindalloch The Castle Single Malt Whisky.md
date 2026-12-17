@@ -1,12 +1,14 @@
 Title: Ballindalloch The Castle Single Malt Whisky
 Summary: A fruity Speyside single malt with creamy sweetness and a gentle thread of peat smoke.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; smoky
 Flavour_nose: apple; pear; vanilla; malt; peat smoke
 Flavour_taste: pear; apple; vanilla; malt; peat smoke
 Flavour_finish: peat smoke; vanilla; honey; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138979&fid=3231&url=https://www.masterofmalt.com/whiskies/ballindalloch/ballindalloch-the-castle-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138979
+Buy_url: https://www.masterofmalt.com/whiskies/ballindalloch/ballindalloch-the-castle-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ballindalloch/ballindalloch-the-castle-whisky.jpg
 
 Ballindalloch created The Castle to accompany John Sutherland’s novel of the same name. This limited-edition Speyside single malt is bottled at 50% ABV without chill filtration.

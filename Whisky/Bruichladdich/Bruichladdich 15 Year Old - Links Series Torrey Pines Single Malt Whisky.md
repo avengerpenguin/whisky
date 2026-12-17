@@ -1,12 +1,14 @@
 Title: Bruichladdich 15 Year Old - Links Series Torrey Pines Single Malt Whisky
 Summary: A fruity Islay single malt with a cereal-rich palate and a dry, vanilla-and-oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: lemon; butterscotch
 Flavour_taste: malt; orange
 Flavour_finish: vanilla; oak; citrus
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1888&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-15-year-old-links-series-torrey-pines-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1888
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/bruichladdich-15-year-old-links-series-torrey-pines-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/bruichladdich-15-year-old-links-series-torrey-pines-whisky.jpg
 
 Bruichladdich’s Torrey Pines is the eighth release in its golf-themed Links series. This 15-year-old Islay single malt is bottled at 46% ABV in a 70cl bottle.

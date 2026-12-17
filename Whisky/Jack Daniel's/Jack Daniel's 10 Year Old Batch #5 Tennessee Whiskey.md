@@ -1,6 +1,8 @@
 Title: Jack Daniel's 10 Year Old Batch #5 Tennessee Whiskey
 Summary: A decade-old Tennessee whiskey balancing cooked fruit and dark sweetness with oak and spice.
 Tags: [[American whiskey]]; [[Tennessee whiskey]]
+Country: United States
+Style: Tennessee whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; caramel; banana; oak; clove
 Flavour_taste: rye spice; black pepper; banana; oak
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 48.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146681&fid=3231&url=https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-10-year-old-batch-5-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=146681
+Buy_url: https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-10-year-old-batch-5-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jack-daniels/jack-daniels-10-year-old-batch-5-whiskey.jpg
 
 Jack Daniel’s fifth batch of its 10-year-old Tennessee whiskey was released in 2026. Bottled at 48.5% ABV, it pairs fruit and sweetness with a distinctly spicy, oak-led character.

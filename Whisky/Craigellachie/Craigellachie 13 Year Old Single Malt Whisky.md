@@ -1,12 +1,14 @@
 Title: Craigellachie 13 Year Old Single Malt Whisky
 Summary: A robust Speyside single malt with orchard fruit, pineapple and a savoury, slightly sulphurous edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; pineapple; clove
 Flavour_taste: malt; pineapple; almond; apple
 Flavour_finish: apple; clove
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=36995&fid=3231&url=https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-13-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=36995
+Buy_url: https://www.masterofmalt.com/whiskies/craigellachie/craigellachie-13-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/craigellachie/craigellachie-13-year-old-whisky.jpg
 
 Craigellachie 13 is a Speyside single malt bottled at 46% ABV. Its fruit-forward character comes with a distinctive savoury streak, rather than relying on sweetness alone.

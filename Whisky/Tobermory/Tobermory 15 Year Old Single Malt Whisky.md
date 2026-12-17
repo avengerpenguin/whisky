@@ -1,6 +1,8 @@
 Title: Tobermory 15 Year Old Single Malt Whisky
 Summary: A sherried Isle of Mull single malt with dried fruit, citrus, chocolate and a gently salty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity; coastal
 Flavour_nose: sherry; dried fruit; orange; lemon; leather
 Flavour_taste: dried fruit; cocoa; toffee; oak; black pepper
@@ -10,7 +12,7 @@ Age: 15 years
 ABV: 46.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2620&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2620
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory-15-year-old-whisky.jpg
 
 Tobermory’s 15-year-old single malt comes from the Isle of Mull and was finished in González Byass Oloroso sherry casks. Its rich fruit and chocolate character is balanced by oak spice and a touch of salt.

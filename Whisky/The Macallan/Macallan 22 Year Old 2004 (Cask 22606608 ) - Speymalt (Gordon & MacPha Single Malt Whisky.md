@@ -1,12 +1,14 @@
 Title: Macallan 22 Year Old 2004 – Speymalt Cask 22606608
 Summary: A single-cask Speymalt with dried fruit, orange and hazelnut notes, finishing on berries and toasted oak.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; vanilla; cinnamon
 Flavour_taste: orange; hazelnut
 Flavour_finish: berries; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149342&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/macallan-22-year-old-2004-cask-22606608-speymalt-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149342
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/macallan-22-year-old-2004-cask-22606608-speymalt-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/macallan-22-year-old-2004-cask-22606608-speymalt-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this Macallan single malt for its Speymalt range. Distilled in 2004 and bottled in 2026, cask 22606608 yielded 324 bottles at 59.3% ABV.

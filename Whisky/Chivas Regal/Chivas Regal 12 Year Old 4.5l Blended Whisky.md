@@ -1,6 +1,8 @@
 Title: Chivas Regal 12 Year Old 4.5l Blended Whisky
 Summary: A generously sized blended Scotch with orchard fruit, honey and a creamy sweetness.
 Tags: [[Scotch]], [[Blended whisky]], [[Chivas Regal]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; apple; vanilla
 Flavour_taste: honey; apple; vanilla; butterscotch
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 4.5l
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=6043&fid=3231&url=https://www.masterofmalt.com/whiskies/chivas/chivas-regal-12-year-old-45l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=6043
+Buy_url: https://www.masterofmalt.com/whiskies/chivas/chivas-regal-12-year-old-45l-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chivas/chivas-regal-12-year-old-45l-whisky.jpg
 
 Chivas Regal 12 is a blended [Scotch]({tag}scotch) made from malt and grain whiskies, including Strathisla single malt. This 4.5-litre bottling comes with a cradle to help with pouring.

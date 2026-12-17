@@ -1,6 +1,8 @@
 Title: Glen Scotia Double Cask PX Sherry Finish Single Malt Whisky
 Summary: A Campbeltown single malt with orchard fruit, toffee and a gentle maritime edge.
 Tags: [[Scotch]]; [[Single malt]]; [[Campbeltown]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity; coastal
 Flavour_nose: apple; stone fruit; caramel; sea salt
 Flavour_taste: toffee; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; oak; sherry
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=44843&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-double-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=44843
+Buy_url: https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-double-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-double-cask-whisky.jpg
 
 Glen Scotia Double Cask is a Campbeltown single malt matured in first-fill bourbon casks, then finished for 12 months in Pedro Ximénez sherry casks. It is bottled at 46% ABV without chill filtration.

@@ -1,6 +1,8 @@
 Title: World Whisky Blend (That Boutique-y Whisky Company) Blended Whisky
 Summary: A world-spanning blend with apple, honey and vanilla notes, made for sipping or mixing.
 Tags: [[World whisky]]; [[Blended whisky]]
+Country: Canada
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; citrus; honey
 Flavour_taste: apple; pear; honey; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: toffee; vanilla
 ABV: 41.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=83159&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/world-whisky-blend-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=83159
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/world-whisky-blend-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/world-whisky-blend-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company brings together whiskies from around the world for this no-age-statement blend. Bottled at 41.6% ABV, it was designed with mixing in mind, though it can also be enjoyed neat.

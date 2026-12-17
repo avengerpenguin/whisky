@@ -1,6 +1,8 @@
 Title: Rock Island Blended Malt Whisky
 Summary: A coastal blended malt Scotch with gentle peat smoke, fresh fruit and a peppery, salty finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: smoky; coastal; fruity; sweet
 Flavour_nose: sea salt; peat smoke; lemon; apple
 Flavour_taste: malt; black pepper; peat smoke; vanilla
@@ -9,7 +11,7 @@ Bottler: Douglas Laing
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=90537&fid=3231&url=https://www.masterofmalt.com/whiskies/rock-island/rock-island-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=90537
+Buy_url: https://www.masterofmalt.com/whiskies/rock-island/rock-island-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rock-island/rock-island-whisky.jpg
 
 Douglas Laing’s Rock Island brings together single malts from Scottish islands including Islay, Arran, Jura and Orkney. This blended malt is bottled without added colouring or chill-filtration.

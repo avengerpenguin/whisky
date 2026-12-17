@@ -1,12 +1,14 @@
 Title: Speyburn 10 Year Old Batch 3 (That Boutique-y Whisky Company)
 Summary: A fruity independent Speyburn with pear, confectionery sweetness and a bright, gently tangy finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Speyburn]], [[That Boutique-y Whisky Company]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; toffee; citrus
 Flavour_taste: caramel; malt; dark chocolate; pear; mint
 Flavour_finish: pear; lemon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88942&fid=3231&url=https://www.masterofmalt.com/whiskies/speyburn/speyburn-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88942
+Buy_url: https://www.masterofmalt.com/whiskies/speyburn/speyburn-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/speyburn/speyburn-that-boutiquey-whisky-company-whisky.jpg
 
 This 10-year-old [single malt]({tag}single malt) [Scotch]({tag}scotch) from [Speyburn]({tag}speyburn) was independently bottled by That Boutique-y Whisky Company. Batch 3 comprises 1,540 bottles, at 49.5% ABV in a 50cl format.

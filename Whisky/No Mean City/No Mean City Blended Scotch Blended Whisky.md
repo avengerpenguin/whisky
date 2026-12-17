@@ -1,12 +1,14 @@
 Title: No Mean City Blended Scotch Whisky
 Summary: A Glasgow-inspired blend with orchard fruit, berries and caramel sweetness, followed by a lightly smoky, spiced finish.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: berries; pear; caramel; apple
 Flavour_taste: pear; apple; berries; toffee
 Flavour_finish: malt; caramel; nutmeg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138141&fid=3231&url=https://www.masterofmalt.com/whiskies/no-mean-city/no-mean-city-blended-scotch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138141
+Buy_url: https://www.masterofmalt.com/whiskies/no-mean-city/no-mean-city-blended-scotch-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/no-mean-city/no-mean-city-blended-scotch-whisky.jpg
 ABV: 40%
 Bottle_size: 70cl

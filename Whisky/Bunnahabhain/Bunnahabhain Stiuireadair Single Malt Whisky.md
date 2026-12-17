@@ -1,12 +1,14 @@
 Title: Bunnahabhain Stiùireadair Single Malt Whisky
 Summary: An unpeated Islay single malt with dried fruit, creamy caramel and a coastal edge.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity; coastal
 Flavour_nose: dried fruit; caramel; vanilla
 Flavour_taste: dried fruit; caramel; sea salt; cinnamon; clove
 Flavour_finish: dried fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=64096&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-stiuireadair-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=64096
+Buy_url: https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-stiuireadair-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-stiuireadair-whisky.jpg
 
 Bunnahabhain Stiùireadair is an unpeated Islay single malt bottled at 46.3% ABV. This 70cl release carries no age statement.

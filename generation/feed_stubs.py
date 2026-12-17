@@ -8,6 +8,8 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+from .buy_urls import feed_product_url
+
 
 GOOGLE = "{http://base.google.com/ns/1.0}"
 EXCLUDED = re.compile(
@@ -101,10 +103,12 @@ def import_feed(source, destination):
         fields = [
             ("Title", title),
             ("Buy_retailer", "Master of Malt"),
-            ("Buy_url", field(item, "link")),
+            ("Buy_url", feed_product_url(field(item, "link"))),
             ("Image_url", field(item, GOOGLE + "image_link")),
             ("SKU", sku),
             ("Distillery", brand),
+            ("Feed_gtin", field(item, GOOGLE + "gtin")),
+            ("Feed_size", field(item, GOOGLE + "size")),
         ]
         content = "\n".join(f"{key}: {metadata(value)}" for key, value in fields if value)
         content += "\n\nResearch stub from the Master of Malt product feed; verify product identity and facts before publication.\n"

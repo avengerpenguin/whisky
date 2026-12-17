@@ -1,6 +1,8 @@
 Title: Tullibardine 11 Year Old - Living Souls Single Malt Whisky
 Summary: A wine-cask-matured Highland single malt with dark fruit, toffee and a warming finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Tullibardine]]; [[Living Souls]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; caramel
 Flavour_taste: berries; toffee
@@ -9,7 +11,7 @@ Age: 11 years
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146791&fid=3231&url=https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-11-year-old-living-souls-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146791
+Buy_url: https://www.masterofmalt.com/whiskies/tullibardine/tullibardine-11-year-old-living-souls-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tullibardine/tullibardine-11-year-old-living-souls-whisky.jpg
 
 Living Souls bottled this 11-year-old Tullibardine after maturation in French red wine casks. The Highland single malt is presented at 48% ABV.

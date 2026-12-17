@@ -1,6 +1,8 @@
 Title: Laphroaig Càirdeas Masters Edition - Fèis Ìle 2010 Single Malt Whisky
 Summary: A smoky, coastal Islay single malt with citrus brightness and a dry, salty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; fruity
 Flavour_nose: peat smoke; lemon; sea salt; apple
 Flavour_taste: peat smoke; citrus; iodine; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: sea salt; almond; liquorice
 ABV: 57.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=65346&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-cairdeas-masters-edition-2010-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=65346
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-cairdeas-masters-edition-2010-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-cairdeas-masters-edition-2010-edition-whisky.jpg
 
 Laphroaig’s 2010 Càirdeas Masters Edition was released for Fèis Ìle, with whiskies selected by master blender Robert Hicks. It is a forceful, dry-leaning expression, with fruit and citrus offering contrast to its smoky character.

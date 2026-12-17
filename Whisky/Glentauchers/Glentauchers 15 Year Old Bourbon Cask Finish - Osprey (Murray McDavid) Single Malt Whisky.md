@@ -1,6 +1,8 @@
 Title: Glentauchers 15 Year Old Bourbon Cask Finish - Osprey (Murray McDavid)
 Summary: A fruity Speyside single malt with honey, creamy malt and citrus, bottled for the Osprey range.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Glentauchers]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey
 Flavour_taste: malt; citrus; vanilla
@@ -11,7 +13,7 @@ Age: 15 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146292&fid=3231&url=https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-15-year-old-bourbon-cask-finish-osprey-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146292
+Buy_url: https://www.masterofmalt.com/whiskies/glentauchers/glentauchers-15-year-old-bourbon-cask-finish-osprey-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glentauchers/glentauchers-15-year-old-bourbon-cask-finish-osprey-murray-mcdavid-whisky.jpg
 
 This 15-year-old Glentauchers is part of Aceo Spirits’ Osprey range. Matured in bourbon barrels, the Speyside single malt is bottled at 46% ABV.

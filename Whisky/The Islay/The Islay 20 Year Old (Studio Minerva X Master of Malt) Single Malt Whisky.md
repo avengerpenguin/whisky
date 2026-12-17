@@ -1,6 +1,8 @@
 Title: The Islay 20 Year Old (Studio Minerva X Master of Malt) Single Malt Whisky
 Summary: A 20-year-old Islay single malt balancing ashy smoke and tropical fruit with creamy vanilla and a delicate oak finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; sweet
 Flavour_nose: peat smoke
 Flavour_taste: vanilla; peat smoke
@@ -9,7 +11,7 @@ ABV: 46.3%
 Age: 20 years
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145627&fid=3231&url=https://www.masterofmalt.com/whiskies/the-islay/the-islay-20-year-old-studio-minerva-x-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145627
+Buy_url: https://www.masterofmalt.com/whiskies/the-islay/the-islay-20-year-old-studio-minerva-x-master-of-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-islay/the-islay-20-year-old-studio-minerva-x-master-of-malt-whisky.jpg
 
 The Islay 20 Year Old is a single-cask Scotch from the Studio Minerva and Master of Malt collaboration. Its presentation takes inspiration from Islay’s red sandstone; the distillery is not named.

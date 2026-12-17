@@ -1,6 +1,8 @@
 Title: Kentucky Owl Bourbon - Batch 12 Bourbon Whiskey
 Summary: A Kentucky straight bourbon balancing caramel sweetness, warm spice and a touch of fruit.
 Tags: [[Bourbon]], [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel; butterscotch; leather
 Flavour_taste: caramel; rye spice; oak; citrus
@@ -8,7 +10,7 @@ Flavour_finish: caramel; leather
 ABV: 57.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=127143&fid=3231&url=https://www.masterofmalt.com/whiskies/kentucky-owl/kentucky-owl-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=127143
+Buy_url: https://www.masterofmalt.com/whiskies/kentucky-owl/kentucky-owl-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kentucky-owl/kentucky-owl-bourbon-whiskey.jpg
 
 Kentucky Owl Batch 12 is a Kentucky straight bourbon blended by John Rhea from bourbons aged between four and 14 years. Bottled at 57.9% ABV, it brings a sweet, creamy character together with a spicier edge.

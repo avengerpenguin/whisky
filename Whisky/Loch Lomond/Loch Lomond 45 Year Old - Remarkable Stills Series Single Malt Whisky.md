@@ -1,6 +1,8 @@
 Title: Loch Lomond 45 Year Old - Remarkable Stills Series Single Malt Whisky
 Summary: A floral, fruit-led 45-year-old single malt with honeyed sweetness and a cinnamon-spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit
 Flavour_taste: honey; apple; pear; citrus
@@ -10,7 +12,7 @@ Age: 45 years
 ABV: 42.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=108982&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-45-year-old-remarkable-stills-series-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=108982
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/loch-lomond-45-year-old-remarkable-stills-series-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/loch-lomond-45-year-old-remarkable-stills-series-whisky.jpg
 
 Loch Lomond’s first Remarkable Stills release celebrates its straight-neck pot stills. Distilled in 1973, this single malt matured in American oak before a one-year finish in a first-fill oloroso sherry cask. It was bottled without chill filtration, with 200 individually numbered bottles released.

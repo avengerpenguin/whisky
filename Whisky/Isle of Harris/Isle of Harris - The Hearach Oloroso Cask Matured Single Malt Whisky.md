@@ -1,6 +1,8 @@
 Title: Isle of Harris - The Hearach Oloroso Cask Matured Single Malt Whisky
 Summary: A lightly peated Harris single malt with orange, spice and walnut notes from first-fill Oloroso cask maturation.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; fruity
 Flavour_nose: cinnamon; orange; clove; peat smoke
 Flavour_taste: walnut; wood smoke; orange; caramel
@@ -9,7 +11,7 @@ Distillery: Isle of Harris
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136321&fid=3231&url=https://www.masterofmalt.com/whiskies/isle-of-harris/isle-of-harris-the-hearach-oloroso-cask-matured-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136321
+Buy_url: https://www.masterofmalt.com/whiskies/isle-of-harris/isle-of-harris-the-hearach-oloroso-cask-matured-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/isle-of-harris/isle-of-harris-the-hearach-oloroso-cask-matured-whisky.jpg
 
 The Hearach Oloroso Cask Matured is a lightly peated single malt from the Isle of Harris Distillery, matured entirely in first-fill Oloroso sherry butts. It is bottled without chill filtration or artificial colouring.

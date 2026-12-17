@@ -1,6 +1,8 @@
 Title: Kirker & Greer Shamrock (40%) Blended Whiskey
 Summary: An Irish blend with notes of toffee apple, caramel and a honeyed pear finish.
 Tags: [[Irish]]; [[Blended whiskey]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; toffee; orange
 Flavour_taste: caramel; honey; vanilla; oak
@@ -8,7 +10,7 @@ Flavour_finish: pear; cinnamon; honey
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=131862&fid=3231&url=https://www.masterofmalt.com/whiskies/kirker-and-greer/kirker-and-greer-shamrock-40-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=131862
+Buy_url: https://www.masterofmalt.com/whiskies/kirker-and-greer/kirker-and-greer-shamrock-40-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kirker-and-greer/kirker-and-greer-shamrock-40-whiskey.jpg
 
 Kirker & Greer Shamrock is a blended Irish whiskey bottled here at 40% ABV. Published tasting notes suggest a sweet, fruit-led character with a touch of spice.

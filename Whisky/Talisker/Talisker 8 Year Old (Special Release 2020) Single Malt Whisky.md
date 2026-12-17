@@ -1,6 +1,8 @@
 Title: Talisker 8 Year Old (Special Release 2020) Single Malt Whisky
 Summary: A cask-strength Talisker with coastal smoke, tropical fruit and a peppery finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Talisker]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal; sweet
 Flavour_nose: pear; iodine; peat smoke
 Flavour_taste: sea salt; peat smoke; lemon
@@ -9,7 +11,7 @@ Age: 8 years
 ABV: 57.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=103210&fid=3231&url=https://www.masterofmalt.com/whiskies/talisker/talisker-8-year-old-special-release-2020-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=103210
+Buy_url: https://www.masterofmalt.com/whiskies/talisker/talisker-8-year-old-special-release-2020-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/talisker/talisker-8-year-old-special-release-2020-whisky.jpg
 
 Talisker’s 2020 Special Release is an eight-year-old Isle of Skye single malt, finished in casks that previously held Caribbean pot-still rum. Bottled at cask strength, it combines a sweet, maritime nose with a more savoury, peppery palate.

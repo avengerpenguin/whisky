@@ -1,12 +1,14 @@
 Title: Paul John 2015 Cask 6414 (Bottled 2021) – Berry Bros. & Rudd Single Malt Whisky
 Summary: A smoky Indian single malt with tropical fruit, citrus and a touch of buttery sweetness.
 Tags: [[Indian]]; [[Single malt]]
+Country: India
+Style: Single malt whisky
 Discovery_tags: smoky; fruity
 Flavour_nose: peat smoke; vanilla; mango; banana; cinnamon
 Flavour_taste: peat smoke; citrus; orange; vanilla
 Flavour_finish: peat smoke; apple
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116926&fid=3231&url=https://www.masterofmalt.com/whiskies/paul-john/paul-john-2015-cask-6414-bottled-2021-berry-bros-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116926
+Buy_url: https://www.masterofmalt.com/whiskies/paul-john/paul-john-2015-cask-6414-bottled-2021-berry-bros-rudd-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/paul-john/paul-john-2015-cask-6414-bottled-2021-berry-bros-rudd-whisky.jpg
 
 Berry Bros. & Rudd bottled this heavily peated Paul John single malt from cask 6414. Distilled in Goa in 2015 and bottled in 2021, it comes in a 70cl bottle at 58.9% ABV.

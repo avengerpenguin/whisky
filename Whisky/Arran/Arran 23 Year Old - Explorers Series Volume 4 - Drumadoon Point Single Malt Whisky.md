@@ -1,6 +1,8 @@
 Title: Arran 23 Year Old - Explorers Series Volume 4 - Drumadoon Point Single Malt Whisky
 Summary: A fruit-led Arran single malt with baked apple, spice and cocoa, matured in sherry puncheons.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; sherried
 Flavour_nose: apple; malt; vanilla
 Flavour_taste: apple; pineapple; cinnamon; cocoa
@@ -9,7 +11,7 @@ Age: 23 years
 ABV: 49.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=108339&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/arran-23-year-old-explorers-series-volume-4-drumadoon-point-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=108339
+Buy_url: https://www.masterofmalt.com/whiskies/arran/arran-23-year-old-explorers-series-volume-4-drumadoon-point-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/arran-23-year-old-explorers-series-volume-4-drumadoon-point-whisky.jpg
 
 The fourth release in Arran’s Explorers Series takes its name from Drumadoon Point. This 23-year-old single malt was matured in ex-sherry puncheons from Jerez and bottled at 49.5% ABV.

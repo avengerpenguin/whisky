@@ -1,6 +1,8 @@
 Title: Timorous Beastie Blended Malt Whisky
 Summary: A sweet, fruity Highland blended malt with honey, dried fruit and a gently oaky finish.
 Tags: [[Scotch]]; [[Blended malt]]; [[Highland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; malt; pear
 Flavour_taste: dried fruit; apple; caramel; black pepper
@@ -9,7 +11,7 @@ ABV: 46.8%
 Bottle_size: 70cl
 Bottler: Douglas Laing
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=35042&fid=3231&url=https://www.masterofmalt.com/whiskies/timorous-beastie/timorous-beastie-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=35042
+Buy_url: https://www.masterofmalt.com/whiskies/timorous-beastie/timorous-beastie-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/timorous-beastie/timorous-beastie-whisky.jpg
 
 Douglas Laing’s Timorous Beastie brings together malt whiskies from Highland distilleries. This 46.8% bottling is made without added colouring or chill filtration.

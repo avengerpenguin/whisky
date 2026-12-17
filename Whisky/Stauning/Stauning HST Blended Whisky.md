@@ -1,6 +1,8 @@
 Title: Stauning HØST Blended Whisky
 Summary: A Danish double malt pairing fruit and honeyed sweetness with gentle rye spice.
 Tags: [[Danish whisky]]; [[Stauning]]; [[Double malt]]
+Country: Denmark
+Style: Double malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; citrus; malt
 Flavour_taste: honey; toffee; apple; berries; rye spice
@@ -8,7 +10,7 @@ Flavour_finish: cinnamon; oak
 ABV: 40.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134610&fid=3231&url=https://www.masterofmalt.com/whiskies/stauning/stauning-host-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134610
+Buy_url: https://www.masterofmalt.com/whiskies/stauning/stauning-host-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/stauning/stauning-host-whisky.jpg
 
 Stauning HØST brings together the Danish distillery’s single malt and malted rye whiskies. Made from locally sourced, floor-malted grain, it is matured in American oak with a touch of Port wood.

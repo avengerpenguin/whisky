@@ -1,12 +1,14 @@
 Title: Ledaig Un-Peated 23 Year Old Batch 10 (That Boutique-y Whisky Company)
 Summary: An independently bottled Tobermory single malt with tropical fruit, honey and a subtle savoury edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: honey; malt; pineapple
 Flavour_taste: pineapple; mango; toffee; banana; ginger; sea salt
 Flavour_finish: ginger; banana; mango; mint; apple
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=84419&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-unpeated-23-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=84419
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/ledaig-unpeated-23-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-unpeated-23-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s Batch 10 is an unpeated Ledaig from Tobermory distillery. This 23-year-old single malt is bottled at 47% ABV in a 50cl bottle.

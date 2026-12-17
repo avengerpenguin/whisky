@@ -1,6 +1,8 @@
 Title: Midleton Very Rare Barry Crockett Legacy Single Pot Still Whiskey
 Summary: An Irish single pot still whiskey with vanilla, fruit and spice, finishing on oak.
 Tags: [[Irish]]; [[Single pot still]]
+Country: Ireland
+Style: Single pot still whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; oak; citrus; pear; berries
 Flavour_taste: citrus; orange; cinnamon; vanilla; oak; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=11886&fid=3231&url=https://www.masterofmalt.com/whiskies/midleton-barry-crockett-legacy-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=11886
+Buy_url: https://www.masterofmalt.com/whiskies/midleton-barry-crockett-legacy-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/midleton-barry-crockett-legacy-whiskey.jpg
 
 Midleton’s Barry Crockett Legacy is a single pot still Irish whiskey named for the former master distiller. It brings together whiskey matured in American bourbon barrels and a smaller contribution matured in an unseasoned American barrel.

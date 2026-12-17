@@ -1,12 +1,14 @@
 Title: Auchentoshan 18 Year Old 2007 Single Cask (Master of Malt) Single Malt Whisky
 Summary: A fruity Lowland single malt, matured in a rye whiskey barrel and bottled by Master of Malt.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: stone fruit; lemon; caramel
 Flavour_taste: stone fruit; vanilla; citrus; cinnamon
 Flavour_finish: oak; dried fruit; stone fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145501&fid=3231&url=https://www.masterofmalt.com/whiskies/auchentoshan/auchentoshan-18-year-old-2007-single-cask-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145501
+Buy_url: https://www.masterofmalt.com/whiskies/auchentoshan/auchentoshan-18-year-old-2007-single-cask-master-of-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/auchentoshan/auchentoshan-18-year-old-2007-single-cask-master-of-malt-whisky.jpg
 
 Distilled at Auchentoshan in 2007, this 18-year-old single malt spent its maturation in a single rye whiskey barrel. Master of Malt bottled it at 48.6% ABV, with 255 bottles released.

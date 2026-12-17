@@ -10,8 +10,8 @@ Flavour_nose: orange; dark chocolate; cinnamon
 Flavour_taste: orange; dried fruit; vanilla
 Flavour_finish: dark chocolate; cocoa; oak
 Image_url: https://www.lochfynewhiskies.com/media/catalog/product/d/a/dalmore_12yo_ps.jpg
-Buy_retailer: Loch Fyne Whiskies
-Buy_url: https://www.lochfynewhiskies.com/dalmore-12-year-old
+Buy_retailer: Master of Malt
+Buy_url: https://www.masterofmalt.com/whiskies/dalmore/dalmore-12-year-old-whisky/
 
 The Dalmore 12 Year Old is a Highland single malt shaped by ex-bourbon and Oloroso sherry casks, bringing [orange]({tag}orange), [dried fruit]({tag}dried fruit), [vanilla]({tag}vanilla) and [dark chocolate]({tag}dark chocolate) together.
 

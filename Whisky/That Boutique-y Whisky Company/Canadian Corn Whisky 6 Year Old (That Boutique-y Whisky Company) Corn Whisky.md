@@ -1,6 +1,8 @@
 Title: Canadian Corn Whisky 6 Year Old (That Boutique-y Whisky Company)
 Summary: A sherried Canadian corn whisky with fruity, nutty sweetness and a peppery finish.
 Tags: [[Canadian whisky]]; [[Corn whisky]]; [[That Boutique-y Whisky Company]]
+Country: Canada
+Style: Corn whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; berries; honey; oak
 Flavour_taste: stone fruit; vanilla; almond; toffee
@@ -9,7 +11,7 @@ Age: 6 years
 Abv: 45.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141904&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutique-y-whisky-company/canadian-corn-whisky-6-year-old-that-boutique-y-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141904
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutique-y-whisky-company/canadian-corn-whisky-6-year-old-that-boutique-y-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutique-y-whisky-company/canadian-corn-whisky-6-year-old-that-boutique-y-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s six-year-old Canadian corn whisky was matured in oloroso sherry casks and bottled at 45.8% ABV. Its mash bill is 95% corn and 5% malted rye.

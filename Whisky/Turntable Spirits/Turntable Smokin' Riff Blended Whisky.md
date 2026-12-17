@@ -1,12 +1,14 @@
 Title: Turntable Smokin' Riff Blended Whisky
 Summary: A smoky blended Scotch with pear, toffee and spice, finishing sweet and faintly salty.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: smoky; sweet; fruity
 Flavour_nose: wood smoke; pear; lemon; cinnamon
 Flavour_taste: toffee; vanilla; berries; orange; cinnamon
 Flavour_finish: wood smoke; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128174&fid=3231&url=https://www.masterofmalt.com/whiskies/turntable-spirits/turntable-smokin-riff-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128174
+Buy_url: https://www.masterofmalt.com/whiskies/turntable-spirits/turntable-smokin-riff-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/turntable-spirits/turntable-smokin-riff-whisky.jpg
 
 Turntable Smokin' Riff is a blended Scotch whisky bottled at 46% ABV in a 70cl bottle. Its smoky character is balanced by sweet fruit and confectionery notes.

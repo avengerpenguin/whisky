@@ -1,6 +1,7 @@
 Title: Hakushu Story of the Distillery - 2024 Edition Single Malt Whisky
 Summary: A Japanese single malt with fruit and vanilla on the nose, honeyed sweetness on the palate and a gently smoky finish.
 Tags: [[Japanese]]; [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: pineapple; vanilla; honey
 Flavour_taste: honey; dried fruit
@@ -11,7 +12,7 @@ Country: Japan
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141595&fid=3231&url=https://www.masterofmalt.com/whiskies/hakushu/hakushu-story-of-the-distillery-2024-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141595
+Buy_url: https://www.masterofmalt.com/whiskies/hakushu/hakushu-story-of-the-distillery-2024-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/hakushu/hakushu-story-of-the-distillery-2024-edition-whisky.jpg
 
 Hakushu’s 2024 Story of the Distillery edition brings together smoky malt whiskies matured in bourbon barrels. It has no age statement.

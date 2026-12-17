@@ -1,6 +1,8 @@
 Title: Darkness Islay Single Malt 13 Year Old Oloroso Cask Finish
 Summary: A smoky Islay single malt with rich fruit, coffee and a long, ashy finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; fruity; sweet
 Flavour_nose: coffee; cocoa; peat smoke
 Flavour_taste: berries; dried fruit; caramel; peat smoke
@@ -9,7 +11,7 @@ Age: 13 years
 ABV: 57.7%
 Size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125595&fid=3231&url=https://www.masterofmalt.com/whiskies/darkness/islay-single-malt-13-year-old-oloroso-cask-finish-darkness-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125595
+Buy_url: https://www.masterofmalt.com/whiskies/darkness/islay-single-malt-13-year-old-oloroso-cask-finish-darkness-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/darkness/islay-single-malt-13-year-old-oloroso-cask-finish-darkness-whisky.jpg
 
 This Darkness bottling comes from an undisclosed Islay distillery. The 13-year-old single malt was finished in an Oloroso sherry octave cask and bottled at 57.7% ABV.

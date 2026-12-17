@@ -1,6 +1,8 @@
 Title: Teeling Single Grain Whiskey
 Summary: A fruity Irish single grain whiskey with red berries, gentle sweetness and a dry wine-cask finish.
 Tags: [[Irish]]; [[Single grain]]
+Country: Ireland
+Style: Single grain whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; apple; vanilla
 Flavour_taste: berries; clove
@@ -8,7 +10,7 @@ Flavour_finish: berries; hazelnut
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=29571&fid=3231&url=https://www.masterofmalt.com/whiskies/teeling/teeling-single-grain-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=29571
+Buy_url: https://www.masterofmalt.com/whiskies/teeling/teeling-single-grain-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/teeling/teeling-single-grain-whiskey.jpg
 
 Teeling Single Grain is an Irish whiskey made from 95% corn and 5% malted barley. It is column distilled and matured in American red wine casks, then bottled without chill filtration.

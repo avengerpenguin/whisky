@@ -1,6 +1,8 @@
 Title: American Bourbon 10 Year Old (That Boutique-y Whisky Company) Bourbon Whisky
 Summary: A 10-year-old Kentucky bourbon with toffee, ginger and honeyed sweetness, followed by a gently oaky finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: toffee; ginger; almond; leather; oak; vanilla
 Flavour_taste: caramel; liquorice; honey; mint; oak
@@ -10,7 +12,7 @@ Age: 10 years
 ABV: 45.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=137613&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutique-y-whisky-company/american-bourbon-10-year-old-that-boutiquey-whisky-company-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=137613
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutique-y-whisky-company/american-bourbon-10-year-old-that-boutiquey-whisky-company-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutique-y-whisky-company/american-bourbon-10-year-old-that-boutiquey-whisky-company-whiskey.jpg
 
 That Boutique-y Whisky Company’s core-range Kentucky straight bourbon is made from a mash bill containing 77% corn and aged in deeply charred American oak barrels. It is bottled without chill filtration and at natural colour.

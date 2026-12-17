@@ -1,6 +1,8 @@
 Title: English Whisky Co. 12 Year Old Batch 3 (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A cask-strength English single malt with a delicate, sweet nose and a warming, spicy palate.
 Tags: [[English whisky]]; [[Single malt]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: sweet
 Flavour_nose: butterscotch; honey; oak
 Flavour_taste: vanilla; oak; clove
@@ -11,7 +13,7 @@ Age: 12 years
 ABV: 63.4%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106634&fid=3231&url=https://www.masterofmalt.com/whiskies/st-georges-distillery/english-whisky-co-12-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106634
+Buy_url: https://www.masterofmalt.com/whiskies/st-georges-distillery/english-whisky-co-12-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/st-georges-distillery/english-whisky-co-12-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 Batch 3 is a 12-year-old single malt from St. George’s Distillery, independently bottled by That Boutique-y Whisky Company. It comes from a first-fill bourbon barrel and is bottled at cask strength.

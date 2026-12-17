@@ -1,12 +1,14 @@
 Title: The Macallan Select Oak (1L) Single Malt Whisky
 Summary: A lighter Macallan with vanilla, toasted oak and sweet spice, bottled at 40% ABV.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; butterscotch; stone fruit; oak
 Flavour_taste: vanilla; almond; ginger
 Flavour_finish: malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=12024&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-select-oak-1l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=12024
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-select-oak-1l-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-select-oak-1l-whisky.jpg
 
 The Macallan Select Oak is a Speyside single malt from the 1824 Collection. Made using a combination of five cask types, this travel-retail release comes in a one-litre bottle at 40% ABV.

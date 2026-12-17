@@ -1,6 +1,8 @@
 Title: The Leith Export Co. Table Whisky - Single Grain Whisky
 Summary: A sweet, fruity single grain Scotch with berry, vanilla and ginger notes.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; vanilla; toffee; apple
 Flavour_taste: ginger; toffee; berries; vanilla; cinnamon; oak
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; oak
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132357&fid=3231&url=https://www.masterofmalt.com/whiskies/leith-export-co/the-leith-export-co-table-whisky-single-grain-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132357
+Buy_url: https://www.masterofmalt.com/whiskies/leith-export-co/the-leith-export-co-table-whisky-single-grain-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/leith-export-co/the-leith-export-co-table-whisky-single-grain-whisky.jpg
 
 Table Whisky is a single grain Scotch from North British, bottled by the team behind Port of Leith Distillery. Matured in new oak and ex-sherry casks, it takes its name from the idea of an easy-going table wine.

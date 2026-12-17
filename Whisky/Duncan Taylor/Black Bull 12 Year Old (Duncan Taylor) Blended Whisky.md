@@ -1,12 +1,14 @@
 Title: Black Bull 12 Year Old (Duncan Taylor) Blended Whisky
 Summary: A 12-year-old blended Scotch with chocolate, orchard fruit and toffee notes, bottled at 50% ABV.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: cocoa; toffee; vanilla; lemon; sherry
 Flavour_taste: apple; pear; toffee; vanilla
 Flavour_finish: toffee
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=3175&fid=3231&url=https://www.masterofmalt.com/whiskies/black-bull-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=3175
+Buy_url: https://www.masterofmalt.com/whiskies/black-bull-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/black-bull-12-year-old-whisky.jpg
 
 Black Bull 12 is Duncan Taylor’s blended Scotch, made with equal proportions of malt and grain whisky. The whisky is matured in sherry and bourbon casks and bottled at 50% ABV in a 70cl bottle.

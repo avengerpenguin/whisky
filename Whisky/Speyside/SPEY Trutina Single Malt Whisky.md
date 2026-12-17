@@ -1,6 +1,8 @@
 Title: SPEY Trutina Single Malt Whisky
 Summary: A light Speyside single malt with orchard fruit, vanilla and a gently sweet finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; honey; orange
 Flavour_taste: vanilla; apple; pear; almond
@@ -10,7 +12,7 @@ Region: Speyside
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=56178&fid=3231&url=https://www.masterofmalt.com/whiskies/speyside/spey-trutina-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=56178
+Buy_url: https://www.masterofmalt.com/whiskies/speyside/spey-trutina-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/speyside/spey-trutina-whisky.jpg
 
 SPEY Trutina is a single malt from Speyside Distillery, matured in bourbon casks and bottled at 46% ABV. It is non-chill filtered, with no added colour.

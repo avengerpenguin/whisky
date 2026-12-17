@@ -1,6 +1,8 @@
 Title: Glen Spey 17 Year Old 2007, Cask 16601503 – Connoisseurs Choice
 Summary: A fruity Glen Spey single cask with citrus aromas, butterscotch and spice, and a pineapple-led finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: lemon; apple; orange
 Flavour_taste: butterscotch; black pepper; cocoa; vanilla; oak
@@ -11,7 +13,7 @@ Age: 17 years
 Abv: 55.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141026&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-17-year-old-2007-cask-16601503-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141026
+Buy_url: https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-17-year-old-2007-cask-16601503-connoisseurs-choice-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-spey/glen-spey-17-year-old-2007-cask-16601503-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this 2007 Glen Spey in 2024 for its Connoisseurs Choice range. Cask 16601503 yielded 232 bottles at cask strength.

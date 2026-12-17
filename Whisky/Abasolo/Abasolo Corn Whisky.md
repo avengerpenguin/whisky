@@ -8,8 +8,10 @@ Flavour_finish: vanilla
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=104286&fid=3231&url=https://www.masterofmalt.com/whiskies/abasolo/abasolo-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=104286
+Buy_url: https://www.masterofmalt.com/whiskies/abasolo/abasolo-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/abasolo/abasolo-whisky.jpg
+Country: Mexico
+Style: Corn whisky
 
 Abasolo is a Mexican whisky made from Cacahuazintle corn. Its production uses nixtamalisation, a traditional cooking process for preparing corn. This 70cl bottling is at 43% ABV.
 

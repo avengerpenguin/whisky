@@ -1,6 +1,8 @@
 Title: Millstone Peated Pedro Ximénez Sherry Cask Single Malt Whisky
 Summary: A Dutch single malt pairing soft peat smoke with dried fruit, chocolate and a salty edge.
 Tags: [[Single malt]]
+Country: Netherlands
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity
 Flavour_nose: peat smoke; dried fruit; sea salt; coffee
 Flavour_taste: malt; cocoa; orange; honey
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; sea salt
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=77134&fid=3231&url=https://www.masterofmalt.com/whiskies/millstone-whisky/millstone-peated-pedro-ximenez-sherry-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=77134
+Buy_url: https://www.masterofmalt.com/whiskies/millstone-whisky/millstone-peated-pedro-ximenez-sherry-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/millstone-whisky/millstone-peated-pedro-ximenez-sherry-cask-whisky.jpg
 
 Millstone Peated Pedro Ximénez is a Dutch single malt from Zuidam Distillers. Matured in first- and second-fill Pedro Ximénez sherry casks, it brings together rich fruit and a lighter touch of peat.

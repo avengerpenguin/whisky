@@ -1,6 +1,8 @@
 Title: Old Ballantruan 15 Year Old Single Malt Whisky
 Summary: A peated Speyside single malt balancing smoke with fruit, sweetness and a lingering finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity
 Flavour_nose: peat smoke; toffee; apple
 Flavour_taste: peat smoke; berries; coffee
@@ -9,7 +11,7 @@ Age: 15 years
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=76757&fid=3231&url=https://www.masterofmalt.com/whiskies/tomintoul/old-ballantruan-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=76757
+Buy_url: https://www.masterofmalt.com/whiskies/tomintoul/old-ballantruan-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomintoul/old-ballantruan-15-year-old-whisky.jpg
 
 Old Ballantruan is the peated single malt made at Tomintoul distillery in Speyside. This 15-year-old expression is matured entirely in American oak ex-bourbon casks and bottled without chill filtration at 50% ABV.

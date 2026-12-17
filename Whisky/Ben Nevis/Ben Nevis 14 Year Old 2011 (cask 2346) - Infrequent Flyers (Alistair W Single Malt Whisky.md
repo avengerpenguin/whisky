@@ -1,12 +1,14 @@
 Title: Ben Nevis 14 Year Old 2011 Cask 2346 - Infrequent Flyers
 Summary: A Madeira-finished Ben Nevis with nutty oak, apricot, orange marmalade and salted caramel.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; almond
 Flavour_taste: stone fruit; orange; caramel; ginger
 Flavour_finish: stone fruit; orange; caramel; ginger; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149457&fid=3231&url=https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-14-year-old-2011-cask-2346-infrequent-flyers-alistair-walker-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149457
+Buy_url: https://www.masterofmalt.com/whiskies/ben-nevis/ben-nevis-14-year-old-2011-cask-2346-infrequent-flyers-alistair-walker-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ben-nevis/ben-nevis-14-year-old-2011-cask-2346-infrequent-flyers-alistair-walker-whisky.jpg
 
 Alistair Walker’s Infrequent Flyers release takes a 2011 Ben Nevis single malt through a Madeira hogshead finish. Cask 2346 yielded 304 bottles at 57.8% ABV.

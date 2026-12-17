@@ -1,6 +1,8 @@
 Title: Rampur Asava Single Malt Whisky
 Summary: An Indian single malt with dark fruit, honey and spice, finished in Cabernet Sauvignon casks.
 Tags: [[Indian]], [[Single malt]]
+Country: India
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; stone fruit; clove
 Flavour_taste: honey; vanilla; oak; berries; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: oak
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=115960&fid=3231&url=https://www.masterofmalt.com/whiskies/rampur/rampur-asava-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=115960
+Buy_url: https://www.masterofmalt.com/whiskies/rampur/rampur-asava-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rampur/rampur-asava-whisky.jpg
 
 Rampur Asava is an Indian single malt matured in American bourbon barrels and finished in Indian Cabernet Sauvignon casks. Its fruit and sweetness meet a noticeably drier, woody side.

@@ -1,6 +1,8 @@
 Title: Glencadam Origin 1825 Single Malt Whisky
 Summary: A fruity Highland single malt with creamy malt, tropical fruit and a sweet, gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; vanilla; berries
 Flavour_taste: banana; pineapple; pear; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: pear; malt; oak
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=52659&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-origin-1825-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=52659
+Buy_url: https://www.masterofmalt.com/whiskies/glencadam/glencadam-origin-1825-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-origin-1825-whisky.jpg
 
 Glencadam Origin 1825 takes its name from the distillery’s founding year, rather than an age statement. This Highland single malt combines whisky matured in American oak ex-bourbon casks and Spanish oak Oloroso sherry casks.

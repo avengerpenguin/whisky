@@ -1,6 +1,8 @@
 Title: Benriach The Thirty Single Malt Whisky
 Summary: A 30-year-old Speyside single malt with dark fruit, honey and mellow smoke.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: stone fruit; orange; walnut; cinnamon; cocoa; peat smoke
 Flavour_taste: dried fruit; honey; dark chocolate; oak; leather
@@ -9,7 +11,7 @@ Age: 30 years
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=114776&fid=3231&url=https://www.masterofmalt.com/whiskies/benriach/benriach-the-thirty-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=114776
+Buy_url: https://www.masterofmalt.com/whiskies/benriach/benriach-the-thirty-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/benriach/benriach-the-thirty-whisky.jpg
 
 Benriach The Thirty is a peated Speyside single malt matured for at least 30 years. Whiskies from sherry casks, bourbon barrels, virgin oak and Douro Valley port casks are married for this 46% ABV release.

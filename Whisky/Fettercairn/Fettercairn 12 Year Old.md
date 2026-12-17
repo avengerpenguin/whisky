@@ -11,7 +11,7 @@ Flavour_taste: stone fruit
 Flavour_finish: dried fruit; toffee; coffee
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/fettercairn/fettercairn-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/fettercairn/fettercairn-12-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/fettercairn/fettercairn-12-year-old-whisky/
 
 Fettercairn 12 Year Old is an approachable Highland single malt matured in American white oak ex-bourbon barrels. Its easy-going profile moves from fresh orchard fruit into riper tropical tones before settling into darker sweetness.
 

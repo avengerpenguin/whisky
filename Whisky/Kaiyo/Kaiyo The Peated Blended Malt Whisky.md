@@ -1,6 +1,8 @@
 Title: Kaiyo The Peated Blended Malt Whisky
 Summary: A peated blended malt balancing smoke with honey, citrus and warming spice.
 Tags: [[Blended malt]]
+Country: Japan
+Style: Blended malt whisky
 Discovery_tags: smoky; sweet; fruity
 Flavour_nose: peat smoke; honey; citrus
 Flavour_taste: peat smoke; honey; coffee; mint
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; oak; cinnamon
 Abv: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116902&fid=3231&url=https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-the-peated-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116902
+Buy_url: https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-the-peated-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kaiyo/kaiyo-the-peated-whisky.jpg
 
 Kaiyo The Peated is a blended malt bottled at 46% ABV. Kaiyo identifies Madeira casks and Mizunara oak with this release.

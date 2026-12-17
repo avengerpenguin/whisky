@@ -1,6 +1,8 @@
 Title: Batch Innovations Burnt Malt Whisky
 Summary: An English anniversary whisky with apple, dried fruit, spice and a gently smoky finish.
 Tags: [[English whisky]]; [[Batch Distillery]]
+Country: England
+Style: Blended whisky
 Discovery_tags: sweet; smoky; sherried; fruity
 Flavour_nose: apple; dried fruit; malt
 Flavour_taste: dried fruit; sherry; liquorice; cinnamon; ginger; caramel; oak; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: vanilla
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116719&fid=3231&url=https://www.masterofmalt.com/whiskies/batch-innovations/batch-innovations-burnt-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116719
+Buy_url: https://www.masterofmalt.com/whiskies/batch-innovations/batch-innovations-burnt-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/batch-innovations/batch-innovations-burnt-malt-whisky.jpg
 
 Batch Distillery made Burnt Malt Whisky to mark its tenth anniversary. Distilled in Burnley from a barley wine with a burnt-malt character, it spent three years in a former bourbon barrel. Each bottle was individually decorated and presented in a numbered wooden box.

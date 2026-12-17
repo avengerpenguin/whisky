@@ -1,6 +1,7 @@
 Title: Godawan Series 02 - Fruit and Spice Single Malt Whisky
 Summary: A fruit-led Indian single malt with vanilla, warming spice and a gently lingering finish.
 Tags: [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: dried fruit; caramel; vanilla; nutmeg
 Flavour_taste: mango; vanilla; ginger; coconut; apple
@@ -9,7 +10,7 @@ Country: India
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138725&fid=3231&url=https://www.masterofmalt.com/whiskies/godawan/godawan-series-02-fruit-and-spice-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138725
+Buy_url: https://www.masterofmalt.com/whiskies/godawan/godawan-series-02-fruit-and-spice-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/godawan/godawan-series-02-fruit-and-spice-whisky.jpg
 
 Godawan Series 02 is an Indian single malt made in Alwar, Rajasthan. Its production includes a cherrywood cask finish, and it is bottled at 46% ABV.

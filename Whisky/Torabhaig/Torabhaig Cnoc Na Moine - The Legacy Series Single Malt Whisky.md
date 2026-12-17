@@ -1,12 +1,14 @@
 Title: Torabhaig Cnoc Na Moine - The Legacy Series Single Malt Whisky
 Summary: A peated Skye single malt balancing citrus and vanilla with smoky, leathery flavours and a sherried finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; fruity
 Flavour_nose: peat smoke; citrus; vanilla; oak; dried fruit
 Flavour_taste: peat smoke; black pepper; leather; oak
 Flavour_finish: peat smoke; sherry; stone fruit; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134296&fid=3231&url=https://www.masterofmalt.com/whiskies/torabhaig/torabhaig-cnoc-na-moine-the-legacy-series-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134296
+Buy_url: https://www.masterofmalt.com/whiskies/torabhaig/torabhaig-cnoc-na-moine-the-legacy-series-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/torabhaig/torabhaig-cnoc-na-moine-the-legacy-series-whisky.jpg
 
 Cnoc Na Moine is the third chapter of Torabhaig’s Legacy Series. This Skye single malt is matured in a combination of ex-bourbon American oak, Oloroso and Pedro Ximénez casks. Bottled at 46% ABV in a 70cl bottle, it is neither chill-filtered nor coloured.

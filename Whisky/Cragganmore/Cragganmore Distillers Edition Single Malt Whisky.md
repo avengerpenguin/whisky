@@ -1,6 +1,8 @@
 Title: Cragganmore Distillers Edition Single Malt Whisky
 Summary: A fruity Speyside single malt with gentle smoke, oak spice and a drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: stone fruit; cocoa
 Flavour_taste: berries; oak; wood smoke
@@ -8,7 +10,7 @@ Flavour_finish: berries; vanilla; cocoa
 ABV: 40%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125037&fid=3231&url=https://www.masterofmalt.com/whiskies/cragganmore/cragganmore-distillers-edition-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125037
+Buy_url: https://www.masterofmalt.com/whiskies/cragganmore/cragganmore-distillers-edition-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cragganmore/cragganmore-distillers-edition-whisky.jpg
 
 Cragganmore Distillers Edition is a Speyside single malt with a second maturation in Port-seasoned American oak.

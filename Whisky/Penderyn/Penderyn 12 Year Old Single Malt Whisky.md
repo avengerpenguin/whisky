@@ -1,6 +1,8 @@
 Title: Penderyn 12 Year Old Single Malt Whisky
 Summary: A fruit-led Welsh single malt with vanilla, berries and a warming oak finish.
 Tags: [[Welsh whisky]]; [[Single malt]]; [[Penderyn]]
+Country: Wales
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: vanilla; honey; berries; stone fruit; oak
 Flavour_taste: vanilla; apple; stone fruit; nutmeg
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146709&fid=3231&url=https://www.masterofmalt.com/whiskies/penderyn/penderyn-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146709
+Buy_url: https://www.masterofmalt.com/whiskies/penderyn/penderyn-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/penderyn/penderyn-12-year-old-whisky.jpg
 
 Penderyn’s 12-year-old Welsh single malt puts fruit and sweetness at the centre, with a soft palate and a long, warming finish.

@@ -1,12 +1,14 @@
 Title: Old Perth Double Sherry Wood Blended Malt Whisky
 Summary: A sherry-matured blended malt with berry and raisin notes, warming spice and a malty finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: berries; dried fruit; sherry
 Flavour_taste: dried fruit; malt; cinnamon
 Flavour_finish: malt; orange; cinnamon; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136403&fid=3231&url=https://www.masterofmalt.com/whiskies/old-perth/old-perth-double-sherry-wood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136403
+Buy_url: https://www.masterofmalt.com/whiskies/old-perth/old-perth-double-sherry-wood-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/old-perth/old-perth-double-sherry-wood-whisky.jpg
 
 Old Perth Double Sherry Wood is a blended malt Scotch whisky from Morrison Scotch Whisky Distillers. It brings together whiskies matured in Oloroso and Pedro Ximénez sherry casks.

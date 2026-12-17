@@ -8,8 +8,10 @@ Flavour_finish: honey
 ABV: 42%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144623&fid=3231&url=https://www.masterofmalt.com/whiskies/east-london-liquor-company/east-london-liquor-company-threads-blended-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144623
+Buy_url: https://www.masterofmalt.com/whiskies/east-london-liquor-company/east-london-liquor-company-threads-blended-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/east-london-liquor-company/east-london-liquor-company-threads-blended-malt-whisky.jpg
+Country: Multinational
+Style: Blended whisky
 
 East London Threads brings the company’s malt and rye whiskies together with single malts from Loch Lomond. The blend was developed with John Glaser.
 

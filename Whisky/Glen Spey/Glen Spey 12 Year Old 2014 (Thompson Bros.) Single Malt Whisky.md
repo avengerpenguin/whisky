@@ -1,6 +1,8 @@
 Title: Glen Spey 12 Year Old 2014 (Thompson Bros.) Single Malt Whisky
 Summary: A Speyside single malt with baked orchard fruit, creamy vanilla and a bright citrus finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; cinnamon; almond; malt
 Flavour_taste: vanilla; apple; pear; honey; berries
@@ -11,7 +13,7 @@ Age: 12 years
 ABV: 55.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149709&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-12-year-old-2014-thompson-bros-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149709
+Buy_url: https://www.masterofmalt.com/whiskies/glen-spey/glen-spey-12-year-old-2014-thompson-bros-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-spey/glen-spey-12-year-old-2014-thompson-bros-whisky.jpg
 
 Thompson Bros. independently bottled this Glen Spey single malt, distilled in 2014 and matured for 12 years in a first-fill bourbon hogshead. It combines a dessert-like richness with a fresher, fruit-led finish.

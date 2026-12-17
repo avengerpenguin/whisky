@@ -1,12 +1,14 @@
 Title: The GlenDronach Octarine Single Malt Whisky
 Summary: A fruity Highland single malt with citrus, almond and creamy toffee notes, followed by a drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: citrus; almond; dried fruit
 Flavour_taste: apple; vanilla; butterscotch; toffee
 Flavour_finish: citrus; almond; butterscotch
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144167&fid=3231&url=https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-8-year-old-octarine-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144167
+Buy_url: https://www.masterofmalt.com/whiskies/glendronach/the-glendronach-8-year-old-octarine-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendronach/the-glendronach-8-year-old-octarine-whisky.jpg
 
 The GlenDronach Octarine is a Highland single malt matured in a combination of bourbon and sherry casks. This 70cl bottling is at 46% ABV. The retailer lists it as eight years old, although the bottle does not carry an age statement.

@@ -1,6 +1,8 @@
 Title: Glasgow 1770 - The Original Single Malt Whisky
 Summary: A fruit-led Glasgow single malt with butterscotch sweetness and a spiced orange finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: dried fruit; oak
 Flavour_taste: butterscotch; pear; dried fruit; almond; honey
@@ -10,7 +12,7 @@ Region: Lowland
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=87409&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glasgow-distillery-co/glasgow-1770-the-original-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=87409
+Buy_url: https://www.masterofmalt.com/whiskies/the-glasgow-distillery-co/glasgow-1770-the-original-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glasgow-distillery-co/glasgow-1770-the-original-whisky.jpg
 
 Glasgow 1770 The Original is an unpeated single malt matured in first-fill ex-bourbon casks and finished in virgin American oak. It has no age statement and is bottled at natural colour without chill filtration.

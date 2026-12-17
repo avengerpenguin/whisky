@@ -9,7 +9,7 @@ Flavour_nose: rye spice
 Flavour_taste: rye spice
 Flavour_finish: rye spice
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/rittenhouse/rittenhouse-straight-rye-100-proof-whiskey/
+Buy_url: https://www.masterofmalt.com/whiskies/rittenhouse/rittenhouse-straight-rye-100-proof-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/rittenhouse/rittenhouse-straight-rye-100-proof-whiskey.jpg
 
 Rittenhouse Straight Rye 100 Proof is a four-year-old, Bottled-in-Bond Pennsylvania-style rye, balancing rye spice with subtle sweetness and toast at a robust 50% ABV.

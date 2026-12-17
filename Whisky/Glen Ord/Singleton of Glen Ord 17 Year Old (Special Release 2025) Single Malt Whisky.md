@@ -1,6 +1,8 @@
 Title: Singleton of Glen Ord 17 Year Old (Special Release 2025) Single Malt Whisky
 Summary: A Highland single malt that brings orchard fruit and ginger together with savoury, gently smoky notes.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: apple; dried fruit; cinnamon
 Flavour_taste: ginger; citrus; black pepper
@@ -9,7 +11,7 @@ Age: 17 years
 ABV: 55.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142199&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-ord/singleton-of-glen-ord-17-year-old-special-release-2025-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142199
+Buy_url: https://www.masterofmalt.com/whiskies/glen-ord/singleton-of-glen-ord-17-year-old-special-release-2025-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-ord/singleton-of-glen-ord-17-year-old-special-release-2025-whisky.jpg
 
 Into the Blue combines two parcels of Glen Ord whisky: one finished in Mexican ex-mezcal casks and the other in second-fill Spanish sherry casks. The result balances fruit and sweetness against a more savoury, vegetal character.

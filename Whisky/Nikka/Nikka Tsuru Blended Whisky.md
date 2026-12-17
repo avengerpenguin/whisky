@@ -1,6 +1,8 @@
 Title: Nikka Tsuru Blended Whisky
 Summary: A Nikka blend with fruit, gentle peat and a lingering caramel-and-oak finish.
 Tags: [[Japanese]]; [[Blended whisky]]; [[Nikka]]
+Country: Japan
+Style: Blended whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: peat smoke
 Flavour_taste: apple; orange; oak
@@ -8,7 +10,7 @@ Flavour_finish: caramel; oak; peat smoke
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125847&fid=3231&url=https://www.masterofmalt.com/whiskies/nikka/nikka-tsuru-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125847
+Buy_url: https://www.masterofmalt.com/whiskies/nikka/nikka-tsuru-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/nikka/nikka-tsuru-whisky.jpg
 
 Nikka Tsuru is a blended whisky usually sold at the producer’s distilleries. The Tsuru name dates back to 1976, when Nikka launched what it describes as founder Masataka Taketsuru’s last blend.

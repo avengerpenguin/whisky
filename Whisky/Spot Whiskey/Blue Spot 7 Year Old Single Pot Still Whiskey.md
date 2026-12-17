@@ -1,6 +1,8 @@
 Title: Blue Spot 7 Year Old Single Pot Still Whiskey
 Summary: A cask-strength Irish whiskey with orchard fruit, tropical hints and a creamy, peppery palate.
 Tags: [[Irish]]; [[Single pot still]]
+Country: Ireland
+Style: Single pot still whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; banana; pineapple; nutmeg
 Flavour_taste: apple; vanilla; black pepper
@@ -9,7 +11,7 @@ Age: 7 years
 ABV: 58.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138305&fid=3231&url=https://www.masterofmalt.com/whiskies/spot-whiskey/blue-spot-7-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=138305
+Buy_url: https://www.masterofmalt.com/whiskies/spot-whiskey/blue-spot-7-year-old-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/spot-whiskey/blue-spot-7-year-old-whiskey.jpg
 
 Blue Spot is a seven-year-old single pot still Irish whiskey bottled at cask strength. It brings together whiskey matured in bourbon, sherry and Madeira casks.

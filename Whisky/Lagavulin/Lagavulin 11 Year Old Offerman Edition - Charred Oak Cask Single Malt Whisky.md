@@ -1,12 +1,14 @@
 Title: Lagavulin 11 Year Old Offerman Edition - Charred Oak Cask Single Malt Whisky
 Summary: A smoky Islay single malt with vanilla sweetness, fruit and a salty, ashy finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: peat smoke; sea salt; lemon; apple; vanilla
 Flavour_taste: peat smoke; vanilla; berries; sea salt
 Flavour_finish: peat smoke; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=124067&fid=3231&url=https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-11-year-old-offerman-edition-charred-oak-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=124067
+Buy_url: https://www.masterofmalt.com/whiskies/lagavulin/lagavulin-11-year-old-offerman-edition-charred-oak-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lagavulin/lagavulin-11-year-old-offerman-edition-charred-oak-cask-whisky.jpg
 
 Lagavulin’s third collaboration with Nick Offerman is an 11-year-old Islay single malt, bottled at 46% ABV. It was matured in heavily charred former bourbon and red wine casks.

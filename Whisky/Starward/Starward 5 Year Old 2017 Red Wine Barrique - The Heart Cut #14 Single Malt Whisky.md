@@ -1,12 +1,14 @@
 Title: Starward 5 Year Old 2019 Red Wine Barrique - The Heart Cut #14
 Summary: A fruity Australian single malt with red berries, vanilla and a gently spiced finish.
 Tags: [[Single malt]]; [[Australian whisky]]
+Country: Australia
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; apple
 Flavour_taste: berries; cocoa; vanilla; coconut; malt
 Flavour_finish: berries; apple; cinnamon; cocoa
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=140654&fid=3231&url=https://www.masterofmalt.com/whiskies/starward/starward-single-cask-2017-the-heart-cut-14-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=140654
+Buy_url: https://www.masterofmalt.com/whiskies/starward/starward-single-cask-2017-the-heart-cut-14-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/starward/starward-single-cask-2017-the-heart-cut-14-whisky.jpg
 
 The Heart Cut selected this single cask from Melbourne’s Starward distillery. Matured in a fresh Barossa Valley red wine barrique made from American oak, it was bottled at 55% ABV, with 383 bottles produced.

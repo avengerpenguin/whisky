@@ -1,12 +1,14 @@
 Title: New Riff 4 Year Old 2021 - The Heart Cut #22 Bourbon Whiskey
 Summary: A four-year-old Kentucky straight bourbon with honey, fruit and toffee notes, bottled by The Heart Cut at 52% ABV.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; apple; orange; toffee
 Flavour_taste: caramel; berries; cinnamon
 Flavour_finish: vanilla; oak; black pepper
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145058&fid=3231&url=https://www.masterofmalt.com/whiskies/new-riff/new-riff-the-heart-cut-22-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145058
+Buy_url: https://www.masterofmalt.com/whiskies/new-riff/new-riff-the-heart-cut-22-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/new-riff/new-riff-the-heart-cut-22-whisky.jpg
 
 The Heart Cut’s 22nd release brings together three casks of New Riff Kentucky straight bourbon. Distilled in 2021 and bottled in 2025, it spent over four years in new American oak. The 50cl bottling is non-chill filtered, with 1,035 bottles produced.

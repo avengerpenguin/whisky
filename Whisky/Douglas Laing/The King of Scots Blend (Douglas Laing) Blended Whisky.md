@@ -1,6 +1,8 @@
 Title: The King of Scots Blend (Douglas Laing) Blended Whisky
 Summary: A light blended Scotch with sweet toffee, fruit and vanilla, finishing with citrus and pepper.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: toffee; caramel; vanilla; malt; citrus; liquorice
 Flavour_taste: orange; toffee; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; toffee; black pepper; lemon
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=6117&fid=3231&url=https://www.masterofmalt.com/whiskies/douglas-laing/the-king-of-scots-blend-douglas-laing-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=6117
+Buy_url: https://www.masterofmalt.com/whiskies/douglas-laing/the-king-of-scots-blend-douglas-laing-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/douglas-laing/the-king-of-scots-blend-douglas-laing-whisky.jpg
 
 Douglas Laing’s King of Scots is a blended Scotch made from malt and grain whiskies. This 70cl bottling is presented at 40% ABV.

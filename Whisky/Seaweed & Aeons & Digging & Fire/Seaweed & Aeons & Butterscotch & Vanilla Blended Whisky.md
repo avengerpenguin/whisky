@@ -1,6 +1,8 @@
 Title: Seaweed & Aeons & Butterscotch & Vanilla Blended Whisky
 Summary: A blended Scotch that pairs gentle, savoury peat smoke with honeyed sweetness and salted caramel.
 Tags: [[Scotch]], [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; smoky
 Flavour_nose: peat smoke; honey; cinnamon
 Flavour_taste: caramel; peat smoke; oak
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121895&fid=3231&url=https://www.masterofmalt.com/whiskies/and-whisky/seaweed-and-aeons-and-butterscotch-and-vanilla-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121895
+Buy_url: https://www.masterofmalt.com/whiskies/and-whisky/seaweed-and-aeons-and-butterscotch-and-vanilla-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/and-whisky/seaweed-and-aeons-and-butterscotch-and-vanilla-whisky.jpg
 
 &Whisky brings peated Islay malt and creamy grain whisky together in this blended Scotch. The result balances savoury smoke with a softer, confectionery sweetness.

@@ -1,12 +1,14 @@
 Title: Glenfarclas 2001 (cask 3762) - Family Cask Summer 2024 Release Single Malt Whisky
 Summary: A single-cask Glenfarclas with fruity aromas, a rich palate and a gently oaky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; vanilla; citrus
 Flavour_taste: honey; malt; leather
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149616&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-2001-cask-3762-family-cask-summer-2024-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149616
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-2001-cask-3762-family-cask-summer-2024-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas/glenfarclas-2001-cask-3762-family-cask-summer-2024-release-whisky.jpg
 
 This 2001-vintage Glenfarclas is a single-cask Speyside malt from the Summer 2024 Family Cask release. Cask 3762 was bottled at 54.7% ABV.

@@ -1,6 +1,8 @@
 Title: Glen Moray 8 Year Old 2015 Rioja Matured - Warehouse 1 Single Malt Whisky
 Summary: An eight-year-old Speyside single malt with dark fruit, leather and a tannic finish, matured entirely in Rioja wine casks.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: stone fruit; caramel; leather
 Flavour_taste: stone fruit; berries; leather; oak
@@ -12,7 +14,7 @@ Vintage: 2015
 ABV: 59.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132115&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-8-year-old-2015-rioja-matured-warehouse-1-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132115
+Buy_url: https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-8-year-old-2015-rioja-matured-warehouse-1-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-moray/glen-moray-8-year-old-2015-rioja-matured-warehouse-1-whisky.jpg
 
 Glen Moray distilled this Warehouse 1 release in 2015 and matured it for eight years entirely in Rioja red wine casks. Bottled at cask strength, it takes a fruit-led direction with a drying, tannic edge.

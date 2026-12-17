@@ -1,6 +1,8 @@
 Title: The Macallan 13 Year Old 1999 – Easter Elchies Cask Selection 2012 (Cask 6697)
 Summary: The 2012 Easter Elchies bottling from cask 6697 pairs orchard-fruit sweetness with a creamy palate and a long, warming finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[The Macallan]], [[Single cask]], [[Cask strength]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: apple; pear; dried fruit; cinnamon; oak
 Flavour_taste: toffee; vanilla; apple; dark chocolate
@@ -9,7 +11,7 @@ ABV: 57.2%
 Bottle_size: 70cl
 GTIN: 5010314300272
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=116224&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-13-year-old-1999-cask-6697-easter-elchies-cask-selection-2012-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=116224
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-13-year-old-1999-cask-6697-easter-elchies-cask-selection-2012-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-13-year-old-1999-cask-6697-easter-elchies-cask-selection-2012-whisky.jpg
 
 [The Macallan]({tag}the macallan) distilled this Speyside [single malt]({tag}single malt) [Scotch]({tag}scotch) in 1999 and bottled it in 2012 at 13 years old. Drawn from a single [sherry]({tag}sherry) butt, cask 6697, it was originally a distillery-shop release, bottled at cask strength at 57.2% ABV.

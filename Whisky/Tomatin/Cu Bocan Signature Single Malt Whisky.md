@@ -1,6 +1,8 @@
 Title: Cù Bòcan Signature Single Malt Whisky
 Summary: A lightly peated Highland single malt balancing gentle smoke with citrus, orchard fruit and vanilla.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: wood smoke; lemon; vanilla; honey
 Flavour_taste: pear; citrus; vanilla; wood smoke; cinnamon
@@ -10,7 +12,7 @@ Region: Highlands
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=92344&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/cu-bocan-signature-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=92344
+Buy_url: https://www.masterofmalt.com/whiskies/tomatin/cu-bocan-signature-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/cu-bocan-signature-whisky.jpg
 
 Cù Bòcan Signature is made at Tomatin with lightly peated barley. It brings together whisky matured in bourbon, Oloroso sherry and North American virgin oak casks. The bottling carries no age statement and is non-chill filtered, with natural colour.

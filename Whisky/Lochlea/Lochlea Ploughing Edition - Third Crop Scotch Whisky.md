@@ -1,12 +1,14 @@
 Title: Lochlea Ploughing Edition - Third Crop Scotch Whisky
 Summary: A Lowland single malt balancing green apple and cereal sweetness with savoury peat smoke and a coastal finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: apple; toffee; malt
 Flavour_taste: apple; malt; peat smoke; vanilla
 Flavour_finish: sea salt; peat smoke; lemon
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=139014&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-ploughing-edition-3rd-crop-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=139014
+Buy_url: https://www.masterofmalt.com/whiskies/lochlea/lochlea-ploughing-edition-3rd-crop-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lochlea/lochlea-ploughing-edition-3rd-crop-whisky.jpg
 
 Lochlea’s final Ploughing Edition in its seasonal trilogy is a Lowland single malt matured in ex-Islay peated casks. Bottled at 46% ABV in a 70cl bottle, it is non-chill filtered and has no added colouring.

@@ -1,6 +1,8 @@
 Title: Ballantine's Finest Blended Whisky
 Summary: A gently sweet blended Scotch with honey, apple and vanilla, plus a light touch of smoke.
 Tags: [[Scotch]]; [[Blended Scotch]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; toffee; wood smoke
 Flavour_taste: apple; vanilla; caramel
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; oak
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1764&fid=3231&url=https://www.masterofmalt.com/whiskies/ballantines-finest-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1764
+Buy_url: https://www.masterofmalt.com/whiskies/ballantines-finest-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ballantines-finest-whisky.jpg
 
 Ballantine’s Finest is a blended Scotch made from malt and grain whiskies. This 70cl bottling is presented at 40% ABV, without an age statement.

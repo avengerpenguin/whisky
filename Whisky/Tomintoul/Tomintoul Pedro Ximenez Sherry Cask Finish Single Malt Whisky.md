@@ -1,6 +1,8 @@
 Title: Tomintoul Pedro Ximénez Sherry Cask Finish Single Malt Whisky
 Summary: A sweet, fruit-led Speyside single malt with notes of malt loaf, marzipan and cocoa.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; malt
 Flavour_taste: dried fruit; almond; walnut; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: cocoa; toffee; oak
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134521&fid=3231&url=https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-small-batch-pedro-ximenez-sherry-cask-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134521
+Buy_url: https://www.masterofmalt.com/whiskies/tomintoul/tomintoul-small-batch-pedro-ximenez-sherry-cask-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomintoul/tomintoul-small-batch-pedro-ximenez-sherry-cask-finish-whisky.jpg
 
 Tomintoul’s small-batch Speyside single malt is matured in ex-bourbon American oak barrels, then married and finished in Pedro Ximénez sherry butts.

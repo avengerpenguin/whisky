@@ -1,6 +1,8 @@
 Title: The Glenlivet 20 Year Old Small Batch 2.3 Single Malt Whisky
 Summary: A cask-strength Speyside single malt with orchard fruit, sweet spice and a long, cooling finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: pear; apple; almond; oak; clove
 Flavour_taste: apple; stone fruit; toffee; cinnamon; almond; vanilla
@@ -9,7 +11,7 @@ Age: 20 years
 ABV: 56.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145540&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glenlivet/glenlivet-small-batch-2-3-20-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145540
+Buy_url: https://www.masterofmalt.com/whiskies/the-glenlivet/glenlivet-small-batch-2-3-20-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glenlivet/glenlivet-small-batch-2-3-20-year-old-whisky.jpg
 
 The Glenlivet’s Small Batch 2.3, also known as Orchard Fruitiness, is a 20-year-old single malt bottled at cask strength. It combines whisky matured in first-fill American oak barrels, second-fill ex-Scotch barrels and second-fill American oak hogsheads.

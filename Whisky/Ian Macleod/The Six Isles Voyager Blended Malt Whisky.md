@@ -1,6 +1,8 @@
 Title: The Six Isles Voyager Blended Malt Whisky
 Summary: A sweet, smoky island blend with an oily palate, a bright lift and a softly salty finish.
 Tags: [[Scotch]], [[Blended malt]], [[The Six Isles]], [[Ian Macleod Distillers]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; sea salt; apple; stone fruit
 Flavour_taste: malt; vanilla; citrus; sea salt; peat smoke
@@ -9,7 +11,7 @@ ABV: 46%
 Size: 70cl
 Bottler: Ian Macleod Distillers
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106923&fid=3231&url=https://www.masterofmalt.com/whiskies/ian-macleod/the-six-isles-voyager-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106923
+Buy_url: https://www.masterofmalt.com/whiskies/ian-macleod/the-six-isles-voyager-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ian-macleod/the-six-isles-voyager-whisky.jpg
 
 Voyager is the 46% ABV [blended malt]({tag}blended malt) [Scotch]({tag}scotch) from [Ian Macleod Distillers]({tag}ian macleod distillers), distinct from the Batch Strength release. The blend brings together whiskies from Islay, Jura, Skye, Mull, Arran and Orkney.

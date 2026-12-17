@@ -1,12 +1,14 @@
 Title: Secret Highlands 11 Year Old 2014 - Elevenses (Keeble Cask Company) Single Malt Whisky
 Summary: A Highland single malt balancing gentle peat smoke with honeyed sweetness, mint and lemon.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky
 Flavour_nose: malt; mint; peat smoke; sea salt
 Flavour_taste: honey; lemon; mint
 Flavour_finish: vanilla; liquorice; peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142686&fid=3231&url=https://www.masterofmalt.com/whiskies/elevenses/secret-highlands-11-year-old-2014-elevenses-keeble-cask-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142686
+Buy_url: https://www.masterofmalt.com/whiskies/elevenses/secret-highlands-11-year-old-2014-elevenses-keeble-cask-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/elevenses/secret-highlands-11-year-old-2014-elevenses-keeble-cask-company-whisky.jpg
 
 Keeble Cask Company bottled this single malt from an undisclosed Highland distillery for its Elevenses range. Distilled in 2014 and bottled in 2025, it spent 11 years in a refill bourbon hogshead. The 70cl release is bottled at 50% ABV.

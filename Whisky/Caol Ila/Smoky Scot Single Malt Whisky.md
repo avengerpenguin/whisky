@@ -1,6 +1,8 @@
 Title: Smoky Scot Single Malt Whisky
 Summary: A heavily peated Islay single malt with maritime smoke, iodine and a malty finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal
 Flavour_nose: peat smoke; sea salt
 Flavour_taste: peat smoke; iodine; malt; lemon
@@ -11,7 +13,7 @@ Age: 5 years
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=84634&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/smoky-scot-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=84634
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/smoky-scot-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/smoky-scot-whisky.jpg
 
 Smoky Scot is an Aceo bottling of heavily peated single malt distilled at Caol Ila on Islay. It spent five years in ex-bourbon oak casks and is bottled without chill filtration.

@@ -1,6 +1,8 @@
 Title: Yamazaki Distiller’s Reserve Single Malt Whisky
 Summary: A fruit-led Japanese single malt with red berries, white peach and a sweet vanilla-and-cinnamon finish.
 Tags: [[Japanese]]; [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; dried fruit; oak
 Flavour_taste: berries; stone fruit; coconut; oak
@@ -10,7 +12,7 @@ Bottler: Suntory
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=31204&fid=3231&url=https://www.masterofmalt.com/whiskies/yamazaki/the-yamazaki-single-malt-whisky-distillers-reserve-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=31204
+Buy_url: https://www.masterofmalt.com/whiskies/yamazaki/the-yamazaki-single-malt-whisky-distillers-reserve-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/yamazaki/the-yamazaki-single-malt-whisky-distillers-reserve-whisky.jpg
 
 Yamazaki Distiller’s Reserve is a Japanese single malt that puts fresh fruit and gentle sweetness to the fore. It is bottled at 43% ABV without an age statement.

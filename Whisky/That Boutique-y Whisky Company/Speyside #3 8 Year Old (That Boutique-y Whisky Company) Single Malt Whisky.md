@@ -1,6 +1,8 @@
 Title: Speyside #3 8 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: An undisclosed Speyside single malt with apple, creamy vanilla and lively ginger spice.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; ginger
 Flavour_taste: apple; vanilla; ginger
@@ -10,7 +12,7 @@ Age: 8 years
 ABV: 50.7%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=77860&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/speyside-3-8-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=77860
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/speyside-3-8-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/speyside-3-8-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s Speyside #3 Batch 1 is an eight-year-old single malt from an undisclosed distillery. The bottler describes it as a vatting of seven ex-bourbon hogsheads.

@@ -1,6 +1,8 @@
 Title: Westland Colere 1st Edition - Outpost Range Single Malt Whiskey
 Summary: A grain-led American single malt with fruity, nutty notes and a warm finish.
 Tags: [[American whiskey]]; [[Single malt]]
+Country: United States
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: pineapple; almond; berries; malt
 Flavour_taste: pineapple; almond; malt
@@ -8,7 +10,7 @@ Flavour_finish: almond; pineapple; apple; vanilla
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=108945&fid=3231&url=https://www.masterofmalt.com/whiskies/westland/westland-colere-1st-edition-outpost-range-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=108945
+Buy_url: https://www.masterofmalt.com/whiskies/westland/westland-colere-1st-edition-outpost-range-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/westland/westland-colere-1st-edition-outpost-range-whiskey.jpg
 
 Westland’s first Colere edition explores the character of Alba, a six-row winter barley grown in Washington’s Skagit Valley. The Seattle distillery matured it in used casks: second-fill Cooper’s Reserve and first-fill ex-bourbon.

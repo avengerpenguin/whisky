@@ -1,12 +1,14 @@
 Title: Carsebridge 48 Year Old - Living Souls Grain Whisky
 Summary: A mature Lowland single grain with tropical fruit, honey and a gently drying finish.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pineapple; honey; vanilla; coconut
 Flavour_taste: banana; almond; oak
 Flavour_finish: vanilla; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145433&fid=3231&url=https://www.masterofmalt.com/whiskies/carsebridge/carsebridge-48-year-old-living-souls-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145433
+Buy_url: https://www.masterofmalt.com/whiskies/carsebridge/carsebridge-48-year-old-living-souls-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/carsebridge/carsebridge-48-year-old-living-souls-whisky.jpg
 
 Living Souls bottled this 48-year-old single grain Scotch from the closed Carsebridge distillery in the Lowlands. The 70cl release is bottled at 40.2% ABV.

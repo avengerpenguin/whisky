@@ -1,6 +1,8 @@
 Title: The Macallan Edition No.2 Single Malt Whisky
 Summary: A rich, fruity Macallan with ginger on the nose, a spiced palate and a warming finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: ginger; toffee; apple; vanilla
 Flavour_taste: dried fruit; citrus; oak; black pepper; clove
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit; lemon; cocoa
 ABV: 48.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=57947&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-edition-no-2-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=57947
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-edition-no-2-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-edition-no-2-whisky.jpg
 
 The Macallan Edition No.2 is a single malt created by whisky maker Bob Dalgarno with the three Roca brothers of El Celler de Can Roca. The release brings together seven oak cask types from four bodegas.

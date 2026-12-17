@@ -1,6 +1,8 @@
 Title: Redbreast 21 Year Old Single Pot Still Whiskey
 Summary: A mature Irish single pot still whiskey with tropical fruit, vanilla, toasted oak and lingering spice.
 Tags: [[Irish]], [[Single pot still]]
+Country: Ireland
+Style: Single pot still whiskey
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: pineapple; dried fruit; apple
 Flavour_taste: vanilla; oak; sherry; nutmeg
@@ -10,7 +12,7 @@ ABV: 46%
 Bottle_size: 70cl
 Distillery: Midleton
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=31263&fid=3231&url=https://www.masterofmalt.com/whiskies/redbreast/redbreast-21-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=31263
+Buy_url: https://www.masterofmalt.com/whiskies/redbreast/redbreast-21-year-old-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/redbreast/redbreast-21-year-old-whiskey.jpg
 
 Redbreast 21 is a single pot still Irish whiskey made from malted and unmalted barley, triple distilled in copper pot stills. It matures in American bourbon barrels and first-fill Spanish Oloroso sherry butts.

@@ -1,6 +1,8 @@
 Title: Islay #3 13 Year Old Batch 5 (That Boutique-y Whisky Company)
 Summary: A smoky Islay whisky with dark fruit, coffee and a savoury finish.
 Tags: [[Scotch]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; sherried
 Flavour_nose: peat smoke; dried fruit; coffee; liquorice
 Flavour_taste: peat smoke; berries; stone fruit; coffee; dark chocolate
@@ -9,7 +11,7 @@ Age: 13 years
 ABV: 47.8%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=114505&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/islay-3-13-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=114505
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/islay-3-13-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/islay-3-13-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s Batch 5 is a 13-year-old Islay release with Oloroso cask maturation. The bottler describes it as coming from an undisclosed distillery, although its product page also categorises it as a blended malt.

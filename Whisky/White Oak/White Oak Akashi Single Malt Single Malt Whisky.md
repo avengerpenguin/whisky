@@ -1,6 +1,7 @@
 Title: White Oak Akashi Single Malt Whisky
 Summary: A Japanese single malt with a sweet, woody nose, a gently peaty palate and a fruity finish.
 Tags: [[Japanese]]; [[Single malt]]
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: malt; oak
 Flavour_taste: dark chocolate; peat smoke; walnut; nutmeg
@@ -10,7 +11,7 @@ Country: Japan
 ABV: 46%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=38416&fid=3231&url=https://www.masterofmalt.com/whiskies/eigashima-shuzo/akashi-white-oak-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=38416
+Buy_url: https://www.masterofmalt.com/whiskies/eigashima-shuzo/akashi-white-oak-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/eigashima-shuzo/akashi-white-oak-single-malt-whisky.jpg
 
 White Oak Akashi is a single malt from Eigashima Distillery in Hyogo, Japan. This 46% bottling has no age statement and combines malt whiskies matured in sherry and bourbon casks.

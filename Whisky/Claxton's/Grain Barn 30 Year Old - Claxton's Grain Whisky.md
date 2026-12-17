@@ -1,12 +1,14 @@
 Title: Grain Barn 30 Year Old - Claxton's Grain Whisky
 Summary: A mature single grain Scotch with custard sweetness, apple, warm spice and a nutty finish.
 Tags: [[Scotch]], [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; apple; oak; nutmeg
 Flavour_taste: vanilla; toffee; cinnamon; apple; pineapple
 Flavour_finish: walnut; vanilla; cinnamon; honey
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147030&fid=3231&url=https://www.masterofmalt.com/whiskies/claxtons/grain-barn-30-year-old-claxtons-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147030
+Buy_url: https://www.masterofmalt.com/whiskies/claxtons/grain-barn-30-year-old-claxtons-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/claxtons/grain-barn-30-year-old-claxtons-whisky.jpg
 
 Claxton’s Grain Barn is a 30-year-old single grain Scotch, matured in ex-bourbon casks and bottled at 48% ABV. The distillery is undisclosed.

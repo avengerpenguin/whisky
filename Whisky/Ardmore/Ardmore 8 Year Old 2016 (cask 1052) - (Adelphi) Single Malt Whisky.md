@@ -1,11 +1,14 @@
 Title: Ardmore 8 Year Old 2016 Cask 1052 — Adelphi
 Summary: A smoky, savoury Ardmore with fruit and spice from an Adelphi single cask.
 Tags: [[Scotch]]; [[Single malt]]; [[Ardmore]]; [[Adelphi]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; fruity
 Flavour_nose: peat smoke; malt; apple; honey
 Flavour_taste: peat smoke; malt; dark chocolate; black pepper
 Flavour_finish: peat smoke; cocoa; oak; walnut
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143605&fid=3231&url=https://www.masterofmalt.com/whiskies/ardmore/ardmore-8-year-old-2016-cask-1052-adelphi-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143605
+Buy_retailer: Master of Malt
+Buy_url: https://www.masterofmalt.com/whiskies/ardmore/ardmore-8-year-old-2016-cask-1052-adelphi-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardmore/ardmore-8-year-old-2016-cask-1052-adelphi-whisky.jpg
 
 Adelphi bottled this Highland single malt from Ardmore after eight years in refill Oloroso sherry butt 1052. Distilled in 2016 and bottled in 2025, it comes at 59.7% ABV in a 70cl bottle.

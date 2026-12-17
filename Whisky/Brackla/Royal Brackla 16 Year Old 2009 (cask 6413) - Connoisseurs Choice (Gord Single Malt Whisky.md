@@ -1,12 +1,14 @@
 Title: Royal Brackla 16 Year Old 2009, Cask 6413 – Connoisseurs Choice
 Summary: A fruity, cask-strength Royal Brackla with coconut, tropical fruit and a citrus finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: coconut; apple; mango; lemon; pineapple; oak
 Flavour_taste: black pepper
 Flavour_finish: citrus
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149325&fid=3231&url=https://www.masterofmalt.com/whiskies/brackla/royal-brackla-16-year-old-2009-cask-6413-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149325
+Buy_url: https://www.masterofmalt.com/whiskies/brackla/royal-brackla-16-year-old-2009-cask-6413-connoisseurs-choice-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/brackla/royal-brackla-16-year-old-2009-cask-6413-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this 2009 Royal Brackla for its Connoisseurs Choice range. Aged 16 years in first-fill bourbon barrel 6413, the Highland single malt comes at a cask strength of 59.4% ABV in a 70cl bottle.

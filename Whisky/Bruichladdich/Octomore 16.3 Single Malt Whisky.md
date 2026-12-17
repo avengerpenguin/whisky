@@ -1,12 +1,14 @@
 Title: Octomore 16.3 Single Malt Whisky
 Summary: An Islay single malt that balances peat smoke with honeyed grain, orchard fruit and coastal freshness.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: malt; apple; stone fruit; peat smoke
 Flavour_taste: honey; malt; citrus; vanilla; peat smoke; sea salt
 Flavour_finish: peat smoke; citrus; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142592&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/octomore-16-3-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142592
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/octomore-16-3-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/octomore-16-3-whisky.jpg
 
 Octomore 16.3 is made at Bruichladdich from Concerto barley grown in Church Field on Islay’s Octomore Farm. The barley was malted to 189.5 ppm; that figure measures phenols in the malt, not the intensity of smoke in the finished whisky.

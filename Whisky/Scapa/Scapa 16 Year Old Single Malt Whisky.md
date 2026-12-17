@@ -1,6 +1,8 @@
 Title: Scapa 16 Year Old Single Malt Whisky
 Summary: A fruit-led Orkney single malt with tropical aromas, a creamy, spiced palate and a sweet finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: mango; vanilla; citrus; leather
 Flavour_taste: apple; pineapple; vanilla; caramel
@@ -9,7 +11,7 @@ Age: 16 years
 ABV: 48%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142358&fid=3231&url=https://www.masterofmalt.com/whiskies/scapa/scapa-16-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142358
+Buy_url: https://www.masterofmalt.com/whiskies/scapa/scapa-16-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/scapa/scapa-16-year-old-whisky.jpg
 
 Scapa’s 16-year-old single malt is made on Orkney and matured in first-fill American oak casks. Bottled at 48% ABV, it brings together tropical fruit, creamy sweetness and warming spice.

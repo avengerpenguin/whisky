@@ -1,12 +1,14 @@
 Title: Glen Garioch 14 Year Old 2010 PX Finish - Benchmark (Murray McDavid) Single Malt Whisky
 Summary: A PX-finished Highland single malt with creamy mocha, fruit and caramel, followed by ginger and chocolate.
 Tags: [[Scotch]]; [[Single malt]]; [[Glen Garioch]]; [[Murray McDavid]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: coffee; malt; honey
 Flavour_taste: stone fruit; apple; honey; caramel; hazelnut
 Flavour_finish: ginger; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141405&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-garioch/glen-garioch-14-year-old-2010-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141405
+Buy_url: https://www.masterofmalt.com/whiskies/glen-garioch/glen-garioch-14-year-old-2010-benchmark-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-garioch/glen-garioch-14-year-old-2010-benchmark-murray-mcdavid-whisky.jpg
 
 Murray McDavid bottled this 14-year-old Glen Garioch for its Benchmark range. Distilled in 2010 and bottled in 2025 at 51.6% ABV, the Highland single malt spent three and a half years finishing in first-fill Ximénez-Spínola Pedro Ximénez sherry casks after bourbon hogshead maturation.

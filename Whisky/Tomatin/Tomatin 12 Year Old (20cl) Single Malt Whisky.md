@@ -1,12 +1,14 @@
 Title: Tomatin 12 Year Old (20cl) Single Malt Whisky
 Summary: A fruity Highland single malt with orchard fruit, vanilla and a soft, malty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; dried fruit; almond
 Flavour_taste: apple; pear; vanilla; oak; orange
 Flavour_finish: berries; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=108896&fid=3231&url=https://www.masterofmalt.com/whiskies/tomatin/tomatin-12-year-old-20cl-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=108896
+Buy_url: https://www.masterofmalt.com/whiskies/tomatin/tomatin-12-year-old-20cl-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tomatin/tomatin-12-year-old-20cl-whisky.jpg
 
 Tomatin’s 12-year-old Highland single malt comes here in a 20cl bottle at 43% ABV. Matured in bourbon and sherry casks, it balances fruit and sweetness with a gentle woody edge.

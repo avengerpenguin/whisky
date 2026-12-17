@@ -1,6 +1,8 @@
 Title: Balmenach 32 Year Old 1987 Cask 4042 - Connoisseurs Choice
 Summary: A cask-strength Speyside single malt with baked fruit aromas, a peppery chocolate palate and a gentle almond finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Balmenach]]; [[Gordon & MacPhail]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: apple; pear; ginger
 Flavour_taste: black pepper; dark chocolate; berries; dried fruit; orange
@@ -14,7 +16,7 @@ Cask: Refill sherry hogshead 4042
 ABV: 51%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144535&fid=3231&url=https://www.masterofmalt.com/whiskies/balmenach/balmenach-32-year-old-1987-csak-4042-connoisseurs-choice-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144535
+Buy_url: https://www.masterofmalt.com/whiskies/balmenach/balmenach-32-year-old-1987-csak-4042-connoisseurs-choice-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balmenach/balmenach-32-year-old-1987-csak-4042-connoisseurs-choice-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail bottled this 1987 Balmenach for its Connoisseurs Choice range after 32 years in a refill sherry hogshead. Cask 4042 yielded 208 bottles at 51% ABV.

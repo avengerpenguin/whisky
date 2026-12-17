@@ -1,12 +1,14 @@
 Title: Craigellachie 11 Year Old Oloroso Cask Finish (Darkness) (55.5%) Single Malt Whisky
 Summary: An independently bottled Speyside single malt with melon, honeyed malt and a savoury almond finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Craigellachie]]; [[Darkness]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: sea salt
 Flavour_taste: honey; malt; caramel; oak; clove
 Flavour_finish: almond
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=108818&fid=3231&url=https://www.masterofmalt.com/whiskies/craigellachie-craigellachie-11-year-old-oloroso-cask-finish-darkness-55-5-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=108818
+Buy_url: https://www.masterofmalt.com/whiskies/craigellachie-craigellachie-11-year-old-oloroso-cask-finish-darkness-55-5-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/craigellachie-craigellachie-11-year-old-oloroso-cask-finish-darkness-55-5-whisky.jpg
 
 This Craigellachie single malt was bottled independently for the Darkness range after 11 years of maturation, including a finish in Oloroso sherry octave casks. It comes in a 50cl bottle at 55.5% ABV.

@@ -11,7 +11,7 @@ This repository is a Pelican/Voltaire whisky site. Its whisky pages are Markdown
 
 Do not fill gaps with plausible-sounding marketing language or infer technical facts (especially casks, maturation, or age) from a similarly named bottle.
 
-## Product matching and Adtraction links
+## Product matching and direct purchase links
 
 Use the Adtraction programme catalogue for a retailer only after resolving the advertiser and market. Match an exact product using multiple identifiers whenever possible:
 
@@ -19,27 +19,25 @@ Use the Adtraction programme catalogue for a retailer only after resolving the a
 - then exact product title, bottle size, ABV, age statement, and variant/pack format;
 - a title match alone is insufficient where variants could exist.
 
-Check availability and identity in the market/currency being linked. A normal retailer `productUrl` is **not** necessarily an affiliate tracking link.
+Check availability and identity in the market/currency being linked. While Whisky Ninja's Adtraction approval is pending, `Buy_url` is a **direct, non-affiliate** Master of Malt product-page URL. `inv check` requires any nonempty `Buy_url` to begin with `https://www.masterofmalt.com/` and use that exact HTTPS host, with no credentials or explicit port. Adtraction and other tracking links do not pass. The check verifies format, not product identity, availability, or redirects.
 
-For an exact matched product, `Buy_url` may use either a `productUrl` returned by an approved Adtraction product API or an approved Adtraction tracking/deep URL. Retain any returned URL verbatim. Never construct, transform, combine, or append parameters to URLs; never construct a `track.adtraction.com` URL, guess IDs, or put tokens, credentials, or secrets in the repository. Describe a link as tracking only when it is actually a returned or independently verified tracking/deep URL.
+Use a direct retailer product URL from the feed or the retailer's own site and verify it resolves to the exact bottle before publication. The feed importer and spec generator can extract a direct lookup candidate from the known legacy Master of Malt Adtraction feed wrapper without following it or carrying over its tracking parameters. That candidate is not evidence of a verified match. Copy verified direct URLs verbatim, with literal `&` separators; never invent a path or append tracking parameters. Do not put credentials or secrets in the repository.
 
-For the verified Master of Malt Lagavulin 16 example, the exact identifiers are retailer SKU `2444` and EAN `5000281005409`; the feed lookup uses programme ID `2039534576`, channel ID `2061609749`, and feed ID `3231`. The website-generated URL's `a=2039534582` is a tracking-link identifier and is not interchangeable with the programme ID. If checking this product again, query the approved feed with those programme/channel/feed IDs, match SKU and EAN plus title, age, ABV, and format, and use any returned `trackingURL` unchanged. If the feed does not return one, do not manufacture one; an independently verified Adtraction website-generated URL may be retained unchanged as in the Lagavulin page.
-
-The site owner has confirmed that values returned by approved Adtraction product APIs may be used on this site. This approval covers returned product URLs as affiliate purchase destinations for the exact matched product, as well as returned product image URLs under the image policy below. Retain returned URLs exactly; do not construct, transform, or combine URL components.
-
-If neither an approved API-returned `productUrl` nor a verified tracking/deep URL is available, omit `Buy_url` rather than adding a placeholder. `Buy_retailer` may remain only when the exact retailer/product relationship was verified, and page prose must not imply that an active purchase destination exists. The page template renders affiliate disclosure and a buy button only when `Buy_url` is present.
+If no exact direct product page can be verified, omit `Buy_url` rather than adding a placeholder. `Buy_retailer: Master of Malt` may remain only when the exact retailer/product relationship was verified. Do not imply an active purchase destination when there is none, or describe a direct URL as an affiliate link. Do not author a separate `## Where to buy` section; the template handles the purchase UI.
 
 ## Images and rights
 
 The site owner has confirmed that assets returned by the approved Adtraction product APIs may be used on this site. A returned product `imageUrl` may therefore be used as `Image_url` via the template's direct embed, with its product-feed provenance retained in working research. Do not download, cache, re-host, alter, or use image assets from a source other than an approved Adtraction API without separate confirmation.
 
-An image URL alone does not establish that a retailer `productUrl` is an affiliate tracking URL. A returned `productUrl` is nevertheless an approved purchase destination under the owner authorisation above; do not describe it as tracking unless it is one.
+Image URL provenance does not verify a purchase link or establish its affiliate attribution.
 
 `templates/page.html` embeds `Image_url` directly in the page and social metadata.
 
 ## Metadata and editorial conventions
 
 Use the colon-delimited metadata block at the top of each page. Keep values internally consistent with the prose:
+
+- Every review must include verified `Country` and `Style`. When a buyer classification is in doubt, use the exact Master of Malt product’s breadcrumbs or country/style listing. A retail grouping does not establish where each component was distilled; describe the actual provenance in the prose. Do not copy obvious retailer misclassifications that conflict with verified facts (e.g. treating a known world blend as Scotch). Use `Country: Multinational` for verified multi-country releases without a credible single-country buyer grouping. `inv check` rejects `Unknown` in either field; unresolved releases need editorial review, not guesses. For new reviews, use `Single malt whisky` or `Single malt whiskey` for verified single malts; a blend containing single malts does not qualify. Include the corresponding `[[Scotch]]`, `[[Japanese]]`, `[[Irish]]`, and/or `[[Single malt]]` buyer tags only when supported by those fields. Legacy rendering still falls back to exact tags when fields are missing, but the check fails; explicit `Unknown` still prevents fallback until corrected.
 
 - `Discovery_tags` are broad, controlled discovery facets such as `smoky`, `coastal`, `sherried`, `fruity`, or `sweet`; separate them with semicolons. They are not granular tasting notes.
 - Put granular, canonical notes in `Flavour_nose`, `Flavour_taste`, and `Flavour_finish`, separated by semicolons. When reliable notes cannot be attributed to individual stages, use `Tasting_format: overview` and a `## Flavour profile` section instead; omit stage fields and headings rather than inventing them. Overview terms are not stage-indexed.
@@ -48,7 +46,7 @@ Use the colon-delimited metadata block at the top of each page. Keep values inte
 - Maintain a clear distinction between verified factual description and subjective tasting language. Do not make unsupported superlative, scarcity, health, or availability claims.
 - For sensory notes, compare producer notes where available with reputable specialist retailers and review sources—especially current Master of Malt notes when relevant—to form a richer, original composite rather than copying any one source. Treat producer sources as authoritative for technical facts; retailer tasting notes are not evidence for production claims. Include source-supported descriptors (or clearly editorial impressions) only, and apply controlled vocabulary terms only where they accurately represent those descriptors.
 
-`Whisky/Lagavulin 16 Year Old.md` is a useful current example of the structured flavour fields and canonical tag linking. Its `Buy_url` is an approved, independently verified Adtraction website-generated tracking URL; retain it unchanged and do not derive a replacement. Current API-returned Master of Malt image and product URLs are separately authorised under the policy above.
+`Whisky/Lagavulin 16 Year Old.md` is a useful example of the structured flavour fields and canonical tag linking.
 
 ## Validation
 

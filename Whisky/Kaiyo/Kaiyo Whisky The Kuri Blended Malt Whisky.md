@@ -1,12 +1,14 @@
 Title: Kaiyo Whisky The Kuri Blended Malt Whisky
 Summary: A fruity Japanese blended malt with citrus, vanilla and a berry-led finish.
 Tags: [[Japanese]]
+Country: Japan
+Style: Blended malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: orange; citrus; pear; black pepper
 Flavour_taste: vanilla; citrus; honey; clove; ginger
 Flavour_finish: berries
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134979&fid=3231&url=https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-whisky-the-kuri-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134979
+Buy_url: https://www.masterofmalt.com/whiskies/kaiyo/kaiyo-whisky-the-kuri-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kaiyo/kaiyo-whisky-the-kuri-whisky.jpg
 
 Kaiyo The Kuri is a Japanese blended malt matured in kuri, or Japanese chestnut, wood casks. This 70cl bottling is presented at 46% ABV.

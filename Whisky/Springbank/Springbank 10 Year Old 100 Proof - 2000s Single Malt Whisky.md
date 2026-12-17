@@ -1,12 +1,14 @@
 Title: Springbank 10 Year Old 100 Proof - 2000s Single Malt Whisky
 Summary: A high-strength Campbeltown single malt with fruit, waxy texture and a savoury edge.
 Tags: [[Scotch]], [[Single malt]], [[Campbeltown]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; smoky; coastal
 Flavour_nose: citrus; apple; honey
 Flavour_taste: oak; sea salt; dried fruit
 Flavour_finish: mint
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2592&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/springbank-10-year-old-100-proof-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2592
+Buy_url: https://www.masterofmalt.com/whiskies/springbank/springbank-10-year-old-100-proof-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/springbank-10-year-old-100-proof-whisky.jpg
 
 Springbank’s 10 Year Old 100 Proof is an older Campbeltown single malt, bottled at 57% ABV. This 70cl edition dates from the 2000s and is distinct from the later five-year-old 100 Proof release.

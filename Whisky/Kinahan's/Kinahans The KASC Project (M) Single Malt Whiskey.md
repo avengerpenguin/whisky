@@ -1,6 +1,8 @@
 Title: Kinahan's The KASC Project (M) Single Malt Whiskey
 Summary: A fruity Irish single malt with tropical notes, caramel sweetness and a drying oak finish.
 Tags: [[Irish]], [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: mango; pineapple; pear; apple; vanilla; caramel
 Flavour_taste: stone fruit; caramel; dried fruit; coffee
@@ -8,7 +10,7 @@ Flavour_finish: stone fruit; pineapple; oak
 ABV: 45%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=118993&fid=3231&url=https://www.masterofmalt.com/whiskies/kinahans/kinahans-the-kasc-project-m-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=118993
+Buy_url: https://www.masterofmalt.com/whiskies/kinahans/kinahans-the-kasc-project-m-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kinahans/kinahans-the-kasc-project-m-whiskey.jpg
 
 Kinahan’s KASC Project (M) is an Irish single malt matured in hybrid casks built from Portuguese, American, French and Hungarian oak, plus chestnut. It is bottled at 45% ABV.

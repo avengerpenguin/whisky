@@ -1,6 +1,8 @@
 Title: The Glenlivet 12 Year Old Single Malt Whisky
 Summary: A fruity Speyside single malt with pineapple, creamy vanilla and a gently malty finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: pineapple; stone fruit
 Flavour_taste: pineapple; pear; vanilla; toffee
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=100200&fid=3231&url=https://www.masterofmalt.com/whiskies/the-glenlivet/the-glenlivet-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=100200
+Buy_url: https://www.masterofmalt.com/whiskies/the-glenlivet/the-glenlivet-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-glenlivet/the-glenlivet-12-year-old-whisky.jpg
 
 The Glenlivet 12 is a Speyside single malt matured in European and American oak. Its fruit-led character is softened by a creamy texture and sweet vanilla.

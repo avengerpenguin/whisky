@@ -1,6 +1,8 @@
 Title: Miltonduff 10 Year Old - Discovery (Gordon & MacPhail) Single Malt Whisky
 Summary: A sherry-cask Speyside single malt with baked fruit, buttery sweetness and warming spice.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Miltonduff]]; [[Gordon & MacPhail]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: apple; dried fruit; orange; toffee
 Flavour_taste: butterscotch; hazelnut; orange; cinnamon; stone fruit
@@ -12,7 +14,7 @@ ABV: 43%
 Bottle_size: 70cl
 Cask: Sherry
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=76917&fid=3231&url=https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-10-year-old-discovery-gordon-and-macphail-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=76917
+Buy_url: https://www.masterofmalt.com/whiskies/miltonduff/miltonduff-10-year-old-discovery-gordon-and-macphail-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/miltonduff/miltonduff-10-year-old-discovery-gordon-and-macphail-whisky.jpg
 
 Gordon & MacPhail’s Discovery bottling gives Miltonduff a distinctly sherried setting. This 10-year-old Speyside single malt was matured in sherry casks and bottled at 43% ABV.

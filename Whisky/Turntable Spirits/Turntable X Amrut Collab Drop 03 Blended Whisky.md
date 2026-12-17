@@ -1,6 +1,8 @@
 Title: Turntable X Amrut Collab Drop 03 Blended Whisky
 Summary: An Indian and Scottish blended whisky with stone fruit, honeyed sweetness, toasted almond and spice.
 Tags: [[Blended whisky]], [[Turntable Spirits]], [[Amrut]]
+Country: Multinational
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; honey; butterscotch
 Flavour_taste: almond; cinnamon; banana; pineapple
@@ -8,7 +10,7 @@ Flavour_finish: stone fruit; cinnamon; clove; oak
 ABV: 53%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147116&fid=3231&url=https://www.masterofmalt.com/whiskies/turntable-spirits/turntable-x-amrut-collab-drop-03-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147116
+Buy_url: https://www.masterofmalt.com/whiskies/turntable-spirits/turntable-x-amrut-collab-drop-03-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/turntable-spirits/turntable-x-amrut-collab-drop-03-whisky.jpg
 
 Turntable’s third collaboration brings Indian Amrut whisky together with Scottish whiskies from Benriach, Tamdhu and Cameronbridge. The blend includes bourbon, Madeira and red wine cask components and is bottled at 53% ABV.

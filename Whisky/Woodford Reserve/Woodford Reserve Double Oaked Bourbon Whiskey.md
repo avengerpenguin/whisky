@@ -1,6 +1,8 @@
 Title: Woodford Reserve Double Oaked Bourbon Whiskey
 Summary: A twice-barrelled Kentucky bourbon with sweet oak, caramel and apple character.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; dark chocolate; almond; oak
 Flavour_taste: apple; caramel; vanilla; cinnamon; clove
@@ -8,7 +10,7 @@ Flavour_finish: honey; apple; vanilla
 ABV: 43.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=36664&fid=3231&url=https://www.masterofmalt.com/whiskies/woodford-reserve/woodford-reserve-double-oaked-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=36664
+Buy_url: https://www.masterofmalt.com/whiskies/woodford-reserve/woodford-reserve-double-oaked-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/woodford-reserve/woodford-reserve-double-oaked-whiskey.jpg
 
 Woodford Reserve Double Oaked is a Kentucky straight bourbon matured in two charred oak barrels. The second is deeply toasted before a light charring, bringing a sweeter oak character to the whiskey.

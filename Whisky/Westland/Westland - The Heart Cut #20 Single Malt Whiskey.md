@@ -1,6 +1,8 @@
 Title: Westland - The Heart Cut #20 Single Malt Whiskey
 Summary: A peated American single malt balancing herbal smoke with honey, grilled peach and a coastal finish.
 Tags: [[American]]; [[Single malt]]
+Country: United States
+Style: Single malt whiskey
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; honey; stone fruit
 Flavour_taste: peat smoke; stone fruit; honey; oak
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; sea salt; stone fruit; vanilla; oak
 ABV: 53%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144412&fid=3231&url=https://www.masterofmalt.com/whiskies/westland/westland-the-hear-cut-20-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144412
+Buy_url: https://www.masterofmalt.com/whiskies/westland/westland-the-hear-cut-20-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/westland/westland-the-hear-cut-20-whisky.jpg
 
 The Heart Cut’s 20th release is a single-cask whiskey from Seattle’s Westland Distillery. Made with Washington State peat and matured in an ex-bourbon cask, it yielded 306 bottles.

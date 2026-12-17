@@ -1,12 +1,14 @@
 Title: Aultmore 38 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A Speyside single malt with orchard fruit, orange and spice, bottled by That Boutique-y Whisky Company.
 Tags: [[Scotch]]; [[Single malt]]; [[Aultmore]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; pear; orange; malt; oak
 Flavour_taste: orange; clove; cinnamon
 Flavour_finish: oak; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106983&fid=3231&url=https://www.masterofmalt.com/whiskies/aultmore/aultmore-38-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106983
+Buy_url: https://www.masterofmalt.com/whiskies/aultmore/aultmore-38-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aultmore/aultmore-38-year-old-that-boutiquey-whisky-company-whisky.jpg
 Distillery: Aultmore
 Bottler: That Boutique-y Whisky Company

@@ -1,12 +1,14 @@
 Title: Laphroaig 10 Year Old Single Malt Whisky
 Summary: A peaty Islay single malt with medicinal smoke, coastal salt and a lingering sweetness.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; iodine
 Flavour_taste: peat smoke; sea salt
 Flavour_finish: peat smoke; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2455&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2455
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig-10-year-old-whisky.jpg
 
 Laphroaig’s 10 Year Old is an Islay single malt matured in ex-bourbon barrels. This 70cl bottling is 40% ABV.

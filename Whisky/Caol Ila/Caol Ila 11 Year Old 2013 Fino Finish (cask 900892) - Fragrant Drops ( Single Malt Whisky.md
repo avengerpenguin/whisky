@@ -1,6 +1,8 @@
 Title: Caol Ila 11 Year Old 2013 Fino Finish (Cask 900892) – Fragrant Drops
 Summary: A dry Fino finish gives this Islay whisky a nutty edge, while its coastal character carries through to the finish.
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[Fragrant Drops]], [[Independent bottling]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sherried; fruity; coastal
 Flavour_nose: sea salt; peat smoke; almond; citrus
 Flavour_taste: sea salt; sherry; lemon; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; sea salt
 ABV: 55.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142688&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-11-year-old-2013-fino-finish-cask-900892-fragrant-drops-keeble-cask-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142688
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-11-year-old-2013-fino-finish-cask-900892-fragrant-drops-keeble-cask-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-11-year-old-2013-fino-finish-cask-900892-fragrant-drops-keeble-cask-company-whisky.jpg
 
 Keeble Cask Company bottled this [Caol Ila]({tag}caol ila) for its Fragrant Drops range. The Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) was distilled in July 2013, finished in a Fino [sherry]({tag}sherry) cask and bottled in June 2025 at 55.6% ABV. The release yielded 262 bottles and is listed by the retailer as cask 900892.

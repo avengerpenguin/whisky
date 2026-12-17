@@ -1,6 +1,8 @@
 Title: Coleburn Deluxe 32 Year Old 1993 - Mission Gold (Murray McDavid) Blended Whisky
 Summary: A mature blended Scotch with orange, old oak and sweet spice, followed by stewed fruit and a lingering malty finish.
 Tags: [[Scotch]]; [[Blended whisky]]; [[Murray McDavid]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: orange; oak; dried fruit; honey; cinnamon
 Flavour_taste: almond; sherry; orange; malt
@@ -14,7 +16,7 @@ Bottle_size: 70cl
 Cask: Oloroso sherry butt 21
 Outturn: 560 bottles
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148996&fid=3231&url=https://www.masterofmalt.com/whiskies/murray-mcdavid/coleburn-deluxe-32-year-old-1993-mission-gold-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148996
+Buy_url: https://www.masterofmalt.com/whiskies/murray-mcdavid/coleburn-deluxe-32-year-old-1993-mission-gold-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/murray-mcdavid/coleburn-deluxe-32-year-old-1993-mission-gold-murray-mcdavid-whisky.jpg
 
 Coleburn Deluxe is a blended Scotch from Murray McDavid’s Mission Gold collection, bringing together malt and grain whiskies from across Scotland. The blend spent 32 years in a traditional sherry butt before bottling in 2026.

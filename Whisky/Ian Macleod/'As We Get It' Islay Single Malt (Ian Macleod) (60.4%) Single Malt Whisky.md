@@ -1,12 +1,14 @@
 Title: 'As We Get It' Islay Single Malt (Ian Macleod) (60.4%)
 Summary: A cask-strength Islay single malt with smoky, coastal notes and a sweet lemon edge.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; coastal
 Flavour_nose: wood smoke; sea salt; malt; vanilla; caramel
 Flavour_taste: wood smoke; lemon; vanilla
 Flavour_finish: peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134792&fid=3231&url=https://www.masterofmalt.com/whiskies/ian-macleod/as-we-get-it-islay-single-malt-ian-macleod-60-4-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134792
+Buy_url: https://www.masterofmalt.com/whiskies/ian-macleod/as-we-get-it-islay-single-malt-ian-macleod-60-4-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ian-macleod/as-we-get-it-islay-single-malt-ian-macleod-60-4-whisky.jpg
 
 Ian Macleod bottles this single malt from an undisclosed Islay distillery. This 70cl release is bottled at 60.4% ABV, straight from the cask and without chill filtration. The strength varies between bottlings.

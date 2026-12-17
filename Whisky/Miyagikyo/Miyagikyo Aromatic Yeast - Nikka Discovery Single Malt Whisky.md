@@ -1,6 +1,8 @@
 Title: Miyagikyo Aromatic Yeast - Nikka Discovery Single Malt Whisky
 Summary: A fruit-led Japanese single malt with floral aromas, honeyed pear and a fresh herbal finish.
 Tags: [[Japanese]]; [[Single malt]]
+Country: Japan
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: stone fruit; coconut; vanilla
 Flavour_taste: pear; stone fruit; honey
@@ -10,7 +12,7 @@ ABV: 47%
 Bottle_size: 70cl
 Release_year: 2022
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125206&fid=3231&url=https://www.masterofmalt.com/whiskies/miyagikyo/miyagikyo-aromatic-yeast-nikka-discovery-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125206
+Buy_url: https://www.masterofmalt.com/whiskies/miyagikyo/miyagikyo-aromatic-yeast-nikka-discovery-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/miyagikyo/miyagikyo-aromatic-yeast-nikka-discovery-whisky.jpg
 
 Nikka’s 2022 Discovery release explores the aromas created by yeast during fermentation. This Miyagikyo single malt puts fruit and floral notes to the fore, with a gently herbal finish.

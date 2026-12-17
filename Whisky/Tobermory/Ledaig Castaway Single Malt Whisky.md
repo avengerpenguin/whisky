@@ -1,6 +1,8 @@
 Title: Ledaig Castaway Single Malt Whisky
 Summary: A smoky Mull single malt with tropical fruit, bright citrus and a peppery finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal; sweet
 Flavour_nose: peat smoke; banana; vanilla; apple; citrus
 Flavour_taste: pineapple; black pepper; citrus; toffee; peat smoke
@@ -9,7 +11,7 @@ Distillery: Tobermory
 ABV: 61.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145895&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-castaway-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145895
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/ledaig-castaway-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-castaway-whisky.jpg
 
 Ledaig Castaway is a limited-edition peated single malt from Tobermory Distillery on Mull. Matured in Caribbean rum and Mexican tequila casks, it carries no age statement and is bottled at 61.1% ABV, without chill filtration or added colour.

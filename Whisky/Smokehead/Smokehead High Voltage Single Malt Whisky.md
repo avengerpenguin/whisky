@@ -1,6 +1,8 @@
 Title: Smokehead High Voltage Single Malt Whisky
 Summary: A powerful Islay single malt with peat smoke, coastal salt and a streak of sweetness.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; coastal
 Flavour_nose: peat smoke; vanilla; toffee; black pepper
 Flavour_taste: peat smoke; citrus; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; sea salt
 ABV: 58%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=75306&fid=3231&url=https://www.masterofmalt.com/whiskies/smokehead/smokehead-high-voltage-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=75306
+Buy_url: https://www.masterofmalt.com/whiskies/smokehead/smokehead-high-voltage-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/smokehead/smokehead-high-voltage-whisky.jpg
 
 Smokehead High Voltage is a high-strength Islay single malt bottled at 58% ABV. Its distillery is undisclosed; the emphasis is on a robust, smoky character rather than a named source.

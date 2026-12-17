@@ -1,6 +1,8 @@
 Title: Milk & Honey Classic Single Malt Whisky
 Summary: An Israeli single malt with floral, fruity aromas, honeyed sweetness and a lightly spiced oak finish.
 Tags: [[Single malt]]; [[Israeli whisky]]
+Country: Israel
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; oak; honey; stone fruit
 Flavour_taste: vanilla; caramel; honey; oak; black pepper; cocoa
@@ -8,7 +10,7 @@ Flavour_finish: oak; honey; dark chocolate
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=102699&fid=3231&url=https://www.masterofmalt.com/whiskies/milk-and-honey/milk-and-honey-classic-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=102699
+Buy_url: https://www.masterofmalt.com/whiskies/milk-and-honey/milk-and-honey-classic-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/milk-and-honey/milk-and-honey-classic-single-malt-whisky.jpg
 
 Milk & Honey’s Classic is a single malt from Tel Aviv, matured in ex-bourbon and STR red wine casks. It balances a sweet, floral character with a more pronounced woody spice on the palate.

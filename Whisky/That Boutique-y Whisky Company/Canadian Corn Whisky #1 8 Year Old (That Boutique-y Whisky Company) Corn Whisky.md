@@ -1,6 +1,8 @@
 Title: Canadian Corn Whisky #1 8 Year Old (That Boutique-y Whisky Company)
 Summary: A sherry-finished Canadian corn whisky with dried fruit, vanilla and a gently spiced finish.
 Tags: [[Canadian whisky]]; [[Corn whisky]]
+Country: Canada
+Style: Corn whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: dried fruit; toffee; vanilla
 Flavour_taste: dried fruit; sherry; vanilla; oak
@@ -10,7 +12,7 @@ ABV: 51.9%
 Bottle_size: 50cl
 Batch: 2
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128939&fid=3231&url=https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/canadian-corn-whisky-1-8-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128939
+Buy_url: https://www.masterofmalt.com/whiskies/that-boutiquey-whisky-company/canadian-corn-whisky-1-8-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/that-boutiquey-whisky-company/canadian-corn-whisky-1-8-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 That Boutique-y Whisky Company’s second batch of Canadian Corn Whisky #1 is an eight-year-old release finished in ex-oloroso casks. Its grain recipe is 95% corn and 5% rye.

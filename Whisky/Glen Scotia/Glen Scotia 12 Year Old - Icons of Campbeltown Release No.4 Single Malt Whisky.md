@@ -1,6 +1,8 @@
 Title: Glen Scotia 12 Year Old - Icons of Campbeltown Release No.4 Single Malt Whisky
 Summary: An unpeated Campbeltown single malt with fruit, baking spice and a coastal edge, finished in Vin Santo wine casks.
 Tags: [[Scotch]]; [[Single malt]]; [[Campbeltown]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: caramel; apple; dried fruit; honey
 Flavour_taste: cinnamon; hazelnut; apple; caramel; sea salt
@@ -10,7 +12,7 @@ Age: 12 years
 ABV: 53.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148348&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-12-year-old-icons-of-campbeltown-release-no-4-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148348
+Buy_url: https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-12-year-old-icons-of-campbeltown-release-no-4-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-12-year-old-icons-of-campbeltown-release-no-4-whisky.jpg
 
 Glen Scotia’s fourth Icons of Campbeltown release, The Griffin, is an unpeated 12-year-old single malt finished for 12 months in Vin Santo wine casks. It is bottled at batch strength, without chill filtration and at natural colour.

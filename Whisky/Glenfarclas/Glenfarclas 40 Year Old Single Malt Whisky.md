@@ -1,12 +1,14 @@
 Title: Glenfarclas 40 Year Old Single Malt Whisky
 Summary: A mature Speyside single malt with rich dried fruit, chocolate and sherry notes, balanced by a lingering, drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; dark chocolate; coffee; oak; leather
 Flavour_taste: dried fruit; dark chocolate; caramel; orange; cinnamon
 Flavour_finish: sherry; butterscotch; orange; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=57317&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-40-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=57317
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-40-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas/glenfarclas-40-year-old-whisky.jpg
 
 Glenfarclas 40 Year Old is a Speyside single malt bottled at 43% ABV. This 70cl release brings together fruitcake richness and chocolate with a sweet, gradually drying finish.

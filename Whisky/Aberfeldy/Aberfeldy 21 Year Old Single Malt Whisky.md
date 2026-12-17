@@ -1,6 +1,8 @@
 Title: Aberfeldy 21 Year Old Single Malt Whisky
 Summary: A honeyed Highland single malt with dried fruit, creamy vanilla and a delicate smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: honey; dried fruit; malt; citrus
 Flavour_taste: vanilla; oak; almond; orange
@@ -9,7 +11,7 @@ Age: 21 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1712&fid=3231&url=https://www.masterofmalt.com/whiskies/aberfeldy-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1712
+Buy_url: https://www.masterofmalt.com/whiskies/aberfeldy-21-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aberfeldy-21-year-old-whisky.jpg
 
 Aberfeldy 21 is a Highland single malt made with whisky from sherry, bourbon, refill and re-char casks. Its profile balances honeyed sweetness and fruit with a subtle smoky edge.

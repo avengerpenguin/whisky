@@ -1,12 +1,14 @@
 Title: Copeland 25.3 Single Malt Irish Whiskey
 Summary: A fruit-forward Irish single malt with bright mango and citrus, a fruitcake-like palate and a warming, oaky finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: fruity; sweet
 Flavour_nose: mango; citrus; pear; oak
 Flavour_taste: orange; dried fruit; banana; caramel
 Flavour_finish: oak; cocoa; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144297&fid=3231&url=https://www.masterofmalt.com/whiskies/copeland/copeland-25-3-single-malt-irish-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=144297
+Buy_url: https://www.masterofmalt.com/whiskies/copeland/copeland-25-3-single-malt-irish-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/copeland/copeland-25-3-single-malt-irish-whiskey.jpg
 
 Copeland’s 25.3 is a double-distilled single malt, matured for at least five years and bottled at 46% ABV. The release brings together eight casks, including first-fill bourbon barrels and an Oloroso sherry quarter cask. Portions from two casks were finished in a California Pinot Noir cask previously used for Copeland rum.

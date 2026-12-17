@@ -1,12 +1,14 @@
 Title: Cambus 31 Year Old 1993 (cask 48088) - James Eadie Scotch Whisky
 Summary: A mature Cambus single grain with fruit, nuts and toffee, bottled from a single sherry butt.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: orange; walnut; coconut
 Flavour_taste: toffee; dried fruit; vanilla; cinnamon; almond
 Flavour_finish: dried fruit; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141012&fid=3231&url=https://www.masterofmalt.com/whiskies/cambus/cambus-31-year-old-1993-cask-48088-james-eadie-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141012
+Buy_url: https://www.masterofmalt.com/whiskies/cambus/cambus-31-year-old-1993-cask-48088-james-eadie-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cambus/cambus-31-year-old-1993-cask-48088-james-eadie-whisky.jpg
 
 James Eadie bottled this Lowland single grain from Cambus in 2025, after 31 years in sherry butt 48088. Distilled in 1993, it was released at a cask strength of 50.9% ABV, with 349 bottles drawn from the cask.

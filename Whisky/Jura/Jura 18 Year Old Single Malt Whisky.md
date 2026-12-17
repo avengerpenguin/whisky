@@ -1,6 +1,8 @@
 Title: Jura 18 Year Old Single Malt Whisky
 Summary: A fruity Jura single malt with berry sweetness, warm spice and a gently smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; smoky
 Flavour_nose: berries; toffee; cinnamon
 Flavour_taste: berries; caramel; cinnamon; black pepper
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 44%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=77562&fid=3231&url=https://www.masterofmalt.com/whiskies/jura/jura-18-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=77562
+Buy_url: https://www.masterofmalt.com/whiskies/jura/jura-18-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jura/jura-18-year-old-whisky.jpg
 
 Jura 18 Year Old is an island single malt matured in American white oak ex-bourbon casks and finished in Bordeaux red wine barriques. Its fruit-forward character is rounded out by sweetness, spice and a restrained smoky note.

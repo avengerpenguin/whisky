@@ -1,6 +1,8 @@
 Title: Singleton of Dufftown 21 Year Old Single Malt Whisky
 Summary: A fruit-led Speyside single malt with sherry, ginger and toffee notes, followed by a long, dry finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: stone fruit; sherry; ginger
 Flavour_taste: toffee; orange; berries
@@ -9,7 +11,7 @@ Age: 21 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=112443&fid=3231&url=https://www.masterofmalt.com/whiskies/dufftown/singleton-of-dufftown-21-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=112443
+Buy_url: https://www.masterofmalt.com/whiskies/dufftown/singleton-of-dufftown-21-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/dufftown/singleton-of-dufftown-21-year-old-whisky.jpg
 
 The Singleton of Dufftown 21 Year Old is a Speyside single malt made using whisky from Pedro Ximenez Oloroso-seasoned and refill ex-bourbon casks, married in European oak.

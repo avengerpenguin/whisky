@@ -11,7 +11,7 @@ Flavour_taste: vanilla; caramel
 Flavour_finish: oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-12-year-old-sherry-oak-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-12-year-old-sherry-oak-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-12-year-old-sherry-oak-whisky/
 
 Bowmore 12 Year Old Sherry Oak is an Islay single malt matured in Oloroso sherry and ex-bourbon casks. Red-berry fruit and peach sit alongside [vanilla]({tag}vanilla) and [caramel]({tag}caramel).
 

@@ -1,6 +1,8 @@
 Title: Macallan 24 Year Old – Forgotten Gems (48.9%)
 Summary: The 43-bottle Forgotten Gems release balances a jammy palate with firm tannins and a long, drying finish.
 Tags: [[Scotch]], [[Single malt]], [[The Macallan]], [[Speyside]], [[Forgotten Gems]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sherried
 Flavour_nose: leather; oak; honey; orange; dark chocolate; black tea; malt
 Flavour_taste: citrus; stone fruit; oak; cocoa; berries
@@ -9,7 +11,7 @@ Age: 24 years
 ABV: 48.9%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=129020&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/macallan-24-year-old-forgotten-gems-48-9-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=129020
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/macallan-24-year-old-forgotten-gems-48-9-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/macallan-24-year-old-forgotten-gems-48-9-whisky.jpg
 
 This [single malt]({tag}single malt) [Scotch]({tag}scotch) from [The Macallan]({tag}the macallan) was independently bottled by Master of Malt for Forgotten Gems. This is the 43-bottle release at 48.9% ABV, not the similarly named 47.7% bottling. The profile below is based on the bottler’s tasting notes for this release.

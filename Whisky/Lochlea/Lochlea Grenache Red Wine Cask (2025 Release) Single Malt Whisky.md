@@ -1,6 +1,8 @@
 Title: Lochlea Grenache Red Wine Cask (2025 Release) Single Malt Whisky
 Summary: A fruit-led Lowland single malt, finished in Grenache wine casks, with red berries, vanilla and a gently oaky finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; oak
 Flavour_taste: berries; vanilla; almond
@@ -8,7 +10,7 @@ Flavour_finish: oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143438&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-red-wine-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143438
+Buy_url: https://www.masterofmalt.com/whiskies/lochlea/lochlea-red-wine-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lochlea/lochlea-red-wine-cask-whisky.jpg
 
 Lochlea’s first Red Wine Cask release began in first-fill bourbon barrels before a finish in Grenache wine casks. This 2025 Lowland single malt is bottled at 46% ABV, with natural colour and no chill filtration.

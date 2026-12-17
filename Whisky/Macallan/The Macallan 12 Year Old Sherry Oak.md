@@ -11,7 +11,7 @@ Flavour_taste: dark chocolate; orange; dried fruit; sherry
 Flavour_finish: black pepper; oak; cinnamon
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-12-year-old-sherry-oak-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-sherry-oak-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-12-year-old-sherry-oak-whisky/
 
 The Macallan 12 Year Old Sherry Oak is a Speyside single malt matured predominantly in sherry-seasoned European oak casks. It centres on [dried fruit]({tag}dried fruit) and [orange]({tag}orange), with [dark chocolate]({tag}dark chocolate), sweet spice and seasoned [oak]({tag}oak) adding weight.
 

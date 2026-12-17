@@ -1,6 +1,8 @@
 Title: The Rusty Cauldron 11 Year Old - Whisky of Voodoo Single Malt Whisky
 Summary: An Islay single malt balancing peat smoke and red fruit with a peppery, coastal finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; coastal
 Flavour_nose: peat smoke; berries; dried fruit; oak
 Flavour_taste: peat smoke; berries; dried fruit; oak; black pepper
@@ -11,7 +13,7 @@ Age: 11 years
 ABV: 54%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=119166&fid=3231&url=https://www.masterofmalt.com/whiskies/brave-new-spirits/the-rusty-cauldron-11-year-old-whisky-of-voodoo-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=119166
+Buy_url: https://www.masterofmalt.com/whiskies/brave-new-spirits/the-rusty-cauldron-11-year-old-whisky-of-voodoo-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/brave-new-spirits/the-rusty-cauldron-11-year-old-whisky-of-voodoo-whisky.jpg
 
 The Rusty Cauldron is an 11-year-old Caol Ila independently bottled by Brave New Spirits for its Whisky of Voodoo range. Matured in refill sherry butts, it was finished in first-fill Lafite wine barriques and bottled at 54% ABV.

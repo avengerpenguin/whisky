@@ -1,6 +1,8 @@
 Title: Netherfield Bond House Release Single Malt Whisky
 Summary: A fruity Highland single malt with a dry, floral nose and a creamy, gently spiced palate.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: lemon; pineapple
 Flavour_taste: pear; mango; stone fruit; almond; pineapple
@@ -8,7 +10,7 @@ Flavour_finish: stone fruit
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148315&fid=3231&url=https://www.masterofmalt.com/whiskies/loch-lomond/netherfield-bond-house-release-single-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148315
+Buy_url: https://www.masterofmalt.com/whiskies/loch-lomond/netherfield-bond-house-release-single-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/loch-lomond/netherfield-bond-house-release-single-malt-whisky.jpg
 
 Netherfield Bond’s House Release is an independently bottled Highland single malt made from Loch Lomond’s Inchmurrin spirit. It is bottled without chill filtration.

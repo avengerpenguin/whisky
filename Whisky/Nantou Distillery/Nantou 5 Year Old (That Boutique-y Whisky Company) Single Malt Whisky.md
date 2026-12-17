@@ -1,12 +1,14 @@
 Title: Nantou 5 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A peated Taiwanese single malt balancing fruity sweetness and oily malt with soot and spice.
 Tags: [[Single malt]]; [[Taiwanese whisky]]
+Country: Taiwan
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; stone fruit; apple; vanilla; sea salt; malt
 Flavour_taste: malt; peat smoke; vanilla; caramel; oak; citrus
 Flavour_finish: peat smoke; toffee; pineapple; oak; stone fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=96003&fid=3231&url=https://www.masterofmalt.com/whiskies/nantou-distillery/nantou-5-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=96003
+Buy_url: https://www.masterofmalt.com/whiskies/nantou-distillery/nantou-5-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/nantou-distillery/nantou-5-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 This five-year-old Nantou single malt is Batch 3 from That Boutique-y Whisky Company’s World of Smoke series. Matured in an ex-bourbon hogshead, it was bottled at 55.4% ABV in a 50cl format.

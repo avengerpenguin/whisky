@@ -1,6 +1,8 @@
 Title: Compass Box Crimson Casks Blended Malt Whisky
 Summary: A sherried blended malt Scotch whisky with dark fruit, chocolate and spice, followed by a fruity, nutty finish.
 Tags: [[Scotch]]; [[Blended malt]]; [[Compass Box]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: stone fruit; cocoa; clove; hazelnut
 Flavour_taste: dried fruit; dark chocolate; cinnamon; clove; oak
@@ -8,7 +10,7 @@ Flavour_finish: berries; hazelnut
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136276&fid=3231&url=https://www.masterofmalt.com/whiskies/compass-box/compass-box-crimson-casks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136276
+Buy_url: https://www.masterofmalt.com/whiskies/compass-box/compass-box-crimson-casks-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/compass-box/compass-box-crimson-casks-whisky.jpg
 
 Compass Box Crimson Casks brings together malt whiskies matured mostly in sherry casks, alongside components from bourbon, French oak and red wine casks. It is bottled at natural colour and without chill filtration.

@@ -1,6 +1,8 @@
 Title: Aberlour 9 Year Old 2009 (Master of Malt) Single Malt Whisky
 Summary: A fruity, vanilla-led Speyside single malt with spiced apple and a fresh, oaky finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; berries
 Flavour_taste: vanilla; caramel; apple; ginger; cinnamon; honey; stone fruit; almond
@@ -12,7 +14,7 @@ Vintage: 2009
 ABV: 49.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136183&fid=3231&url=https://www.masterofmalt.com/whiskies/aberlour/aberlour-9-year-old-2009-master-of-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136183
+Buy_url: https://www.masterofmalt.com/whiskies/aberlour/aberlour-9-year-old-2009-master-of-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/aberlour/aberlour-9-year-old-2009-master-of-malt-whisky.jpg
 
 Distilled at Aberlour in 2009, this independent bottling spent nine years in a refill butt. Master of Malt bottled 72 bottles without added colour or chill filtration.

@@ -1,6 +1,8 @@
 Title: Scapa Glansa Single Malt Whisky
 Summary: An Orkney single malt balancing peach, pineapple and creamy sweetness with gentle peat smoke.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: stone fruit; pineapple; vanilla; peat smoke
 Flavour_taste: stone fruit; caramel; toffee; vanilla; peat smoke
@@ -10,7 +12,7 @@ Region: Orkney
 Abv: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=56912&fid=3231&url=https://www.masterofmalt.com/whiskies/scapa/scapa-glansa-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=56912
+Buy_url: https://www.masterofmalt.com/whiskies/scapa/scapa-glansa-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/scapa/scapa-glansa-whisky.jpg
 
 Scapa Glansa is a no-age-statement single malt from Orkney. Matured in American oak and finished in casks that previously held peated whisky, it brings a smoky accent to a fruit-led style.

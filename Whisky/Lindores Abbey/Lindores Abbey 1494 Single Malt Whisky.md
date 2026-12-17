@@ -1,6 +1,8 @@
 Title: Lindores Abbey 1494 Single Malt Whisky
 Summary: A fruit-led Lowland single malt with soft vanilla, caramel and a gently warming finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; apple; vanilla; caramel
 Flavour_taste: vanilla; dried fruit; citrus
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; oak
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=110967&fid=3231&url=https://www.masterofmalt.com/whiskies/lindores-abbey/lindores-abbey-1494-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=110967
+Buy_url: https://www.masterofmalt.com/whiskies/lindores-abbey/lindores-abbey-1494-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lindores-abbey/lindores-abbey-1494-whisky.jpg
 
 Lindores Abbey’s signature Lowland single malt takes its name from the year associated with the earliest written record of whisky making in Scotland. Matured in bourbon barrels, wine barriques and sherry butts, it is bottled at natural colour without chill filtration.

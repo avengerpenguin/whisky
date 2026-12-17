@@ -1,6 +1,8 @@
 Title: Warehouse Blend Batch 2 - Woodrow's of Edinburgh Blended Malt Whisky
 Summary: A fruity, malty blended Scotch with citrus, toffee and a lightly smoky finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: fruity; sweet; smoky
 Flavour_nose: lemon; malt; cocoa; vanilla
 Flavour_taste: apple; stone fruit; citrus; malt; toffee
@@ -8,7 +10,7 @@ Flavour_finish: citrus; malt; wood smoke; nutmeg; clove
 ABV: 50%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141020&fid=3231&url=https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/warehouse-blend-batch-2-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141020
+Buy_url: https://www.masterofmalt.com/whiskies/woodrows-of-edinburgh/warehouse-blend-batch-2-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/woodrows-of-edinburgh/warehouse-blend-batch-2-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow’s second Warehouse Blend brings together Glen Elgin, Glen Ord, Whitlaw from Highland Park, and a teaspooned Campbeltown blended malt. The first three components come from refill hogsheads; the Campbeltown portion comes from a first-fill bourbon barrel. Bottled in April 2025, it is naturally coloured and non-chill filtered.

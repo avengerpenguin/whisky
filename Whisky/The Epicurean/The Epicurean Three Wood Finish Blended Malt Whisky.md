@@ -1,12 +1,14 @@
 Title: The Epicurean Three Wood Finish Blended Malt Whisky
 Summary: A Lowland blended malt with citrus, vanilla and baked apple, followed by toffee and gently drying oak.
 Tags: [[Scotch]], [[Blended malt]], [[Lowland]], [[Douglas Laing]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: citrus; vanilla; oak; honey; dried fruit
 Flavour_taste: vanilla; apple; sherry
 Flavour_finish: toffee; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142019&fid=3231&url=https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-three-wood-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142019
+Buy_url: https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-three-wood-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-epicurean/the-epicurean-three-wood-finish-whisky.jpg
 ABV: 54.1%
 Bottle_size: 70cl

@@ -1,6 +1,8 @@
 Title: GreatDrams Founders’ Choice Blended Scotch Whisky
 Summary: A fruit-forward blended Scotch with vanilla, gentle smoke and a warming finish.
 Tags: [[Scotch]]; [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; smoky; fruity; sherried
 Flavour_nose: citrus; pineapple; vanilla; toffee
 Flavour_taste: pear; vanilla; lemon; almond
@@ -8,7 +10,7 @@ Flavour_finish: ginger; banana
 ABV: 48.2%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142674&fid=3231&url=https://www.masterofmalt.com/whiskies/greatdrams/blended-scotch-whisky-11-year-old-sherry-cask-founders-choice-greatdrams-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142674
+Buy_url: https://www.masterofmalt.com/whiskies/greatdrams/blended-scotch-whisky-11-year-old-sherry-cask-founders-choice-greatdrams-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/greatdrams/blended-scotch-whisky-11-year-old-sherry-cask-founders-choice-greatdrams-whisky.jpg
 
 GreatDrams created Founders’ Choice to mark its tenth anniversary. This blended Scotch balances fruit and sweetness with a subtle smoky, savoury edge.

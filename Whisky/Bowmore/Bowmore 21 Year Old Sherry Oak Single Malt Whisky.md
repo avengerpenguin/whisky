@@ -1,6 +1,8 @@
 Title: Bowmore 21 Year Old Sherry Oak Single Malt Whisky
 Summary: An Islay single malt pairing toffee and fruit with spice and restrained smoke.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
 Flavour_nose: iodine; leather; toffee
 Flavour_taste: toffee; vanilla; cinnamon; nutmeg; berries; peat smoke
@@ -10,7 +12,7 @@ Age: 21 years
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138788&fid=3231&url=https://www.masterofmalt.com/whiskies/bowmore/bowmore-21-year-old-sherry-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138788
+Buy_url: https://www.masterofmalt.com/whiskies/bowmore/bowmore-21-year-old-sherry-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bowmore/bowmore-21-year-old-sherry-oak-whisky.jpg
 
 Bowmore’s 21-year-old Sherry Oak is an Islay single malt finished in first-fill Pedro Ximénez sherry casks. Its rich sweetness and spice are balanced by a restrained smoky character.

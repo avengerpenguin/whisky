@@ -1,6 +1,8 @@
 Title: The Epicurean Glasgow Edition Release No.2 Blended Malt Whisky
 Summary: A cask-strength Lowland blended malt with orchard fruit, sweet malt and a gently spiced finish.
 Tags: [[Scotch]]; [[Blended malt]]; [[Lowland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: malt; citrus; pear; apple
 Flavour_taste: vanilla; butterscotch; honey; apple
@@ -9,7 +11,7 @@ ABV: 56.8%
 Bottle_size: 70cl
 Bottler: Douglas Laing
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=118025&fid=3231&url=https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-glasgow-edition-release-no-2-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=118025
+Buy_url: https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-glasgow-edition-release-no-2-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-epicurean/the-epicurean-glasgow-edition-release-no-2-whisky.jpg
 
 Douglas Laing’s Glasgow Edition brings together Lowland single malts at a natural cask strength of 56.8% ABV. This release was bottled without added colour or chill-filtration.

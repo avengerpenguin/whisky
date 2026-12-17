@@ -1,12 +1,14 @@
 Title: Deanston 12 Year Old 2012 - Cut Your Wolf Loose Single Malt Whisky
 Summary: A bready, gently spiced Deanston with ginger, orange and honeyed richness, bottled by Cut Your Wolf Loose.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet
 Flavour_nose: ginger; orange
 Flavour_taste: ginger; honey
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143928&fid=3231&url=https://www.masterofmalt.com/whiskies/deanston/deanston-12-year-old-2012-cut-your-wolf-loose-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143928
+Buy_url: https://www.masterofmalt.com/whiskies/deanston/deanston-12-year-old-2012-cut-your-wolf-loose-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/deanston/deanston-12-year-old-2012-cut-your-wolf-loose-whisky.jpg
 
 Cut Your Wolf Loose’s release #16 is a 12-year-old Deanston distilled in 2012 and bottled at 55.8% ABV. This Highland single malt spent time in a Moscatel pipe; the bottle size is 70cl.

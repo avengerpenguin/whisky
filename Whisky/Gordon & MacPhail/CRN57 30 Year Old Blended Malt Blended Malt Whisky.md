@@ -1,6 +1,8 @@
 Title: CRN57° 30 Year Old Blended Malt Scotch Whisky
 Summary: A mature blended malt with dried fruit and toffee on the nose, pepper and berries on the palate, and a sweet liquorice finish.
 Tags: [[Scotch]], [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: dried fruit; citrus; cinnamon; toffee
 Flavour_taste: black pepper; dried fruit; berries; oak
@@ -9,7 +11,7 @@ Age: 30 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143938&fid=3231&url=https://www.masterofmalt.com/whiskies/gordon-and-macphail/crn57-30-year-old-blended-malt-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143938
+Buy_url: https://www.masterofmalt.com/whiskies/gordon-and-macphail/crn57-30-year-old-blended-malt-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/gordon-and-macphail/crn57-30-year-old-blended-malt-whisky.jpg
 
 CRN57° is a blended malt range created for The Cairn while its own single malt matures. This 30-year-old expression draws on mature Scotch malts to suggest a possible future character for the distillery.

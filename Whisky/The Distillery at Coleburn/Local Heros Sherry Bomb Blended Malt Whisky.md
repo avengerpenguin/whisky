@@ -1,6 +1,8 @@
 Title: Local Heros Sherry Bomb Blended Malt Whisky
 Summary: A fruity, sherried blended malt with honey, dried fruit and warming spice.
 Tags: [[Scotch]], [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: honey; apple; berries; cinnamon; malt
 Flavour_taste: dried fruit; hazelnut; vanilla; malt; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: oak; vanilla; coffee
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147059&fid=3231&url=https://www.masterofmalt.com/whiskies/the-distillery-at-coleburn/local-heros-sherry-bomb-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147059
+Buy_url: https://www.masterofmalt.com/whiskies/the-distillery-at-coleburn/local-heros-sherry-bomb-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-distillery-at-coleburn/local-heros-sherry-bomb-whisky.jpg
 
 Local Heros Sherry Bomb is a blended malt Scotch bottled at the Coleburn site in Speyside. It brings together whisky from Oloroso and refill casks.

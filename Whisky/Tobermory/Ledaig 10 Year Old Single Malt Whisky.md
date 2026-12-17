@@ -1,6 +1,8 @@
 Title: Ledaig 10 Year Old Single Malt Whisky
 Summary: A peated Isle of Mull single malt with malty sweetness, coastal smoke and a peppery finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; malt; walnut; iodine
 Flavour_taste: peat smoke; vanilla; malt; black pepper; oak
@@ -10,7 +12,7 @@ Age: 10 years
 ABV: 46.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2547&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=2547
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/ledaig-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-10-year-old-whisky.jpg
 
 Ledaig is the peated single malt made at Tobermory Distillery on the Isle of Mull. This 10-year-old expression is matured in bourbon casks and bottled at 46.3% ABV.

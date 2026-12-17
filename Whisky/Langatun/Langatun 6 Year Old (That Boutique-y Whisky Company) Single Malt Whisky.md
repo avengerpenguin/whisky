@@ -1,6 +1,8 @@
 Title: Langatun 6 Year Old (That Boutique-y Whisky Company) Single Malt Whisky
 Summary: A six-year-old Swiss single malt with a nutty, chocolate-led profile.
 Tags: [[Langatun]], [[Swiss whisky]], [[Single malt]], [[Independent bottling]]
+Country: Switzerland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: walnut; dark chocolate; oak; caramel
 Flavour_taste: walnut; toffee; malt
@@ -9,7 +11,7 @@ Age: 6 years
 ABV: 49.5%
 Bottle_size: 50cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=88428&fid=3231&url=https://www.masterofmalt.com/whiskies/langatun/langatun-6-year-old-that-boutiquey-whisky-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=88428
+Buy_url: https://www.masterofmalt.com/whiskies/langatun/langatun-6-year-old-that-boutiquey-whisky-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/langatun/langatun-6-year-old-that-boutiquey-whisky-company-whisky.jpg
 
 This Swiss [single malt]({tag}single malt) from [Langatun]({tag}langatun) was independently bottled by That Boutique-y Whisky Company. Batch 2 comprises 659 bottles.

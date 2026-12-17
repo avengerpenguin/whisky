@@ -1,12 +1,14 @@
 Title: Glenfarclas 2003 (cask 1972) - Family Cask Summer 2024 Release Single Malt Whisky
 Summary: A single-cask Glenfarclas with a distinctive dark chocolate nose, a fruity, spicy palate and a mellow finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Glenfarclas]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity
 Flavour_nose: dark chocolate; malt
 Flavour_taste: honey; malt
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149618&fid=3231&url=https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-2003-cask-1972-family-cask-summer-2024-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149618
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas/glenfarclas-2003-cask-1972-family-cask-summer-2024-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas/glenfarclas-2003-cask-1972-family-cask-summer-2024-release-whisky.jpg
 
 Glenfarclas distilled this Family Cask release in 2003 and bottled it in summer 2024. Cask 1972 yielded 564 bottles at 55.5% ABV.

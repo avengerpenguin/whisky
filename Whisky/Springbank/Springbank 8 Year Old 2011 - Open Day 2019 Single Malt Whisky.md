@@ -1,6 +1,8 @@
 Title: Springbank 8 Year Old 2011 - Open Day 2019 Single Malt Whisky
 Summary: A sherry-led Campbeltown single malt with orange, chocolate and a savoury, salty edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sherried; fruity; coastal; smoky
 Flavour_nose: sherry; orange; sea salt
 Flavour_taste: sea salt; orange; dark chocolate
@@ -8,7 +10,7 @@ Flavour_finish: sea salt; caramel
 ABV: 56.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141801&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/springbank-8-year-old-2011-open-day-2019-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141801
+Buy_url: https://www.masterofmalt.com/whiskies/springbank/springbank-8-year-old-2011-open-day-2019-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/springbank-8-year-old-2011-open-day-2019-whisky.jpg
 
 Distilled in 2011 and released for Springbank’s 2019 Open Day, this eight-year-old Campbeltown single malt was matured in fresh sherry casks. It was bottled at 56.8% ABV.

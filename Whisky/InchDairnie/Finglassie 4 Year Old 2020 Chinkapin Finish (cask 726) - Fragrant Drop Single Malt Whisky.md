@@ -1,12 +1,14 @@
 Title: Finglassie 4 Year Old 2020 Chinkapin Finish (Cask 726) – Fragrant Drops
 Summary: A peated Lowland single malt with sweet fruit, charred oak and a smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity
 Flavour_nose: almond; mango
 Flavour_taste: peat smoke; oak; pear; apple; honey; vanilla
 Flavour_finish: wood smoke; peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142690&fid=3231&url=https://www.masterofmalt.com/whiskies/inchdairnie/finglassie-4-year-old-2020-chinkapin-finish-cask-726-fragrant-drops-keeble-cask-company-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142690
+Buy_url: https://www.masterofmalt.com/whiskies/inchdairnie/finglassie-4-year-old-2020-chinkapin-finish-cask-726-fragrant-drops-keeble-cask-company-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/inchdairnie/finglassie-4-year-old-2020-chinkapin-finish-cask-726-fragrant-drops-keeble-cask-company-whisky.jpg
 
 This four-year-old Finglassie is a peated single malt from InchDairnie, bottled by Keeble Cask Company for its Fragrant Drops range. Distilled in 2020, it was finished in a virgin chinquapin oak barrel and bottled in 2025 as a release of 253 bottles.

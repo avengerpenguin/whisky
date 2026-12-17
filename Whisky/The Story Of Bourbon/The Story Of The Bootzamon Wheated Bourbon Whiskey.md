@@ -1,6 +1,8 @@
 Title: The Story Of The Bootzamon Wheated Bourbon Whiskey
 Summary: A cask-strength Kentucky bourbon with notes of pastry, dried fruit, caramel and toasted oak.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; oak; dried fruit; cinnamon
 Flavour_taste: caramel; oak; dried fruit; vanilla
@@ -8,7 +10,7 @@ Flavour_finish: vanilla; oak; nutmeg
 ABV: 56.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146124&fid=3231&url=https://www.masterofmalt.com/whiskies/the-story-of-bourbon/the-bootzamon-wheated-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=146124
+Buy_url: https://www.masterofmalt.com/whiskies/the-story-of-bourbon/the-bootzamon-wheated-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-story-of-bourbon/the-bootzamon-wheated-bourbon-whiskey.jpg
 
 The Bootzamon is a wheated bourbon distilled in Kentucky and released by The Story Of. Its mash bill contains 51% corn, 45% wheat and 4% malted barley. Aged for seven years, 11 months and 16 days in charred virgin oak, this two-cask release yielded 422 bottles.

@@ -1,6 +1,8 @@
 Title: The Cardrona Full Flight - Sherry Cask (cask 114) Single Malt Whisky
 Summary: A seven-year-old New Zealand single malt with dried fruit, honey and a sweet, spicy finish.
 Tags: [[Single malt]]; [[New Zealand]]
+Country: New Zealand
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: dried fruit; sherry; coffee; cocoa
 Flavour_taste: stone fruit; honey; orange; cinnamon; oak
@@ -9,7 +11,7 @@ ABV: 62.7%
 Age: 7 years
 Bottle_size: 35cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126019&fid=3231&url=https://www.masterofmalt.com/whiskies/cardrona-distillery/the-cardrona-full-flight-sherry-cask-cask-114-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126019
+Buy_url: https://www.masterofmalt.com/whiskies/cardrona-distillery/the-cardrona-full-flight-sherry-cask-cask-114-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cardrona-distillery/the-cardrona-full-flight-sherry-cask-cask-114-whisky.jpg
 
 Cardrona’s Full Flight cask 114 is a seven-year-old single malt from New Zealand. It was matured in an Oloroso sherry butt before a Pedro Ximénez butt finish, then bottled at cask strength.

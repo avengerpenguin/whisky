@@ -1,12 +1,14 @@
 Title: Kilchoman Summer (2010 Release) Single Malt Whisky
 Summary: A youthful Islay single malt balancing peat smoke with vanilla sweetness, citrus and a saline finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; coastal
 Flavour_nose: peat smoke; vanilla; honey; citrus
 Flavour_taste: vanilla; citrus; peat smoke; caramel
 Flavour_finish: peat smoke; sea salt; honey
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=5141&fid=3231&url=https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-summer-2010-release/?&countryCodeShort=GB&currencyCode=GBP&sku=5141
+Buy_url: https://www.masterofmalt.com/whiskies/kilchoman/kilchoman-summer-2010-release/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kilchoman/kilchoman-summer-2010-release.jpg
 
 Kilchoman’s Summer 2010 Release is a three-year-old Islay single malt matured in bourbon casks. This 70cl bottling is presented at 46% ABV.

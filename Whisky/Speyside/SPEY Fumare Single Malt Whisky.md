@@ -1,6 +1,8 @@
 Title: SPEY Fumare Single Malt Whisky
 Summary: A peated Speyside single malt balancing medicinal smoke with malt, fruit and a lightly salty edge.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; coastal
 Flavour_nose: wood smoke; iodine; malt
 Flavour_taste: malt; apple; caramel; sea salt
@@ -10,7 +12,7 @@ Region: Speyside
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=56179&fid=3231&url=https://www.masterofmalt.com/whiskies/speyside/spey-fumare-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=56179
+Buy_url: https://www.masterofmalt.com/whiskies/speyside/spey-fumare-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/speyside/spey-fumare-whisky.jpg
 
 SPEY Fumare is a peated single malt from Speyside Distillery. Matured in bourbon barrels, it is bottled without chill filtration or added colouring.

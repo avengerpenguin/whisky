@@ -1,6 +1,8 @@
 Title: Highland Park 17 Year Old - Between You and I by Laila Gohar Single Malt Whisky
 Summary: A bright Orkney single malt balancing citrus and creamy vanilla with spice, leather and subtle peat smoke.
 Tags: [[Scotch]]; [[Single malt]]; [[Highland Park]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: lemon; vanilla; leather; oak; peat smoke
 Flavour_taste: citrus; vanilla; nutmeg; black pepper; oak
@@ -9,7 +11,7 @@ Age: 17 years
 ABV: 47.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148577&fid=3231&url=https://www.masterofmalt.com/whiskies/highland-park/highland-park-17-year-old-between-you-and-i-by-laila-gohar-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148577
+Buy_url: https://www.masterofmalt.com/whiskies/highland-park/highland-park-17-year-old-between-you-and-i-by-laila-gohar-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/highland-park/highland-park-17-year-old-between-you-and-i-by-laila-gohar-whisky.jpg
 
 Highland Park created this 17-year-old Orkney single malt in collaboration with artist Laila Gohar. It spent 11 years in refill casks before further maturation in new American oak.

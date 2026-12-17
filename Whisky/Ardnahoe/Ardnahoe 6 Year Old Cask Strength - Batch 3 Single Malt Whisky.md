@@ -1,12 +1,14 @@
 Title: Ardnahoe 6 Year Old Cask Strength - Batch 3 Single Malt Whisky
 Summary: A cask-strength Islay single malt balancing coastal peat with vanilla, fruit and a citrus-tinged finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: peat smoke; sea salt; cocoa; vanilla
 Flavour_taste: vanilla; caramel; peat smoke
 Flavour_finish: peat smoke; citrus
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=149072&fid=3231&url=https://www.masterofmalt.com/whiskies/ardnahoe/ardnahoe-6-year-old-cask-strength-batch-3-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=149072
+Buy_url: https://www.masterofmalt.com/whiskies/ardnahoe/ardnahoe-6-year-old-cask-strength-batch-3-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardnahoe/ardnahoe-6-year-old-cask-strength-batch-3-whisky.jpg
 
 Ardnahoe’s third Cask Strength batch is a six-year-old Islay single malt matured exclusively in first-fill bourbon barrels. Bottled at 60.4% ABV, it has no added colouring and is not chill-filtered.

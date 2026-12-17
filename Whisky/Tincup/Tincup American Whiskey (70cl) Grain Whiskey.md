@@ -1,6 +1,8 @@
 Title: Tincup American Whiskey (70cl)
 Summary: An American whiskey blend with citrus and pepper on the nose, sweet grain and rye spice on the palate, and a clean finish.
 Tags: [[American whiskey]], [[Tincup]]
+Country: United States
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: citrus; black pepper; ginger
 Flavour_taste: rye spice; cinnamon; caramel; apple
@@ -8,7 +10,7 @@ Flavour_finish: rye spice; cinnamon; caramel
 ABV: 42%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=43354&fid=3231&url=https://www.masterofmalt.com/whiskies/tincup/tincup-american-whiskey-70cl/?&countryCodeShort=GB&currencyCode=GBP&sku=43354
+Buy_url: https://www.masterofmalt.com/whiskies/tincup/tincup-american-whiskey-70cl/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tincup/tincup-american-whiskey-70cl.jpg
 
 Tincup American Whiskey blends high-rye straight bourbon with Colorado single malt. Both components are aged in charred oak barrels, and the blend is brought to bottling strength with Rocky Mountain water.

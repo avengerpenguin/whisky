@@ -1,6 +1,8 @@
 Title: The Legendary Silkie Irish Blended Whiskey
 Summary: A softly textured Irish blend with orchard fruit, honey and a restrained touch of peat smoke.
 Tags: [[Irish]]; [[Blended whiskey]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: apple; malt; honey
 Flavour_taste: honey; orange; ginger; caramel
@@ -8,7 +10,7 @@ Flavour_finish: caramel; peat smoke
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=96559&fid=3231&url=https://www.masterofmalt.com/whiskies/sliabh-liag/the-legendary-silkie-irish-whiskey-46/?&countryCodeShort=GB&currencyCode=GBP&sku=96559
+Buy_url: https://www.masterofmalt.com/whiskies/sliabh-liag/the-legendary-silkie-irish-whiskey-46/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/sliabh-liag/the-legendary-silkie-irish-whiskey-46.jpg
 
 The Legendary Silkie is an Irish blend from Sliabh Liag Distillers, bringing together grain whiskey and double- and triple-distilled malts, including a little peated malt. It is bottled at 46% ABV without chill filtration.

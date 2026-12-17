@@ -1,6 +1,8 @@
 Title: Chivas Regal 12 Year Old Blended Whisky
 Summary: A blended Scotch with orchard fruit, honeyed sweetness and a gently peppery finish.
 Tags: [[Scotch]], [[Blended whisky]]
+Country: Scotland
+Style: Blended whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; vanilla; lemon; toffee
 Flavour_taste: honey; vanilla; hazelnut; butterscotch; malt; caramel
@@ -9,7 +11,7 @@ Age: 12 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1923&fid=3231&url=https://www.masterofmalt.com/whiskies/chivas-regal-12-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1923
+Buy_url: https://www.masterofmalt.com/whiskies/chivas-regal-12-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/chivas-regal-12-year-old-whisky.jpg
 
 Chivas Regal 12 brings malt and grain whiskies together in a rounded, sweet-leaning blend. Strathisla single malt and Strathclyde single grain are among its components.

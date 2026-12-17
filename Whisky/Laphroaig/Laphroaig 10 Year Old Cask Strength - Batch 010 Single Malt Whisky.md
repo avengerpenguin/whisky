@@ -1,6 +1,8 @@
 Title: Laphroaig 10 Year Old Cask Strength - Batch 010 Single Malt Whisky
 Summary: A powerful Islay single malt balancing medicinal peat smoke with vanilla, cocoa and sweet malt.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; coastal
 Flavour_nose: peat smoke; iodine; vanilla; lemon
 Flavour_taste: peat smoke; cocoa; liquorice; honey
@@ -11,7 +13,7 @@ Age: 10 years
 ABV: 58%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=82217&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=82217
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-10-year-old-cask-strength-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-10-year-old-cask-strength-batch-010-whisky.jpg
 
 Batch 010 brings Laphroaig’s medicinal, maritime character to the fore at cask strength. Its smoky intensity is tempered by sweetness rather than hidden by it.

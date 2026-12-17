@@ -1,6 +1,8 @@
 Title: Wight Whisky Signature Malt Blend Blended Malt Whisky
 Summary: A light, sweet blended malt with vanilla, dried fruit and a honeyed finish.
 Tags: [[English whisky]]; [[Blended malt]]
+Country: England
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; honey; cinnamon; oak
 Flavour_taste: dried fruit; vanilla; toffee; oak
@@ -8,7 +10,7 @@ Flavour_finish: honey
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148569&fid=3231&url=https://www.masterofmalt.com/whiskies/wight-whisky/isle-of-wight-signature-malt-blend-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148569
+Buy_url: https://www.masterofmalt.com/whiskies/wight-whisky/isle-of-wight-signature-malt-blend-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wight-whisky/isle-of-wight-signature-malt-blend-whisky.jpg
 
 Wight Whisky’s Signature Malt Blend brings together the distillery’s Isle of Wight single malt with other single malts sourced across the UK. Bottled at 40% ABV, it leans towards a light, rounded style.

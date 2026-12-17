@@ -1,6 +1,8 @@
 Title: SPEY Royal Choice Single Malt Whisky
 Summary: A rich Speyside single malt with toffee, fruit, oak and warming spice.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: toffee; dried fruit; oak; orange
 Flavour_taste: butterscotch; orange; dried fruit; cinnamon; oak
@@ -9,7 +11,7 @@ Distillery: Speyside Distillery
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=34791&fid=3231&url=https://www.masterofmalt.com/whiskies/speyside/spey-royal-choice-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=34791
+Buy_url: https://www.masterofmalt.com/whiskies/speyside/spey-royal-choice-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/speyside/spey-royal-choice-whisky.jpg
 
 SPEY Royal Choice is a single malt from Speyside Distillery, presented in a wooden box and originally produced under licence for Historic Royal Palaces. Its profile brings together rich fruit, confectionery sweetness and spice.

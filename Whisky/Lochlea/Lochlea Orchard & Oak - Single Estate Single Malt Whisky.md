@@ -1,6 +1,8 @@
 Title: Lochlea Orchard & Oak - Single Estate Single Malt Whisky
 Summary: An apple-led Lowland single malt with grassy freshness, buttery sweetness and gentle oak spice.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; butterscotch
 Flavour_taste: apple; caramel; honey; oak
@@ -8,7 +10,7 @@ Flavour_finish: oak; citrus; apple
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142501&fid=3231&url=https://www.masterofmalt.com/whiskies/lochlea/lochlea-single-estate-orchard-and-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142501
+Buy_url: https://www.masterofmalt.com/whiskies/lochlea/lochlea-single-estate-orchard-and-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/lochlea/lochlea-single-estate-orchard-and-oak-whisky.jpg
 
 Lochlea makes Orchard & Oak with barley grown on its Ayrshire farm. This single estate malt is matured in first-fill bourbon, virgin American oak and Calvados casks, then bottled at natural colour without chill filtration.

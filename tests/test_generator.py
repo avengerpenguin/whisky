@@ -5,13 +5,50 @@ from unittest.mock import patch
 
 import pytest
 
-with patch.dict(os.environ, {"OPENAI_API_KEY": "test"}):
+with patch.dict(os.environ, {"LITELLM_MASTER_KEY": "test"}):
     from generation import generator
 
 from langchain_core.runnables import RunnableLambda
 from langchain_core.messages import AIMessage, AIMessageChunk
 from langchain_core.tools import tool
 from langgraph.graph import END, START, MessagesState, StateGraph
+
+
+ARTICLE = "Title: Example\nCountry: Multinational\nStyle: Blended malt whisky\nTags: [[Example]]\n\nReview."
+DIRECT_ARTICLE = "Buy_url: https://www.masterofmalt.com/whiskies/exact-bottle/\n" + ARTICLE
+TRACKING_ARTICLE = "Buy_url: https://go.adt253.net/t/t?as=2141145750\n" + ARTICLE
+
+
+@pytest.mark.parametrize(("country", "style", "tags"), [
+    ("Scotland", "Blended malt whisky", "[[Scotch]]; [[Blended malt]]"),
+    ("Japan", "Single malt whisky", "[[Japanese]]; [[Single malt]]"),
+    ("Ireland", "Single pot still whiskey", "[[Irish]]"),
+    ("United States", "Single malt whiskey", "[[Single malt]]"),
+    ("Multinational", "Blended malt whisky", "[[Blended malt]]"),
+])
+def test_accepts_consistent_buyer_metadata(country, style, tags):
+    output = f"Title: Example\nCountry: {country}\nStyle: {style}\nTags: {tags}\n\nBody."
+    assert generator.buyer_metadata_problem(output) is None
+
+
+@pytest.mark.parametrize(("frontmatter", "problem"), [
+    ("Style: Blended whisky", "missing or empty Country"),
+    ("Country: Unknown\nStyle: Blended whisky", "Country: Unknown must be resolved"),
+    ("Country: Scotland\nStyle: uNkNoWn", "Style: Unknown must be resolved"),
+    ("Country: Japan\nStyle:", "missing or empty Style"),
+    ("Country: Japan\ncountry: Unknown\nStyle: Blended whisky", "duplicate Country"),
+    ("Country: Multinational\nStyle: Blended whisky\nTags: [[Japanese whisky]]", "conflicts with Country"),
+    ("Country: Japan\nStyle: Blended whisky\nTags: [[Japanese]], [[Scotch]]", "conflicts with Country"),
+    ("Country: Japan\nStyle: Blended whisky\nTags: [[Example]]", "requires the Japanese buyer tag"),
+    ("Country: Taiwan\nStyle: Single malt whisky\nTags: [[Example]]", "requires the Single malt buyer tag"),
+    ("Country: Multinational\nStyle: Blended malt whisky\nTags: [[Single malt]]", "conflicts with Style"),
+    ("Country: Scotland\nStyle: Blend of single malts\nTags: [[Scotch]]", "canonical single malt Style"),
+    ("Country: Scotland\nStyle: Single malt Scotch whisky\nTags: [[Scotch]]", "canonical single malt Style"),
+])
+def test_rejects_inconsistent_buyer_metadata(frontmatter, problem):
+    # A field in the body must never satisfy the frontmatter contract.
+    output = f"Title: Example\n{frontmatter}\n\nCountry: Japan\nStyle: Single malt whisky"
+    assert problem in generator.buyer_metadata_problem(output)
 
 
 @pytest.mark.asyncio
@@ -43,14 +80,22 @@ class TestGenerator:
         assert "found" in stderr.getvalue()
         assert "Final article" not in stderr.getvalue()
 
-    async def test_plain_model_writes_only_final_response(self):
-        model = RunnableLambda(lambda prompt: AIMessage(content="Plain article"))
+    @pytest.mark.parametrize(("response", "expected"), [
+        (ARTICLE, ARTICLE),
+        (DIRECT_ARTICLE, DIRECT_ARTICLE),
+        (TRACKING_ARTICLE, "NEEDS_REVIEW: Buy_url must use https://www.masterofmalt.com/ (no tracking links)"),
+        ("Title: Example\nStyle: Blended whisky", "NEEDS_REVIEW: missing or empty Country metadata"),
+        (ARTICLE.replace("Multinational", "Unknown"), "NEEDS_REVIEW: Country: Unknown must be resolved before publication"),
+        ("NEEDS_REVIEW: uncertain release", "NEEDS_REVIEW: uncertain release"),
+    ])
+    async def test_plain_model_writes_only_final_response(self, response, expected):
+        model = RunnableLambda(lambda prompt: AIMessage(content=response))
         spec = json.dumps({"prompt": "test", "mcp_config": None})
         with (patch.object(generator, "MODEL", model),
               patch("sys.stdin", io.StringIO(spec)),
               patch("sys.stdout", new_callable=io.StringIO) as stdout):
             await generator.main()
-        assert stdout.getvalue() == "Plain article\n"
+        assert stdout.getvalue() == f"{expected}\n"
 
     async def test_agent_streams_graph_updates_and_returns_final_message(self):
         class Adapter:
@@ -73,7 +118,7 @@ class TestGenerator:
 
         def model(state):
             lookup.invoke({"query": "whisky"})
-            return {"messages": [AIMessage(content="Final article")]}
+            return {"messages": [AIMessage(content=ARTICLE)]}
 
         graph = StateGraph(MessagesState)
         graph.add_node("model", model)
@@ -85,7 +130,7 @@ class TestGenerator:
               patch("sys.stderr", new_callable=io.StringIO) as stderr,
               patch("sys.stdout", new_callable=io.StringIO) as stdout):
             await generator.main()
-        assert stdout.getvalue() == "Final article\n"
+        assert stdout.getvalue() == f"{ARTICLE}\n"
         assert "[tool lookup] input:" in stderr.getvalue()
         assert "[tool lookup] output: found" in stderr.getvalue()
 

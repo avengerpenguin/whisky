@@ -1,6 +1,8 @@
 Title: Two Stacks The First Cut Blended Whiskey
 Summary: A fruity Irish blend with caramel sweetness, gentle spice and a subtle smoky edge.
 Tags: [[Irish]]; [[Blended whiskey]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: honey; vanilla; citrus; stone fruit
 Flavour_taste: caramel; stone fruit; butterscotch; peat smoke
@@ -8,7 +10,7 @@ Flavour_finish: honey; pear; peat smoke
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=112103&fid=3231&url=https://www.masterofmalt.com/whiskies/two-stacks/two-stacks-the-first-cut-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=112103
+Buy_url: https://www.masterofmalt.com/whiskies/two-stacks/two-stacks-the-first-cut-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/two-stacks/two-stacks-the-first-cut-whiskey.jpg
 
 Two Stacks The First Cut brings grain, malt and pot still whiskeys together in an Irish blend bottled at 43% ABV. Its sweetness and fruit are set against a restrained touch of smoke.

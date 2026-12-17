@@ -1,12 +1,14 @@
 Title: Arran 10 Year Old Single Malt Whisky
 Summary: A fruit-led island single malt with citrus, apple and malty sweetness, followed by a gently spiced finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: citrus; honey; liquorice; butterscotch
 Flavour_taste: citrus; apple; malt; oak
 Flavour_finish: hazelnut; cinnamon; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=1743&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/arran-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=1743
+Buy_url: https://www.masterofmalt.com/whiskies/arran/arran-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/arran-10-year-old-whisky.jpg
 
 Arran 10 Year Old is a single malt from Lochranza Distillery on the Isle of Arran. Bottled at 46% ABV in a 70cl bottle, it is non-chill filtered and naturally coloured.

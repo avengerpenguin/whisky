@@ -1,6 +1,8 @@
 Title: Highland Park 20 Year Old – Whiskyland Chapter Sixteen (Decadent Drinks)
 Summary: A multi-vintage Orkney single malt with honey, gentle smoke and a savoury, sherried edge.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; coastal
 Flavour_nose: honey; peat smoke; sherry; leather
 Flavour_taste: liquorice; walnut; honey; black pepper; peat smoke
@@ -11,7 +13,7 @@ Bottle_size: 70cl
 Distillery: Highland Park
 Bottler: Decadent Drinks
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=141632&fid=3231&url=https://www.masterofmalt.com/whiskies/highland-park/highland-park-20-year-old-whiskyland-chapter-sixteen-decadent-drinks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=141632
+Buy_url: https://www.masterofmalt.com/whiskies/highland-park/highland-park-20-year-old-whiskyland-chapter-sixteen-decadent-drinks-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/highland-park/highland-park-20-year-old-whiskyland-chapter-sixteen-decadent-drinks-whisky.jpg
 
 Decadent Drinks’ Chapter Sixteen marries Highland Park from a 2005 first-fill sherry hogshead with a 1997 refill hogshead. The result is a 20-year-old single malt bottled at its natural marrying strength.

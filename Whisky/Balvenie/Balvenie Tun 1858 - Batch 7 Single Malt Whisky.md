@@ -1,6 +1,8 @@
 Title: Balvenie Tun 1858 - Batch 7 Single Malt Whisky
 Summary: A rich Speyside single malt with vanilla, sherry sweetness and a gently drying finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: malt; citrus; vanilla; cinnamon; dried fruit
 Flavour_taste: sherry; caramel; vanilla; dark chocolate; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: malt; vanilla; oak; honey
 ABV: 52.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142645&fid=3231&url=https://www.masterofmalt.com/whiskies/balvenie/balvenie-tun-1858-batch-7-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142645
+Buy_url: https://www.masterofmalt.com/whiskies/balvenie/balvenie-tun-1858-batch-7-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/balvenie/balvenie-tun-1858-batch-7-whisky.jpg
 
 Balvenie Tun 1858 Batch 7 is a Speyside single malt married in the distillery’s numbered tun. Bottled at 52.1% ABV, it was the final release in the Tun 1858 series.

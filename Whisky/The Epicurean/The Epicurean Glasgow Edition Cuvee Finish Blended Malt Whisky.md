@@ -1,6 +1,8 @@
 Title: The Epicurean Glasgow Edition Cuvée Finish Blended Malt Whisky
 Summary: A wine-cask-finished Lowland blended malt with orchard fruit, citrus and a gently spiced finish.
 Tags: [[Scotch]]; [[Blended malt]]; [[Lowland]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: orange; apple; vanilla
 Flavour_taste: apple; pear; almond; vanilla; citrus; oak
@@ -8,7 +10,7 @@ Flavour_finish: mint
 ABV: 50.4%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128243&fid=3231&url=https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-glasgow-edition-cuvee-finish-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128243
+Buy_url: https://www.masterofmalt.com/whiskies/the-epicurean/the-epicurean-glasgow-edition-cuvee-finish-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-epicurean/the-epicurean-glasgow-edition-cuvee-finish-whisky.jpg
 
 Douglas Laing’s Glasgow Edition brings together Lowland single malts and finishes the blend in French ex-cuvée oak casks. It is bottled at cask strength.

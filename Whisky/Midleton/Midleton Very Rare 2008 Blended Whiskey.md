@@ -1,12 +1,14 @@
 Title: Midleton Very Rare 2008 Blended Whiskey
 Summary: A 2008 Irish blend with vanilla, fruit and coffee on the nose, a silky palate and an oak-led finish.
 Tags: [[Irish]]; [[Blended whiskey]]; [[Midleton]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: vanilla; honey; coffee; pear
 Flavour_taste: vanilla; caramel; malt; citrus; oak
 Flavour_finish: oak; malt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=89902&fid=3231&url=https://www.masterofmalt.com/whiskies/midleton/midleton-very-rare-2008-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=89902
+Buy_url: https://www.masterofmalt.com/whiskies/midleton/midleton-very-rare-2008-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/midleton/midleton-very-rare-2008-whiskey.jpg
 
 Midleton Very Rare 2008 is an Irish blended whiskey selected by master distiller Barry Crockett. This 70cl release is bottled at 40% ABV, with no age statement.

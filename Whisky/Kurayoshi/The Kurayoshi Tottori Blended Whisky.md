@@ -1,6 +1,8 @@
 Title: The Kurayoshi Tottori Blended Whisky
 Summary: A delicate blended whisky with orchard fruit, citrus and nutty spice, followed by a refreshing finish.
-Tags: [[Japanese]], [[Blended whisky]]
+Country: Japan
+Style: Blended whisky
+Tags: [[Japanese]]; [[Blended whisky]]
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; pear; lemon
 Flavour_taste: stone fruit; almond; black pepper
@@ -8,7 +10,7 @@ Flavour_finish: honey; almond; lemon
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=110848&fid=3231&url=https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-tottori-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=110848
+Buy_url: https://www.masterofmalt.com/whiskies/kurayoshi/the-kurayoshi-tottori-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kurayoshi/the-kurayoshi-tottori-whisky.jpg
 
 The Tottori is a malt and grain blend from Matsui Shuzo, bottled at 43% ABV. The producer lists white oak casks and describes a refreshing finish.

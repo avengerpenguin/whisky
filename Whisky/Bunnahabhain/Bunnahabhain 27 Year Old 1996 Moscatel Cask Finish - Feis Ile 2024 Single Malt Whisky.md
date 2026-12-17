@@ -1,6 +1,8 @@
 Title: Bunnahabhain 27 Year Old 1996 Moscatel Cask Finish - Fèis Ìle 2024
 Summary: A floral, fruit-led Islay single malt with a nine-year Moscatel cask finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]; [[Bunnahabhain]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: citrus; almond; vanilla
 Flavour_taste: malt; oak
@@ -11,7 +13,7 @@ Vintage: 1996
 ABV: 46.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148127&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-27-year-old-moscatel-cask-finish-feis-ile-2024-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148127
+Buy_url: https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-27-year-old-moscatel-cask-finish-feis-ile-2024-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-27-year-old-moscatel-cask-finish-feis-ile-2024-whisky.jpg
 
 Bunnahabhain distilled this Islay single malt in 1996 and released it for Fèis Ìle 2024. The 27-year-old whisky spent nine years finishing in a Moscatel sherry cask and was bottled at cask strength, with 264 bottles produced.

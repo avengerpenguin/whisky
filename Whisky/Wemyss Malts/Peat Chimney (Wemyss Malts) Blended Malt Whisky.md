@@ -1,6 +1,8 @@
 Title: Peat Chimney (Wemyss Malts) Blended Malt Whisky
 Summary: A smoky blended malt Scotch with fruit, coffee and a gently sweet finish.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: smoky; sweet; fruity; coastal
 Flavour_nose: peat smoke; stone fruit; orange
 Flavour_taste: peat smoke; coffee; apple; caramel
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke; dark chocolate
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=42431&fid=3231&url=https://www.masterofmalt.com/whiskies/wemyss-malts/peat-chimney-wemyss-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=42431
+Buy_url: https://www.masterofmalt.com/whiskies/wemyss-malts/peat-chimney-wemyss-malts-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wemyss-malts/peat-chimney-wemyss-malts-whisky.jpg
 
 Peat Chimney is a non-chill-filtered blended malt from Wemyss Malts. Its smoke is balanced by fruit and sweetness, with a subtle coastal character.

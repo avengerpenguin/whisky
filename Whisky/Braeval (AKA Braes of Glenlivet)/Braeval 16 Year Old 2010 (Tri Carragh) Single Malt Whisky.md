@@ -1,6 +1,8 @@
 Title: Braeval 16 Year Old 2010 (Tri Carragh) Single Malt Whisky
 Summary: A high-strength Speyside single malt with orchard fruit, berries and a delicate smoky finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; smoky
 Flavour_nose: apple; orange; berries
 Flavour_taste: berries; caramel
@@ -11,7 +13,7 @@ Age: 16 years
 ABV: 62.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146428&fid=3231&url=https://www.masterofmalt.com/whiskies/braeval-aka-braes-of-glenlivet/braeval-16-year-old-2010-tri-carragh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146428
+Buy_url: https://www.masterofmalt.com/whiskies/braeval-aka-braes-of-glenlivet/braeval-16-year-old-2010-tri-carragh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/braeval-aka-braes-of-glenlivet/braeval-16-year-old-2010-tri-carragh-whisky.jpg
 
 Tri Carragh’s independently bottled Braeval was distilled in 2010 and finished for seven months in a second-fill red wine octave. The release yielded 92 bottles at 62.7% ABV.

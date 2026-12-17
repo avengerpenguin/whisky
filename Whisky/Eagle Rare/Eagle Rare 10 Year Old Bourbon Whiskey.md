@@ -1,6 +1,8 @@
 Title: Eagle Rare 10 Year Old Bourbon Whiskey
 Summary: A Kentucky straight bourbon with a sweet, citrus-tinged nose, a nutty cocoa palate and a dry, lingering finish.
 Tags: [[Bourbon]]; [[American whiskey]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet
 Flavour_nose: toffee; orange; honey; oak; leather
 Flavour_taste: almond; cocoa; honey; walnut
@@ -10,7 +12,7 @@ ABV: 45%
 Bottle_size: 70cl
 Distillery: Buffalo Trace
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=24649&fid=3231&url=https://www.masterofmalt.com/whiskies/eagle-rare/eagle-rare-10-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=24649
+Buy_url: https://www.masterofmalt.com/whiskies/eagle-rare/eagle-rare-10-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/eagle-rare/eagle-rare-10-year-old-whisky.jpg
 
 Eagle Rare 10 Year Old is a Kentucky straight bourbon from Buffalo Trace, aged for at least a decade and bottled here at 45% ABV.

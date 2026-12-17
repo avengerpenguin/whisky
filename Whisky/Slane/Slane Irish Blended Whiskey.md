@@ -1,6 +1,8 @@
 Title: Slane Irish Blended Whiskey
 Summary: A triple-casked Irish blend with caramel sweetness, spice and dried fruit.
 Tags: [[Irish]]
+Country: Ireland
+Style: Blended whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: caramel; butterscotch; vanilla; oak; ginger
 Flavour_taste: caramel; vanilla; butterscotch; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: dried fruit
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=64767&fid=3231&url=https://www.masterofmalt.com/whiskies/slane/slane-irish-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=64767
+Buy_url: https://www.masterofmalt.com/whiskies/slane/slane-irish-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/slane/slane-irish-whiskey.jpg
 
 Slane’s core Irish blend brings together whiskey matured in virgin, seasoned and sherry casks. Its profile moves from sweet, toasted aromas through a spicy palate to a lingering dried-fruit finish.

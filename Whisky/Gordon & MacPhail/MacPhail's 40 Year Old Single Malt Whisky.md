@@ -1,6 +1,8 @@
 Title: MacPhail's 40 Year Old Single Malt Whisky
 Summary: A mature single malt with fruit, chocolate and oak, finishing on a nutty note.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sherried
 Flavour_nose: dried fruit; citrus; leather; sherry
 Flavour_taste: dried fruit; orange; oak
@@ -10,7 +12,7 @@ ABV: 46%
 Bottle_size: 70cl
 Bottler: Gordon & MacPhail
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142877&fid=3231&url=https://www.masterofmalt.com/whiskies/gordon-and-macphail/macphails-40-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142877
+Buy_url: https://www.masterofmalt.com/whiskies/gordon-and-macphail/macphails-40-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/gordon-and-macphail/macphails-40-year-old-whisky.jpg
 
 Gordon & MacPhail’s MacPhail’s 40 Year Old is a single malt Scotch whisky from an undisclosed distillery. Its profile moves from fruit and spice towards chocolate, oak and a nutty finish.

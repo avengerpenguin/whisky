@@ -1,6 +1,8 @@
 Title: Caol Ila 15 Year Old 2011 – North Star Spirits Cask Series 28
 Summary: A briny, smoky Islay whisky with a sweet streak and a charred edge.
 Tags: [[Scotch]], [[Single malt]], [[Caol Ila]], [[Islay]], [[North Star Spirits]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; sea salt; lemon
 Flavour_taste: peat smoke; citrus
@@ -8,7 +10,7 @@ Flavour_finish: orange; peat smoke
 ABV: 49.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=147493&fid=3231&url=https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-15-year-old-2011-north-star-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=147493
+Buy_url: https://www.masterofmalt.com/whiskies/caol-ila/caol-ila-15-year-old-2011-north-star-spirits-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caol-ila/caol-ila-15-year-old-2011-north-star-spirits-whisky.jpg
 
 Distilled at [Caol Ila]({tag}caol ila) in 2011, this Islay [single malt]({tag}single malt) [Scotch]({tag}scotch) spent 15 years in a refill hogshead. North Star Spirits bottled it in 2026 for Cask Series 28, with an outturn of 300 bottles.

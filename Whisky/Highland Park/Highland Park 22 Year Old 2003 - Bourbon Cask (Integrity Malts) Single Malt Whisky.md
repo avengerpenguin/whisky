@@ -1,6 +1,8 @@
 Title: Highland Park 22 Year Old 2003 - Bourbon Cask (Integrity Malts) Single Malt Whisky
 Summary: An independently bottled Highland Park with orchard fruit, sweet stone fruit and a delicate smoky finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: black pepper
 Flavour_taste: stone fruit; citrus
@@ -11,7 +13,7 @@ Age: 22 years
 ABV: 47.7%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145487&fid=3231&url=https://www.masterofmalt.com/whiskies/highland-park/highland-park-22-year-old-2003-bourbon-cask-integrity-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145487
+Buy_url: https://www.masterofmalt.com/whiskies/highland-park/highland-park-22-year-old-2003-bourbon-cask-integrity-malts-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/highland-park/highland-park-22-year-old-2003-bourbon-cask-integrity-malts-whisky.jpg
 
 Distilled at Highland Park in 2003, this single malt was matured in a refill bourbon barrel and bottled by Integrity Malts in 2025. The single cask yielded 133 bottles.

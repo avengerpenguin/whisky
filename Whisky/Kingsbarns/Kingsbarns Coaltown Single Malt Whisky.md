@@ -1,6 +1,8 @@
 Title: Kingsbarns Coaltown Single Malt Whisky
 Summary: A fruity Lowland single malt with delicate smoke from ex-peated casks.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: banana; peat smoke; lemon; vanilla
 Flavour_taste: citrus; vanilla; leather; oak
@@ -8,7 +10,7 @@ Flavour_finish: caramel; toffee; wood smoke; apple
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=135447&fid=3231&url=https://www.masterofmalt.com/whiskies/kingsbarns/kingsbarns-coaltown-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=135447
+Buy_url: https://www.masterofmalt.com/whiskies/kingsbarns/kingsbarns-coaltown-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kingsbarns/kingsbarns-coaltown-whisky.jpg
 
 Kingsbarns Coaltown is a Lowland single malt matured entirely in casks that previously held peated whisky. Bottled at 46% ABV, it is non-chill filtered and naturally coloured.

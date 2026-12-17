@@ -10,8 +10,8 @@ Flavour_nose: dried fruit; sherry; oak
 Flavour_taste: dried fruit; honey; malt; vanilla
 Flavour_finish: oak; sherry
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenfarclas-12-year-old-whisky.jpg
-Buy_retailer: The Whisky Barrel
-Buy_url: https://www.thewhiskybarrel.com/products/glenfarclas-12-year-old
+Buy_retailer: Master of Malt
+Buy_url: https://www.masterofmalt.com/whiskies/glenfarclas-12-year-old-whisky/
 
 Glenfarclas 12 Year Old offers a measured route into the distillery’s sherried style, with fresh fruit, gentle spice and a fuller texture than the youngest expression in its aged range.
 

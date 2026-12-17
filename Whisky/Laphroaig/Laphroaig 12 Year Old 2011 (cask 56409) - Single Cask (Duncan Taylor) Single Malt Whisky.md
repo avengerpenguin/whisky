@@ -1,12 +1,14 @@
 Title: Laphroaig 12 Year Old 2011 (cask 56409) - Single Cask (Duncan Taylor) Single Malt Whisky
 Summary: An independent Islay single malt with medicinal peat smoke, cooked fruit and vanilla.
 Tags: [[Scotch]], [[Single malt]], [[Laphroaig]], [[Islay]], [[Duncan Taylor]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; fruity; sweet
 Flavour_nose: peat smoke
 Flavour_taste: peat smoke; vanilla
 Flavour_finish: peat smoke
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=136484&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-12-year-old-2011-cask-56409-single-cask-duncan-taylor-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=136484
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-12-year-old-2011-cask-56409-single-cask-duncan-taylor-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-12-year-old-2011-cask-56409-single-cask-duncan-taylor-whisky.jpg
 
 Distilled at [Laphroaig]({tag}laphroaig) in 2011, this [single malt]({tag}single malt) [Scotch]({tag}scotch) was bottled by Duncan Taylor in 2024. Cask 56409 yielded 237 bottles at 12 years old and 54.4% ABV.

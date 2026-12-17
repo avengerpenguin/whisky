@@ -1,12 +1,14 @@
 Title: Spearhead Grain Whisky
 Summary: A sweet, fruit-led single grain Scotch with vanilla, apple and citrus notes.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: berries; vanilla; caramel; dark chocolate
 Flavour_taste: apple; citrus; vanilla; butterscotch
 Flavour_finish: vanilla; apple
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=111860&fid=3231&url=https://www.masterofmalt.com/whiskies/spearhead/spearhead-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=111860
+Buy_url: https://www.masterofmalt.com/whiskies/spearhead/spearhead-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/spearhead/spearhead-whisky.jpg
 
 Spearhead is a single grain Scotch made at Loch Lomond Distillery from 100% malted barley. Continuous distillation in a Coffey still puts it in the single grain category, despite its all-barley mash.

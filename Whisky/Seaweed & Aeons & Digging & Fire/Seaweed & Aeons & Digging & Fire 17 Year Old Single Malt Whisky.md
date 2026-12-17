@@ -1,12 +1,14 @@
 Title: Seaweed & Aeons & Digging & Fire 17 Year Old Single Malt Whisky
 Summary: A smoky single malt with creamy vanilla, fruit and a charred, malty finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: peat smoke; toffee; oak; vanilla
 Flavour_taste: vanilla; malt; peat smoke; stone fruit; apple
 Flavour_finish: malt; oak; caramel; stone fruit
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125429&fid=3231&url=https://www.masterofmalt.com/whiskies/seaweed-and-aeons-and-digging-and-fire/seaweed-and-aeons-and-digging-and-fire-17-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125429
+Buy_url: https://www.masterofmalt.com/whiskies/seaweed-and-aeons-and-digging-and-fire/seaweed-and-aeons-and-digging-and-fire-17-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/seaweed-and-aeons-and-digging-and-fire/seaweed-and-aeons-and-digging-and-fire-17-year-old-whisky.jpg
 Age: 17 years
 ABV: 40%

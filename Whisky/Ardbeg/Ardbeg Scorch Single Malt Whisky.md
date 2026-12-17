@@ -1,6 +1,8 @@
 Title: Ardbeg Scorch Single Malt Whisky
 Summary: A smoky Islay single malt with liquorice, spice and a long, sooty finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky
 Flavour_nose: peat smoke; clove
 Flavour_taste: peat smoke; liquorice; clove
@@ -8,7 +10,7 @@ Flavour_finish: peat smoke
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=109753&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-scorch-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=109753
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-scorch-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-scorch-whisky.jpg
 
 Ardbeg Scorch was released for Ardbeg Day in 2021. This Islay single malt was matured in heavily charred ex-bourbon casks and bottled at 46% ABV.

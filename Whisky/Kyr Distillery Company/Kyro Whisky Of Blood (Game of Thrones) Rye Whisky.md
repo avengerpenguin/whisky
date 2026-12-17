@@ -1,6 +1,8 @@
 Title: Kyrö Whisky of Blood (Game of Thrones) Rye Whisky
 Summary: A Finnish malted rye whisky with orchard fruit, creamy sweetness and gentle spice.
 Tags: [[Finnish whisky]]; [[Rye whisky]]
+Country: Finland
+Style: Rye whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; stone fruit
 Flavour_taste: stone fruit; rye spice; vanilla; caramel
@@ -8,7 +10,7 @@ Flavour_finish: rye spice; vanilla; nutmeg
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=146674&fid=3231&url=https://www.masterofmalt.com/whiskies/kyro/kyro-whisky-of-blood-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=146674
+Buy_url: https://www.masterofmalt.com/whiskies/kyro/kyro-whisky-of-blood-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/kyro/kyro-whisky-of-blood-whisky.jpg
 
 Kyrö’s Whisky of Blood is a limited-edition Game of Thrones release made in Finland from 100% malted rye. It was matured in ex-bourbon and French oak casks and bottled at 46% ABV.

@@ -1,6 +1,8 @@
 Title: Jack Daniel's No. 27 Gold Tennessee Whiskey
 Summary: A double-mellowed Tennessee whiskey with maple sweetness, toasted oak and a gentle finish.
 Tags: [[American whiskey]]; [[Tennessee whiskey]]
+Country: United States
+Style: Tennessee whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; oak; banana
 Flavour_taste: caramel; vanilla; cinnamon
@@ -8,7 +10,7 @@ Flavour_finish: honey; caramel
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=44990&fid=3231&url=https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-no-27-gold-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=44990
+Buy_url: https://www.masterofmalt.com/whiskies/jack-daniels/jack-daniels-no-27-gold-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/jack-daniels/jack-daniels-no-27-gold-whiskey.jpg
 
 Jack Daniel’s No. 27 Gold starts with the same mash bill as Old No. 7. It is matured in new charred American oak, finished in maple barrels and charcoal mellowed a second time before bottling.

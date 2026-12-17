@@ -11,7 +11,7 @@ Flavour_taste: honey; orange; cinnamon; oak
 Flavour_finish: citrus; oak; toffee
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glengoyne/glengoyne-12-year-old-whisky.jpg
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534580&as=2141145750&t=2&tk=1&url=https://www.masterofmalt.com/whiskies/glengoyne/glengoyne-12-year-old-whisky/
+Buy_url: https://www.masterofmalt.com/whiskies/glengoyne/glengoyne-12-year-old-whisky/
 
 Glengoyne 12 Year Old is an unpeated Highland single malt matured in hand-selected sherry casks, with orchard fruit, honeyed sweetness and toasted malt at its centre.
 

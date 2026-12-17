@@ -1,6 +1,8 @@
 Title: Bushmills 10 Year Old Single Malt Whiskey
 Summary: A light Irish single malt with honey, vanilla and fruit, followed by a crisp, gently drying finish.
 Tags: [[Irish]]; [[Single malt]]
+Country: Ireland
+Style: Single malt whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; citrus; vanilla; banana
 Flavour_taste: vanilla; malt; apple; stone fruit
@@ -9,7 +11,7 @@ Age: 10 years
 ABV: 40%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=2684&fid=3231&url=https://www.masterofmalt.com/whiskies/bushmills/bushmills-10-year-old-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=2684
+Buy_url: https://www.masterofmalt.com/whiskies/bushmills/bushmills-10-year-old-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bushmills/bushmills-10-year-old-whiskey.jpg
 
 Bushmills 10 Year Old is a triple-distilled Irish single malt made from malted barley. It spends at least ten years in bourbon and sherry casks, emerging as a light, fruit-led whiskey with a soft sweetness.

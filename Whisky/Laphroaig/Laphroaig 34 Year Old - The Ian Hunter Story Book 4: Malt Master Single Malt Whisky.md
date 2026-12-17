@@ -1,6 +1,8 @@
 Title: Laphroaig 34 Year Old - The Ian Hunter Story Book 4: Malt Master Single Malt Whisky
 Summary: A 34-year-old Islay single malt with sweet fruit, peat smoke and a lingering ashy finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: dried fruit; honey; black pepper
 Flavour_taste: peat smoke; honey; stone fruit
@@ -10,7 +12,7 @@ Age: 34 years
 ABV: 46.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121858&fid=3231&url=https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-34-year-old-the-ian-hunter-story-book-4-malt-master-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121858
+Buy_url: https://www.masterofmalt.com/whiskies/laphroaig/laphroaig-34-year-old-the-ian-hunter-story-book-4-malt-master-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/laphroaig/laphroaig-34-year-old-the-ian-hunter-story-book-4-malt-master-whisky.jpg
 
 The fourth chapter of Laphroaig’s Ian Hunter Story honours his role in establishing the distillery’s malting floors. This 34-year-old single malt was aged in American white oak and finished in Oloroso sherry casks.

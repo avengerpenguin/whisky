@@ -1,6 +1,8 @@
 Title: Sagamore High Rye Bourbon Whiskey
 Summary: A Maryland straight bourbon balancing fruit and confectionery sweetness with warming rye spice.
 Tags: [[American whiskey]]; [[Bourbon]]
+Country: United States
+Style: Bourbon whiskey
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; berries; almond
 Flavour_taste: toffee; vanilla; orange; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: caramel; cocoa; rye spice
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148166&fid=3231&url=https://www.masterofmalt.com/whiskies/sagamore-spirit/sagamore-high-rye-bourbon-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=148166
+Buy_url: https://www.masterofmalt.com/whiskies/sagamore-spirit/sagamore-high-rye-bourbon-whiskey/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/sagamore-spirit/sagamore-high-rye-bourbon-whiskey.jpg
 
 Sagamore’s High Rye Bourbon brings Maryland’s rye tradition to straight bourbon. This 43% bottling was aged for six years in new charred American white oak.

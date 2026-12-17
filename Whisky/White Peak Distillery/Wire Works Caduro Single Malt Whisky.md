@@ -1,6 +1,7 @@
 Title: Wire Works Caduro Single Malt Whisky
 Summary: A lightly peated English single malt with orchard fruit, vanilla sweetness and a gently smoky finish.
 Tags: [[Single malt]]; [[English whisky]]
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; smoky
 Flavour_nose: apple; pear; banana; vanilla
 Flavour_taste: orange; honey; malt; oak
@@ -10,7 +11,7 @@ Country: England
 ABV: 46.8%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=125950&fid=3231&url=https://www.masterofmalt.com/whiskies/white-peak-distillery/wire-works-caduro-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=125950
+Buy_url: https://www.masterofmalt.com/whiskies/white-peak-distillery/wire-works-caduro-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/white-peak-distillery/wire-works-caduro-whisky.jpg
 
 White Peak’s Caduro is a lightly peated Derbyshire single malt, matured in first-fill ex-bourbon casks and STR wine barriques. It is bottled at natural colour without chill filtration.

@@ -1,6 +1,8 @@
 Title: Mortlach 20 Year Old 1978 - Rare Malts Single Malt Whisky
 Summary: A cask-strength Speyside single malt balancing fruit and citrus with waxy, savoury and drying notes.
 Tags: [[Scotch]]; [[Single malt]]; [[Mortlach]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity
 Flavour_nose: stone fruit; dried fruit; lemon; oak
 Flavour_taste: apple; dried fruit; lemon; oak
@@ -11,7 +13,7 @@ Bottled: 1998
 ABV: 62.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=16500&fid=3231&url=https://www.masterofmalt.com/whiskies/mortlach/mortlach-20-year-old-1978-rare-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=16500
+Buy_url: https://www.masterofmalt.com/whiskies/mortlach/mortlach-20-year-old-1978-rare-malts-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/mortlach/mortlach-20-year-old-1978-rare-malts-whisky.jpg
 
 Mortlach distilled this single malt in 1978 and bottled it in May 1998 for the Rare Malts Selection. At 62.2% ABV, it is a substantial cask-strength expression.

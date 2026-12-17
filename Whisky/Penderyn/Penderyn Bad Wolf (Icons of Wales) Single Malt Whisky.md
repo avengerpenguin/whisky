@@ -1,6 +1,8 @@
 Title: Penderyn Bad Wolf (Icons of Wales) Single Malt Whisky
 Summary: A 10-year-old Welsh single malt with fruitcake, toffee and a gently spiced finish.
 Tags: [[Welsh whisky]]; [[Single malt]]; [[Penderyn]]
+Country: Wales
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: dried fruit; berries
 Flavour_taste: toffee; almond; orange; oak; sea salt
@@ -9,7 +11,7 @@ Age: 10 years
 Abv: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143427&fid=3231&url=https://www.masterofmalt.com/whiskies/penderyn/penderyn-bad-wolf-icons-of-wales-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=143427
+Buy_url: https://www.masterofmalt.com/whiskies/penderyn/penderyn-bad-wolf-icons-of-wales-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/penderyn/penderyn-bad-wolf-icons-of-wales-whisky.jpg
 
 Penderyn Bad Wolf is the 13th release in the Icons of Wales series, celebrating ten years of Cardiff production company Bad Wolf. The 10-year-old single malt was fully matured in tawny Port pipes.

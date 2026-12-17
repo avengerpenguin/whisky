@@ -1,6 +1,8 @@
 Title: Cameronbridge 16 Year Old 2009 – 100 Proof Grain Edition #3 (Signatory)
 Summary: A high-strength single grain Scotch with caramel, dried fruit and a warming, nutty finish.
 Tags: [[Scotch]]; [[Single grain]]
+Country: Scotland
+Style: Single grain whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: caramel; dried fruit
 Flavour_taste: toffee; oak; dried fruit; vanilla
@@ -12,7 +14,7 @@ Distilled: 2009
 ABV: 57.1%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=138933&fid=3231&url=https://www.masterofmalt.com/whiskies/cameronbridge/cameronbridge-16-year-old-2009-100-proof-grain-edition-3-signatory-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=138933
+Buy_url: https://www.masterofmalt.com/whiskies/cameronbridge/cameronbridge-16-year-old-2009-100-proof-grain-edition-3-signatory-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/cameronbridge/cameronbridge-16-year-old-2009-100-proof-grain-edition-3-signatory-whisky.jpg
 
 Signatory’s third 100 Proof Grain edition is a 16-year-old Cameronbridge single grain, distilled in 2009 and bottled at 57.1% ABV. It spent time in first- and second-fill oloroso sherry butts.

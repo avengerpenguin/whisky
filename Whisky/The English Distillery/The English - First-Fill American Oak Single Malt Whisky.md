@@ -1,6 +1,8 @@
 Title: The English - First-Fill American Oak Single Malt Whisky
 Summary: An English single malt with orchard fruit, buttery cereal and a bright, fruit-led finish.
 Tags: [[English whisky]], [[Single malt]], [[The English Distillery]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: pear; stone fruit
 Flavour_taste: apple; dried fruit
@@ -8,7 +10,7 @@ Flavour_finish: stone fruit; lemon
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=110453&fid=3231&url=https://www.masterofmalt.com/whiskies/the-english-distillery/the-english-first-fill-american-oak-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=110453
+Buy_url: https://www.masterofmalt.com/whiskies/the-english-distillery/the-english-first-fill-american-oak-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-english-distillery/the-english-first-fill-american-oak-whisky.jpg
 
 This English [single malt]({tag}single malt) from [The English Distillery]({tag}the english distillery) was matured in first-fill American oak bourbon casks. Published tasting notes suggest a fruity whisky with a buttery cereal character and a fresh edge.

@@ -1,6 +1,8 @@
 Title: Ledaig 15 Year Old 2010 (Cask 56423) - Woodrow's of Edinburgh
 Summary: A Sauternes-finished Ledaig balancing ashy peat smoke with pineapple, lemon and a tangy creaminess.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity
 Flavour_nose: pineapple; peat smoke
 Flavour_taste: pineapple; lemon; peat smoke; black pepper
@@ -11,7 +13,7 @@ Age: 15 years
 ABV: 52.4%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145324&fid=3231&url=https://www.masterofmalt.com/whiskies/tobermory/ledaig-15-year-old-2010-cask-56423-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145324
+Buy_url: https://www.masterofmalt.com/whiskies/tobermory/ledaig-15-year-old-2010-cask-56423-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tobermory/ledaig-15-year-old-2010-cask-56423-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow's bottled this peated Tobermory single malt from cask 56423. Distilled in 2010 and bottled in 2026, it spent time in a refill butt before a first-fill Sauternes barrique finish. The release yielded 232 bottles.

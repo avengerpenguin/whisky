@@ -1,6 +1,8 @@
 Title: Singleton of Glendullan 14 Year Old (Special Release 2023) Single Malt Whisky
 Summary: A fruity, sweet Speyside single malt with orchard fruit, toffee and a gently spiced finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: apple; pear; honey; vanilla
 Flavour_taste: toffee; apple; nutmeg; citrus
@@ -11,7 +13,7 @@ Age: 14 years
 ABV: 55%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=128150&fid=3231&url=https://www.masterofmalt.com/whiskies/glendullan/singleton-of-glendullan-14-year-old-special-release-2023-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=128150
+Buy_url: https://www.masterofmalt.com/whiskies/glendullan/singleton-of-glendullan-14-year-old-special-release-2023-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glendullan/singleton-of-glendullan-14-year-old-special-release-2023-whisky.jpg
 
 The Silken Gown is Glendullan’s 14-year-old entry in Diageo’s 2023 Special Releases. Bottled at natural cask strength, it was finished in French oak casks that held Chardonnay de Bourgogne.

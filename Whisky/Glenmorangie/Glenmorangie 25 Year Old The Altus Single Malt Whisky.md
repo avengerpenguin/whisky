@@ -1,6 +1,8 @@
 Title: Glenmorangie 25 Year Old The Altus Single Malt Whisky
 Summary: A fruity Highland single malt with floral aromas, orchard fruit and a lingering honeyed finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: honey; stone fruit; pear; vanilla; almond; toffee
 Flavour_taste: orange; apple; pear; stone fruit; almond; banana
@@ -9,7 +11,7 @@ Age: 25 years
 ABV: 43%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142839&fid=3231&url=https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-the-altus-25-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142839
+Buy_url: https://www.masterofmalt.com/whiskies/glenmorangie/glenmorangie-the-altus-25-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenmorangie/glenmorangie-the-altus-25-year-old-whisky.jpg
 
 The Altus is a 25-year-old Highland single malt matured in Glenmorangie’s bespoke bourbon casks. It includes a small portion of whisky finished in Malmsey Madeira wine casks.

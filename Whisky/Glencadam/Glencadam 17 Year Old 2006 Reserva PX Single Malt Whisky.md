@@ -1,12 +1,14 @@
 Title: Glencadam 17 Year Old 2006 Reserva PX Single Malt Whisky
 Summary: A PX-finished Highland single malt with dark fruit, caramel, chocolate and warming spice.
 Tags: [[Scotch]], [[Single malt]], [[Glencadam]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; sherried; fruity
 Flavour_nose: berries; caramel; dark chocolate; walnut
 Flavour_taste: berries; caramel; coffee; cinnamon; oak
 Flavour_finish: dried fruit; coffee; ginger
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132744&fid=3231&url=https://www.masterofmalt.com/whiskies/glencadam/glencadam-17-year-old-2006-reserva-px-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132744
+Buy_url: https://www.masterofmalt.com/whiskies/glencadam/glencadam-17-year-old-2006-reserva-px-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glencadam/glencadam-17-year-old-2006-reserva-px-whisky.jpg
 
 Glencadam distilled this Highland single malt in 2006 and matured it initially in ex-bourbon American oak casks, before finishing it in Pedro Ximénez sherry quarter casks. Bottled at 17 years old and 46% ABV, it is presented at natural colour without chill filtration.

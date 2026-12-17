@@ -1,12 +1,14 @@
 Title: Port Charlotte 21 Year Old 2002 (Cask 1185) - The Single Cask Single Malt Whisky
 Summary: A cask-strength Islay single malt with peat smoke, savoury coastal character and a streak of vanilla sweetness.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; coastal; sweet
 Flavour_nose: peat smoke; vanilla; citrus
 Flavour_taste: peat smoke; vanilla; toffee
 Flavour_finish: peat smoke; vanilla; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=144076&fid=3231&url=https://www.masterofmalt.com/whiskies/bruichladdich/port-charlotte-21-year-old-2002-cask-1185-the-single-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=144076
+Buy_url: https://www.masterofmalt.com/whiskies/bruichladdich/port-charlotte-21-year-old-2002-cask-1185-the-single-cask-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bruichladdich/port-charlotte-21-year-old-2002-cask-1185-the-single-cask-whisky.jpg
 
 Distilled at Bruichladdich in 2002, this Port Charlotte spent 21 years in refill bourbon barrel 1185. The Single Cask bottled it in 2023 at 58.4% ABV, with an outturn of 183 bottles.

@@ -1,6 +1,8 @@
 Title: Glen Moray 18 Year Old - Elgin Heritage Single Malt Whisky
 Summary: A Speyside single malt with baked fruit, toffee and vanilla, balanced by toasted oak and warming spice.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Glen Moray]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: oak; toffee; apple; stone fruit
 Flavour_taste: apple; cinnamon; vanilla; dried fruit
@@ -9,7 +11,7 @@ ABV: 47.2%
 Bottle_size: 70cl
 Age: 18 years
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=62174&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-18-year-old-elgin-heritage-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=62174
+Buy_url: https://www.masterofmalt.com/whiskies/glen-moray/glen-moray-18-year-old-elgin-heritage-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-moray/glen-moray-18-year-old-elgin-heritage-whisky.jpg
 
 Glen Moray’s 18-year-old Elgin Heritage is a Speyside single malt matured in first-fill American oak casks. It is bottled at 47.2% ABV without chill filtration.

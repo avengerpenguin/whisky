@@ -1,6 +1,8 @@
 Title: Tormore 15 Year Old 2010 – WhiskyHeroes (Brave New Spirits)
 Summary: A 15-year-old Speyside single malt with bright green fruit, honeyed sweetness and an ashy finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Speyside]]; [[Tormore]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; citrus; malt; honey
 Flavour_taste: honey; apple; citrus; vanilla
@@ -12,7 +14,7 @@ Vintage: 2010
 ABV: 57.3%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145142&fid=3231&url=https://www.masterofmalt.com/whiskies/tormore/tormore-15-year-old-2010-whiskyheroes-brave-new-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145142
+Buy_url: https://www.masterofmalt.com/whiskies/tormore/tormore-15-year-old-2010-whiskyheroes-brave-new-spirits-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tormore/tormore-15-year-old-2010-whiskyheroes-brave-new-spirits-whisky.jpg
 
 Brave New Spirits bottled this Tormore as *Phantom of the Clock Tower* for its WhiskyHeroes series. Distilled in 2010, it matured for 15 years in a refill bourbon barrel, yielding 232 bottles.

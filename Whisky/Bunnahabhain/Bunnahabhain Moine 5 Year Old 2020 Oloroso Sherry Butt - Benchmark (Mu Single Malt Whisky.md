@@ -1,6 +1,8 @@
 Title: Bunnahabhain Mòine 5 Year Old 2020 Oloroso Sherry Butt - Benchmark (Murray McDavid)
 Summary: A peated Islay single malt with orange and ginger on the nose, a smoky caramel palate and a clove-spiced finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Bunnahabhain]]; [[Murray McDavid]]; [[Islay]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; sherried; fruity; coastal
 Flavour_nose: orange; ginger; malt
 Flavour_taste: caramel; peat smoke
@@ -14,7 +16,7 @@ ABV: 56.8%
 Bottle_size: 70cl
 Cask: 2530043
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=148466&fid=3231&url=https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-moine-5-year-old-2020-oloroso-sherry-butt-benchmark-murray-mcdavid-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=148466
+Buy_url: https://www.masterofmalt.com/whiskies/bunnahabhain/bunnahabhain-moine-5-year-old-2020-oloroso-sherry-butt-benchmark-murray-mcdavid-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/bunnahabhain/bunnahabhain-moine-5-year-old-2020-oloroso-sherry-butt-benchmark-murray-mcdavid-whisky.jpg
 
 Murray McDavid bottled this peated Bunnahabhain for its Benchmark range. Distilled in 2020 and bottled at five years old, the Islay single malt comes from cask 2530043, with an Oloroso sherry butt finish.

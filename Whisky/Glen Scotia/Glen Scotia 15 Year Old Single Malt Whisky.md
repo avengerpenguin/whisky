@@ -1,6 +1,8 @@
 Title: Glen Scotia 15 Year Old Single Malt Whisky
 Summary: A fruity Campbeltown single malt with citrus, baked fruit and spice, followed by a warming, dry finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Campbeltown]]; [[Glen Scotia]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet; coastal
 Flavour_nose: citrus; ginger; apple; stone fruit
 Flavour_taste: stone fruit; caramel; vanilla; oak
@@ -11,7 +13,7 @@ Age: 15 years
 ABV: 46%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=45256&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-15-year-old-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=45256
+Buy_url: https://www.masterofmalt.com/whiskies/glen-scotia/glen-scotia-15-year-old-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-scotia/glen-scotia-15-year-old-whisky.jpg
 
 Glen Scotia 15 Year Old is a Campbeltown single malt matured in American oak casks. Its fruit-forward character is balanced by gentle spice and a coastal note.

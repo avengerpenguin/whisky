@@ -1,6 +1,8 @@
 Title: Arran Smugglers' Series Volume Two - The High Seas Single Malt Whisky
 Summary: A cask-strength Arran single malt with bright fruit, aromatic spice and a thread of smoke.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: citrus; orange; coconut; ginger; wood smoke
 Flavour_taste: apple; mint; citrus; wood smoke
@@ -9,7 +11,7 @@ Distillery: Arran
 ABV: 55.4%
 Size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=58110&fid=3231&url=https://www.masterofmalt.com/whiskies/arran/arran-smugglers-series-volume-two-the-high-seas-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=58110
+Buy_url: https://www.masterofmalt.com/whiskies/arran/arran-smugglers-series-volume-two-the-high-seas-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/arran/arran-smugglers-series-volume-two-the-high-seas-whisky.jpg
 
 The second release in Arran’s Smugglers’ Series brings together rum-cask-matured whisky, peated spirit and whisky from first-fill bourbon barrels. Bottled at natural cask strength, it was limited to 8,700 bottles.

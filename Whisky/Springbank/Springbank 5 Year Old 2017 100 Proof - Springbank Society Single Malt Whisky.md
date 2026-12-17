@@ -1,12 +1,14 @@
 Title: Springbank 5 Year Old 2017 100 Proof - Springbank Society Single Malt Whisky
 Summary: A young Campbeltown single malt with citrus, gentle smoke and a salty edge, bottled for the Springbank Society.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; smoky; fruity; coastal
 Flavour_nose: apple; lemon; vanilla; peat smoke
 Flavour_taste: lemon; oak; caramel; sea salt
 Flavour_finish: citrus; oak; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=132624&fid=3231&url=https://www.masterofmalt.com/whiskies/springbank/springbank-5-year-old-2017-100-proof-springbank-society-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=132624
+Buy_url: https://www.masterofmalt.com/whiskies/springbank/springbank-5-year-old-2017-100-proof-springbank-society-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/springbank/springbank-5-year-old-2017-100-proof-springbank-society-whisky.jpg
 
 Distilled in 2017 and bottled in 2023 for the Springbank Society, this five-year-old single malt was matured in fresh bourbon casks. It comes in a 70cl bottle at 57.1% ABV.

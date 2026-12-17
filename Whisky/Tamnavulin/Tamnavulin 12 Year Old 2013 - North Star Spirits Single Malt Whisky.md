@@ -1,12 +1,14 @@
 Title: Tamnavulin 12 Year Old 2013 - North Star Spirits Single Malt Whisky
 Summary: A 12-year-old Speyside single malt with fruit, confectionery sweetness and a warming finish.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: orange; apple; toffee; vanilla
 Flavour_taste: berries; malt; caramel
 Flavour_finish: cocoa; almond; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145995&fid=3231&url=https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-12-year-old-2013-north-star-spirits-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145995
+Buy_url: https://www.masterofmalt.com/whiskies/tamnavulin/tamnavulin-12-year-old-2013-north-star-spirits-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/tamnavulin/tamnavulin-12-year-old-2013-north-star-spirits-whisky.jpg
 
 North Star Spirits bottled this Tamnavulin single malt for its 10th anniversary. Distilled in 2013 and bottled at 57.9% ABV, the 70cl release involved four refill Pedro Ximénez sherry octaves.

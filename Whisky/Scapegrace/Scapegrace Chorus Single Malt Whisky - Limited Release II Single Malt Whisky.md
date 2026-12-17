@@ -1,12 +1,14 @@
 Title: Scapegrace Chorus Single Malt Whisky - Limited Release II
 Summary: A New Zealand single malt with orchard fruit, caramel and spice, followed by an oaky finish.
 Tags: [[Single malt]]; [[New Zealand]]
+Country: New Zealand
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: orange; oak; cinnamon
 Flavour_taste: pear; apple; caramel; vanilla
 Flavour_finish: berries; mint; oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=121383&fid=3231&url=https://www.masterofmalt.com/whiskies/scapegrace/scapegrace-chorus-single-malt-whisky-limited-release-ii-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=121383
+Buy_url: https://www.masterofmalt.com/whiskies/scapegrace/scapegrace-chorus-single-malt-whisky-limited-release-ii-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/scapegrace/scapegrace-chorus-single-malt-whisky-limited-release-ii-whisky.jpg
 ABV: 46%
 Bottle_size: 70cl

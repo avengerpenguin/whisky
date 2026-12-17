@@ -1,6 +1,8 @@
 Title: Ardbeg Perpetuum - Bicentenary Committee Release Single Malt Whisky
 Summary: A 2015 Islay anniversary release balancing coastal peat with vanilla, chocolate and a smoky, citrus-edged finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Islay]]; [[Ardbeg]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: smoky; sweet; coastal
 Flavour_nose: dark chocolate; vanilla; sea salt; oak
 Flavour_taste: peat smoke; vanilla; citrus; hazelnut; toffee
@@ -10,7 +12,7 @@ Region: Islay
 Abv: 49.2%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=45115&fid=3231&url=https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-perpetuum-bicentenary-committee-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=45115
+Buy_url: https://www.masterofmalt.com/whiskies/ardbeg/ardbeg-perpetuum-bicentenary-committee-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/ardbeg/ardbeg-perpetuum-bicentenary-committee-release-whisky.jpg
 
 Ardbeg released this Committee edition of Perpetuum for its bicentenary in 2015. At 49.2% ABV, it is distinct from the lower-strength general release.

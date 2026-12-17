@@ -1,6 +1,8 @@
 Title: The Macallan Diamonds Are Forever 55th Anniversary Release Single Malt Whisky
 Summary: An 18-year-old Macallan with dried fruit, creamy caramel and cocoa, released to mark the Bond film’s 55th anniversary.
 Tags: [[Scotch]], [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: oak; vanilla; dried fruit; coffee; berries
 Flavour_taste: caramel; cocoa; dried fruit; berries; nutmeg
@@ -9,7 +11,7 @@ Age: 18 years
 ABV: 45.5%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=145185&fid=3231&url=https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-diamonds-are-forever-55th-anniversary-release-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=145185
+Buy_url: https://www.masterofmalt.com/whiskies/the-macallan/the-macallan-diamonds-are-forever-55th-anniversary-release-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/the-macallan/the-macallan-diamonds-are-forever-55th-anniversary-release-whisky.jpg
 
 The Macallan created this limited-edition Speyside single malt for the 55th anniversary of *Diamonds Are Forever*. Distilled in 2007 and matured for 18 years, it combines sherry-seasoned hybrid casks made from European and American oak with American oak casks that previously held red wine.

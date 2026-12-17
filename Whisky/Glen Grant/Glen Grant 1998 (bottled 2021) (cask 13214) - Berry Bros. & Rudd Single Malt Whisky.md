@@ -1,12 +1,14 @@
 Title: Glen Grant 1998 (bottled 2021) (cask 13214) - Berry Bros. & Rudd Single Malt Whisky
 Summary: A single-cask Glen Grant with orchard fruit, orange, malt and a long oak finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: apple; orange; coffee; walnut
 Flavour_taste: apple; orange; malt; dark chocolate; wood smoke
 Flavour_finish: oak
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=114921&fid=3231&url=https://www.masterofmalt.com/whiskies/glen-grant/glen-grant-1998-bottled-2021-cask-13214-berry-bros-rudd-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=114921
+Buy_url: https://www.masterofmalt.com/whiskies/glen-grant/glen-grant-1998-bottled-2021-cask-13214-berry-bros-rudd-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glen-grant/glen-grant-1998-bottled-2021-cask-13214-berry-bros-rudd-whisky.jpg
 
 Berry Bros. & Rudd bottled this Speyside single malt from Glen Grant cask 13214, a sherry butt. Distilled in 1998 and bottled in 2021, it comes at 56.1% ABV in a 70cl bottle.

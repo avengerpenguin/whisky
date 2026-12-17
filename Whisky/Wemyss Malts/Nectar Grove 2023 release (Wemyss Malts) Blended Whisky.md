@@ -1,6 +1,8 @@
 Title: Nectar Grove 2023 Release (Wemyss Malts) Blended Whisky
 Summary: A Madeira-cask-finished blended malt with stone fruit, vanilla and warming spice.
 Tags: [[Scotch]]; [[Blended malt]]
+Country: Scotland
+Style: Blended malt whisky
 Discovery_tags: sweet; fruity
 Flavour_nose: stone fruit; vanilla; orange; ginger
 Flavour_taste: vanilla; orange; caramel; cinnamon; berries
@@ -8,7 +10,7 @@ Flavour_finish: citrus; ginger
 ABV: 46%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=126410&fid=3231&url=https://www.masterofmalt.com/whiskies/wemyss-malts/nectar-grove-2023-release-wemyss-malts-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=126410
+Buy_url: https://www.masterofmalt.com/whiskies/wemyss-malts/nectar-grove-2023-release-wemyss-malts-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/wemyss-malts/nectar-grove-2023-release-wemyss-malts-whisky.jpg
 
 Wemyss Malts’ 2023 Nectar Grove is a blended malt Scotch whisky, married in ex-Madeira wine casks and bottled without chill filtration. Its character leans towards fruit and sweetness, with spice lending contrast.

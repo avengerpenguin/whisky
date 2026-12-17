@@ -1,12 +1,14 @@
 Title: Old Pulteney 10 Year Old (1L) Single Malt Whisky
 Summary: A light, coastal single malt with orchard fruit, creamy sweetness and a gently salty finish.
 Tags: [[Scotch]]; [[Single malt]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; coastal
 Flavour_nose: apple; pear; vanilla; toffee
 Flavour_taste: honey; pear; lemon; vanilla; toffee
 Flavour_finish: toffee; oak; sea salt
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=91930&fid=3231&url=https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-10-year-old-1l-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=91930
+Buy_url: https://www.masterofmalt.com/whiskies/pulteney/old-pulteney-10-year-old-1l-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/pulteney/old-pulteney-10-year-old-1l-whisky.jpg
 
 Old Pulteney 10 Year Old is a travel-retail single malt from Pulteney Distillery in Wick. Matured in American oak ex-bourbon casks, it comes in a one-litre bottle at 40% ABV.

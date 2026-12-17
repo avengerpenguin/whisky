@@ -1,12 +1,14 @@
 Title: Henstone Single Malt English Whisky - Ex-Red Wine Casks
 Summary: A fruit-led English single malt with berries, warm spice and a gently drying finish.
 Tags: [[English whisky]]; [[Single malt]]
+Country: England
+Style: Single malt whisky
 Discovery_tags: fruity; sweet
 Flavour_nose: berries; oak; vanilla; dried fruit
 Flavour_taste: berries; cinnamon; clove; malt; caramel; cocoa
 Flavour_finish: berries; honey
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=134074&fid=3231&url=https://www.masterofmalt.com/whiskies/henstone/henstone-single-malt-english-whisky-ex-red-wine-casks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=134074
+Buy_url: https://www.masterofmalt.com/whiskies/henstone/henstone-single-malt-english-whisky-ex-red-wine-casks-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/henstone/henstone-single-malt-english-whisky-ex-red-wine-casks-whisky.jpg
 
 Henstone’s English single malt spent its full maturation in an ex-red wine cask. Bottled at 46% ABV in a 70cl bottle, it is neither chill-filtered nor coloured.

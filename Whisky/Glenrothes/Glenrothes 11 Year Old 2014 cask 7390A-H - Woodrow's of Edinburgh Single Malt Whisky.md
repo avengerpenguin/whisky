@@ -1,6 +1,8 @@
 Title: Glenrothes 11 Year Old 2014 cask 7390A-H - Woodrow's of Edinburgh Single Malt Whisky
 Summary: A cask-strength Glenrothes with sweet berry aromas, rich dried fruit and a peppery finish.
 Tags: [[Scotch]]; [[Single malt]]; [[Glenrothes]]; [[Speyside]]
+Country: Scotland
+Style: Single malt whisky
 Discovery_tags: sweet; fruity; sherried
 Flavour_nose: berries
 Flavour_taste: dried fruit; almond; stone fruit
@@ -11,7 +13,7 @@ Bottled: 2025
 ABV: 61.6%
 Bottle_size: 70cl
 Buy_retailer: Master of Malt
-Buy_url: https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=142374&fid=3231&url=https://www.masterofmalt.com/whiskies/glenrothes/glenrothes-11-year-old-2014-cask-7390ah-woodrows-of-edinburgh-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=142374
+Buy_url: https://www.masterofmalt.com/whiskies/glenrothes/glenrothes-11-year-old-2014-cask-7390ah-woodrows-of-edinburgh-whisky/
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/glenrothes/glenrothes-11-year-old-2014-cask-7390ah-woodrows-of-edinburgh-whisky.jpg
 
 Woodrow's of Edinburgh bottled this 2014 Glenrothes at 11 years old. It matured in a refill hogshead before finishes in American and European oak oloroso and Pedro Ximénez bloodtubs. The release comprises 255 bottles at 61.6% ABV.
