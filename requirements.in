@@ -7,3 +7,4 @@ langchain-openai
 fastmcp
 pytest
 pytest-asyncio
+feedparser

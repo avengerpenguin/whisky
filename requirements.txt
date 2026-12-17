@@ -80,6 +80,10 @@ fastmcp-slim[client,server]==4.2.9
     # via fastmcp
 feedgenerator==2.2.1
     # via pelican
+feedparser==6.0.14
+    # via -r requirements.in
+feedparser-sgmllib==2.1.0
+    # via feedparser
 ghp-import==2.1.0
     # via voltaire
 graphviz==0.21
