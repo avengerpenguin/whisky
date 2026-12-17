@@ -1012,11 +1012,11 @@ WHISKY_SEGMENTS = {
 NON_BOTTLE_TITLE = re.compile(
     r"\b(?:glass(?:es)?|tumbler|goblet|copita|quaich|tankard|mug|flask|"
     r"stopper|pourer|coaster|ice\s*(?:bucket|stones?|mould)|whisky\s*stones?|"
-    r"yearbook|year\s*book|book|jigsaw|puzzle|map|diffuser|candle|fudge|"
-    r"chocolate|crackers?|loose\s*leaf|tea|hamper|keyring|tray|"
+    r"yearbook|year\s*book|jigsaw|puzzle|map|diffuser|candle|fudge|"
+    r"crackers?|loose\s*leaf|tea\s*$|hamper|keyring|tray|"
     r"advent\s*calendar|subscription|voucher|gift\s*card|t-shirt|shirt|"
     r"gift\s*(?:set|pack|box)|tasting\s*(?:set|pack)|selection\s*box|"
-    r"sample(?:s|r)?|miniatures?|multi[-\s]?pack|bundle|"
+    r"sample\s*(?:set|pack|box|kit)|miniatures?|multi[-\s]?pack|bundle|"
     r"decanter\s+(?:with|set|and)|with\s+(?:two\s+)?glass(?:es)?)\b",
     re.IGNORECASE,
 )
@@ -1137,12 +1137,80 @@ def is_whisky_bottle(entry) -> bool:
     """Return whether a feed entry is a single whisky bottle."""
     return classify_entry(entry)[0]
 
+
+# --- Matching: one key per physical bottle across retailers -------------------
+# Two listings match when distillery, bottle size and the remaining "identity"
+# words agree. Descriptor words that retailers add or drop (region, "Single Malt
+# Scotch Whisky", "Limited Edition", "70cl") are removed. Age, cask numbers and
+# distinguishing names (Smoky, Caol Ila Moch, PX) are kept.
+
+_NUMBER_WORDS = {
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7,
+    "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13,
+    "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18,
+    "nineteen": 19, "twenty": 20, "twenty one": 21, "twenty two": 22,
+    "twenty five": 25, "thirty": 30, "forty": 40, "fifty": 50,
+}
+_MATCH_NOISE_WORDS = frozenset({
+    "the", "a", "an", "of", "and", "by", "with", "in", "x", "single", "malt", "malts",
+    "scotch", "whisky", "whiskey", "whiskies", "bourbon", "rye", "blended", "grain",
+    "year", "years", "yr", "yrs", "yo", "old", "limited", "edition", "exclusive",
+    "release", "bottling", "bottled", "cask", "strength", "collection",
+    "speyside", "islay", "highland", "highlands", "lowland", "lowlands",
+    "campbeltown", "island", "islands", "scotland", "japan", "japanese", "irish",
+    "american", "bottle", "cl", "ml", "l", "litre", "liter", "per",
+})
+_VOLUME = re.compile(r"\b\d+(?:\.\d+)?\s*(?:cl|ml|l|litre|liter)\b", re.IGNORECASE)
+_AGE = re.compile(r"\b(\d{1,2})\s*(?:year|yr)s?\s*(?:old)?\b", re.IGNORECASE)
+_BARE_YO = re.compile(r"\b(\d{1,2})\s*yo\b", re.IGNORECASE)
+
+
+def _key_tokens(text: str) -> list[str]:
+    text = text.casefold().replace("\u2019", "'")
+    text = _VOLUME.sub(" ", text)
+    text = _AGE.sub(lambda m: f" {int(m.group(1))} ", text)
+    text = _BARE_YO.sub(lambda m: f" {int(m.group(1))} ", text)
+    text = re.sub(r"#\s*(\d+)", lambda m: f" cask{m.group(1)} ", text)
+    text = re.sub(r"[^a-z0-9]+", " ", text)
+    for word, number in sorted(_NUMBER_WORDS.items(), key=lambda kv: -len(kv[0])):
+        text = re.sub(rf"\b{word}\b", str(number), text)
+    tokens = []
+    for token in text.split():
+        if token.isdigit():
+            tokens.append(f"n{int(token)}")
+        elif token not in _MATCH_NOISE_WORDS:
+            tokens.append(token)
+    return tokens
+
+
+def _volume_key(size: str) -> str:
+    ml = _bottle_ml(size)
+    return str(round(ml)) if ml is not None else ""
+
+
+def match_key(distillery: str, title: str, size: str) -> str:
+    """Return a key identifying one bottle; equal keys mean probably the same product.
+
+    Identity is the distillery, the bottle size in ml, and the sorted set of
+    remaining title tokens after descriptor words and the distillery name are removed.
+    Listings with no usable size get an empty volume and are not matched across sizes.
+    """
+    distillery_tokens = set(_key_tokens(distillery))
+    identity = sorted(set(t for t in _key_tokens(title) if t not in distillery_tokens))
+    return "|".join([
+        "-".join(_key_tokens(distillery)),
+        _volume_key(size),
+        " ".join(identity),
+    ])
+
 class Product(BaseModel):
     name: str
     distillery: str
     brand: str
     buy_url: str
     image_url: str
+    size: str = ""
+    match_key: str = ""
 
 
 class AdtractionSource(Source):
@@ -1156,6 +1224,9 @@ class AdtractionSource(Source):
             if not is_whisky_bottle(entry):
                 continue
 
+            if not entry["g_brand"]:
+                continue
+
             print(f"Processing {entry['title']}", file=sys.stderr)
 
             yield Product(
@@ -1164,6 +1235,8 @@ class AdtractionSource(Source):
                 brand=self.brand,
                 buy_url=entry["link"],
                 image_url=entry["g_image_link"],
+                size=entry.get("g_size", ""),
+                match_key=match_key(entry["g_brand"], entry["title"], entry.get("g_size", "")),
             )
 
 
@@ -1171,7 +1244,7 @@ if __name__ == "__main__":
     brand = sys.argv[1]
     source = AdtractionSource(brand)
     for product in source.run():
-        out_file_path = Path(__file__).parent.parent / "01-Products" / product.distillery / product.name / f"{product.brand}.json"
+        out_file_path = Path(__file__).parent.parent / "01-Products" / product.distillery / product.match_key / f"{product.brand}.json"
         os.makedirs(out_file_path.parent, exist_ok=True)
         with open(out_file_path, "w") as f:
             f.write(product.model_dump_json(indent=2))
