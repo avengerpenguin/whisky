@@ -5,3 +5,4 @@ venv
 .junie
 /output
 .envrc.local
+__pycache__

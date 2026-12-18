@@ -2,10 +2,13 @@ empty :=
 space := $(empty) $(empty)
 #ALL := $(shell python3 -c 'from pathlib import Path; print(" ".join(str(Path("Whisky") / p.relative_to("Stubs")).replace(chr(32), chr(92) + chr(32)) for p in Path("Stubs").rglob("*.md")))')
 PRODUCT_KEYS := $(sort $(patsubst 01-Products/%/,%,$(dir $(wildcard 01-Products/*/*/*.json))))
-ALL := $(addprefix 02-Research/,$(addsuffix .md,$(PRODUCT_KEYS)))
+ALL := $(addprefix 03-Articles/,$(addsuffix .md,$(PRODUCT_KEYS)))
+# Seconds to wait after each Tavily research call (make RESEARCH_SLEEP=0 to skip).
+RESEARCH_SLEEP ?= 5
 
 .SECONDEXPANSION:
-.PRECIOUS: Specs/%.json
+# Research costs Tavily quota: never let make delete it as an intermediate.
+.PRECIOUS: Specs/%.json 02-Research/%.md
 
 #.PHONY: stubs all
 #stubs:
@@ -47,10 +50,11 @@ products:
 	@mkdir -p "$(@D)"
 	python3 -m generation.research_group "01-Products/$*" >"$@.tmp" || { rm -f "$@.tmp"; exit 1; }
 	mv "$@.tmp" "$@"
+	sleep $(RESEARCH_SLEEP)
 
 
-03-Articles/%.md: 02-Research/%.json
-	rm -rf 03-Articles
-	python3 -m generation.research <"$<" >"$@.tmp"
+03-Articles/%.md: 02-Research/%.md generation/research.py FLAVOUR_VOCABULARY.md
+	@mkdir -p "$(@D)"
+	python3 -m generation.research <"$<" >"$@.tmp" || { rm -f "$@.tmp"; exit 1; }
 	mv "$@.tmp" "$@"
 
