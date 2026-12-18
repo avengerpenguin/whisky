@@ -1,3 +1,4 @@
+import hashlib
 import os
 import re
 import sys
@@ -1153,9 +1154,13 @@ _NUMBER_WORDS = {
 }
 _MATCH_NOISE_WORDS = frozenset({
     "the", "a", "an", "of", "and", "by", "with", "in", "x", "single", "malt", "malts",
-    "scotch", "whisky", "whiskey", "whiskies", "bourbon", "rye", "blended", "grain",
+    "scotch", "whisky", "whiskey", "whiskies",
     "year", "years", "yr", "yrs", "yo", "old", "limited", "edition", "exclusive",
-    "release", "bottling", "bottled", "cask", "strength", "collection",
+    "release", "bottling", "bottled", "collection",
+    # "grain", "rye", "bourbon", "blended", "cask", "strength" are NOT noise: they separate
+    # different bottles (Single Grain vs Single Malt, Rye vs Bourbon, Cask Strength vs
+    # standard). "malt" stays noise because "Single Malt" is often present or absent for
+    # the same bottle.
     "speyside", "islay", "highland", "highlands", "lowland", "lowlands",
     "campbeltown", "island", "islands", "scotland", "japan", "japanese", "irish",
     "american", "bottle", "cl", "ml", "l", "litre", "liter", "per",
@@ -1188,17 +1193,31 @@ def _volume_key(size: str) -> str:
     return str(round(ml)) if ml is not None else ""
 
 
+def distillery_key(distillery: str) -> str:
+    """Normalised distillery: "The Macallan" == "Macallan", "Allt a'Bhainne" == "Allt-a-Bhainne".
+
+    Unlike title tokens, region words are kept, so "Highland Park" stays "highland-park".
+    """
+    text = re.sub(r"[^a-z0-9]+", " ", distillery.casefold().replace("'", "")).split()
+    if text[:1] == ["the"] and len(text) > 1:
+        text = text[1:]
+    return "-".join(text)
+
+
 def match_key(distillery: str, title: str, size: str) -> str:
     """Return a key identifying one bottle; equal keys mean probably the same product.
 
     Identity is the distillery, the bottle size in ml, and the sorted set of
     remaining title tokens after descriptor words and the distillery name are removed.
     Listings with no usable size get an empty volume and are not matched across sizes.
+
+    Deliberately strict: tokens must match exactly, with no fuzzy matching, so near
+    misses become separate products (duplicates) rather than wrong pairings.
     """
     distillery_tokens = set(_key_tokens(distillery))
     identity = sorted(set(t for t in _key_tokens(title) if t not in distillery_tokens))
     return "|".join([
-        "-".join(_key_tokens(distillery)),
+        distillery_key(distillery),
         _volume_key(size),
         " ".join(identity),
     ])
@@ -1210,6 +1229,7 @@ class Product(BaseModel):
     buy_url: str
     image_url: str
     size: str = ""
+    gtin: str = ""
     match_key: str = ""
 
 
@@ -1236,15 +1256,39 @@ class AdtractionSource(Source):
                 buy_url=entry["link"],
                 image_url=entry["g_image_link"],
                 size=entry.get("g_size", ""),
+                gtin=entry.get("g_gtin", ""),
                 match_key=match_key(entry["g_brand"], entry["title"], entry.get("g_size", "")),
             )
+
+
+def path_slug(text: str) -> str:
+    """Filesystem- and make-safe slug; distinct match keys give distinct slugs in practice."""
+    return re.sub(r"[^a-z0-9]+", "-", text.casefold()).strip("-")
+
+
+def product_dir(match_key_value: str) -> Path:
+    """<distillery>/<size-and-identity> for a match key, e.g. benriach/700-n12-smoky."""
+    distillery, size, identity = match_key_value.split("|", 2)
+    return Path(distillery or "unknown") / (path_slug(f"{size} {identity}") or "unknown")
+
+
+def product_path(product: Product, root: Path) -> Path:
+    """01-Products/<distillery>/<size-identity>/<retailer>-<gtin or title hash>.json.
+
+    One folder per bottle. The GTIN (or a title hash when missing) keeps distinct
+    listings from one retailer apart when they share a match key, instead of overwriting.
+    """
+    suffix = product.gtin or hashlib.sha1(product.name.encode()).hexdigest()[:10]
+    return root / "01-Products" / product_dir(product.match_key) / f"{path_slug(product.brand)}-{suffix}.json"
 
 
 if __name__ == "__main__":
     brand = sys.argv[1]
     source = AdtractionSource(brand)
+    root = Path(__file__).parent.parent
     for product in source.run():
-        out_file_path = Path(__file__).parent.parent / "01-Products" / product.distillery / product.match_key / f"{product.brand}.json"
+        out_file_path = product_path(product, root)
         os.makedirs(out_file_path.parent, exist_ok=True)
+        (out_file_path.parent / "product.touch").touch()
         with open(out_file_path, "w") as f:
             f.write(product.model_dump_json(indent=2))

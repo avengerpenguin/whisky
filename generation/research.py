@@ -40,7 +40,6 @@ class Notes(BaseModel):
 class Product(BaseModel):
     name: str
     distillery: str = Field(description="Distillery that made the whisky")
-    brand: str = Field(description="Retailer selling the product, e.g. Master of Malt")
     country: Literal["Scotch", "Japanese", "Irish", "American", "World"]
     region: Literal["Speyside", "Highland", "Lowland", "Islay", "Campbeltown"] | None = Field(description="If from Scotland, set to one of Speyside, Highland, Lowland, Islay, or Campbeltown, otherwise leave null")
     buy_url: str
@@ -56,38 +55,42 @@ class Researcher(Builder[str, str]):
             whisky product followed by a dump of information related to that product
             from various websites.
             
-            Use the information to generate a unified description and tasting notes
+            Use the information to generate a unified profile and tasting notes
             for the whisky.
             
             Response should follow:
             {
-                "description": "<description>",
-                "nose": "<notes for the aromas on the nose>",
-                "taste": "<flavours when drinking the whisky>",
-                "finish": "<tasting notes for the finish after drinking"
+                "name": "<whisky name>",
+                "distillery": "<disillery/producer>",
+                "country": One of "Scotch", "Japanese", "Irish", "American", "World",
+                "region": null if Scotland otherwise e.g. "Speyside" (only use the 5 named regions)
+                "notes": {
+                    "description": "<description>",
+                    "nose": "<notes for the aromas on the nose>",
+                    "taste": "<flavours when drinking the whisky>",
+                    "finish": "<tasting notes for the finish after drinking"
+                }
             }
-            Write each in a prose style. Example:
+
+            Write the notes part in a prose style. Example:
 
             {
                 "description": "This seven-year-old Highland single malt was distilled in 2015 and bottled by The Vintage Malt Whisky Co. for its Cooper’s Choice range. Cask 1203 was matured in American oak and finished in a ruby Port cask. The 70cl bottling is 54.5% ABV.",
-                "nose": [cinnamon]({tag}cinnamon) and raisin-like [dried fruit]({tag}dried fruit) sit alongside stewed red fruit, with [honey]({tag}honey) and a floral touch of [malt]({tag}malt).
-            
-            ## Taste
-            
-            Red [apple]({tag}apple) and plum-like [stone fruit]({tag}stone fruit) meet marmalade-like [orange]({tag}orange), [vanilla]({tag}vanilla) and [dark chocolate]({tag}dark chocolate).
-            
-            ## Finish
-            
-            [ginger]({tag}ginger) and [cinnamon]({tag}cinnamon) carry through into a sweet, fruit-studded flapjack note, with [dried fruit]({tag}dried fruit).
-
-`            """)),
+                "nose": "[cinnamon]({tag}cinnamon) and raisin-like [dried fruit]({tag}dried fruit) sit alongside stewed red fruit, with [honey]({tag}honey) and a floral touch of [malt]({tag}malt).",
+                "taste": "Red [apple]({tag}apple) and plum-like [stone fruit]({tag}stone fruit) meet marmalade-like [orange]({tag}orange), [vanilla]({tag}vanilla) and [dark chocolate]({tag}dark chocolate).", 
+                "finish": "[ginger]({tag}ginger) and [cinnamon]({tag}cinnamon) carry through into a sweet, fruit-studded flapjack note, with [dried fruit]({tag}dried fruit).", 
+            }            
+            """)),
             UserMessage(input.model_dump_json()),
         ]
-        urls: WebLinks  = await MODEL.ainvoke()
-        return urls
+        product_full: Product = await MODEL.ainvoke(messages)
+
+        return dedent("""\
+        
+        """)
 
 
 
 if __name__ == "__main__":
     research_stub = sys.stdin.read()
-    Researcher().build(research_stub)
+    print(Researcher().build(research_stub))

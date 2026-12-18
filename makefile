@@ -1,7 +1,8 @@
 empty :=
 space := $(empty) $(empty)
 #ALL := $(shell python3 -c 'from pathlib import Path; print(" ".join(str(Path("Whisky") / p.relative_to("Stubs")).replace(chr(32), chr(92) + chr(32)) for p in Path("Stubs").rglob("*.md")))')
-ALL := $(patsubst,01-Products,02-Research,$(shell find 01-Products))
+PRODUCT_KEYS := $(sort $(patsubst 01-Products/%/,%,$(dir $(wildcard 01-Products/*/*/*.json))))
+ALL := $(addprefix 02-Research/,$(addsuffix .md,$(PRODUCT_KEYS)))
 
 .SECONDEXPANSION:
 .PRECIOUS: Specs/%.json
@@ -35,16 +36,16 @@ feeds:
 	python3 -m generation.feeds
 
 products:
-	rm -rf 01-Products
+	rm -rf 01-Products 02-Research
 	for feed_xml in 00-Feeds/*.xml; do \
 		brand=$$(basename "$$feed_xml" .xml); \
 		python3 -m generation.products "$$brand" < "$$feed_xml" || exit 1; \
 	done
 
 
-02-Research/%.md: 01-Products/%.json
-	rm -rf 02-Research
-	python3 -m generation.links <"$<" >"$@.tmp"
+02-Research/%.md: $$(wildcard 01-Products/$$*/*.json)
+	@mkdir -p "$(@D)"
+	python3 -m generation.research_group "01-Products/$*" >"$@.tmp" || { rm -f "$@.tmp"; exit 1; }
 	mv "$@.tmp" "$@"
 
 

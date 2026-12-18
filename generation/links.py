@@ -1,21 +1,33 @@
-import asyncio
-import json
-import sys
+import os
+from pathlib import Path
 from textwrap import dedent
 
-import requests
 from langchain.agents import create_agent
 from langchain.agents.middleware import ToolErrorMiddleware
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain.mcp import MCPAdapter
 from langchain_openai import ChatOpenAI
+import sys
+
 from pydantic import BaseModel
-from .generator import on_error
 from .schema import Builder
 from .products import Product
 
+
+def on_error(exc: Exception, request) -> str:
+    """Return tool failures to the agent instead of crashing (no generator.py dependency)."""
+    message = f"`{request.tool_call['name']}` failed with {type(exc).__name__}: {exc}"
+    print(f"WARNING: Tool failure: {message}", file=sys.stderr)
+    return message
+
+
+def local_host() -> str:
+    """Host for services on Ross's machine: host.docker.internal inside Docker, else localhost."""
+    return "host.docker.internal" if Path("/.dockerenv").exists() else "localhost"
+
+
 MODEL = ChatOpenAI(
-    base_url="http://localhost:5276/v1",
+    base_url=f"http://{local_host()}:5276/v1",
     api_key="dummy",
     model="Chungulus/Qwen4-35B-A3B-Uncensored-MLX-4bit",
     streaming=True,
@@ -39,7 +51,8 @@ class Researcher(Builder[Product, WebLinks]):
                     "tavily-remote-mcp": {
                         "url": "https://mcp.tavily.com/mcp/",
                         "headers": {
-                            "Authorization": "Bearer ${TAVILY_API_KEY}",
+                            # MCPAdapter does not expand ${VAR}; pass the real key.
+                            "Authorization": f"Bearer {os.environ['TAVILY_API_KEY']}",
                         },
                     },
                 },
@@ -68,40 +81,7 @@ class Researcher(Builder[Product, WebLinks]):
 
 
 
-async def main() -> None:
-    product = Product(**json.load(sys.stdin))
-    web_links = await Researcher().build(product)
-
-    print(
-        dedent(
-            f"""\
-            Title: {product.name}
-            Distillery: {product.distillery}
-            Country: {
-                product.country + " - " + product.region
-                if product.region
-                else product.country
-            }
-            Style: {product.style}
-            Buy_retailer: {product.brand}
-            Buy_url: {product.buy_url}
-            Image_url: {product.buy_url}
-
-            """
-        )
-        + "\n".join(
-            dedent(
-                f"""\
-                ## URL: {url}
-
-                {requests.get(url, timeout=30).text}
-                """
-            )
-            for url in web_links.urls
-        )
-    )
-
-
 if __name__ == "__main__":
-    asyncio.run(main())
+    # Run through generation.research_group, which renders the markdown for a bottle folder.
+    raise SystemExit("use: python3 -m generation.research_group 01-Products/<match-key-slug>")
 
