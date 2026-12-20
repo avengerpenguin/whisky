@@ -9,6 +9,7 @@ from invoke.exceptions import Exit
 
 import voltaire
 
+from buy_links import buy_links_problems
 from buyer_metadata import buyer_problems
 from generation.buy_urls import buy_url_problem as _buy_url_problem
 
@@ -74,7 +75,8 @@ def _review_problems(path):
     image_url = metadata.get("image_url")
     if image_url and not image_url.startswith(("https://", "http://")):
         problems.append("Image_url is not an http(s) URL")
-    if buy_url := metadata.get("buy_url"):
+    problems.extend(buy_links_problems(metadata.get("buy_links")))
+    if buy_url := metadata.get("buy_url"):  # Legacy single link on older pages.
         if problem := _buy_url_problem(buy_url):
             problems.append(problem)
 
@@ -97,9 +99,9 @@ def _review_problems(path):
             if section.casefold() not in headings:
                 problems.append(f"missing section: ## {section}")
 
-    # The page template renders the purchase section from Buy_url/Buy_retailer.
+    # The page template renders the purchase section from Buy_links (or Buy_url).
     if "where to buy" in headings:
-        problems.append("do not author ## Where to buy; it is rendered from Buy_url")
+        problems.append("do not author ## Where to buy; it is rendered from Buy_links")
 
     return problems
 

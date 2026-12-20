@@ -12,6 +12,8 @@ from pelican import signals
 from pelican.generators import Generator
 from pelican.utils import slugify
 
+from buy_links import buy_link_records
+
 
 # Discovery tags are an editorial vocabulary, deliberately separate from the
 # broader whisky taxonomy in each review's ``Tags`` metadata field. This
@@ -64,6 +66,22 @@ def _http_url(page, field):
     return url if url.startswith(("https://", "http://")) else ""
 
 
+def _buy_links(page):
+    """Every retailer link for a review, with the legacy single link as a fallback."""
+    links = [{"retailer": link["retailer"], "url": link["url"]}
+             for link in buy_link_records(getattr(page, "buy_links", ""))]
+    legacy = _http_url(page, "buy_url")
+    if not links and legacy:
+        links.append({"retailer": _plain_text(getattr(page, "buy_retailer", "")) or "Master of Malt", "url": legacy})
+    return links
+
+
+def _age_years(page):
+    """Return the whole-number age statement ("12 years" -> "12"), or ""."""
+    match = re.match(r"\s*(\d+)", str(getattr(page, "age", "") or ""))
+    return match.group(1) if match else ""
+
+
 def _review_record(page):
     """Return the intentionally small, public representation of a review."""
     return {
@@ -72,12 +90,12 @@ def _review_record(page):
         "summary": _plain_text(getattr(page, "summary", "")),
         "image_url": _image_url(page),
         "image_alt": f"Bottle of {_plain_text(page.title)}",
-        "buy_url": _http_url(page, "buy_url"),
-        "buy_retailer": _plain_text(getattr(page, "buy_retailer", "")),
+        "buy_links": _buy_links(page),
         "region": str(getattr(page, "region", "")),
         "country": str(getattr(page, "country", "")),
         "style": str(getattr(page, "style", "")),
         "abv": str(getattr(page, "abv", "")),
+        "age_years": _age_years(page),
         "flavour_nose": str(getattr(page, "flavour_nose", "")),
         "flavour_taste": str(getattr(page, "flavour_taste", "")),
         "flavour_finish": str(getattr(page, "flavour_finish", "")),

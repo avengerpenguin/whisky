@@ -53,6 +53,11 @@ Use this controlled vocabulary when writing whisky-review tasting notes. It keep
 | mint | `mint` | minty, peppermint | peppermint |
 | pineapple | `pineapple` | charred or grilled pineapple | — |
 | wood smoke | `wood smoke` | woodsmoke | — |
+| earthy | `earthy` | earth, damp earth, forest floor, mushroom | — |
+| floral | `floral` | flowery, floral lift, rose, heather, violet | flowers |
+| herbal | `herbal` | herbaceous, grassy, green herbs, dried herbs | herbs, grass |
+| nutty | `nutty` | nuts, nutty richness, roasted nuts | nuts (use walnut, almond or hazelnut when the prose names one) |
+| tropical fruit | `tropical fruit` | tropical, passion fruit, guava, lychee, papaya | use pineapple, mango or banana when the prose names one |
 
 Use `peat smoke` when the prose identifies peat or describes smoke in a verified peated whisky. Do not relabel wood smoke or unspecified smoke as peat. Keep unspecified smoke as plain prose or link to the `smoky` discovery facet when applicable.
 

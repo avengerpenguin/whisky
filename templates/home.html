@@ -18,6 +18,7 @@
   .wn-status button { width: auto; margin: 0 0 0 .5rem; padding: .2rem .7rem; font-size: .85rem; border-radius: 999px; }
   .wn-status a { margin-left: .75rem; }
   .wn-about { margin-top: 3rem; }
+  .wn-buy-line { font-size: .85rem; color: var(--pico-muted-color); }
 </style>
 
 <section class="wn-hero">
@@ -226,6 +227,15 @@
       chip(n, state.notes.has(n), toggle(state.notes, n), c)));
   }
 
+  // First retailer as a small affiliate link; the review page lists them all.
+  function buy(links) {
+    if (!links.length) return null;
+    const more = links.length > 1 ? ` (+${links.length - 1} more)` : "";
+    return el("p", { className: "wn-buy-line" },
+      el("a", { href: links[0].url, rel: "sponsored noopener", target: "_blank",
+                textContent: `Buy at ${links[0].retailer}` }), more);
+  }
+
   function card(r, hits, total, partial) {
     const meta = [r.region, r.age_years && `${r.age_years} yrs`, r.abv && `${r.abv}% ABV`].filter(Boolean).join(" · ");
     const tagList = r.discovery_tags.length
@@ -267,6 +277,7 @@
       tagList,
       r.summary ? el("p", { textContent: r.summary }) : null,
       notes,
+      buy(r.buy_links || []),
       similar.length ? el("p", { className: "wn-similar" }, "Similar: ",
         ...similar.flatMap((s, i) => [i ? ", " : "", el("a", { href: `${SITEURL}/${s.url}`, textContent: s.title })])) : null,
     );

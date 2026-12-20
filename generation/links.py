@@ -1,4 +1,5 @@
 import os
+import re
 from pathlib import Path
 from textwrap import dedent
 
@@ -29,7 +30,7 @@ def local_host() -> str:
 MODEL = ChatOpenAI(
     base_url=f"http://{local_host()}:5276/v1",
     api_key="dummy",
-    model="Chungulus/Qwen4-35B-A3B-Uncensored-MLX-4bit",
+    model="mlx-community/Qwen3.8-27B-4bit",
     streaming=True,
     stream_usage=True,
     stream_chunk_timeout=900,
@@ -40,6 +41,24 @@ MODEL = ChatOpenAI(
 
 class WebLinks(BaseModel):
     urls: list[str]
+
+
+ATTEMPTS = 2  # Re-ask once when the model answers in prose instead of the WebLinks tool.
+URL = re.compile(r"https?://[^\s<>()\[\]\"'`]+")
+
+
+def _text(message) -> str:
+    content = getattr(message, "content", "")
+    if isinstance(content, list):  # Content blocks.
+        return " ".join(str(block.get("text", "")) if isinstance(block, dict) else str(block)
+                        for block in content)
+    return str(content or "")
+
+
+def links_from_text(text: str) -> WebLinks | None:
+    """URLs the model wrote in its reply, in order, without duplicates or trailing punctuation."""
+    urls = list(dict.fromkeys(url.rstrip(".,;:!?*") for url in URL.findall(text)))
+    return WebLinks(urls=urls) if urls else None
 
 
 class Researcher(Builder[Product, WebLinks]):
@@ -76,8 +95,22 @@ class Researcher(Builder[Product, WebLinks]):
             HumanMessage(content=input.model_dump_json()),
         ]
 
-        result = await research_agent.ainvoke({"messages": messages})
-        return result["structured_response"]
+        for attempt in range(1, ATTEMPTS + 1):
+            result = await research_agent.ainvoke({"messages": messages})
+            if result.get("structured_response") is not None:
+                return result["structured_response"]
+            # The local model sometimes finishes with a prose answer and never
+            # calls the WebLinks tool, which leaves structured_response empty.
+            reply = _text(result["messages"][-1]) if result.get("messages") else ""
+            if links := links_from_text(reply):
+                print(f"WARNING: no WebLinks call; using {len(links.urls)} URLs from the reply",
+                      file=sys.stderr)
+                return links
+            print(f"WARNING: attempt {attempt}: no WebLinks call and no URLs in the reply: "
+                  f"{reply[:300]!r}", file=sys.stderr)
+            messages = result.get("messages", messages) + [HumanMessage(
+                content="Return your final list of URLs by calling the WebLinks tool.")]
+        raise RuntimeError(f"no research URLs after {ATTEMPTS} attempts")
 
 
 

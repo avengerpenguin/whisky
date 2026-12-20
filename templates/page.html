@@ -23,11 +23,33 @@
   </figure>
   {% endif %}
   {{ super() }}
-  {% if page.buy_url %}
-  <p>
-    <a href="{{ page.buy_url }}" role="button" rel="noopener" target="_blank">
-      Buy from {{ page.buy_retailer or "Master of Malt" }}
-    </a>
-  </p>
+  {% if page.buy_links_list %}
+  <section class="wn-buy" aria-labelledby="wn-buy-heading">
+    <style>
+      .wn-buy { clear: both; margin-top: 2rem; }
+      .wn-buy ul { display: grid; gap: .6rem; padding: 0; margin: 0; list-style: none;
+                   grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+      .wn-buy li { margin: 0; padding: 0; }
+      .wn-buy a[role="button"] { display: flex; align-items: center; justify-content: center;
+                                 gap: .6rem; width: 100%; min-height: 3.25rem; margin: 0; }
+      .wn-buy .wn-logo { max-height: 1.5rem; width: auto; background: #fff; border-radius: .25rem; padding: .1rem .3rem; }
+      .wn-buy small { display: block; margin-top: .75rem; color: var(--pico-muted-color); }
+    </style>
+    <h2 id="wn-buy-heading">Where to buy</h2>
+    <ul>
+      {% for link in page.buy_links_list %}
+      <li>
+        <a href="{{ link.url }}" role="button" class="{{ 'secondary' if not loop.first }}"
+           rel="sponsored noopener" target="_blank"
+           data-affiliate-network="adtraction">
+          {% if link.slug %}<img class="wn-logo" src="{{ SITEURL }}/static/logos/{{ link.slug }}.svg" alt=""
+               height="24" loading="lazy" onerror="this.remove()">{% endif %}
+          <span>{{ link.retailer }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <small>These are affiliate links. We may earn a commission if you buy, at no extra cost to you.</small>
+  </section>
   {% endif %}
 {% endblock %}
