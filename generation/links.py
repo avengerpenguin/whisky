@@ -28,9 +28,10 @@ def local_host() -> str:
 
 
 MODEL = ChatOpenAI(
-    base_url=f"http://{local_host()}:5276/v1",
-    api_key="dummy",
-    model="mlx-community/Qwen3.8-27B-4bit",
+    base_url=f"http://{local_host()}:4000/v1",
+    api_key=os.environ["LITELLM_MASTER_KEY"],
+    # model="mlx-community/Qwen3.8-27B-4bit",
+    model="chat-auto",
     streaming=True,
     stream_usage=True,
     stream_chunk_timeout=900,
