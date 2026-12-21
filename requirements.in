@@ -1,4 +1,4 @@
-voltaire >= 1.0.1
+voltaire >= 1.0.3
 pelican
 invoke
 pydantic
