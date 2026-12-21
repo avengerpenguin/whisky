@@ -380,7 +380,7 @@ uvicorn==0.56.0
     # via
     #   fastmcp-slim
     #   mcp
-voltaire==1.0.1
+voltaire==1.0.3
     # via -r requirements.in
 watchfiles==1.3.0
     # via
