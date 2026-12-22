@@ -1,20 +1,20 @@
 Title: The Macallan Sherry Oak 18 Years Old 2020 Release Single Malt Whisky
-Summary: An 18-year-old Speyside single malt matured in sherry-seasoned oak casks from Jerez, bottled at 43% ABV.
+Summary: A robust and complex Speyside single malt matured in hand-picked sherry seasoned oak casks from Jerez.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[The Macallan]]
-Discovery_tags: sherried; fruity; sweet
+Discovery_tags: sweet; fruity; sherried
 Region: Speyside
 Country: Scotland
 Style: Single malt whisky
 Age: 18 years
 ABV: 43
 Bottle_size: 70cl
-Flavour_nose: dried fruit; cinnamon
-Flavour_taste: oak; dried fruit; ginger; dark chocolate
-Flavour_finish: ginger; cinnamon
+Flavour_nose: dried fruit; orange; cinnamon; toffee
+Flavour_taste: dark chocolate; ginger; toffee; dried fruit
+Flavour_finish: dried fruit; oak
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp12173_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5055835287756&fid=1778&url=https://www.htfw.com/the-macallan-2020-release-sherry-oak-highland-single-malt-scotch-18-year-old-whisky
 
-The Macallan Sherry Oak 18 Years Old 2020 Release is a Speyside single malt aged for 18 years. It was matured in hand-picked sherry-seasoned oak casks from Jerez and bottled at 43% ABV.
+This expression from the Sherry Oak Collection is a full-bodied whisky noted for its natural light mahogany colour and deep, rich character derived from its extended maturation in Spanish oak.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -25,24 +25,24 @@ The Macallan Sherry Oak 18 Years Old 2020 Release is a Speyside single malt aged
 - **Style:** Single malt whisky
 - **Age:** 18 years
 - **ABV:** 43%
-- **Maturation:** Matured in hand-picked sherry-seasoned oak casks from Jerez.
+- **Maturation:** Matured exclusively in hand-picked sherry seasoned oak casks from Jerez.
 
 ## Nose
 
-Date-like [dried fruit]({tag}dried fruit) leads, with orange zest and a gentle lift of [cinnamon]({tag}cinnamon). Sherry-seasoned cask character gives the aroma a rounded, mature feel.
+The nose opens with [dried fruit]({tag}dried fruit) like figs and dates, complemented by [orange]({tag}orange) zest. A subtle waft of [cinnamon]({tag}cinnamon) and notes of [toffee]({tag}toffee) add a sweet, spicy balance.
 
 ## Taste
 
-Mature [oak]({tag}oak) frames raisin-like [dried fruit]({tag}dried fruit), with warming [ginger]({tag}ginger) through the palate. [Dark chocolate]({tag}dark chocolate) adds a deeper note alongside the whisky's full-bodied texture.
+A smooth, velvety palate features [dark chocolate]({tag}dark chocolate), [ginger]({tag}ginger), and raisins. These are joined by [toffee]({tag}toffee) and further hints of [dried fruit]({tag}dried fruit).
 
 ## Finish
 
-[Ginger]({tag}ginger) and [cinnamon]({tag}cinnamon) linger with orange zest. The finish carries dried-fruit character and measured oak spice.
+The warming finish is long, carrying through [dried fruit]({tag}dried fruit) and subtle spice. Notes of [oak]({tag}oak) linger to close the experience.
 
 ## Flavour profile
 
-A sherried profile of [dried fruit]({tag}dried fruit), [oak]({tag}oak), [ginger]({tag}ginger), [cinnamon]({tag}cinnamon) and [dark chocolate]({tag}dark chocolate).
+A rich combination of [dried fruit]({tag}dried fruit), [orange]({tag}orange), [cinnamon]({tag}cinnamon), [dark chocolate]({tag}dark chocolate) and [ginger]({tag}ginger).
 
 ## Who it may suit
 
-It may suit drinkers looking for a mature, sherry-cask-led Speyside malt with dried fruit, oak and warming spice.
+This is ideal for enthusiasts who appreciate a heavy, sherry-forward experience with significant depth and complexity.

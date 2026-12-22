@@ -377,7 +377,7 @@ def model():
     return ChatOpenAI(
         base_url=f"http://{local_host()}:4000/v1",
         api_key=os.environ['LITELLM_MASTER_KEY'],
-        model="chat-auto",
+        model="gemma-4-31b-it",
         # temperature=0.3,
         # The local model is slow by design; the run is meant to go overnight.
         timeout=6 * 3600,

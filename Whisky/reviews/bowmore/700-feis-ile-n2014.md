@@ -1,19 +1,19 @@
 Title: Bowmore Feis Ile 2014 Single Malt Whisky
-Summary: A cask-strength Bowmore released for Fèis Ìle 2014, combining bourbon-cask sweetness with Islay’s coastal peat.
+Summary: A cask-strength Islay single malt with vanilla, coastal salt and peat smoke, released for Fèis Ìle in 2014.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Bowmore]]
-Discovery_tags: smoky; coastal; sweet
+Discovery_tags: sweet; smoky; coastal
 Region: Islay
 Country: Scotland
 Style: Single malt whisky
 ABV: 56.1
 Bottle_size: 70cl
-Flavour_nose: vanilla; caramel; peat smoke; sea salt; oak
-Flavour_taste: toffee; coconut; malt; sea salt; oak; dark chocolate; peat smoke
-Flavour_finish: peat smoke; sea salt; vanilla; oak
+Flavour_nose: vanilla; oak; berries; lemon; sea salt; peat smoke; floral
+Flavour_taste: vanilla; caramel; coconut; oak; sea salt; malt; peat smoke; dark chocolate; coffee
+Flavour_finish: peat smoke; sea salt; vanilla; caramel; dark chocolate
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp5106_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5055835227462&fid=1778&url=https://www.htfw.com/bowmore-feis-ile-2014-islay-single-malt-scotch-whisky
 
-Bowmore Feis Ile 2014 is a distillery festival release bottled at cask strength for Islay’s 2014 Fèis Ìle. This no-age-statement single malt was matured in bourbon casks and released at 56.1% ABV, with an outturn of 1,000 bottles.
+Bowmore released this Fèis Ìle bottling in 2014 at 56.1% ABV. It was matured in ex-bourbon casks, with a reported outturn of 1,000 bottles.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -23,24 +23,24 @@ Bowmore Feis Ile 2014 is a distillery festival release bottled at cask strength 
 - **Region:** [[Islay]], Scotland
 - **Style:** Single malt whisky
 - **ABV:** 56.1%
-- **Maturation:** Matured in bourbon casks.
+- **Maturation:** Matured in ex-bourbon casks.
 
 ## Nose
 
-Creamy [vanilla]({tag}vanilla) and biscuit-like sweetness lead, joined by red berries and a little [caramel]({tag}caramel). Coastal [peat smoke]({tag}peat smoke), [sea salt]({tag}sea salt) and gentle [oak]({tag}oak) give it a bracing edge.
+[Vanilla]({tag}vanilla) and gentle [oak]({tag}oak) lead, followed by red [berries]({tag}berries) and a bright hint of [lemon]({tag}lemon). A coastal breeze brings [sea salt]({tag}sea salt) alongside [peat smoke]({tag}peat smoke), with a faint [floral]({tag}floral) note.
 
 ## Taste
 
-The palate opens with [toffee]({tag}toffee) and creamy [coconut]({tag}coconut), followed by ripe yellow fruit and [malt]({tag}malt). Briny [sea salt]({tag}sea salt) meets toasted [oak]({tag}oak), dark [chocolate]({tag}dark chocolate) bitterness and restrained [peat smoke]({tag}peat smoke).
+Creamy [vanilla]({tag}vanilla) and [caramel]({tag}caramel) meet [coconut]({tag}coconut) and ripe yellow fruit, while [oak]({tag}oak) gives the sweetness some shape. [Sea salt]({tag}sea salt), [malt]({tag}malt) and [peat smoke]({tag}peat smoke) emerge with a bitter edge of [dark chocolate]({tag}dark chocolate) and [coffee]({tag}coffee).
 
 ## Finish
 
-[Peat smoke]({tag}peat smoke) lingers with [sea salt]({tag}sea salt), burnt sugar and a lightly bitter dark-chocolate note. [Vanilla]({tag}vanilla) and soft spice return over persistent bourbon-cask [oak]({tag}oak).
+[Peat smoke]({tag}peat smoke) and [sea salt]({tag}sea salt) linger, joined by [vanilla]({tag}vanilla) and a trace of burnt-sugar [caramel]({tag}caramel). A lasting bitter note of [dark chocolate]({tag}dark chocolate) rounds off the finish.
 
 ## Flavour profile
 
-[Vanilla]({tag}vanilla), [toffee]({tag}toffee) and [caramel]({tag}caramel) soften a coastal core of [peat smoke]({tag}peat smoke), [sea salt]({tag}sea salt) and [oak]({tag}oak).
+[Vanilla]({tag}vanilla), [berries]({tag}berries), [sea salt]({tag}sea salt) and [peat smoke]({tag}peat smoke) bring together the whisky’s sweet, fruity and coastal sides.
 
 ## Who it may suit
 
-It may suit drinkers who enjoy cask-strength Islay whisky where bourbon-cask sweetness and maritime peat share the lead.
+It may suit drinkers who enjoy cask-strength Islay whisky where coastal peat smoke meets bourbon-cask sweetness.
