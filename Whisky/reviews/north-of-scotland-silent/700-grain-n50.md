@@ -1,5 +1,5 @@
 Title: North of Scotland 50 Year Old Single Grain Whisky
-Summary: A 50-year-old bourbon-cask single grain from the closed North of Scotland distillery in Alloa.
+Summary: A 50-year-old North of Scotland single grain, bottled at 40.4% ABV with a rich profile of orchard fruit, citrus, nuts and warming spice.
 Tags: [[Scotch]], [[Lowland]], [[North of Scotland]]
 Discovery_tags: sweet; fruity
 Region: Lowland
@@ -8,13 +8,13 @@ Style: Single grain whisky
 Age: 50 years
 ABV: 40.4
 Bottle_size: 70cl
-Flavour_nose: nutty; apple; toffee; cinnamon; orange
-Flavour_taste: orange; hazelnut; nutmeg; cinnamon
-Flavour_finish: walnut; almond; vanilla
+Flavour_nose: stone fruit; berries; toffee; apple; cinnamon; orange
+Flavour_taste: vanilla; nutmeg; cinnamon; orange; hazelnut
+Flavour_finish: walnut; almond
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp13013_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5055835293009&fid=1778&url=https://www.htfw.com/north-of-scotland-silent-single-malts-of-scotland-single-grain-scotch-50-year-old-whisky
 
-This 50-year-old single grain Scotch whisky was distilled at North of Scotland in Alloa, a distillery that closed in 1980. Bottled in 2016 by Single Malts of Scotland at 40.4% ABV, it was matured in bourbon casks for more than five decades.
+Bottled by Single Malts of Scotland in 2016, this 50-year-old single grain comes from the now-silent North of Scotland Distillery in Alloa. The retailer describes it as matured in bourbon casks for more than 50 years and notes that the distillery fell silent in 1980.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -25,24 +25,24 @@ This 50-year-old single grain Scotch whisky was distilled at North of Scotland i
 - **Style:** Single grain whisky
 - **Age:** 50 years
 - **ABV:** 40.4%
-- **Maturation:** Aged in bourbon casks for more than 50 years.
+- **Maturation:** Matured in bourbon casks for more than 50 years.
 
 ## Nose
 
-Pecan-like [nutty]({tag}nutty) notes and custard lead into nectarine, raspberry and baked [apple]({tag}apple). Sweet [toffee]({tag}toffee), golden syrup and crème caramel sit beneath dusty [cinnamon]({tag}cinnamon) and blood [orange]({tag}orange).
+Pecan and custard cream notes lead into juicy [stone fruit]({tag}stone fruit) and [berries]({tag}berries), with [toffee]({tag}toffee), golden syrup and baked [apple]({tag}apple) beneath. A light polish note and [cinnamon]({tag}cinnamon) sit alongside crème caramel, [orange]({tag}orange) and glacé cherry.
 
 ## Taste
 
-A thick, creamy palate brings custard, blood [orange]({tag}orange) and toasted [hazelnut]({tag}hazelnut). Dry [nutmeg]({tag}nutmeg) and [cinnamon]({tag}cinnamon) build alongside tarragon and oregano.
+A thick, creamy arrival brings custard-like [vanilla]({tag}vanilla) and dry [nutmeg]({tag}nutmeg) with [cinnamon]({tag}cinnamon), followed by a juicy quality. Tarragon and oregano meet [orange]({tag}orange) and toasted [hazelnut]({tag}hazelnut).
 
 ## Finish
 
-[walnut]({tag}walnut) and toasted [almond]({tag}almond) linger with [vanilla]({tag}vanilla) fudge. The finish is warm, silky and gradually fades.
+[Walnut]({tag}walnut) and toasted [almond]({tag}almond) linger with vanilla fudge. The finish is warm and silky, fading gradually.
 
 ## Flavour profile
 
-A creamy, mature profile joining [toffee]({tag}toffee), orchard-like [apple]({tag}apple), [orange]({tag}orange), baking spice and lingering [walnut]({tag}walnut).
+[Toffee]({tag}toffee), [apple]({tag}apple), [orange]({tag}orange), [cinnamon]({tag}cinnamon) and toasted [walnut]({tag}walnut) shape its sweet, fruity and nutty profile.
 
 ## Who it may suit
 
-It may suit drinkers looking for a very old, softly bottled grain whisky with creamy sweetness, fruit and gentle oak-derived spice.
+It may suit drinkers who enjoy mature grain whisky with creamy sweetness, orchard fruit, citrus and toasted-nut notes.
