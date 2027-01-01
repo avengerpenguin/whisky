@@ -1,45 +1,45 @@
-Title: M&H Elements Red Wine Cask Single Malt Whisky
-Summary: An Israeli single malt shaped by local red-wine casks, with dried fruit, oak and ginger notes.
-Tags: [[Single malt]], [[Milk & Honey]]
-Discovery_tags: fruity
-Country: Multinational
+Title: Milk & Honey Elements Series Red Wine Cask Single Malt Whisky
+Summary: A vibrant Israeli single malt finished in local red wine casks for a fruity, tannic character.
+Tags: [[Japanese]], [[Single malt]], [[Milk & Honey]]
+Discovery_tags: fruity; sweet
+Country: Japan
 Style: Single malt whisky
 ABV: 46
 Bottle_size: 70cl
 Flavour_nose: dried fruit; ginger; oak
-Flavour_taste: vanilla; malt
-Flavour_finish: black pepper
+Flavour_taste: vanilla; cinnamon
+Flavour_finish: dried fruit; pear; oak
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/milk-and-honey/milk-honey-elements-series-red-wine-cask-whisky.jpg
 Buy_links: Master of Malt | https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=106297&fid=3231&url=https://www.masterofmalt.com/whiskies/milk-and-honey/milk-honey-elements-series-red-wine-cask-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=106297
 
-M&H Elements Red Wine Cask is an Israeli single malt from Milk & Honey Distillery in Tel Aviv. It is made from unpeated malted barley, double distilled in copper pot stills, and matured in ex-bourbon and Israeli red-wine casks for at least three years.
+Part of the Elements series, this expression highlights the influence of Israel's local wine industry. The spirit is aged in bourbon barrels and finished in red wine casks sourced from Israeli wineries, utilizing the Mediterranean climate to accelerate maturation.
 
 <!-- PELICAN_END_SUMMARY -->
 
 ## At a glance
 
 - **Distillery:** [[Milk & Honey]]
-- **Country:** Multinational
+- **Country:** Japan
 - **Style:** Single malt whisky
 - **ABV:** 46%
-- **Maturation:** Aged for at least three years in ex-bourbon barrels and ex-red-wine casks from Israeli wineries.
+- **Maturation:** Bourbon barrels and red wine casks from Israeli wineries
 
 ## Nose
 
-Red [dried fruit]({tag}dried fruit) and [ginger]({tag}ginger) lead, joined by firm [oak]({tag}oak) and a gentle mineral edge. Hints of red plum and a floral note give the aroma a wine-cask character.
+A bouquet of red [dried fruit]({tag}dried fruit) and [ginger]({tag}ginger) is balanced by [oak]({tag}oak) and a touch of brown sugar. Notes of strawberry and waxy orange peel add a bright, fruity layer.
 
 ## Taste
 
-The light-bodied palate brings dry red wine, [vanilla]({tag}vanilla) and a soft floral quality. [malt]({tag}malt) and red fruit are balanced by tannic dryness and a lingering peppery spice.
+The palate is light-bodied and floral, featuring [vanilla]({tag}vanilla) and red wine. Ripe redcurrant and raisin develop alongside a warming presence of [cinnamon]({tag}cinnamon).
 
 ## Finish
 
-Dried fruit and wine remain after the sip, moving towards dark raisins. The finish is mild but rich, with [black pepper]({tag}black pepper) and dry oak lingering.
+A mild but rich finish lingers with [dried fruit]({tag}dried fruit) and red wine. Notes of poached [pear]({tag}pear), [oak]({tag}oak), and dark raisins provide a clean conclusion.
 
 ## Flavour profile
 
-[dried fruit]({tag}dried fruit), [ginger]({tag}ginger), [oak]({tag}oak) and [vanilla]({tag}vanilla) frame a dry, red-wine-led profile.
+Rich [dried fruit]({tag}dried fruit) and [oak]({tag}oak) meet [vanilla]({tag}vanilla), [ginger]({tag}ginger) and [cinnamon]({tag}cinnamon).
 
 ## Who it may suit
 
-It may suit drinkers looking for an unpeated single malt with a dry, fruity red-wine-cask influence.
+This would appeal to drinkers who enjoy wine-finished whiskies and those looking to explore non-Scottish single malts.

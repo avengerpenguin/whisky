@@ -1,20 +1,20 @@
 Title: Ben Nevis The Octave Single Sherry Cask #3630509 Single Malt Whisky
-Summary: An 88-bottle Duncan Taylor single cask from Fort William's Ben Nevis distillery, matured in bourbon oak and finished in a sherry octave cask at 55.6% ABV.
+Summary: A complex eight-year-old Highland single malt featuring a secondary maturation in a small sherry octave cask.
 Tags: [[Scotch]], [[Single malt]], [[Highland]], [[Ben Nevis]]
-Discovery_tags: fruity; sweet
+Discovery_tags: sweet; fruity; sherried
 Region: Highland
 Country: Scotland
 Style: Single malt whisky
 Age: 8 years
 ABV: 55.6
 Bottle_size: 70cl
-Flavour_nose: nutty; berries; leather
-Flavour_taste: vanilla
-Flavour_finish: stone fruit; sherry
+Flavour_nose: vanilla; nutty
+Flavour_taste: citrus; vanilla
+Flavour_finish: sherry
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp14692_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5056510002688&fid=1778&url=https://www.htfw.com/ben-nevis-the-octave-single-sherry-cask-3630509-2012-8-year-old-whisky
 
-Duncan Taylor's Octave series puts matured whisky into small octave casks to increase wood contact and speed maturation. This release, cask #3630509, saw eight years in bourbon oak before nine months finishing in a sherry wood octave, and was bottled in 2021 at 55.6% ABV with just 88 bottles filled.
+Bottled by Duncan Taylor, this limited release of only 88 bottles was distilled in 2012 and bottled in 2021. It utilizes a secondary maturation process in a small octave cask to accelerate wood contact and deepen the spirit's character.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -25,24 +25,24 @@ Duncan Taylor's Octave series puts matured whisky into small octave casks to inc
 - **Style:** Single malt whisky
 - **Age:** 8 years
 - **ABV:** 55.6%
-- **Maturation:** Matured in bourbon oak, then finished for nine months in a sherry octave cask (cask #3630509)
+- **Maturation:** Matured in Bourbon Oak followed by a 9-month finish in a Sherry Octave cask
 
 ## Nose
 
-Vibrant tart fruit mingles with plush clotted cream, a dusting of white pepper and vanilla-sugar sweetness like Victoria sponge. Sherry influence adds [nutty]({tag}nutty) depth over the bourbon oak's polished, bakery-fresh edge, with [raspberry jam]({tag}berries) and [leather]({tag}leather) notes from the Octave finish.
+Tart fruits and rich clotted cream are paired with [vanilla]({tag}vanilla) and Victoria sponge cake. A touch of white pepper and [nutty]({tag}nutty) sweetness from the sherry cask provide additional depth.
 
 ## Taste
 
-Tart orchard fruit and citrus sparkle open the palate, with pink grapefruit, lime and gooseberry sharpness before luscious clotted cream and gentle [vanilla]({tag}vanilla) arrive. Raspberry jam and madeira-cake sweetness thread through the middle, while white pepper gives a crisp, peppery lift.
+Orchard fruits and [citrus]({tag}citrus) sparkle lead into a creamy mid-palate with [vanilla]({tag}vanilla). This is complemented by notes of Victoria sponge cake and a crisp, peppery lift.
 
 ## Finish
 
-Long and refined, with tart [orchard fruit]({tag}stone fruit) lingering before melting into clotted cream and a white pepper spark. A whisper of [sherry]({tag}sherry) sweetness, like Victoria sponge, leaves a warm, polished echo.
+The finish is long and refined, with lingering tart fruits and clotted cream. A final touch of [sherry]({tag}sherry) sweetness and a spark of white pepper remain.
 
 ## Flavour profile
 
-Tart orchard fruit and citrus meet clotted cream, [vanilla]({tag}vanilla) and cake sweetness, lifted by white pepper and grounded by [nutty]({tag}nutty) [sherry]({tag}sherry) oak.
+A blend of [citrus]({tag}citrus), [vanilla]({tag}vanilla), [nutty]({tag}nutty) and [sherry]({tag}sherry) notes.
 
 ## Who it may suit
 
-Fans of bold, cask-strength sherried malts who enjoy bright, tart fruit set against rich cream and peppery spice.
+This would suit a drinker who enjoys a creamy, dessert-like profile with a bright fruit acidity.

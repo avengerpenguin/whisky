@@ -1,5 +1,5 @@
-Title: Eden Mill Cask Mastery Series 2022 Madeira Cask Matured Single Malt Whisky
-Summary: A cask-strength, peated Eden Mill single malt matured in Madeira casks and released in the 2022 Cask Mastery Series.
+Title: Eden Mill 2022 Cask Mastery Series Madeira Cask Matured Single Malt Whisky
+Summary: A high-strength, peated single malt matured in Madeira casks, offering a blend of dessert-like sweetness and smoky notes.
 Tags: [[Scotch]], [[Single malt]], [[Lowland]], [[Eden Mill]]
 Discovery_tags: sweet; fruity; smoky
 Region: Lowland
@@ -8,12 +8,12 @@ Style: Single malt whisky
 ABV: 56.8
 Bottle_size: 70cl
 Flavour_nose: toffee
-Flavour_taste: stone fruit
+Flavour_taste: sherry
 Flavour_finish: citrus; peat smoke
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp17335_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5060334034152&fid=1778&url=https://www.htfw.com/eden-mill-cask-mastery-series-2022-madeira-cask-matured-whisky
 
-This limited-release single malt was made by Eden Mill in St Andrews and released as part of its 2022 Cask Mastery Series. It was matured in Madeira casks, bottled at cask strength, and was Eden Mill’s first peated whisky release.
+Part of the 2022 Cask Mastery Series, this non-chill filtered release is the first peated whisky produced by Eden Mill. It is bottled at cask strength to preserve its rich character.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -23,24 +23,24 @@ This limited-release single malt was made by Eden Mill in St Andrews and release
 - **Region:** [[Lowland]], Scotland
 - **Style:** Single malt whisky
 - **ABV:** 56.8%
-- **Maturation:** Matured exclusively in Madeira casks.
+- **Maturation:** Madeira casks
 
 ## Nose
 
-Cinder [toffee]({tag}toffee) leads into sweet, rich marzipan. The aroma is dessert-like, with the peat sitting quietly behind the sweetness.
+The nose is sweet and rich, featuring notes of cinder [toffee]({tag}toffee) and marzipan.
 
 ## Taste
 
-Ripe apricot, peach and plum bring a soft [stone fruit]({tag}stone fruit) character, alongside sherried notes and subtle spice. The Madeira-cask influence keeps the palate sweet and rounded.
+The palate is defined by [sherry]({tag}sherry) notes of apricot, peach, and plum, accompanied by a subtle spice.
 
 ## Finish
 
-Lingering [citrus]({tag}citrus) is joined by a gentle touch of [peat smoke]({tag}peat smoke). It finishes sweetly, with the smoke and fruit gradually fading.
+The experience concludes with lingering [citrus]({tag}citrus) fruit and a touch of [peat smoke]({tag}peat smoke).
 
 ## Flavour profile
 
-Sweet [toffee]({tag}toffee) and [stone fruit]({tag}stone fruit) develop into [citrus]({tag}citrus) and gentle [peat smoke]({tag}peat smoke).
+A combination of [toffee]({tag}toffee), [sherry]({tag}sherry), [citrus]({tag}citrus), and [peat smoke]({tag}peat smoke).
 
 ## Who it may suit
 
-It may suit drinkers looking for a high-strength peated single malt with a sweet, fruit-led wine-cask influence.
+This would suit enthusiasts who enjoy peated whiskies with a decadent, fruity sweetness.

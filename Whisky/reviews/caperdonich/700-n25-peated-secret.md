@@ -1,5 +1,5 @@
 Title: Caperdonich 25 Year Old Peated Single Malt Whisky
-Summary: A 25-year-old peated Speyside single malt from the closed Caperdonich Distillery, balancing orchard fruit with smoke and a saline edge.
+Summary: A 25-year-old peated Speyside single malt with sweet smoke, green apple and pear, from the now-closed Caperdonich Distillery.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Caperdonich]]
 Discovery_tags: smoky; fruity; coastal
 Region: Speyside
@@ -9,12 +9,12 @@ Age: 25 years
 ABV: 45.5
 Bottle_size: 70cl
 Flavour_nose: peat smoke; apple
-Flavour_taste: pear; wood smoke; sea salt
+Flavour_taste: pear; peat smoke; apple
 Flavour_finish: peat smoke
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/caperdonich/caperdonich-25-year-old-peated-secret-speyside-collection-whisky.jpg
 Buy_links: Master of Malt | https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=101676&fid=3231&url=https://www.masterofmalt.com/whiskies/caperdonich/caperdonich-25-year-old-peated-secret-speyside-collection-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=101676
 
-This 25-year-old peated single malt was made at Caperdonich, the Speyside distillery that closed in 2002 and was dismantled in 2011. Released in the Secret Speyside Collection, it was matured in oak hogsheads and bottled at cask strength.
+This 25-year-old single malt is part of the Secret Speyside Collection and comes from Caperdonich, a distillery that closed in 2002 and was dismantled in 2011. It was matured in oak hogsheads and bottled at 45.5% ABV.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -29,20 +29,20 @@ This 25-year-old peated single malt was made at Caperdonich, the Speyside distil
 
 ## Nose
 
-Sweet [peat smoke]({tag}peat smoke) rises with seaweed and freshly cut green [apple]({tag}apple). A gentle salty note gives the fruit and smoke a coastal edge.
+Sweet [peat smoke]({tag}peat smoke) meets seaweed and freshly cut [green apple]({tag}apple). A sweet, fresh orchard-fruit note keeps the aroma lively.
 
 ## Taste
 
-Sweet [pear]({tag}pear) and soft orchard fruit lead the palate, followed by gentle bonfire-like [wood smoke]({tag}wood smoke). Green apple returns, with a restrained hint of [sea salt]({tag}sea salt).
+Sweet [pear]({tag}pear) and soft fruits unfold alongside gentle [peat smoke]({tag}peat smoke), with green [apple]({tag}apple) echoing the nose. The smoke has a mellow bonfire character.
 
 ## Finish
 
-The finish is long and smooth, carrying soft [peat smoke]({tag}peat smoke) and lingering orchard fruit. A light saline note remains in the background.
+The finish is long, smooth and balanced. A gentle trace of [peat smoke]({tag}peat smoke) lingers as the fruit notes fade.
 
 ## Flavour profile
 
-Sweet [pear]({tag}pear) and green [apple]({tag}apple) meet gentle [peat smoke]({tag}peat smoke), with a subtle [sea salt]({tag}sea salt) lift.
+Sweet [peat smoke]({tag}peat smoke), green [apple]({tag}apple) and [pear]({tag}pear) shape its fruity, gently smoky character.
 
 ## Who it may suit
 
-It may suit drinkers who enjoy mature peated Speyside whisky where orchard fruit is as important as the smoke.
+It may suit drinkers who enjoy mature Speyside malt with gentle peat smoke, orchard fruit and a coastal hint of seaweed.

@@ -1,44 +1,45 @@
 Title: 1792 Sweet Wheat Bourbon Whiskey
-Summary: A limited-edition wheated Kentucky bourbon with vanilla, caramel, dried fruit and drying oak.
-Tags: [[Barton 1792 Distillery]]
+Summary: A smooth, limited edition wheated bourbon featuring a balanced profile of sweet grain and drying oak.
+Tags: [[Barton 1792]]
 Discovery_tags: sweet; fruity
 Country: United States
 Style: Bourbon whiskey
 ABV: 45.6
 Bottle_size: 70cl
-Flavour_nose: vanilla; caramel; nutty; oak; dried fruit
-Flavour_taste: toffee; butterscotch; citrus; stone fruit
-Flavour_finish: oak; leather; caramel
+Flavour_nose: caramel; vanilla
+Flavour_taste: caramel; vanilla; dried fruit; citrus; oak
+Flavour_finish: leather; oak; toffee
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/barton-1792/1792-sweet-wheat-whiskey.jpg
 Buy_links: Master of Malt | https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=143875&fid=3231&url=https://www.masterofmalt.com/whiskies/barton-1792/1792-sweet-wheat-whiskey/?&countryCodeShort=GB&currencyCode=GBP&sku=143875
 
-1792 Sweet Wheat is a limited-edition Kentucky straight bourbon distilled at Barton 1792 Distillery in Bardstown. Wheat takes the place of the more customary rye in the recipe, aiming for a softer, less spicy profile at 45.6% ABV.
+This limited edition straight Kentucky bourbon replaces traditional rye with wheat in the mash bill. The result is a softer, more delicate character that prioritizes a smooth texture and a harmony between sweetness and dryness.
 
 <!-- PELICAN_END_SUMMARY -->
 
 ## At a glance
 
-- **Distillery:** [[Barton 1792 Distillery]]
+- **Distillery:** [[Barton 1792]]
 - **Country:** United States
 - **Style:** Bourbon whiskey
 - **ABV:** 45.6%
+- **Maturation:** Bourbon casks
 
 ## Nose
 
-Soft [vanilla]({tag}vanilla) and [caramel]({tag}caramel) lead, with sweet grain, candied [nutty]({tag}nutty) notes and seasoned [oak]({tag}oak). A gentle floral edge and hints of [dried fruit]({tag}dried fruit) add detail.
+The aroma is centered on [caramel]({tag}caramel) and [vanilla]({tag}vanilla), supported by oak and a touch of leather. Subtle hints of malt and earthy notes add depth to the sweet profile.
 
 ## Taste
 
-A light-bodied sip brings sweet wheat, warm [toffee]({tag}toffee) and [butterscotch]({tag}butterscotch), followed by custard-like sweetness. [Citrus]({tag}citrus) and apricot-like [stone fruit]({tag}stone fruit) appear beside a measured oak dryness.
+The palate is led by [caramel]({tag}caramel) and [vanilla]({tag}vanilla), which blend with [dried fruit]({tag}dried fruit) and a touch of [citrus]({tag}citrus). A smooth texture is complemented by white [oak]({tag}oak) tannins.
 
 ## Finish
 
-The finish turns gently dry with [oak]({tag}oak), soft spice and a trace of [leather]({tag}leather). Sweet dough and lingering [caramel]({tag}caramel) keep it rounded, though the close is relatively brief.
+A gentle finish brings [leather]({tag}leather) and [oak]({tag}oak) back to the fore. Light notes of cocoa and [toffee]({tag}toffee) provide a lingering sweetness that ends on a slightly dry note.
 
 ## Flavour profile
 
-A sweet, softly wheated profile of [vanilla]({tag}vanilla), [caramel]({tag}caramel), [dried fruit]({tag}dried fruit) and drying [oak]({tag}oak).
+Dominant notes of [caramel]({tag}caramel), [vanilla]({tag}vanilla), and [oak]({tag}oak), balanced by [dried fruit]({tag}dried fruit) and [leather]({tag}leather).
 
 ## Who it may suit
 
-It may suit bourbon drinkers looking for a gentle, sweet-leaning alternative to rye-forward styles.
+This expression is ideal for those who prefer a softer, sweeter bourbon over the spicy kick of rye.

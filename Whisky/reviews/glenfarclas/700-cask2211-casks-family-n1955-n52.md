@@ -1,5 +1,5 @@
-Title: Glenfarclas The Family Casks 1955 Cask 2211 Single Malt Whisky
-Summary: A 52-year-old Speyside single malt, distilled in 1955 and bottled from cask 2211 for Glenfarclas’s first Family Casks release.
+Title: Glenfarclas The Family Casks #2211 1955 Single Malt Whisky
+Summary: A 52-year-old Glenfarclas single cask from the Family Casks Release I, distilled in 1955 and bottled in 2007 at 46.1% ABV.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Glenfarclas]]
 Discovery_tags: sherried
 Region: Speyside
@@ -8,13 +8,13 @@ Style: Single malt whisky
 Age: 52 years
 ABV: 46.1
 Bottle_size: 70cl
-Flavour_nose: sherry
-Flavour_taste: oak
-Flavour_finish: dried fruit
+Flavour_nose: malt
+Flavour_taste: sherry
+Flavour_finish: oak
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp8951_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5056552467940&fid=1778&url=https://www.htfw.com/glenfarclas-the-family-casks-2211-1955-52-year-old-whisky
 
-This official Glenfarclas single-cask bottling was distilled in 1955 and released in 2007 as part of the inaugural Family Casks collection. Cask 2211 was bottled at 46.1% ABV after 52 years; the supplied sources do not identify its individual cask type.
+Cask #2211 is a Glenfarclas Family Casks Release I single malt from the 1955 vintage, bottled in 2007 at 46.1% ABV. The sources identify it as a Speyside whisky but do not specify this cask's maturation or provide product-specific tasting notes.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -28,20 +28,20 @@ This official Glenfarclas single-cask bottling was distilled in 1955 and release
 
 ## Nose
 
-The supplied research gives no bottle-specific nose notes. Glenfarclas is generally associated with a [sherry]({tag}sherry)-influenced house style, though that character cannot be confirmed for this individual cask.
+The available sources give no nose notes for this bottling, so they do not establish a [malt]({tag}malt) aroma for this particular cask. Its individual aromas remain undocumented.
 
 ## Taste
 
-The supplied research gives no bottle-specific palate notes. This 52-year-old single malt may be approached without presuming [oak]({tag}oak)-derived flavours, as cask 2211’s cask type is not documented.
+No product-specific palate description is available, and the sources do not confirm a [sherry]({tag}sherry) flavour for cask #2211. Its precise taste cannot be described from the research provided.
 
 ## Finish
 
-The supplied research gives no bottle-specific finish notes. Its 46.1% ABV and long age are confirmed, but any [dried fruit]({tag}dried fruit) character would be speculation rather than a verified bottle note.
+The sources include no finish note for this release, so they do not establish an [oak]({tag}oak) note or any other lingering flavour. The finish of this particular bottling is undocumented.
 
 ## Flavour profile
 
-A [sherry]({tag}sherry)-influenced Glenfarclas house style is documented, but a bottle-specific profile for cask 2211 is not.
+No product-specific flavour notes are available for this bottling.
 
 ## Who it may suit
 
-It may suit collectors and experienced drinkers interested in a documented, long-aged single-cask Glenfarclas from the inaugural Family Casks release.
+A fitting choice for collectors interested in vintage Glenfarclas and the history of the Family Casks series.

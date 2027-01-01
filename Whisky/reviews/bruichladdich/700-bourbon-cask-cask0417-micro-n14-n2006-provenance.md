@@ -1,5 +1,5 @@
-Title: Micro Provenance Single Bourbon Cask #0417 Single Malt Whisky
-Summary: A cask-strength Islay single malt from a single bourbon cask, offering vanilla, orchard fruit and a coastal salt edge.
+Title: Bruichladdich Micro Provenance Single Bourbon Cask #0417 Single Malt Whisky
+Summary: A 14-year-old Islay single malt from a single bourbon cask, with vanilla, orchard fruit, citrus and a light coastal edge.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Bruichladdich]]
 Discovery_tags: sweet; fruity; coastal
 Region: Islay
@@ -9,12 +9,12 @@ Age: 14 years
 ABV: 62.3
 Bottle_size: 70cl
 Flavour_nose: vanilla; caramel; lemon; apple; oak; coconut
-Flavour_taste: vanilla; toffee; citrus; coconut; oak; caramel
-Flavour_finish: vanilla; toffee; sea salt
+Flavour_taste: vanilla; toffee; citrus; coconut; oak; apple; sea salt
+Flavour_finish: vanilla; toffee; oak; citrus; sea salt
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp13137_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5055807414524&fid=1778&url=https://www.htfw.com/bruichladdich-micro-provenance-single-bourbon-cask-0417-2006-14-year-old-whisky
 
-Distilled at Bruichladdich in 2006 and matured for 14 years in a single bourbon cask, this unpeated Islay malt was bottled at 62.3% ABV in 2020. Only 246 bottles were produced from cask 0417.
+Distilled at Bruichladdich in 2006, this single malt matured for 14 years in bourbon cask #0417. It was bottled in 2020 at 62.3% ABV, with 246 bottles produced.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -25,24 +25,24 @@ Distilled at Bruichladdich in 2006 and matured for 14 years in a single bourbon 
 - **Style:** Single malt whisky
 - **Age:** 14 years
 - **ABV:** 62.3%
-- **Maturation:** Single bourbon cask, distilled 2006, bottled 2020
+- **Maturation:** Matured for 14 years in a single bourbon cask.
 
 ## Nose
 
-A generous lead of [vanilla]({tag}vanilla) and [caramel]({tag}caramel) is lifted by [lemon]({tag}lemon) zest and green [apple]({tag}apple). Toasted [oak]({tag}oak) and a touch of [coconut]({tag}coconut) weave through, with a subtle coastal breeze and a creamy, maritime richness.
+[Vanilla]({tag}vanilla) and [caramel]({tag}caramel) lead, lifted by [lemon]({tag}lemon) zest and green [apple]({tag}apple). [Oak]({tag}oak), a touch of [coconut]({tag}coconut) and a coastal breeze round out the creamy aroma.
 
 ## Taste
 
-Silky and lush, it opens with cream-[vanilla]({tag}vanilla), [toffee]({tag}toffee) and ripe orchard fruit, edged by [citrus]({tag}citrus) zest and [coconut]({tag}coconut). [Oak]({tag}oak) spice threads through [caramel]({tag}caramel) and baked apple lift that keeps it bright. At 62.3% ABV the texture remains velvety and mouth-coating, delivering a long, warming bite.
+Creamy [vanilla]({tag}vanilla), [toffee]({tag}toffee) and ripe orchard fruit open the palate, with [citrus]({tag}citrus) zest and [coconut]({tag}coconut) following. [Oak]({tag}oak) and baked [apple]({tag}apple) meet a gentle spice note and a lift of [sea salt]({tag}sea salt).
 
 ## Finish
 
-Long and indulgent, the finish lingers with bourbon-driven warmth. [Vanilla]({tag}vanilla) cream and [toffee]({tag}toffee) echo through toasted oak zest adds brightness. A whisper of [sea salt]({tag}sea salt) and soft spice threads the tail, leaving a creamy, gently drying finale.
+The long finish carries [vanilla]({tag}vanilla) cream and [toffee]({tag}toffee) into toasted [oak]({tag}oak). [Citrus]({tag}citrus), a hint of [sea salt]({tag}sea salt) and soft spice leave a creamy, gently drying close.
 
 ## Flavour profile
 
-"[vanilla]({tag}vanilla), [caramel]({tag}caramel) and [toffee]({tag}toffee) sit alongside [apple]({tag}apple), [citrus]({tag}citrus) and a [sea salt]({tag}sea salt) lift."
+A linked profile of [vanilla]({tag}vanilla), [apple]({tag}apple), [citrus]({tag}citrus), [toffee]({tag}toffee) and [sea salt]({tag}sea salt), with oak in the background.
 
 ## Who it may suit
 
-Drinkers who enjoy rich, unpeated Islay malts and are comfortable with high-strength, cask-strength expressions.
+It may suit drinkers who enjoy high-strength bourbon-cask malts with creamy sweetness, orchard fruit and a subtle coastal accent.

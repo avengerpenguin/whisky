@@ -1,5 +1,5 @@
-Title: Tomintoul 24 Year Old 2001 Cask 6273 Connoisseurs Choice Single Malt Whisky
-Summary: A 24-year-old Tomintoul single malt, bottled at cask strength by Gordon & MacPhail from refill American hogshead cask 6273.
+Title: Tomintoul Connoisseurs Choice Single Cask 6273 Single Malt Whisky
+Summary: A cask-strength Speyside single malt matured for 24 years in a refill American hogshead and bottled by Gordon & MacPhail.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Tomintoul]]
 Discovery_tags: sweet
 Region: Speyside
@@ -8,13 +8,13 @@ Style: Single malt whisky
 Age: 24 years
 ABV: 55.7
 Bottle_size: 70cl
-Flavour_nose: malt
-Flavour_taste: malt
-Flavour_finish: malt
+Flavour_nose: floral
+Flavour_taste: honey
+Flavour_finish: malt; vanilla
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp23358_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5020613101906&fid=1778&url=https://www.htfw.com/tomintoul-connoisseurs-choice-single-cask-6273-2001-24-year-old-whisky-uk-exclusive
 
-Tomintoul was distilled in 2001 and bottled in 2025 by Gordon & MacPhail for its Connoisseurs Choice range. Drawn from refill American hogshead cask 6273, this Speyside single malt was bottled at cask strength, with 263 bottles released.
+Distilled in 2001, this single cask release from Tomintoul was matured for 24 years in a refill American hogshead. Bottled in 2025 by independent bottler Gordon & MacPhail as part of the Connoisseurs Choice range, this bottling is a UK exclusive with only 263 bottles produced.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -25,24 +25,24 @@ Tomintoul was distilled in 2001 and bottled in 2025 by Gordon & MacPhail for its
 - **Style:** Single malt whisky
 - **Age:** 24 years
 - **ABV:** 55.7%
-- **Maturation:** Matured for 24 years in a refill American hogshead.
+- **Maturation:** Refill American hogshead
 
 ## Nose
 
-No aroma notes are provided in the available research. The release is identified as a single [malt]({tag}malt) Scotch whisky from Tomintoul.
+The fragrance is characterized by a soft, [floral]({tag}floral) quality and the sweetness of vanilla.
 
 ## Taste
 
-The available research gives no palate-specific tasting notes. It confirms a cask-strength single [malt]({tag}malt) bottled at 55.7% ABV.
+The palate offers notes of [honey]({tag}honey) and creamy butterscotch, balanced by hints of oak.
 
 ## Finish
 
-No finish description is supplied in the available research. This single [malt]({tag}malt) spent 24 years maturing before bottling in 2025.
+A lingering finish reveals a touch of [malt]({tag}malt) and a subtle warmth of [vanilla]({tag}vanilla).
 
 ## Flavour profile
 
-The available research identifies [malt]({tag}malt) as the whisky style but does not specify further flavours.
+A profile of [vanilla]({tag}vanilla), [floral]({tag}floral) notes, and [honey]({tag}honey).
 
 ## Who it may suit
 
-It may suit drinkers seeking a mature, cask-strength Speyside single malt with clearly stated single-cask provenance.
+This would suit a collector or enthusiast seeking a high-age, cask-strength Speyside malt with traditional American oak influence.

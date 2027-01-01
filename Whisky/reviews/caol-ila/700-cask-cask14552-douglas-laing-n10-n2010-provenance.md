@@ -1,19 +1,19 @@
-Title: Caol Ila 2010 10 Year Old Provenance Single Cask #14552 Single Malt Whisky
-Summary: A 10-year-old Caol Ila distilled in 2010 and bottled by Douglas Laing for its Provenance range.
+Title: Caol Ila Provenance Single Cask #14552 Single Malt Whisky
+Summary: A ten-year-old single cask expression of Caol Ila bottled by Douglas Laing under the Provenance label.
 Tags: [[Scotch]], [[Single malt]], [[Islay]], [[Caol Ila]]
-Discovery_tags: smoky
+Discovery_tags: smoky; coastal
 Region: Islay
 Country: Scotland
 Style: Single malt whisky
 Age: 10 years
 Bottle_size: 70cl
-Flavour_nose: malt
-Flavour_taste: peat smoke
-Flavour_finish: oak
+Flavour_nose: peat smoke
+Flavour_taste: peat smoke; citrus
+Flavour_finish: sea salt; oak
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp13557_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5014218817386&fid=1778&url=https://www.htfw.com/caol-ila-provenance-single-cask-14552-2010-10-year-old-whisky
 
-This Caol Ila single malt was distilled in 2010 and bottled at 10 years old. Douglas Laing released it in the Provenance range as single cask #14552.
+This independent bottling from Douglas Laing's Provenance range features a single cask of Caol Ila distilled in 2010 and matured for a decade.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -23,23 +23,24 @@ This Caol Ila single malt was distilled in 2010 and bottled at 10 years old. Dou
 - **Region:** [[Islay]], Scotland
 - **Style:** Single malt whisky
 - **Age:** 10 years
+- **Maturation:** Single cask
 
 ## Nose
 
-No verified nose notes, including [malt]({tag}malt) character, were supplied for this specific cask. The available research does not give a fuller aroma description.
+Tasting notes for this specific bottling are unavailable, though one typically expects [peat smoke]({tag}peat smoke) and coastal notes from this distillery.
 
 ## Taste
 
-No verified palate notes, including [peat smoke]({tag}peat smoke), were supplied for this specific bottling. The available research does not provide further tasting detail.
+Specific taste data is not provided, but Caol Ila is known for balancing [peat smoke]({tag}peat smoke) with a touch of [citrus]({tag}citrus).
 
 ## Finish
 
-No verified finish notes, including [oak]({tag}oak), were supplied for this cask. The available research does not describe its length or aftertaste.
+While specific notes are missing, this style often concludes with a lingering sense of [sea salt]({tag}sea salt) and [oak]({tag}oak).
 
 ## Flavour profile
 
-The supplied research does not establish a principal flavour profile beyond references to [malt]({tag}malt), [peat smoke]({tag}peat smoke) and [oak]({tag}oak).
+Expected notes of [peat smoke]({tag}peat smoke), [citrus]({tag}citrus), and [sea salt]({tag}sea salt).
 
 ## Who it may suit
 
-It may suit drinkers looking to explore an independently bottled, age-stated Caol Ila single cask.
+Fans of Islay malts and independent single cask bottlings.

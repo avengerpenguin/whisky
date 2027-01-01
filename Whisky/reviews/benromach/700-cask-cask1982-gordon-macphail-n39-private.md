@@ -1,7 +1,7 @@
-Title: Benromach 1982 Private Collection Cask 3024413 Single Malt Whisky
-Summary: A 39-year-old 1982 Benromach single malt from a first-fill Burgundy cask, bottled at cask strength by Gordon & MacPhail.
+Title: Benromach 1982 Gordon & MacPhail Private Collection Single Cask #3024413 Single Malt Whisky
+Summary: A 39-year-old Speyside single malt from a single first-fill Burgundy cask, bottled by Gordon & MacPhail at 59.9% ABV.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Benromach]]
-Discovery_tags: fruity
+Discovery_tags: fruity; sweet
 Region: Speyside
 Country: Scotland
 Style: Single malt whisky
@@ -14,7 +14,7 @@ Flavour_finish: berries
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp17840_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5020613093539&fid=1778&url=https://www.htfw.com/benromach-private-collection-single-cask-3024413-1982-39-year-old-whisky
 
-This Speyside single malt was distilled at Benromach in 1982 and bottled by Gordon & MacPhail for its Private Collection in 2022. Drawn from single cask 3024413 after 39 years in a first-fill Burgundy cask, it was bottled at a natural cask strength of 59.9% ABV.
+Distilled in 1982, this Benromach single malt was bottled by Gordon & MacPhail in 2022 as part of its Private Collection. It matured for 39 years in a single first-fill Burgundy cask selected by members of the Urquhart family.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -29,20 +29,20 @@ This Speyside single malt was distilled at Benromach in 1982 and bottled by Gord
 
 ## Nose
 
-Sweet orchard fruit leads the nose, accompanied by [cocoa]({tag}cocoa). The fruit character is clear and inviting.
+Sweet orchard fruit leads, with [cocoa]({tag}cocoa) adding a darker note.
 
 ## Taste
 
-Raspberry-like [berries]({tag}berries) take centre stage, with [black pepper]({tag}black pepper) adding a spicy edge. [Lemon]({tag}lemon) peel brings a bright, citrusy lift.
+Raspberry-like [berries]({tag}berries) meet [black pepper]({tag}black pepper) and a bright edge of [lemon]({tag}lemon) peel.
 
 ## Finish
 
-The finish is full and lingering, with sustained [berries]({tag}berries) and ripe fruit. It leaves a fruity impression rather than smoke.
+The finish is full and lingering, with fruity [berries]({tag}berries) carrying its character through.
 
 ## Flavour profile
 
-Orchard fruit and [cocoa]({tag}cocoa) lead into [berries]({tag}berries), [black pepper]({tag}black pepper) and [lemon]({tag}lemon).
+[Cocoa]({tag}cocoa), [berries]({tag}berries), [black pepper]({tag}black pepper) and [lemon]({tag}lemon) bring together its rich fruit and lively citrus-spice notes.
 
 ## Who it may suit
 
-It may suit experienced drinkers looking for an exceptionally mature, high-strength Speyside single cask with fruit-forward notes.
+A good fit for drinkers drawn to mature, fruit-led single malts with a powerful cask-strength delivery.

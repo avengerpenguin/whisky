@@ -1,5 +1,5 @@
-Title: Glen Moray Warehouse 1 2008 Manzanilla Finish Single Malt Whisky
-Summary: A 13-year-old Speyside single malt finished in Manzanilla casks and bottled at cask strength.
+Title: Glen Moray Warehouse 1 Manzanilla Finish Single Malt Whisky
+Summary: A cask-strength Speyside single malt with fresh orchard fruit, herbal notes and a savory, salty finish.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Glen Moray]]
 Discovery_tags: fruity; coastal
 Region: Speyside
@@ -8,13 +8,13 @@ Style: Single malt whisky
 Age: 13 years
 ABV: 54.6
 Bottle_size: 70cl
-Flavour_nose: pear; apple; herbal
-Flavour_taste: oak; herbal
+Flavour_nose: pear; apple
+Flavour_taste: oak
 Flavour_finish: sea salt
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp15486_2_1_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5060116324266&fid=1778&url=https://www.htfw.com/glen-moray-warehouse-1-manzanilla-finish-cask-strength-speyside-single-malt-scotch-2008-13-year-old-whisky-uk-exclusive
 
-Distilled in 2008, this 13-year-old Glen Moray was first matured in ex-bourbon casks before a finishing period in four ex-Manzanilla sherry casks. It was released in the Warehouse 1 series at 54.6% ABV, non-chill filtered and with natural colour.
+Distilled in 2008, this Glen Moray single malt spent 13 years maturing, beginning in ex-bourbon casks before a finish in Manzanilla sherry casks. Bottled at 54.6% ABV, it is a limited Warehouse 1 release with natural colour and no chill filtration.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -25,24 +25,24 @@ Distilled in 2008, this 13-year-old Glen Moray was first matured in ex-bourbon c
 - **Style:** Single malt whisky
 - **Age:** 13 years
 - **ABV:** 54.6%
-- **Maturation:** Initially matured in ex-bourbon casks, then finished in four ex-Manzanilla sherry casks.
+- **Maturation:** Initially matured in ex-bourbon casks, then finished in ex-Manzanilla sherry casks.
 
 ## Nose
 
-Soft ripe [pear]({tag}pear) and green [apple]({tag}apple) lead, with freshly cut grass and chamomile tea. The aroma is lively and fresh, with an understated [herbal]({tag}herbal) edge.
+Sweet ripe [pear]({tag}pear) and green [apple]({tag}apple) meet freshly cut grass, with delicate hints of chamomile tea.
 
 ## Taste
 
-Clean fruit opens the palate before drying [oak]({tag}oak) and spice emerge. A full mouthfeel returns to the tea-like [herbal]({tag}herbal) character suggested on the nose.
+Clean fruit gives way to drying [oak]({tag}oak) and a herbal character, with a smooth, full mouthfeel. A light savory salinity adds contrast.
 
 ## Finish
 
-The finish is long, savoury and gently drying. A distinctive [sea salt]({tag}sea salt) accent gives the close its Manzanilla-influenced character.
+Long and lingering, the finish carries a savory quality and characteristic [sea salt]({tag}sea salt) accents.
 
 ## Flavour profile
 
-Fresh [pear]({tag}pear) and [apple]({tag}apple) meet drying [oak]({tag}oak), [herbal]({tag}herbal) notes and [sea salt]({tag}sea salt).
+Fresh [pear]({tag}pear) and [apple]({tag}apple) meet drying [oak]({tag}oak), herbal notes and [sea salt]({tag}sea salt).
 
 ## Who it may suit
 
-It may suit drinkers who enjoy cask-strength Speyside malt with fresh orchard fruit, savoury herbs and a dry saline finish.
+A good fit for drinkers who enjoy fresh orchard fruit and herbal notes balanced by dry oak and a salty, savory finish.

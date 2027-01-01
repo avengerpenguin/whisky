@@ -1,5 +1,5 @@
 Title: John Walker & Sons King George V Blended Whisky
-Summary: A 43% blended Scotch with dried fruit, honeyed sweetness, gentle smoke and a rounded, lightly salty palate.
+Summary: A 43% blended Scotch with dried-fruit sweetness and a gentle smoky note, created in honour of the 1934 Royal Warrant.
 Tags: [[Scotch]], [[Highland]], [[Johnnie Walker]]
 Discovery_tags: sweet; fruity; smoky
 Region: Highland
@@ -7,13 +7,13 @@ Country: Scotland
 Style: Blended whisky
 ABV: 43
 Bottle_size: 70cl
-Flavour_nose: caramel; vanilla; dried fruit; orange; almond; oak; leather; wood smoke; ginger; cinnamon; mint
-Flavour_taste: malt; toffee; honey; vanilla; dried fruit; apple; orange; coffee; leather; liquorice; almond; sea salt
-Flavour_finish: caramel; toffee; honey; dried fruit; orange; dark chocolate; almond; oak; mint; black pepper; ginger; nutmeg
+Flavour_nose: dried fruit; honey; caramel; vanilla; wood smoke
+Flavour_taste: dried fruit; orange; almond; oak; peat smoke
+Flavour_finish: caramel; toffee; dried fruit
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp15234_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5000267108759&fid=1778&url=https://www.htfw.com/johnnie-walker-king-george-v-blended-scotch-whisky
 
-John Walker & Sons King George V is a blended Scotch made from hand-selected whiskies associated with the period of Johnnie Walker’s first Royal Warrant in 1934. The blend is bottled at 43% ABV and is presented as part of the Blue Label family.
+John Walker & Sons King George V is a blended Scotch whisky made in honour of the Royal Warrant granted to Johnnie Walker by King George V in 1934. The producer describes it as a blend made using hand-selected whiskies from that time; it is bottled at 43% ABV.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -23,23 +23,24 @@ John Walker & Sons King George V is a blended Scotch made from hand-selected whi
 - **Region:** [[Highland]], Scotland
 - **Style:** Blended whisky
 - **ABV:** 43%
+- **Maturation:** Made using hand-selected whiskies from the period when Johnnie Walker held its first Royal Warrant in 1934; no cask maturation details confirmed by the producer.
 
 ## Nose
 
-[caramel]({tag}caramel), [vanilla]({tag}vanilla) and [dried fruit]({tag}dried fruit) lead into cooked orchard fruit and [orange]({tag}orange). Toasted [almond]({tag}almond), [oak]({tag}oak), [leather]({tag}leather) and a gentle [wood smoke]({tag}wood smoke) note add depth, with [ginger]({tag}ginger), [cinnamon]({tag}cinnamon) and [mint]({tag}mint) in support.
+Sweet aromas of [dried fruit]({tag}dried fruit) and [honey]({tag}honey) are joined by [caramel]({tag}caramel) and [vanilla]({tag}vanilla), with a gentle note of [wood smoke]({tag}wood smoke).
 
 ## Taste
 
-Sweet [malt]({tag}malt), [toffee]({tag}toffee) and [honey]({tag}honey) meet [vanilla]({tag}vanilla), [dried fruit]({tag}dried fruit) and cooked [apple]({tag}apple). [Orange]({tag}orange), [coffee]({tag}coffee), [leather]({tag}leather), [liquorice]({tag}liquorice) and toasted [almond]({tag}almond) sit alongside a lightly [sea salt]({tag}sea salt) accent and restrained smoke.
+A rounded, honeyed sweetness meets [dried fruit]({tag}dried fruit), with [orange]({tag}orange), [almond]({tag}almond) and [oak]({tag}oak) adding contrast. A restrained thread of [peat smoke]({tag}peat smoke) lingers beneath.
 
 ## Finish
 
-The medium-long finish carries [caramel]({tag}caramel), [toffee]({tag}toffee), [honey]({tag}honey) and [dried fruit]({tag}dried fruit) into a gently drying close. [Orange]({tag}orange)-tinged [dark chocolate]({tag}dark chocolate), toasted [almond]({tag}almond), [oak]({tag}oak), herbal tea, [mint]({tag}mint), [black pepper]({tag}black pepper), [ginger]({tag}ginger) and [nutmeg]({tag}nutmeg) remain with a soft smoky and salty edge.
+The finish carries [caramel]({tag}caramel) and [toffee]({tag}toffee) into lingering [dried fruit]({tag}dried fruit), with a mild smoky edge and a gently drying close.
 
 ## Flavour profile
 
-[dried fruit]({tag}dried fruit), [honey]({tag}honey), [caramel]({tag}caramel), [orange]({tag}orange), [wood smoke]({tag}wood smoke) and [sea salt]({tag}sea salt) shape its profile.
+[Dried fruit]({tag}dried fruit), [honey]({tag}honey), [caramel]({tag}caramel) and gentle [wood smoke]({tag}wood smoke) shape the profile.
 
 ## Who it may suit
 
-It may suit drinkers who enjoy rounded, sweet blends with dried fruit, gentle smoke and a modest salty counterpoint.
+It may suit drinkers who enjoy a polished blended Scotch with honeyed fruit, sweetness and a measured smoky accent.

@@ -1,18 +1,18 @@
 Title: Henstone Ex-Peated Casks Single Malt Whisky
-Summary: English single malt matured in bourbon casks and finished in peated quarter casks, bringing orchard fruit, citrus, sweetness and gentle smoke.
+Summary: A fruit-forward English single malt with a rich, smoky edge from a peated cask finish.
 Tags: [[Single malt]], [[Henstone]]
-Discovery_tags: smoky; fruity; sweet
+Discovery_tags: sweet; fruity; smoky
 Country: England
 Style: Single malt whisky
 ABV: 46
 Bottle_size: 70cl
-Flavour_nose: ginger; peat smoke; toffee; apple
-Flavour_taste: stone fruit; orange; oak
-Flavour_finish: peat smoke; stone fruit; orange
+Flavour_nose: ginger; toffee; apple
+Flavour_taste: orange; oak
+Flavour_finish: orange; oak; caramel
 Image_url: https://images.masterofmalt.com/Whiskies/p-2007/henstone/henstone-single-malt-whisky-ex-peated-casks-whisky.jpg
 Buy_links: Master of Malt | https://go.adt253.net/t/t?a=2039534582&as=2141145750&t=2&tk=1&cupa_sku=122430&fid=3231&url=https://www.masterofmalt.com/whiskies/henstone/henstone-single-malt-whisky-ex-peated-casks-whisky/?&countryCodeShort=GB&currencyCode=GBP&sku=122430
 
-Henstone is an English distillery in Shropshire, and this single malt is bottled at 46% ABV. It was initially matured in 200-litre Jim Beam bourbon casks before a few months in 125-litre peated quarter casks, which add smoky character.
+Produced by the artisan Henstone Distillery in Shropshire, this single malt combines the sweetness of American oak with a spicy burst of smoke from its final maturation period.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -22,24 +22,24 @@ Henstone is an English distillery in Shropshire, and this single malt is bottled
 - **Country:** England
 - **Style:** Single malt whisky
 - **ABV:** 46%
-- **Maturation:** Initially matured in 200-litre Jim Beam bourbon casks, then finished for a few months in 125-litre peated quarter casks.
+- **Maturation:** Initially matured in 200-litre Jim Beam bourbon casks, then finished in 125-litre peated quarter casks.
 
 ## Nose
 
-[Ginger]({tag}ginger) and [peat smoke]({tag}peat smoke) lead into a sweet note of [toffee]({tag}toffee), with cooked [apple]({tag}apple) and soft green fruit behind them.
+[ginger]({tag}ginger) and [toffee]({tag}toffee) notes combine with cooked [apple]({tag}apple) and green fruit, supported by a rich smoke.
 
 ## Taste
 
-[Stone fruit]({tag}stone fruit), particularly peach, meets [orange]({tag}orange) peel and brown sugar, while [oak]({tag}oak) char adds a lightly toasted edge.
+Peach and [orange]({tag}orange) peel meet brown sugar and [oak]({tag}oak) char, weaving together orchard fruit and a toasted sweetness.
 
 ## Finish
 
-[Peat smoke]({tag}peat smoke) lingers with sweet [stone fruit]({tag}stone fruit) and [orange]({tag}orange) peel, followed by warm oak and a coastal impression.
+Sweet fruit and [orange]({tag}orange) peel are carried by warm [oak]({tag}oak) into a coastal finish with [caramel]({tag}caramel).
 
 ## Flavour profile
 
-[Ginger]({tag}ginger), [peat smoke]({tag}peat smoke), [toffee]({tag}toffee), [apple]({tag}apple), [stone fruit]({tag}stone fruit) and [orange]({tag}orange) shape the profile.
+A combination of [apple]({tag}apple), [orange]({tag}orange), [toffee]({tag}toffee), and [oak]({tag}oak).
 
 ## Who it may suit
 
-It may suit drinkers who enjoy approachable English single malts with orchard fruit and sweetness alongside a measured smoky influence.
+This would suit curious malt enthusiasts interested in the evolving character of English distilling.

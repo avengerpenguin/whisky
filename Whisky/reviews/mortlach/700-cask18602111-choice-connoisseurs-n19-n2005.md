@@ -1,5 +1,5 @@
-Title: Connoisseurs Choice Mortlach 2005 19 Year Old Single Malt Whisky
-Summary: A cask-strength 19-year-old Mortlach from a refill sherry hogshead, balancing baked apple, citrus, chocolate, walnut and toffee.
+Title: Connoisseurs Choice Mortlach 2005 Single Malt Whisky
+Summary: A robust, cask-strength Speyside single malt matured for 19 years in a refill sherry hogshead.
 Tags: [[Scotch]], [[Single malt]], [[Speyside]], [[Mortlach]]
 Discovery_tags: sweet; fruity; sherried
 Region: Speyside
@@ -8,13 +8,13 @@ Style: Single malt whisky
 Age: 19 years
 ABV: 56.2
 Bottle_size: 70cl
-Flavour_nose: vanilla; walnut; dried fruit; oak
-Flavour_taste: apple; citrus; cocoa; cinnamon
-Flavour_finish: toffee
+Flavour_nose: vanilla; butterscotch; walnut; dried fruit; cinnamon; nutmeg; leather
+Flavour_taste: apple; citrus; honey; cocoa; clove
+Flavour_finish: toffee; dark chocolate
 Image_url: https://www.lochfynewhiskies.com/media/catalog/product/c/o/connoisseurs_choice_mortlach_2005_19yo_18602111_ps.jpg
 Buy_links: Loch Fyne Whiskies | https://to.lochfynewhiskies.com/t/t?a=2039800129&as=2141145750&t=2&tk=1&cupa_sku=36253&fid=3233&url=https://www.lochfynewhiskies.com/connoisseurs-choice-mortlach-2005-19-year-old-18602111
 
-Distilled at Mortlach in 2005, this single malt was matured for 19 years in a single refill sherry hogshead. Gordon & MacPhail bottled it in 2024 at 56.2% ABV, with an outturn of 289 bottles for the Connoisseurs Choice collection.
+This independent bottling from Gordon & MacPhail presents the 'Beast of Dufftown' in a limited single cask release. Distilled in 2005 and bottled in 2024, the spirit is non-chill filtered and maintains a powerful character enriched by nearly two decades of sherry maturation.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -25,24 +25,24 @@ Distilled at Mortlach in 2005, this single malt was matured for 19 years in a si
 - **Style:** Single malt whisky
 - **Age:** 19 years
 - **ABV:** 56.2%
-- **Maturation:** Matured for 19 years in a single refill sherry hogshead, cask 18602111; bottled in 2024 at cask strength.
+- **Maturation:** Refill sherry hogshead
 
 ## Nose
 
-[Vanilla]({tag}vanilla) and [walnut]({tag}walnut) sit beneath milk-chocolate richness, while [dried fruit]({tag}dried fruit) opens towards Seville orange and redcurrant. A gentle [oak]({tag}oak) note adds structure to the sweet, rounded aroma.
+A luxurious aroma of [vanilla]({tag}vanilla), [butterscotch]({tag}butterscotch), and milk chocolate meets [walnut]({tag}walnut). Ripe plums and [dried fruit]({tag}dried fruit) are complemented by [cinnamon]({tag}cinnamon), [nutmeg]({tag}nutmeg), and a hint of [leather]({tag}leather).
 
 ## Taste
 
-[Baked apple]({tag}apple) meets bright [citrus]({tag}citrus) zest and raspberry, giving the palate a fresh edge. [Cocoa]({tag}cocoa), [cinnamon]({tag}cinnamon) and herbal notes develop through the fuller-bodied middle.
+The palate is full-bodied, featuring baked [apple]({tag}apple) and raspberry alongside [citrus]({tag}citrus) zest. These fruit notes are balanced by [honey]({tag}honey), [cocoa]({tag}cocoa), and warming [clove]({tag}clove)}.
 
 ## Finish
 
-[Toffee]({tag}toffee) lingers with a hint of aniseed and a modestly dry oak touch. The close is medium in length, with the sherry-led fruit and sweetness gradually receding.
+A long, warming finish carries notes of [toffee]({tag}toffee) and [dark chocolate]({tag}dark chocolate). This is edged with toasted oak and a whisper of wood smoke.
 
 ## Flavour profile
 
-[Vanilla]({tag}vanilla), [walnut]({tag}walnut), [dried fruit]({tag}dried fruit), [apple]({tag}apple), [citrus]({tag}citrus), [cocoa]({tag}cocoa) and [toffee]({tag}toffee) form the whisky’s main profile.
+A complex profile of [vanilla]({tag}vanilla), dried fruit, cinnamon, and dark chocolate.
 
 ## Who it may suit
 
-It may suit drinkers who enjoy robust, cask-strength Speyside single malts with sherry influence, orchard fruit and a dry, sweet finish.
+This would suit enthusiasts of robust, sherried malts who enjoy a high-strength, complex spirit.

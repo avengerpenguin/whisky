@@ -1,5 +1,5 @@
-Title: Bonnington Inaugural Release Single Cask 2020 Single Malt Whisky
-Summary: A three-year-old Lowland single malt from Bonnington’s inaugural release, drawn from a single Ruby Port cask at 52.3% ABV.
+Title: Bonnington Inaugural Release Single Cask Single Malt Whisky
+Summary: A young Lowland single malt from a Ruby Port cask, offering sweet malt, poached pear, creamy berries and candied ginger.
 Tags: [[Scotch]], [[Single malt]], [[Lowland]], [[Bonnington]]
 Discovery_tags: sweet; fruity
 Region: Lowland
@@ -9,12 +9,12 @@ Age: 3 years
 ABV: 52.3
 Bottle_size: 70cl
 Flavour_nose: pear; dried fruit; citrus; oak
-Flavour_taste: malt; berries; caramel; ginger
-Flavour_finish: ginger
+Flavour_taste: malt; pear; berries; caramel; ginger
+Flavour_finish: cinnamon
 Image_url: https://www.htfw.com/media/catalog/product/l/p/lp19663_2_1.jpg
 Buy_links: Hard to Find Whisky | https://go.adt242.com/t/t?a=1822596258&as=2141145750&t=2&tk=1&cupa_sku=5011166081555&fid=1778&url=https://www.htfw.com/bonnington-inaugural-release-single-cask-2020-3-year-old-whisky
 
-Bonnington distilled this Lowland single malt in Leith on 24 March 2020 and bottled it in October 2023. Its inaugural release came from single cask #03, a Ruby Port cask, at 52.3% ABV.
+Distilled at Bonnington in Leith on 24 March 2020, this three-year-old single malt was bottled in October 2023 at 52.3% ABV. It comes from single cask #03, a Ruby Port cask; retailer and producer pages differ on the total bottle count, so no count is stated here.
 
 <!-- PELICAN_END_SUMMARY -->
 
@@ -29,20 +29,20 @@ Bonnington distilled this Lowland single malt in Leith on 24 March 2020 and bott
 
 ## Nose
 
-Sweet dessert-wine character leads, with poached [pear]({tag}pear), [dried fruit]({tag}dried fruit) and subtle [citrus]({tag}citrus). Rich [oak]({tag}oak) gives the aroma a deeper frame.
+Sweet dessert-wine notes mingle with [pear]({tag}pear), [dried fruit]({tag}dried fruit) and a subtle lift of [citrus]({tag}citrus), set against rich [oak]({tag}oak).
 
 ## Taste
 
-Sweet [malt]({tag}malt) opens into creamy [berries]({tag}berries) and more poached pear. [caramel]({tag}caramel) and candied [ginger]({tag}ginger) bring a confectionery warmth.
+Sweet [malt]({tag}malt) meets poached [pear]({tag}pear) and creamy [berries]({tag}berries), with [caramel]({tag}caramel) and candied [ginger]({tag}ginger) adding warmth.
 
 ## Finish
 
-The finish is long and sweet, with the Port-cask influence lingering. Gentle [spice]({tag}ginger) carries on after the fruit and caramel notes fade.
+The finish is long and sweet, with gentle [cinnamon]({tag}cinnamon)-like spice lingering from the Ruby Port cask.
 
 ## Flavour profile
 
-Poached [pear]({tag}pear), creamy [berries]({tag}berries), [caramel]({tag}caramel) and candied [ginger]({tag}ginger) are set against sweet [malt]({tag}malt) and Port-cask [oak]({tag}oak).
+Sweet [malt]({tag}malt), poached [pear]({tag}pear), creamy [berries]({tag}berries), [caramel]({tag}caramel) and candied [ginger]({tag}ginger) shape its profile.
 
 ## Who it may suit
 
-It may suit drinkers looking to explore a youthful Lowland single malt with a distinctly fruity, sweet Port-cask profile.
+It may suit drinkers who enjoy youthful, fruit-led single malts with Port-cask sweetness and a warming ginger note.
