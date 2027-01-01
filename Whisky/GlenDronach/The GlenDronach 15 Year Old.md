@@ -44,4 +44,4 @@ The cask influence becomes drier through the finish: [sherry]({tag}sherry), firm
 
 ## Who it may suit
 
-For fans of sherry-matured Highland whisky who want a dark-fruit profile distinct from [[The GlenDronach 12 Year Old]].
+For fans of sherry-matured Highland whisky who want a dark-fruit profile distinct from [[The GlenDronach 12 Year Old Single Malt Whisky]].

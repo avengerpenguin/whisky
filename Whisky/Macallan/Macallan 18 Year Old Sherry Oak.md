@@ -41,4 +41,4 @@ Long and warming, with [ginger]({tag}ginger), [dark chocolate]({tag}dark chocola
 
 ## Who it may suit
 
-For a special-occasion buyer seeking a mature, explicitly sherry-led Speyside whisky. For a more accessible entry point, try [[The GlenDronach 12 Year Old]].
+For a special-occasion buyer seeking a mature, explicitly sherry-led Speyside whisky. For a more accessible entry point, try [[The GlenDronach 12 Year Old Single Malt Whisky]].

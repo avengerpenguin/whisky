@@ -44,4 +44,4 @@ Medium and softly sweet, with [oak]({tag}oak) and a lingering touch of [cinnamon
 
 ## Who it may suit
 
-For a drinker who enjoys the sherried depth of [[The GlenDronach 12 Year Old]] but wants a lighter, citrus-and-vanilla-led style.
+For a drinker who enjoys the sherried depth of [[The GlenDronach 12 Year Old Single Malt Whisky]] but wants a lighter, citrus-and-vanilla-led style.

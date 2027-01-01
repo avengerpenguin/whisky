@@ -43,4 +43,4 @@ Crisp and gently drying, with [lemon]({tag}lemon), a little [oak]({tag}oak) and 
 
 ## Who it may suit
 
-For drinkers who value delicacy over intensity, or who enjoy [[Glenfiddich 12 Year Old]] and want a lighter, more floral direction.
+For drinkers who value delicacy over intensity, or who enjoy [[Glenfiddich 12 Year Old Single Malt Whisky]] and want a lighter, more floral direction.

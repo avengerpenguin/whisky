@@ -43,4 +43,4 @@ The finish is sweet and gently maritime, with [sherry]({tag}sherry), [dried frui
 
 ## Who it may suit
 
-For drinkers who like the coastal character of [[Glen Scotia 15 Year Old]] but want a sweeter, more overtly Pedro Ximénez-led cask finish.
+For drinkers who like the coastal character of [[Glen Scotia 15 Year Old Single Malt Whisky]] but want a sweeter, more overtly Pedro Ximénez-led cask finish.

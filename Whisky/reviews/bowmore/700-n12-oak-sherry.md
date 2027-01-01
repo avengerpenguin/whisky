@@ -45,4 +45,4 @@ A mix of [vanilla]({tag}vanilla), [caramel]({tag}caramel), [pear]({tag}pear), [c
 
 ## Who it may suit
 
-Ideal for those who enjoy peated whiskies but prefer a sweeter, fruitier profile provided by sherry maturation.
+Ideal for those who enjoy peated whiskies but prefer a sweeter, fruitier profile provided by sherry maturation. For a more coastal, briny profile, try [[Caol Ila 12 Year Old Single Malt Whisky]].
