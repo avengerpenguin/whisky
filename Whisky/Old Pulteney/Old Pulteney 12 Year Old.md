@@ -44,4 +44,4 @@ Medium and clean, with a final saline [sea salt]({tag}sea salt) note, gentle [oa
 
 ## Who it may suit
 
-For drinkers who enjoy the fruit-and-oak clarity of [[Glenfiddich 12 Year Old]] but would welcome a more overtly coastal, saline accent.
+For drinkers who enjoy the fruit-and-oak clarity of [[Glenfiddich 12 Year Old Single Malt Whisky]] but would welcome a more overtly coastal, saline accent.

@@ -44,4 +44,4 @@ Rich and smoky, with fading [peat smoke]({tag}peat smoke), [oak]({tag}oak) and [
 
 ## Who it may suit
 
-For someone who likes the smoky, peppery pull of [[Talisker 10 Year Old]] but would prefer a mellower, fruitier blended-malt approach.
+For someone who likes the smoky, peppery pull of [[Talisker 10 Year Old Single Malt Whisky]] but would prefer a mellower, fruitier blended-malt approach.

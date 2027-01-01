@@ -44,4 +44,4 @@ A dry [oak]({tag}oak) note gradually takes over, followed by cocoa nibs and ling
 
 ## Who it may suit
 
-For drinkers wanting a sherried Highland malt with a clear orange-and-chocolate profile, rather than the deeper dried-fruit emphasis of [[The GlenDronach 12 Year Old]].
+For drinkers wanting a sherried Highland malt with a clear orange-and-chocolate profile, rather than the deeper dried-fruit emphasis of [[The GlenDronach 12 Year Old Single Malt Whisky]].
