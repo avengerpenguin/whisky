@@ -44,4 +44,4 @@ Long and savoury, with [peat smoke]({tag}peat smoke), [black pepper]({tag}black 
 
 ## Who it may suit
 
-For someone who enjoys the maritime smoke of [[Ardbeg 10 Year Old]] but wants to explore a peated island malt with an oily, peppery character. For Tobermory’s unpeated side, try [[Tobermory 12 Year Old]].
+For someone who enjoys the maritime smoke of [[Ardbeg 10 Year Old Single Malt Whisky]] but wants to explore a peated island malt with an oily, peppery character. For Tobermory’s unpeated side, try [[Tobermory 12 Year Old Single Malt Whisky]].

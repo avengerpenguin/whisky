@@ -44,4 +44,4 @@ Rich and sweetly persistent, with [toffee]({tag}toffee), [honey]({tag}honey) and
 
 ## Who it may suit
 
-For someone looking to move on from [[Glenfiddich 12 Year Old]] toward a richer, more spice-and-sherry-led Speyside malt.
+For someone looking to move on from [[Glenfiddich 12 Year Old Single Malt Whisky]] toward a richer, more spice-and-sherry-led Speyside malt.

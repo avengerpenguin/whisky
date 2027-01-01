@@ -43,4 +43,4 @@ Long and forceful, with returning [peat smoke]({tag}peat smoke), [black pepper](
 
 ## Who it may suit
 
-For an experienced peat-smoke drinker who wants more strength and oak-driven spice than [[Ardbeg 10 Year Old]], without the sherry focus of [[Ardbeg Uigeadail]].
+For an experienced peat-smoke drinker who wants more strength and oak-driven spice than [[Ardbeg 10 Year Old Single Malt Whisky]], without the sherry focus of [[Ardbeg Uigeadail Single Malt Whisky]].
